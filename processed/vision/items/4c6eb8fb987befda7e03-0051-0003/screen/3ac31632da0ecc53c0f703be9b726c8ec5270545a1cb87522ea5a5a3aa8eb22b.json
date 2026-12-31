@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "3ac31632da0ecc53c0f703be9b726c8ec5270545a1cb87522ea5a5a3aa8eb22b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0051-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "title": "作为医疗机器的医院——疗愈机器",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0051-0003",
+      "page": 51,
+      "bbox": [
+        0.058,
+        0.719,
+        0.35,
+        0.833
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0051-0003.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 289,
+        "sha256": "b49b7cd68525a4c6cc3f750989a37a660e1f46cf325698c0a6cc244e400d6043"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0051.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "86558986e7d94c65b598ae4f4454c9182d9fa6a7f5877eadf818b229f32191ba"
+      },
+      "captions": [],
+      "footnotes": [
+        "德国汉堡-埃普多夫市立医院，卡尔·约翰·克里斯蒂安和弗里德里希·鲁佩尔设计，1884—1889年。这个复杂的建筑显示出阁式类型的局限性:建筑物之间的距离太大，无法有效地运行该设施"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0051-0008",
+      "page": 51,
+      "unit_id": "dc2d4736f7444b380487f375",
+      "bbox": [
+        0.362,
+        0.692,
+        0.965,
+        0.811
+      ],
+      "origin": "source_transcription",
+      "text": "1897年左右，随着X射线机等医疗技术的引入，医院发展成为医疗机构。得益于X射线的使用，人们首次有可能看见活体内部结构，这种昂贵的设备得到有效使用，但需要经过培训。在几十年之内，X射线机在医疗上成为技术垄断。在19世纪，医学取得了长足的进步，医院类型学发生了变化。路易斯·巴斯德（Louis Pasteur）的细菌发现，证明空气污染并不是人们长期以来认为的主要问题。因此，已经不再有令人信服的理由建造阁式医院，建造更多是紧凑型医院。"
+    },
+    {
+      "id": "0051-0009",
+      "page": 51,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.364,
+        0.837,
+        0.441,
+        0.852
+      ],
+      "origin": "source_transcription",
+      "text": "高层医院"
+    },
+    {
+      "id": "0051-0010",
+      "page": 51,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.363,
+        0.857,
+        0.965,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "这些紧凑的建筑形式中最令人印象深刻的是美国的建筑类型。高层建筑是对阁式建筑规模的不断扩大以及美国城市中土地高昂成本的回应。主要的高层医院有詹姆斯·甘伯·罗杰斯（James Gamble Rogers）（1926—1930年）设计的哥伦比亚大学医学中"
+    },
+    {
+      "id": "0051-0007",
+      "page": 51,
+      "unit_id": "dc2d4736f7444b380487f375",
+      "bbox": [
+        0.364,
+        0.672,
+        0.528,
+        0.688
+      ],
+      "origin": "source_transcription",
+      "text": "作为医疗机构的医院"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "汉堡-埃普多夫医院鸟瞰图仅示大量分散阁栋的总体铺开，其间距过大导致运行低效的结论正文已明确，无额外可量化信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "437227abc523539c5b43d5af731eb264564da5b6991d901d39c995140c8819fd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:28+00:00",
+  "id": "4c6eb8fb987befda7e03-0100-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1a13ec30886fd9dc2f2d96f9",
+      "title": "混合手术室中医疗技师的房间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0100-0002",
+      "page": 100,
+      "bbox": [
+        0.176,
+        0.445,
+        0.839,
+        0.907
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0100-0002.png",
+        "dpi": 216,
+        "width": 1185,
+        "height": 1168,
+        "sha256": "1db02fe2cdf333645b75dd77d2166ff68404ff301bd84210630f87849a63b0a5"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0100.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "171c2a9840352f994047751fbec1008c3261f4d339deb66c2721d610c9f4b835"
+      },
+      "captions": [
+        "显示器具准备区域配置的树状图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部无菌器械准备区的功能拓扑图，含PBT分离/无菌用品流线、正压系统与器械准备台关系，以及分散A/B/C与集中D/E五种手术室组团配置模式，属工艺流线与空间组织关键图纸；顶部说明文字与图例偏小需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/52a002993f4346fab946ebdeb14f3582",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

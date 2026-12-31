@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "signature": "8564b625e4969161a8add96368669a5adcf0edf9fa2e5116760441b5df8b014c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:17:37+00:00",
+  "id": "821f3359ce1a56bb527e-0168-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "title": "回旋加速器室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0168-0005",
+      "page": 168,
+      "bbox": [
+        0.221,
+        0.376,
+        0.825,
+        0.581
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0168-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 508,
+        "sha256": "183c5197beef28406dea10f82fcc63a769ab69e69fc06c89427bc67efc81156b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0168.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4ff510dde85bd24d8bc498f1fa0d01a4425cb725a679b56ea54c4e6724fe5001"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0167-0005",
+      "page": 167,
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "bbox": [
+        0.205,
+        0.23,
+        0.799,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:回旋加速器是利用磁场和电场的共同作用使带电粒子作回旋运动，并在运动中被高频电场反复加速的仪器。回旋加速器是产生各种医用正电子放射性同位素药物的装置，该药物作为示踪剂注入人体后，医生即可通过PET/CT灯显像设备观察到患者脑、心，以及全身其他器官、肿瘤组织的生理和病理及代谢情况，达到对疾病的早期监测与预防。本图为非自屏蔽型回旋加速器布置示意。"
+    },
+    {
+      "id": "0167-0003",
+      "page": 167,
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "bbox": [
+        0.151,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "71. 回旋加速器室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "691b6e3ca902f8e067c59de9e6b9b122c9076d74f700f62da6155d4f4e9607bc",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/66205fe786a048c3b1a53492cd655a4c",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "回旋加速器室装备清单",
+    "table_number": null,
+    "table_purpose": "列出回旋加速器室（非自屏蔽型回旋加速器布置示意）内所需家具与医疗设备的名称、数量、外形规格及重量等参数，供房间平面布置、面积核算、结构荷载与设备采购安装参考。",
+    "applicability": "适用于医疗建筑核医学（PET/CT 放射性药物制备）区域的回旋加速器室；关联正文明确本图为非自屏蔽型回旋加速器布置示意。家具尺寸为参考值，实际尺寸根据产品型号确定；设备规格与重量随厂家型号变化。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "类别（家具／设备）",
+            "note": "竖向合并单元格，分别合并“家具”6行、“设备”7行"
+          },
+          {
+            "level": 2,
+            "label": "装备名称"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "工作台",
+        "quantity": "1",
+        "specification": "700×1400",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "1",
+        "specification": "526×526",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（第1行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（第2行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（第3行）"
+      },
+      {
+        "category": "设备",
+        "item": "回旋加速器",
+        "quantity": "1",
+        "specification": "1900×1700×2100",
+        "remark": "20000 kg"
+      },
+      {
+        "category": "设备",
+        "item": "RFPG柜",
+        "quantity": "1",
+        "specification": "800×1200×1800",
+        "remark": "750 kg"
+      },
+      {
+        "category": "设备",
+        "item": "ACS柜",
+        "quantity": "1",
+        "specification": "800×600×1800",
+        "remark": "250 kg"
+      },
+      {
+        "category": "设备",
+        "item": "PSMC柜",
+        "quantity": "1",
+        "specification": "800×600×1800",
+        "remark": "700 kg"
+      },
+      {
+        "category": "设备",
+        "item": "水冷系统",
+        "quantity": "1",
+        "specification": "1300×700×1500",
+        "remark": "400 kg"
+      },
+      {
+        "category": "设备",
+        "item": "警示灯",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "cell_status": "规格栏为“—”（无数据），备注栏空白"
+      },
+      {
+        "category": "设备",
+        "item": "监控摄像",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "cell_status": "规格栏为“—”（无数据），备注栏空白；该行位于图像下边缘，可能仍有后续内容"
+      }
+    ],
+    "units": {
+      "数量": "台／件（表中未标单位，按数量计）",
+      "规格": "表中未标注单位，按建筑装备清单惯例为 mm（毫米），二维为宽×长或宽×深，三维为宽×深×高（推断）",
+      "备注（设备重量）": "kg",
+      "备注（家具）": "文字说明，非数值"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "table_structure 标记 continuation=false；但图像底部“监控摄像”行紧贴裁切边缘，是否存在续表或后续行无法确认。"
+    },
+    "design_knowledge": [
+      "回旋加速器室装备分“家具”和“设备”两类：家具为工作台（700×1400）与座椅（526×526）各1件，尺寸根据产品型号确定。",
+      "核心设备回旋加速器外形规格 1900×1700×2100，单台重量达 20000 kg（20 t），是房间面积、净高、结构楼板荷载及吊装运输通道设计的控制性参数。",
+      "配套电气／控制柜共3面：RFPG柜 800×1200×1800（750 kg）、ACS柜 800×600×1800（250 kg）、PSMC柜 800×600×1800（700 kg），柜高均为1800，需预留柜前操作与检修空间及散热条件。",
+      "水冷系统 1300×700×1500（400 kg）为加速器冷却配套，需考虑给排水管路、管沟与设备就位关系。",
+      "警示灯与监控摄像各1套，未给出规格，属辐射工作场所安全警示与远程监视配套设施。",
+      "设备清单合计设备重量约 22100 kg（20000+750+250+700+400，计算值），可作为机房楼面荷载与设备基础设计的初步依据（推断）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：装备清单（含竖向合并的类别列与装备名称列）、数量、规格、备注。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.376,
+          0.825,
+          0.42
+        ]
+      },
+      {
+        "statement": "“家具”类别合并单元格下：工作台 数量1，规格 700×1400，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.41,
+          0.825,
+          0.44
+        ]
+      },
+      {
+        "statement": "“家具”类别下：座椅 数量1，规格 526×526，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.44,
+          0.825,
+          0.465
+        ]
+      },
+      {
+        "statement": "“家具”类别下另有3行完全空白的预留行（名称、数量、规格、备注均为空）。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.465,
+          0.825,
+          0.505
+        ]
+      },
+      {
+        "statement": "“设备”类别合并单元格下：回旋加速器 数量1，规格 1900×1700×2100，备注 20000 kg。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.505,
+          0.825,
+          0.528
+        ]
+      },
+      {
+        "statement": "RFPG柜 数量1，规格 800×1200×1800，备注 750 kg。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.528,
+          0.825,
+          0.545
+        ]
+      },
+      {
+        "statement": "ACS柜 数量1，规格 800×600×1800，备注 250 kg。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.545,
+          0.825,
+          0.56
+        ]
+      },
+      {
+        "statement": "PSMC柜 数量1，规格 800×600×1800，备注 700 kg。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.56,
+          0.825,
+          0.572
+        ]
+      },
+      {
+        "statement": "水冷系统 数量1，规格 1300×700×1500，备注 400 kg。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.572,
+          0.825,
+          0.585
+        ]
+      },
+      {
+        "statement": "警示灯 数量1，规格栏为“—”，备注栏空白。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.585,
+          0.825,
+          0.6
+        ]
+      },
+      {
+        "statement": "监控摄像 数量1，规格栏为“—”，备注栏空白，该行处于图像下边缘。",
+        "evidence_ids": [
+          "0168-0005"
+        ],
+        "region": [
+          0.221,
+          0.6,
+          0.825,
+          0.62
+        ]
+      },
+      {
+        "statement": "备注列中设备行填写的是重量数值（单位 kg），家具行填写的是文字说明，两类含义不同。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "章节标题为“71. 回旋加速器室”。",
+        "evidence_ids": [
+          "0167-0003"
+        ]
+      },
+      {
+        "statement": "正文说明：回旋加速器是利用磁场和电场的共同作用使带电粒子作回旋运动，并在运动中被高频电场反复加速的仪器。",
+        "evidence_ids": [
+          "0167-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：回旋加速器是产生各种医用正电子放射性同位素药物的装置，该药物作为示踪剂注入人体后，医生即可通过PET/CT等显像设备观察患者脑、心及全身其他器官、肿瘤组织的生理和病理及代谢情况，达到对疾病的早期监测与预防。",
+        "evidence_ids": [
+          "0167-0005"
+        ]
+      },
+      {
+        "statement": "正文明确限定：“本图为非自屏蔽型回旋加速器布置示意。”",
+        "evidence_ids": [
+          "0167-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格列未标单位，按医疗建筑装备清单惯例推断为毫米（mm）；三维数值推断为宽×深×高。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "回旋加速器本体高达2100（推断mm），加上设备基础、管线与吊装空间，房间净高与运输通道尺寸需专门校核。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "设备总重约22100 kg（20000+750+250+700+400 的合计计算值），推断该房间楼面荷载与设备基础应按重型设备机房设计，并宜考虑靠外墙或地下层布置以便安装检修。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "因正文限定为非自屏蔽型回旋加速器，推断屏蔽需由建筑墙体、顶板及迷道等土建屏蔽体承担，房间平面与墙厚应依据辐射防护评价确定（表中未给出屏蔽厚度数据）。",
+        "evidence_ids": [
+          "0167-0005",
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "警示灯与监控摄像推断用于辐射工作场所出入口的出束状态警示与室内远程监视，属安全联锁与管理系统配套，而非工艺生产设备。",
+        "evidence_ids": [
+          "0168-0005",
+          "0167-0005"
+        ]
+      },
+      {
+        "statement": "RFPG柜、ACS柜、PSMC柜推断分别为射频功率、加速器控制与电源／配电控制类机柜，需与加速器本体就近布置并预留柜前维护距离；具体功能名称含义表中未展开。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中给出，mm 为推断而非图面标注。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "二维规格（700×1400、526×526）的长宽对应方向无法确认。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "“监控摄像”行位于图像裁切下边缘，其下是否还有设备行或续表无法确认（table_structure 标注 continuation=false）。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      },
+      {
+        "statement": "RFPG、ACS、PSMC 三个缩写的全称与具体功能在图表与正文中均未说明。",
+        "evidence_ids": [
+          "0168-0005",
+          "0167-0005"
+        ]
+      },
+      {
+        "statement": "表格未见编号与表注，房间面积、净高、屏蔽厚度等指标不在本表范围内，无法从本表确认。",
+        "evidence_ids": [
+          "0168-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第168页“回旋加速器室”（章节71）的装备清单，采用四列结构：装备清单（类别＋名称，类别列竖向合并）、数量、规格、备注。家具类含工作台1件（700×1400）、座椅1件（526×526），备注均为“尺寸根据产品型号”，另有3行空白预留行。设备类含回旋加速器1台（1900×1700×2100，20000 kg）、RFPG柜1面（800×1200×1800，750 kg）、ACS柜1面（800×600×1800，250 kg）、PSMC柜1面（800×600×1800，700 kg）、水冷系统1套（1300×700×1500，400 kg）、警示灯1套与监控摄像1套（规格均为“—”，备注空白）。规格列未标单位，按惯例推断为毫米；备注列设备行为重量（kg），家具行为文字说明。关联正文说明回旋加速器通过磁场与电场使带电粒子回旋并被高频电场反复加速，用于生产医用正电子放射性同位素药物，供PET/CT显像使用，并明确“本图为非自屏蔽型回旋加速器布置示意”。设计参考价值（含推断）：加速器本体20 t、设备合计约22.1 t，是房间面积、净高、楼板荷载、设备基础与吊装运输通道的控制条件；非自屏蔽型意味着屏蔽由土建墙体承担，需另行进行辐射防护设计；三面控制柜与水冷系统需预留检修、散热与给排水条件；警示灯与监控摄像推断为辐射安全警示与远程监视配套。表中未给出房间面积、净高及屏蔽厚度，且末行处于图像边缘，是否有续表无法确认。"
+  }
+}

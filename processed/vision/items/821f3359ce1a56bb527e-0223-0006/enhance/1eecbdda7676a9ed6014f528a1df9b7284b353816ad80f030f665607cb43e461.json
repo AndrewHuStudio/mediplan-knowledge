@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "signature": "1eecbdda7676a9ed6014f528a1df9b7284b353816ad80f030f665607cb43e461",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:28:08+00:00",
+  "id": "821f3359ce1a56bb527e-0223-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "title": "维修间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0223-0006",
+      "page": 223,
+      "bbox": [
+        0.149,
+        0.313,
+        0.789,
+        0.79
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0223-0006.png",
+        "dpi": 216,
+        "width": 1139,
+        "height": 1181,
+        "sha256": "ecee6e916937825b6cd43eb1a17d9a75e20f1e04ec7f9293f67e57dcc443ff88"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0223.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f8dd5881bac489f82825f1e8ae6fb40e9ec476403f4a7b005f84acf837ee9fba"
+      },
+      "captions": [
+        "维修间平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0223-0005",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:维修间用于医院内设备设施的维修，需注意换气排风，控制粉尘及设备污染。根据维修内容，可灵活调整维修工具、设施。如:钻孔操作需配备台钻，用于呼吸机维护调试需增设氧气、正压。需控制维修产生的噪声。房间应设置消毒设施。"
+    },
+    {
+      "id": "0223-0003",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.24,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "98. 维修间"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "9f4f45756913b6e4c95cd2efd6474510d2b623d1312607e104dfdea529d58f25",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/10c552ed2f8940f0b4d5b017b7cbe4a5",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "功能房间平面布局详图（医疗功能房间详图）",
+    "title": "维修间平面布局图（98. 维修间）",
+    "spatial_functions": [
+      {
+        "name": "维修间",
+        "function": "医院内设备设施的维修用房，含办公与维修两类作业",
+        "source": "associated_text 0223-0005 / 0223-0003"
+      },
+      {
+        "name": "办公区",
+        "area_label": "14 m²",
+        "function": "维修记录、资料整理等办公作业，沿左墙布置工作站",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "维修区",
+        "area_label": "23 m²",
+        "function": "设备维修操作，布置维修台及储物货架",
+        "source": "image 0223-0006"
+      }
+    ],
+    "dimensions": [
+      {
+        "item": "房间外轮廓宽度",
+        "value": 6800,
+        "unit": "mm",
+        "region": "图面上方水平尺寸线",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "房间外轮廓进深",
+        "value": 5500,
+        "unit": "mm",
+        "region": "图面左侧竖向尺寸线",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "绘图网格模数",
+        "value": "400×400",
+        "unit": "mm",
+        "region": "左上角网格标注",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "办公区面积",
+        "value": 14,
+        "unit": "m²",
+        "region": "左下办公区面积框",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "维修区面积",
+        "value": 23,
+        "unit": "m²",
+        "region": "右中维修区面积框",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "办公区入口单扇门洞口宽",
+        "value": 800,
+        "unit": "mm",
+        "region": "左下门洞口尺寸线",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "右下双扇门处标注尺寸",
+        "value": 1500,
+        "unit": "mm",
+        "region": "右下双扇门上方尺寸线",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "工作站插座距地高度",
+        "value": 900,
+        "unit": "mm",
+        "region": "左墙工作站标注“插座距地900”",
+        "source": "image 0223-0006"
+      },
+      {
+        "item": "右墙预留插座距地高度",
+        "value": 300,
+        "unit": "mm",
+        "region": "右墙“预留距地300”",
+        "source": "image 0223-0006"
+      }
+    ],
+    "equipment_and_furniture": [
+      {
+        "name": "工作站",
+        "count": 4,
+        "location": "办公区左墙，连续条状台面",
+        "note": "标注“插座距地900”",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "座椅（办公转椅）",
+        "count": 4,
+        "location": "各工作站前",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "资料柜",
+        "count": 3,
+        "location": "办公区与维修区隔墙左侧（办公区一侧）顶部",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "维修台",
+        "count": 2,
+        "location": "维修区中部，垂直于隔墙横向布置",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "放大镜/照明灯",
+        "count": null,
+        "location": "维修台端部，图中标注两处引线",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "圆凳/坐具（圆形符号）",
+        "count": 4,
+        "location": "维修台周边",
+        "note": "符号为圆形，具体类型未标注",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "储物柜/货架",
+        "count": 4,
+        "location": "维修区右墙通长布置",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "洗手盆",
+        "count": 1,
+        "location": "维修区右下角",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "洗手液、纸巾盒、防水背板",
+        "count": null,
+        "location": "洗手盆周边墙面",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "垃圾桶",
+        "count": 1,
+        "location": "洗手盆上方右墙侧",
+        "source": "image 0223-0006"
+      },
+      {
+        "name": "台钻（按需配置）",
+        "count": null,
+        "location": null,
+        "note": "正文示例：钻孔操作需配备台钻",
+        "source": "associated_text 0223-0005"
+      },
+      {
+        "name": "氧气、正压接口（按需增设）",
+        "count": null,
+        "location": null,
+        "note": "正文示例：呼吸机维护调试需增设氧气、正压",
+        "source": "associated_text 0223-0005"
+      }
+    ],
+    "spatial_layout": "矩形房间（6800×5500mm）由一道竖向隔墙分为左侧办公区（14 m²）与右侧维修区（23 m²）。办公区沿左墙布置4个带座椅的工作站，隔墙办公侧上端设资料柜；维修区中部横向伸出2张维修台，台端设放大镜/照明灯，右墙通长布置储物柜/货架，右下角集中设置洗手盆、洗手液、纸巾盒、防水背板及垃圾桶。外门两处：左下800mm单扇门入办公区，右下约1500mm双扇门入维修区；隔墙下端另设一樘内门连通两区。",
+    "spatial_relationships": [
+      {
+        "a": "办公区",
+        "b": "维修区",
+        "relation": "左右并列，以竖向隔墙分隔，隔墙下端设内门相通",
+        "source": "image 0223-0006"
+      },
+      {
+        "a": "维修台",
+        "b": "储物柜/货架",
+        "relation": "维修台居中、货架靠右墙，形成取料—操作相邻关系",
+        "source": "image 0223-0006"
+      },
+      {
+        "a": "洗手盆/垃圾桶",
+        "b": "维修区双扇外门",
+        "relation": "洗手消毒设施紧邻维修区出入口一侧",
+        "source": "image 0223-0006"
+      },
+      {
+        "a": "资料柜",
+        "b": "工作站",
+        "relation": "资料柜位于办公区上端，与工作站同区便于查阅",
+        "source": "image 0223-0006"
+      }
+    ],
+    "circulation": [
+      {
+        "description": "办公人员经左下800mm单扇门进入办公区，可经隔墙内门进入维修区",
+        "type": "医护/工作人员流线（推断）",
+        "source": "image 0223-0006"
+      },
+      {
+        "description": "待修设备经右下双扇门（标注1500）进出维修区，门宽较大便于设备搬运（推断）",
+        "type": "设备/物品流线（推断）",
+        "source": "image 0223-0006"
+      },
+      {
+        "description": "维修区出口旁设洗手盆与垃圾桶，作业后就近洗手、弃物（推断）",
+        "type": "洁污处理（推断）",
+        "source": "image 0223-0006"
+      }
+    ],
+    "design_knowledge": [
+      {
+        "statement": "维修间采用“办公+维修”双区分隔布局，办公记录与产生粉尘噪声的维修操作分区，面积配比约14:23 m²。",
+        "source": "image 0223-0006（布局经验，非强制规范）"
+      },
+      {
+        "statement": "维修间需注意换气排风，控制粉尘及设备污染，并控制维修产生的噪声。",
+        "source": "associated_text 0223-0005"
+      },
+      {
+        "statement": "维修工具设施可按维修内容灵活调整：钻孔操作配台钻；呼吸机维护调试增设氧气、正压。",
+        "source": "associated_text 0223-0005"
+      },
+      {
+        "statement": "房间应设置消毒设施；图中以洗手盆、洗手液、纸巾盒、防水背板及垃圾桶组合落实。",
+        "source": "associated_text 0223-0005 + image 0223-0006"
+      },
+      {
+        "statement": "电气点位分级预留：工作站插座距地900mm（台面作业高度），右墙预留距地300mm（低位设备用电）。",
+        "source": "image 0223-0006"
+      },
+      {
+        "statement": "维修区设较宽双扇外门（标注1500mm），利于设备搬运；办公区用800mm单扇门。",
+        "source": "image 0223-0006（门宽用途为推断）"
+      }
+    ],
+    "visible_text": [
+      "98. 维修间",
+      "维修间平面布局图",
+      "6800",
+      "5500",
+      "400",
+      "办公区 14 m²",
+      "维修区 23 m²",
+      "资料柜",
+      "座椅",
+      "工作站",
+      "插座距地900",
+      "维修台",
+      "放大镜/照明灯",
+      "储物柜/货架",
+      "预留距地300",
+      "垃圾桶",
+      "洗手液",
+      "防水背板",
+      "洗手盆",
+      "纸巾盒",
+      "800",
+      "1500"
+    ],
+    "image_facts": [
+      {
+        "statement": "房间平面外轮廓标注宽6800mm、进深5500mm。",
+        "region": "上方及左侧尺寸线",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "左上角网格标注400×400mm，为绘图模数网格。",
+        "region": "左上角",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "办公区面积框标注14 m²，维修区面积框标注23 m²。",
+        "region": "左下/右中",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "左墙连续布置4组工作站及座椅，标注“插座距地900”。",
+        "region": "左侧办公区",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "隔墙办公侧上端布置3组资料柜。",
+        "region": "中上",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "维修区设2张维修台，台端引线标注“放大镜/照明灯”，台周有4个圆形坐具符号及1个人形比例符号。",
+        "region": "中部维修区",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "右墙通长布置4组储物柜/货架，墙面标注“预留距地300”。",
+        "region": "右侧",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "右下角依次标注垃圾桶、洗手液、防水背板、洗手盆、纸巾盒。",
+        "region": "右下角",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "左下外门洞口标注800mm，单扇内开入办公区；右下为双扇内开门，其上方尺寸线标注1500mm。",
+        "region": "下部外墙",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "隔墙下端设一樘单扇内开门，开向维修区，连通办公区与维修区。",
+        "region": "隔墙下端",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "维修间用于医院内设备设施的维修，需注意换气排风，控制粉尘及设备污染。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "根据维修内容可灵活调整维修工具、设施：如钻孔操作需配备台钻，呼吸机维护调试需增设氧气、正压。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "需控制维修产生的噪声；房间应设置消毒设施。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "该房间编号为98，名称为维修间。",
+        "evidence_ids": [
+          "0223-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "6800×5500mm毛面积约37.4 m²，与两区净面积之和37 m²基本吻合，面积框应为净使用面积。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "右下1500mm双扇门宽度较大，推断用于待修设备搬运进出；图未画流线箭头，此为基于门宽与房间功能的推断。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "办公区与维修区分隔并各自设外门，推断意在将办公环境与粉尘、噪声作业分离，同时保留内门联系。",
+        "evidence_ids": [
+          "0223-0006",
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆组合紧邻维修区外门，推断便于作业后洗手消毒及废弃物就近处置，呼应正文“应设置消毒设施”。",
+        "evidence_ids": [
+          "0223-0006",
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "插座距地900对应台面作业用电、预留距地300对应低位移动设备用电，为基于标注高度的专业推断。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "1500mm尺寸线两端对齐范围与双扇门洞口的对应关系不完全明确，可能为门洞宽或门前通道宽，暂按门洞宽记录。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "维修台周边圆形符号未标注名称，推断为圆凳，类型无法确认。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "放大镜/照明灯的具体数量未逐一标注，仅见两处引线，实际每台上配置数量不确定。",
+        "evidence_ids": [
+          "0223-0006"
+        ]
+      },
+      {
+        "statement": "正文提及的台钻、氧气/正压接口及排风、消毒设备在平面中未明确绘出或标注，位置无法确认。",
+        "evidence_ids": [
+          "0223-0005",
+          "0223-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为《医疗功能房间详图3》第223页“98. 维修间”平面布局图。房间外轮廓6800×5500mm，以竖向隔墙分为办公区（14 m²）与维修区（23 m²）。办公区沿左墙设4组工作站及座椅，插座距地900mm，隔墙办公侧上端设资料柜，左下800mm单扇外门进入。维修区中部设2张维修台，台端配放大镜/照明灯，右墙通长4组储物柜/货架并预留距地300mm插座，右下角集中设洗手盆、洗手液、防水背板、纸巾盒及垃圾桶；右下双扇外门处标注1500mm，隔墙下端设内门连通两区。正文说明维修间用于院内设备设施维修，需换气排风、控制粉尘污染与噪声，工具设施可按维修内容灵活调整（钻孔配台钻、呼吸机维护增设氧气与正压），并应设消毒设施。推断：双扇宽门便于设备搬运，办公与维修分区以隔离粉尘噪声，洗手设施邻出口便于洁污处理；1500mm尺寸归属及圆形坐具类型等存在不确定性。本图布局为图册设计案例参考，非强制性规范。"
+  }
+}

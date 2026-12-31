@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "06c7861d6dbf300edf4a2580748160ccfcebce930d520b0ed499016d6168374b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:01+00:00",
+  "id": "821f3359ce1a56bb527e-0083-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7bea775641448374cd3e41f3",
+      "title": "处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0083-0006",
+      "page": 83,
+      "bbox": [
+        0.154,
+        0.314,
+        0.725,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0083-0006.png",
+        "dpi": 216,
+        "width": 1016,
+        "height": 1188,
+        "sha256": "1d14da639460818268c0c8c66255752cd191ce4d55bacc713da5114f81fb50a6"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0083.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "88caa8b94fd012b4b5e1039d090b1983b33c085f375f5dff35531b474c2d6cae"
+      },
+      "captions": [
+        "处置室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 T电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0083-0005",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.204,
+        0.23,
+        0.785,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "说明:处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。"
+    },
+    {
+      "id": "0083-0003",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "31. 处置室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "处置室平面布局图标注2500×4100、10㎡、门宽900及洗手盆、操作台、推车停靠位、医废桶等分区布置，属功能房间详图，需高清提取尺寸与家具标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/499801ca237a4a8590a4f4ea95a9bd53",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

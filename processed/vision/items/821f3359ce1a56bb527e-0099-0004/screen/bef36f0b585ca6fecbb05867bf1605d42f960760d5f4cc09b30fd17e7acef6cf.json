@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "bef36f0b585ca6fecbb05867bf1605d42f960760d5f4cc09b30fd17e7acef6cf",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0099-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "49794417713aa90e6907a946",
+      "title": "中医理疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0099-0004",
+      "page": 99,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0099-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "1f06e7c6c31e9114ef42bf81e0711ee8aa6dc7efc3a552a15afd8db2bffff162"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0099.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5a98215565e027afef2af32a20680dfdf8a6b3a595eebcdd62f444fca28ef1ae"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0099-0005",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.204,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医理疗室是用于中医治疗操作的场所。房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。"
+    },
+    {
+      "id": "0099-0003",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "39. 中医理疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为空间类别与房间编码R2041003表头，不含尺寸、设备或布局信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fe1ad02c09de4db98df098bee3b61bc3",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

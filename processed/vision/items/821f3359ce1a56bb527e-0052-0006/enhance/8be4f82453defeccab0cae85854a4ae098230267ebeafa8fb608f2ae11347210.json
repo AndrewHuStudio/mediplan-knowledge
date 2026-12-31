@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "signature": "8be4f82453defeccab0cae85854a4ae098230267ebeafa8fb608f2ae11347210",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:56:05+00:00",
+  "id": "821f3359ce1a56bb527e-0052-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4e624239302b2553923cb2e5",
+      "title": "儿童体质监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0052-0006",
+      "page": 52,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0052-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "d398eb9e68e5272555481361915838e2a47f1242add03936ef9da361d0dbfb3c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0052.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "fbde724bddd619b7c637fc9929bbeaa065f5c533057bf383bf7757d826bc543e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0051-0005",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童体质监测室是儿科门诊对儿童体质进行监测的场所，主要测试指标包括身高、体重等身体形态指标，以及速度灵敏素质、力量素质、柔韧素质、平衡能力等身体素质指标。通过检测，监测中心可以基本了解孩子在体质方面存在什么问题，可根据孩子体质检测结果，给出有针对性的体育锻炼方案。"
+    },
+    {
+      "id": "0051-0003",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "15. 儿童体质监测室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a9c738f367a12981ec63a7dc16e6fbb7e27f7c99cadaa24a62ceaa614c497c33",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/0b38de86ca51473ba05f726c732c92ab",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童体质监测室 机电要求表",
+    "table_number": null,
+    "table_purpose": "列出儿童体质监测室所需的机电（医疗气体、弱电、强电、给排水、暖通）配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": {
+      "scope": "儿科门诊中的儿童体质监测室（房间编号15）",
+      "conditions": "用于儿童身高、体重等身体形态指标及速度灵敏、力量、柔韧、平衡等身体素质指标的监测场所；表中“—”表示该项无配置要求或不适用。",
+      "evidence_ids": [
+        "0051-0003",
+        "0051-0005",
+        "0052-0006"
+      ]
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "label": "机电要求",
+          "span_columns": 2,
+          "children": [
+            {
+              "level": 2,
+              "label": "（专业分类，无表头文字，如医疗气体、弱电、强电、给排水、暖通）"
+            },
+            {
+              "level": 2,
+              "label": "（机电项目，无表头文字，如氧气、网络接口、照明等）"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "label": "数量",
+          "span_columns": 1
+        },
+        {
+          "level": 1,
+          "label": "规格",
+          "span_columns": 1
+        },
+        {
+          "level": 1,
+          "label": "备注",
+          "span_columns": 1
+        }
+      ],
+      "note": "首列“机电要求”在表头处横跨两个子列（专业分类列与具体项目列），子列无独立表头文字；专业分类列存在纵向合并单元格。"
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "category_rowspan": 3,
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "category_rowspan": 4,
+        "item": "网络接口",
+        "quantity": "2",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "category_rowspan": 3,
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300~5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_merge_note": "该行规格文字横向贯通“规格”与“备注”两列区域，疑为合并单元格",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "14",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "category_rowspan": 2,
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "category_rowspan": 3,
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30~60",
+        "remark": null,
+        "cell_merge_note": "数值“30~60”居中横跨“数量”与“规格”两列，疑为合并单元格",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": "18~26",
+        "specification": null,
+        "remark": "宜优先采用自然通风",
+        "cell_merge_note": "数值“18~26”位置与上一行“30~60”对齐，处于数量与规格列的合并区域",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "cell_merge_note": "“—”居中横跨“数量”与“规格”两列，疑为合并单元格",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量",
+        "unit": "个/处（表中未标注单位，按接口、插座、给水点计数）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本页表格为完整的机电要求表，未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "儿童体质监测室不设医疗气体（氧气、负压、正压均为“—”），属非气体依赖的门诊检测类房间。",
+      "弱电配置为网络接口2个（RJ45）、电话接口1个（RJ11，或采用综合布线）；电视接口与呼叫接口不作要求。",
+      "照明质量要求：照度300 lx，色温3300~5300 K，显色指数不低于80。",
+      "强电配置五孔电插座14个，220 V、50 Hz，数量较多，与体质监测仪器多点用电需求相匹配。",
+      "给排水设1处上下水，用于洗手盆并安装混水器；不设地漏。",
+      "室内环境控制：相对湿度30%~60%，温度18~26 ℃，通风“宜优先采用自然通风”；无净化要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列“机电要求”横跨两个子列，其余表头依次为“数量”“规格”“备注”。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“医疗气体”分类下三行分别为氧气(O)、负压(V)、正压(A)，数量与规格列均为“—”。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.68
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”分类下：网络接口 数量2、规格RJ45；电话接口 数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.745
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“强电—照明”行数量为“—”，规格文字为“照度:300 lx，色温:3300~5300 K，显色指数:不低于80”。",
+        "region": [
+          0.212,
+          0.745,
+          0.816,
+          0.77
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“强电—电插座”行数量为14，规格“220 V，50 Hz”，备注“五孔”；“接地”行数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.77,
+          0.816,
+          0.795
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“给排水—上下水”行数量为1，规格“安装混水器”，备注“洗手盆”；“地漏”行数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.82
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”分类下：湿度/% 对应30~60；温度/℃ 对应18~26，备注“宜优先采用自然通风”；净化对应“—”。",
+        "region": [
+          0.212,
+          0.82,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "表中“医疗气体”“弱电”“强电”“给排水”“暖通”为纵向合并单元格，分别覆盖3、4、3、2、3行。",
+        "region": [
+          0.212,
+          0.63,
+          0.3,
+          0.844
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行的数值居中排布，跨越“数量”与“规格”两列的分隔位置；照明行规格文字亦横向贯通至备注列区域。",
+        "region": [
+          0.3,
+          0.745,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "儿童体质监测室是儿科门诊对儿童体质进行监测的场所，主要测试指标包括身高、体重等身体形态指标，以及速度灵敏素质、力量素质、柔韧素质、平衡能力等身体素质指标。",
+        "evidence_ids": [
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "通过检测，监测中心可以基本了解孩子在体质方面存在什么问题，可根据孩子体质检测结果，给出有针对性的体育锻炼方案。",
+        "evidence_ids": [
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名称与序号为“15. 儿童体质监测室”。",
+        "evidence_ids": [
+          "0051-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“儿童体质监测室”房间详图配套的机电要求表，与相邻页房间说明属同一功能房间条目。",
+        "basis": "表格与说明同属unit“儿童体质监测室”，页码相邻（51页说明、52页表格）。",
+        "evidence_ids": [
+          "0051-0003",
+          "0051-0005",
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "14个五孔插座的较高配置，推断对应身高体重仪、灵敏/力量/柔韧/平衡等多台体质测试仪器及数据工作站的分散用电需求。",
+        "basis": "表中电插座数量14与正文所述多项体质测试指标。",
+        "evidence_ids": [
+          "0052-0006",
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "不设医疗气体、不设净化、不设呼叫接口，推断该房间按普通门诊检测用房而非治疗抢救用房配置机电。",
+        "basis": "表中相应项均为“—”，且房间功能为体质监测。",
+        "evidence_ids": [
+          "0052-0006",
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "“安装混水器”与备注“洗手盆”推断指该处上下水供洗手盆使用，混水器用于控制出水温度、防止儿童烫伤。",
+        "basis": "给排水行规格与备注组合，使用对象为儿童。",
+        "evidence_ids": [
+          "0052-0006",
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "照度300 lx、显色指数不低于80、色温3300~5300 K推断为满足儿童测试观察与仪器读数的视觉作业要求。",
+        "basis": "照明行规格数值。",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气行括号内字符在图面显示为“氧气(0)”，无法确认是字母O还是数字0，按医疗气体惯例记为(O)。",
+        "cell": "医疗气体 / 氧气 项目名",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“照明”行的规格文字是否为“规格+备注”合并单元格，图面该处未见明确竖线，无法确认。",
+        "cell": "强电 / 照明 的规格、备注列",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "暖通“湿度/%”“温度/℃”“净化”三行数值居中跨列，无法确认是“数量+规格”合并单元格还是仅排布于规格列。",
+        "cell": "暖通三行的数量、规格列",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "表内“—”的确切含义（不设置/不适用/无要求）未在表注中说明，仅能按无配置要求理解。",
+        "cell": "全表“—”单元格",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "本页未提供表格编号与表题文字，表名依据所属功能房间条目推定。",
+        "cell": "表题",
+        "evidence_ids": [
+          "0051-0003",
+          "0052-0006"
+        ]
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个/处/组），无法确认原文计量口径。",
+        "cell": "数量列表头",
+        "evidence_ids": [
+          "0052-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“15. 儿童体质监测室”的机电要求表（第52页），采用“机电要求（专业分类＋具体项目）／数量／规格／备注”四列结构，专业分类列纵向合并。表内直接读到：医疗气体的氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电为网络接口2个（RJ45）、电话接口1个（RJ11，备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明数量为“—”，规格为照度300 lx、色温3300~5300 K、显色指数不低于80，电插座14个（220 V、50 Hz，备注“五孔”），接地为“—”；给排水上下水1处，规格“安装混水器”，备注“洗手盆”，地漏为“—”；暖通湿度30%~60%、温度18~26 ℃（备注“宜优先采用自然通风”），净化为“—”。正文说明该房间为儿科门诊监测儿童身高体重等形态指标及速度灵敏、力量、柔韧、平衡等素质指标，并据结果给出体育锻炼方案。推断部分：该房间按普通门诊检测用房配置机电（无气体、无净化、无呼叫），14个插座对应多台体质测试仪器分散用电，混水器用于洗手盆控温防烫；这些为解释性推断，非表内标注。不确定项包括氧气括号内O/0字形、照明行与暖通行的跨列合并关系、“—”的确切含义及数量列计量单位。"
+  }
+}

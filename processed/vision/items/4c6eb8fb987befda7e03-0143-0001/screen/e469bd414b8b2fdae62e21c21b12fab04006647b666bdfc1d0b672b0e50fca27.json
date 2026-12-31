@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "e469bd414b8b2fdae62e21c21b12fab04006647b666bdfc1d0b672b0e50fca27",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0143-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0143-0001",
+      "page": 143,
+      "bbox": [
+        0.055,
+        0.079,
+        0.585,
+        0.895
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0143-0001.png",
+        "dpi": 216,
+        "width": 947,
+        "height": 2062,
+        "sha256": "b3807f7fbbffe90ad11391af4a33eaa5c875107f32086643d64b04ef52ac6215"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0143.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "32043ce942957e64a2f12d04b1893f5e30dc99406af1576fd98a76d328231d36"
+      },
+      "captions": [
+        "首层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "首层及二、三层平面叠排，含房间分隔与中庭轮廓，是功能布局核心图纸，缩略图分辨率不足以读取房间细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

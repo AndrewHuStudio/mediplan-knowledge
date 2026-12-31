@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "status": "processed",
+  "built_at": "2026-12-06T09:07:45+00:00",
+  "build_signature": "9ca144187e0f2085e7dc4898c5ee5fb138fa084a3716e43450f0c8b6aee38999",
+  "source": {
+    "document_id": "821f3359ce1a56bb527e",
+    "relative_path": "books/医疗功能房间详图3.pdf",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "pages": 234,
+    "size": 133542639,
+    "profile": "room",
+    "tier": "advanced",
+    "pdf_metadata": {
+      "format": "PDF 1.4",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "pypdf",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "edition": {
+    "label": "医疗功能房间详图集 III",
+    "effective_from": null,
+    "status": "pinned_local_edition",
+    "revision_notice": null,
+    "primary_source": null,
+    "body_pages": null,
+    "commentary_pages": null,
+    "native_evidence": {
+      "1": "",
+      "2": "总策划    董永青\n编    著    杨    磊\n编    委    崔卫东    马春萍    李鹏成    张    博\n编    审    左厚才    赵    焱    傅馨延    丁泉峰    穆金亮\n南 京\nⅢ\n医疗\n功能房间\n详图集",
+      "3": "编       著   杨  磊\n项 目 策 划   凤凰空间／翟永梅\n责 任 编 辑   赵  研  刘屹立  \n特 约 编 辑   翟永梅\n出 版 发 行   江苏凤凰科学技术出版社\n出版社地址   南京市湖南路1号A楼，邮编：210009\n出版社网址   http：//www.pspress.cn\n总  经  销   天津凤凰空间文化传媒有限公司\n总经销网址   http：//www.ifengspace.cn\n印       刷   河北京平诚乾印刷有限公司\n开       本   889 mm×1 194 mm  1／16\n印       张   14.5\n字       数   290 000\n版       次   2021年6月第1版\n印       次   2021年6月第1次印刷\n标 准 书 号   ISBN  978-7-5713-1893-2\n定       价   98.00元\n图书如有印装质量问题，可随时向销售部调换（电话：022-87893668）。 \n    医疗功能房间详图集. Ⅲ / 杨磊编著. -- 南京 :\n江苏凤凰科学技术出版社, 2021.6\n    ISBN 978-7-5713-1893-2\n    Ⅰ. ①医… Ⅱ. ①杨… Ⅲ. ①医院－建筑设计－图集\n Ⅳ. ①TU246.1-64\n    中国版本图书馆CIP数据核字(2021)第078746号\n医疗功能房间详图集Ⅲ\n图书在版编目（CIP）数据"
+    },
+    "reported_identifiers": {}
+  },
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "backends": {
+    "small_model": "onnx",
+    "vlm": "llama-cpp",
+    "weights": "local"
+  },
+  "evidence_renderer": {
+    "name": "PyMuPDF",
+    "version": "2.1"
+  },
+  "source_snapshot": "metadata/cache/sources/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/source.pdf",
+  "products": {
+    "chunks": "chunks/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/units.jsonl",
+    "tables": "tables/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/tables.jsonl",
+    "markdown": "markdown/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/mineru.md",
+    "page_evidence": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/pages.jsonl",
+    "quality": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/quality.json",
+    "assets": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/9ca144187e0f-ff3bc46080a6/assets.json"
+  },
+  "quality": {
+    "passed": true,
+    "pages_expected": 234,
+    "pages_parsed": 234,
+    "pages_with_evidence": 234,
+    "pages_with_blocks": 233,
+    "blocks": 1724,
+    "units_by_kind": {
+      "page_context": 28,
+      "room": 100
+    },
+    "visual_blocks": {
+      "image": 107,
+      "table": 533
+    },
+    "room_codes_from_index": 100,
+    "visually_reviewed_recoveries": [],
+    "review_counts": {
+      "drawing_labels_unverified": 107,
+      "architectural_table_values_unverified": 533,
+      "empty_parse_check_source": 1,
+      "room_code_unverified_or_conflicting": 1
+    },
+    "blocking": []
+  }
+}

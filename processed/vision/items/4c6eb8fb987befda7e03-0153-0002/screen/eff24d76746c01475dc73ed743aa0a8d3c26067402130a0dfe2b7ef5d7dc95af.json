@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "eff24d76746c01475dc73ed743aa0a8d3c26067402130a0dfe2b7ef5d7dc95af",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0153-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "198a47c89509cd7827a50a8d",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0153-0002",
+      "page": 153,
+      "bbox": [
+        0.16,
+        0.526,
+        0.854,
+        0.913
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0153-0002.png",
+        "dpi": 216,
+        "width": 1241,
+        "height": 978,
+        "sha256": "dde16b52b6814192d1f08db350a7cbcc1378083e2d330b77825121b6ad1b0513"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0153.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "00203429b4bcec6399b3efc78d2d604411228667b03024306c6130e23f41b0a3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0153-0003",
+      "page": 153,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.729,
+        0.52,
+        0.788,
+        0.534
+      ],
+      "origin": "source_transcription",
+      "text": "六层平面"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "六层平面带护理病房、员工区图例与40m比例尺，可量化病房单元组织。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

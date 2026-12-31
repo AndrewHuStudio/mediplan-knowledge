@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "479c468a539c9f22e62ee434f7641a9a87956d9d016ff58eb9c9e660b9d4585d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0145-0003",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0145-0003",
+      "page": 145,
+      "bbox": [
+        0.138,
+        0.65,
+        0.843,
+        0.882
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0145-0003.png",
+        "dpi": 144,
+        "width": 840,
+        "height": 392,
+        "sha256": "8038f810ce7581eb4bd9323774336100ff73208354561391f19c13061a5079a0"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0145.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "a88f76541dc3274504d96a3b3cfa2ab301d6fe228ed50189838f57f1575beba6"
+      },
+      "captions": [
+        "表 4 环境空气颗粒物污染浓度限值"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0145-0002",
+      "page": 145,
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "bbox": [
+        0.137,
+        0.357,
+        0.849,
+        0.621
+      ],
+      "origin": "source_transcription",
+      "text": "我国大气尘浓度比欧美国家高,本标准按室外空气质量等级区分新风处理设置等级更合理。依据现行国家标准《环境空气质量标准》GB 3095—2012,我国环境空气质量分为两级(表4)。GB 3095—2012规定环境空气功能区分为二类:一类区为自然保护区、风景名胜区和其他需要特殊保护的区域;二类区为居住区、商业交通居民混合区、文化区、工业区和农村地区。一类区适用一级浓度限值,二类区适用二级浓度限值,综合医院建筑设计参考的是二类区适用的二级浓度限值。本条规定当室外空气质量为二级标准时,采用粗效与中效过滤器两级过滤;当室外空气质量达不到二级标准时,再增加一道高中效过滤器。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "表4引用GB3095颗粒物浓度限值，为判定室外空气质量等级、进而确定新风过滤配置的间接依据；含合并表头且无转录，需高清核对数值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

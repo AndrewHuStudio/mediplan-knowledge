@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "3f0f709995a8214a8154e15d1c4c126185aabc040e52df2a9bb9886620971878",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0061-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "title": "普通病房（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0061-0004",
+      "page": 61,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0061-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "6c41ef9392d580db5031a16116b996f7a690d678341e99dcd0de74eb7ba1ac4c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0061.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ef38af58444854ae7268bee639fc0981c2802bda0e354bc9bf784be7dbd78331"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0061-0005",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人间病房内分为护理区和陪护区。病房内均设置独立的卫浴和基本的配套家具，应包括壁橱（储物和悬挂衣物）、床头柜、陪床沙发。"
+    },
+    {
+      "id": "0061-0003",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.15,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "20. 普通病房（单人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "普通病房（单人）信息卡表头，仅类别与编码R1110104，图像清晰、无尺寸或设备信息，可跳过。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a17d80cc8f254144adbdb5126fc2f691",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

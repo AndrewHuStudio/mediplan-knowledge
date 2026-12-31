@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "signature": "baeee6c56f3baa5458890df38c8cf0b679df6ae4a6a679a3eb9ef5f6ce390e3d",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:21:18+00:00",
+  "id": "821f3359ce1a56bb527e-0188-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "91e7bced127ba9303182f290",
+      "title": "二氧化碳培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0188-0005",
+      "page": 188,
+      "bbox": [
+        0.212,
+        0.361,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0188-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 550,
+        "sha256": "cbd9a9c950915313bda4052256efcce9cb44885552336b92a927037b24fc32b9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0188.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "422fa0c865272db0ba0271cbf23953935972469c079c50ef335b18f68f3fc5e3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0187-0005",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。"
+    },
+    {
+      "id": "0187-0003",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "80. 二氧化碳培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "dc589e96d770d371a5bfdfaf4bb38b12baf0deb18f5f542557a8ba052be1cc5d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/055a1ef740b74296b8fb075c7dbb230d",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "二氧化碳培养室 装备清单（家具、设备）",
+    "table_number": null,
+    "table_purpose": "列出二氧化碳培养室所需家具与设备的名称、数量、规格尺寸及选型备注，用于房间装备配置与平面布置、荷载与洁净等级校核。",
+    "applicability": {
+      "unit": "二氧化碳培养室（图集编号 80）",
+      "scope": "catalog",
+      "conditions": "多数家具尺寸备注为“尺寸根据产品型号”，属参考选型尺寸；CO₂培养箱按水套式、I级洁净（原100级）产品参数列出。"
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "key": "category",
+          "label": "装备清单（分类列，纵向合并）",
+          "level": 1
+        },
+        {
+          "key": "item",
+          "label": "装备清单（名称列）",
+          "level": 1
+        },
+        {
+          "key": "quantity",
+          "label": "数量",
+          "level": 1
+        },
+        {
+          "key": "spec",
+          "label": "规格",
+          "level": 1
+        },
+        {
+          "key": "remark",
+          "label": "备注",
+          "level": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "category",
+          "value": "家具",
+          "row_span": 10,
+          "note": "纵向合并，覆盖座椅、资料柜、边台、推车、传递窗及5个空行"
+        },
+        {
+          "column": "category",
+          "value": "设备",
+          "row_span": 2,
+          "note": "纵向合并，覆盖工作站、CO₂培养箱"
+        }
+      ],
+      "header_note": "表头“装备清单”跨分类列与名称列，图面为一级表头，无多级表头。"
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "1",
+        "spec": "526×526",
+        "remark": "可升降，带靠背，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "资料柜",
+        "quantity": "1",
+        "spec": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "边台",
+        "quantity": "1",
+        "spec": "1400×600×750",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "推车",
+        "quantity": "1",
+        "spec": "560×475×870",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "传递窗",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "spec": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "CO₂培养箱",
+        "quantity": "4",
+        "spec": "787×647×889",
+        "remark": "水套式培养箱，质量105 kg，容积188 L，水套容量75.5 L，I级洁净（原100级）"
+      }
+    ],
+    "units": {
+      "quantity": "台/件（表中未标注单位，按计数理解）",
+      "spec": "表中未标注单位；两维数值为平面尺寸、三维数值为宽×深×高，按图集惯例为 mm（推断）",
+      "mass": "kg",
+      "volume": "L",
+      "cleanliness": "洁净等级：I级（原100级）"
+    },
+    "footnotes": [
+      "表内备注：座椅“可升降，带靠背，可移动”。",
+      "表内备注：资料柜、边台、推车、传递窗均为“尺寸根据产品型号”。",
+      "表内备注：工作站“包括显示器、主机、打印机”。",
+      "表内备注：CO₂培养箱“水套式培养箱，质量105 kg，容积188 L，水套容量75.5 L，I级洁净（原100级）”。",
+      "关联正文说明（0187-0005）：二氧化碳培养室内设置二氧化碳培养箱、工作站。"
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "table_structure.continuation=false；图像下边缘紧邻CO₂培养箱行，是否存在后续行无法从本图确认。"
+    },
+    "design_knowledge": [
+      "二氧化碳培养室装备分“家具”“设备”两类：家具含座椅、资料柜、边台、推车、传递窗各1件；设备含工作站1台、CO₂培养箱4台。",
+      "CO₂培养箱数量4台为本房间的主要设备负荷，单台外形787×647×889、质量105 kg、容积188 L、水套容量75.5 L，属水套式、I级洁净（原100级）产品。",
+      "传递窗列入家具类且规格为“—”，说明其尺寸随产品型号确定，需结合墙体厚度与洁净分区选型。",
+      "边台1400×600×750 与工作站600×500×950 可作为操作台面与电脑工位的基本尺寸参考。",
+      "家具规格多为“尺寸根据产品型号”，属参考值而非强制尺寸要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格列数值单位应为 mm（宽×深×高），表中未显式标注单位。",
+        "evidence_ids": [
+          "0188-0005"
+        ],
+        "basis": "家具设备外形尺寸数量级与图集惯例"
+      },
+      {
+        "statement": "CO₂培养箱4台合计质量约420 kg（不含水套注水），加水后荷载更大，布置时宜靠承重墙或结构加强区并预留检修间距。",
+        "evidence_ids": [
+          "0188-0005"
+        ],
+        "basis": "单台105 kg×4，水套容量75.5 L"
+      },
+      {
+        "statement": "设置传递窗提示该房间与相邻洁净区/走廊之间存在物品传递关系，围护结构需预留传递窗洞口。",
+        "evidence_ids": [
+          "0188-0005"
+        ],
+        "basis": "家具清单含传递窗1件"
+      },
+      {
+        "statement": "本表为二氧化碳培养室（图集第80项）的配套装备清单。",
+        "evidence_ids": [
+          "0187-0003",
+          "0187-0005",
+          "0188-0005"
+        ],
+        "basis": "同 unit_id 的相邻页标题与说明"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中标注，mm 为推断。",
+        "cell": "规格列全部单元格",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "座椅规格“526×526”仅两维，含义（座面宽×深或平面占位）无法确认。",
+        "cell": "家具/座椅/规格",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "传递窗规格为“—”，无具体尺寸。",
+        "cell": "家具/传递窗/规格",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "图像底边紧贴最后一行，无法确认表格是否在本页结束或另有续表。",
+        "cell": "表格末行",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下5个空行为预留空行，无内容。",
+        "cell": "家具分类第6–10行",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单 | 数量 | 规格 | 备注”，装备清单含纵向合并的分类列与名称列。",
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具/座椅：数量1，规格526×526，备注“可升降，带靠背，可移动”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具/资料柜：数量1，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具/边台：数量1，规格1400×600×750，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具/推车：数量1，规格560×475×870，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具/传递窗：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "家具分类合并单元格下方有5个完全空白的行。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "设备/工作站：数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "设备/CO₂培养箱：数量4，规格787×647×889，备注“水套式培养箱，质量105 kg，容积188 L，水套容量75.5 L，I级洁净（原100级）”。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      },
+      {
+        "statement": "表中未出现面积、房间开间进深等建筑尺寸，也未标注规格单位。",
+        "evidence_ids": [
+          "0188-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。",
+        "evidence_ids": [
+          "0187-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑图集第80项“二氧化碳培养室”的装备清单，采用“装备清单（分类＋名称）／数量／规格／备注”四栏结构，分类列纵向合并为“家具”和“设备”。家具包括座椅1（526×526，可升降、带靠背、可移动）、资料柜1（900×450×1850）、边台1（1400×600×750）、推车1（560×475×870）、传递窗1（规格“—”），除座椅外均注明“尺寸根据产品型号”，另有5个空白预留行。设备包括工作站1（600×500×950，含显示器、主机、打印机）和CO₂培养箱4（787×647×889，水套式，质量105 kg，容积188 L，水套容量75.5 L，I级洁净即原100级）。关联正文说明该房间内设置二氧化碳培养箱与工作站，培养箱用于模拟体内环境进行细胞或组织体外培养，是免疫学、肿瘤学、遗传学及生物工程必需的实验用房。表中未标注尺寸单位，按图集惯例推断为 mm；由4台培养箱推断设备集中荷载较大、宜靠结构承重部位布置，传递窗的设置推断房间与相邻洁净区存在物品传递需求——以上均为推断而非表内标注。本表不含房间面积与开间进深数据，表格是否在本页结束无法确认。"
+  }
+}

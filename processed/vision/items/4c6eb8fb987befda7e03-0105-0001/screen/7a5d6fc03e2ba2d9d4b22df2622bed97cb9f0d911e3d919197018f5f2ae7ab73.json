@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "7a5d6fc03e2ba2d9d4b22df2622bed97cb9f0d911e3d919197018f5f2ae7ab73",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0105-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8a08c7395325f652bd68389a",
+      "title": "器具准备区域的配置选项",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0105-0001",
+      "page": 105,
+      "bbox": [
+        0.059,
+        0.178,
+        0.35,
+        0.442
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0105-0001.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 668,
+        "sha256": "ac3aee3bc41eb59beaaf4e6268a2d81878d761f24d9350fe652bc7a6fd7433f2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0105.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e7c77d269d5db407b6d8c2b05a15a3a6e3ddf6daeedecfdeba32cba23bc93cfd"
+      },
+      "captions": [],
+      "footnotes": [
+        "英国格拉斯哥的格拉斯哥皇家医院（Glasgow Royal Infirmary），Reiach and Hall建筑事务所设计，2011年。重症监护病房的接待区"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0105-0003",
+      "page": 105,
+      "unit_id": "8a08c7395325f652bd68389a",
+      "bbox": [
+        0.365,
+        0.426,
+        0.965,
+        0.482
+      ],
+      "origin": "source_transcription",
+      "text": "在ICU中可以区分四个区域:患者护理区、临床救护区、单元救护区和家庭救护区。“玻璃隔断便于监管患者，并且一些特定的医疗设备必须安装在重症监护病房，设计师应尽量使它们有居家感，通常使用天然材料和颜色来缓和ICU冰冷的环境氛围。” $^{137}$"
+    },
+    {
+      "id": "0105-0004",
+      "page": 105,
+      "unit_id": "405b150c2d936f51c2267150",
+      "bbox": [
+        0.367,
+        0.508,
+        0.439,
+        0.524
+      ],
+      "origin": "source_transcription",
+      "text": "患者角度"
+    },
+    {
+      "id": "0105-0005",
+      "page": 105,
+      "unit_id": "405b150c2d936f51c2267150",
+      "bbox": [
+        0.365,
+        0.528,
+        0.966,
+        0.647
+      ],
+      "origin": "source_transcription",
+      "text": "为了在患者需要的时候可以及时给予药物治疗，在任何时候，ICU患者都受到密切关注。另外，在医护人员方面，当患者状况危急时，医疗专家和专职护理人员可以随时前来救援。研究重症监护病房设计的柯克·汉密尔顿（Kirk Hamilton）说过，ICU是生活中许多最不寻常戏剧的舞台。 $^{138}$ ICU的确不寻常，但是认为ICU的病人无法体验在病房的时间却是一种误解。瑞典的研究表明，ICU患者大约在白天60%的时间里意识是清醒的。因此，重症监护设计工作必须密切关注患者的需求。"
+    },
+    {
+      "id": "0105-0006",
+      "page": 105,
+      "unit_id": "405b150c2d936f51c2267150",
+      "bbox": [
+        0.365,
+        0.652,
+        0.966,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "ICU可能对患者造成许多意外，特别是对于那些停留超过14天的患者而言。研究表明，大约30%的长期ICU患者发生创伤后应激障碍（post traumatic stress disorder, PTSD），这会降低患者恢复日常生活和再次工作的能力。 $^{139}$ 设计干预措施可以帮助缓解，更重要的是防止这种有害影响。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "ICU接待区实景直接呈现玻璃隔断便于监管患者与护士站位置关系，与正文所述监护策略对应，可作选择性增强的策略例证。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

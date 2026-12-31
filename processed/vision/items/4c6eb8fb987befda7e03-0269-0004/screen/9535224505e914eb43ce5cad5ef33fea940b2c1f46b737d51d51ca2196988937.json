@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "9535224505e914eb43ce5cad5ef33fea940b2c1f46b737d51d51ca2196988937",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0269-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "title": "赫罗特·克利门达尔康复中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0269-0004",
+      "page": 269,
+      "bbox": [
+        0.362,
+        0.395,
+        0.653,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0269-0004.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 711,
+        "sha256": "a382844eb851bf6602ee58f414ba748a120adc9f7803b2540d7b71999d7bb66c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0269.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9991f45736ce7598705f85b8d1e007410a7c130d78dc14d41ce5c554d47a91e7"
+      },
+      "captions": [
+        "立面夜景 | 凹陷的墙壁提供了玻璃壁龛 | 这座建筑物周围是森林 | 从内部看凹室空间"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0269-0006",
+      "page": 269,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.36,
+        0.706,
+        0.657,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "色、浅绿色、黄色、橙色有时与浅米色的背景色调形成鲜明的对比。颜色产生了一个活泼、轻松的气氛，而不会引起过分顽皮的印象。"
+    },
+    {
+      "id": "0269-0005",
+      "page": 269,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.053,
+        0.706,
+        0.351,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "所有的医疗设施都集中在这座大楼里；额外的建筑体量容纳了一个学校和员工宿舍。一楼被设计成开放空间，包含几个半公共功能的区域:体育馆、游泳池、剧院和餐厅。当不使用时，它们对公众开放。从玻璃墙可以看到森林，建筑似乎隐藏在其中。涂成深棕色的“V”形钢梁暴露在外，与地板的直角、栏杆、窗户的微妙网格和光柱形成对比。建筑使用明亮的颜色，强调平面与直线的相互作用，深蓝"
+    },
+    {
+      "id": "0269-0008",
+      "page": 269,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.667,
+        0.706,
+        0.964,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "人的领域。在这里，我们找到了60间可以俯瞰风景的卧室，4个病人和访客可以会面的沙龙，以及一个有4个灯塔的中心区域。屋顶是为麦当劳预留的空间，父母可以在那里过夜。通过使用露台、采光井、楼梯以及宽走廊建立了各个楼层之间、楼层与环境之间的视觉联系。在这个康复中心中，科恩·范·维尔森提出一个新的概念——模糊边界与空间复合利用，使人们与室内外空间产生互动。"
+    },
+    {
+      "id": "0269-0007",
+      "page": 269,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.36,
+        0.788,
+        0.657,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "5个被玻璃包裹的橱窗突出在树林中，看似盘旋在一个位于斜坡的深渊之上，形成了一个有着凹痕的墙，使建筑和自然之间的边界流动着，并通过玻璃的反射增强了效果。特殊功能空间位于一层及以上。咨询室位于二层。三层是住院病"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "室内玻璃壁龛实景直接说明凹陷玻璃墙与森林景观界面、半公共餐厅的空间组织策略，值得选择性增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

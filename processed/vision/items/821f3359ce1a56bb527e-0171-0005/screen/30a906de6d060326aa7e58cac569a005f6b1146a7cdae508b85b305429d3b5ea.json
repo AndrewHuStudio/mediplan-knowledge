@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "30a906de6d060326aa7e58cac569a005f6b1146a7cdae508b85b305429d3b5ea",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:33+00:00",
+  "id": "821f3359ce1a56bb527e-0171-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "title": "分装室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0171-0005",
+      "page": 171,
+      "bbox": [
+        0.189,
+        0.362,
+        0.791,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0171-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 546,
+        "sha256": "1620c25bff881724d78395ed152b2905c8fdb696cb8afd45e5ffb24502932983"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0171.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "124b161b07949278419c42f55c00e034cb2a32918adf2cf9a6f5f71fd3c982af"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0170-0005",
+      "page": 170,
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "bbox": [
+        0.228,
+        0.23,
+        0.818,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核医学分装室是进行放射性药品分装操作的场所。采用分装热室设备，需要在满足药品辐射防护的同时，满足分装操作的洁净度要求（配剂I级，原100级，GMP标准中的ClassA级）。房间内有净化要求。"
+    },
+    {
+      "id": "0170-0003",
+      "page": 170,
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "bbox": [
+        0.174,
+        0.122,
+        0.265,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "72. 分装室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单列分装热室2台、1050×900×1950、3800kg铅防护、220V/16A及ClassA层流洁净要求，属关键装备与荷载指标；含合并单元格需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0565375fd52a47c29df90a49378fa792",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "signature": "57def2136394a185a0c45e653139bc24548dd8cd4dc5f7b1a24952852bba86f3",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:41+00:00",
+  "id": "821f3359ce1a56bb527e-0090-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "title": "接婴室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0090-0006",
+      "page": 90,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0090-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "4b39140820c971e66c1c3355b165459602ad66c6c82d268582c3aa456ca634a9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0090.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bd2f6351f18e537f9af6a6350c3bffecdc58324698d881455d3bd5a2bb34d5b3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0089-0005",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.204,
+        0.231,
+        0.799,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。房间内需设置患儿保温设备、监控及拾音设备。"
+    },
+    {
+      "id": "0089-0003",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.151,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "34. 接婴室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c9c474214f282ec168441f7c2b91f6d714efabe7439283d6a850e442d357fd39",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/14f37cbcfa9d4f848f33f560146e7134",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "接婴室机电要求表（表题未在图面显示，依据所属房间推定）",
+    "table_number": null,
+    "table_purpose": "列出接婴室各机电专业（医疗气体、弱电、强电、给排水、暖通）的接口/设备数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": "适用于新生儿病房及NICU重症监护室配套的接婴室（患儿家属与医生交接、询问患儿信息的房间）；表内数值为该房间示例配置指标。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "机电要求",
+              "colspan": 2,
+              "note": "合并表头，下分专业类别列与具体项目列"
+            },
+            {
+              "label": "数量",
+              "colspan": 1
+            },
+            {
+              "label": "规格",
+              "colspan": 1
+            },
+            {
+              "label": "备注",
+              "colspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "label": "专业类别（医疗气体/弱电/强电/给排水/暖通）",
+              "parent": "机电要求",
+              "rowspan_merge": true
+            },
+            {
+              "label": "具体机电项目",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        "“机电要求”跨2列",
+        "“医疗气体”纵向合并3行（氧气、负压、正压）",
+        "“弱电”纵向合并4行（网络接口、电话接口、电视接口、呼叫接口）",
+        "“强电”纵向合并3行（照明、电插座、接地）",
+        "“给排水”纵向合并2行（上下水、地漏）",
+        "“暖通”纵向合并3行（湿度、温度、净化）",
+        "暖通“湿度/%”“温度/℃”“净化”行的数值横向合并“数量”与“规格”两列"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "11",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "设备带"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "note": "数值30～60横跨数量与规格两列（合并单元格）"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "宜优先采用自然通风",
+        "note": "数值18～26横跨数量与规格两列（合并单元格）"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": "需采用一定的消毒方式，如紫外线灯",
+        "note": "“—”横跨数量与规格两列（合并单元格）"
+      }
+    ],
+    "units": [
+      {
+        "item": "数量列（接口、插座、接地、上下水等）",
+        "unit": "个/处（表中未标注单位）"
+      },
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压/频率",
+        "unit": "V / Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "图面未见续表标签；表格上边界为表头，未见表题。"
+    },
+    "design_knowledge": [
+      "接婴室需配置医疗气体终端：氧气2个、负压2个，不设正压（压缩空气）接口。",
+      "弱电配置网络接口3个（RJ45）、电话接口1个（RJ11，或采用综合布线），不设电视与呼叫接口。",
+      "照明标准：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电配电插座11个，五孔，220 V、50 Hz；接地2处，备注为设备带。",
+      "给排水设上下水1处，安装混水器，用于洗手盆；不设地漏。",
+      "室内湿度宜控制在30%～60%，温度18～26 ℃，通风“宜优先采用自然通风”。",
+      "净化项无净化级别要求，但“需采用一定的消毒方式，如紫外线灯”。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“接婴室”的机电要求表：表题未显示，依据同单元（接婴室）第89页说明与表内容判断。",
+        "evidence_ids": [
+          "0089-0003",
+          "0089-0005",
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "氧气与负压各2个终端，与说明中“房间内需设置患儿保温设备”相呼应，保温/抢救设备需氧气与吸引支持。",
+        "evidence_ids": [
+          "0089-0005",
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "接地备注“设备带”推断医疗气体终端与部分插座集成于设备带上安装。",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "“监控及拾音设备”的供电与信号接入可对应表中较多的电插座（11个）与网络接口（3个）配置。",
+        "evidence_ids": [
+          "0089-0005",
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”表示该项不设置或无要求（如正压、电视接口、呼叫接口、地漏），非数据缺失。",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格正式名称与编号未在图面出现，无法确认原书表题。",
+        "cell": "表题区域",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "“氧气(0)”括号内字符疑为字母O（Oxygen）的印刷体，原图显示为“0”，按原样记录为“氧气(0)”。",
+        "cell": "医疗气体—氧气 项目名",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（个/处/组），按接口数量理解。",
+        "cell": "数量列",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      },
+      {
+        "statement": "备注列多处为空白单元格，按无备注记录，未作补全。",
+        "cell": "氧气/负压/正压/网络接口/电视接口/呼叫接口/照明/地漏/湿度 行备注",
+        "evidence_ids": [
+          "0090-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”合并覆盖类别列与项目列两列。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体：氧气(0) 数量2、规格“—”；负压(V) 数量2、规格“—”；正压(A) 数量“—”、规格“—”。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.685
+        ]
+      },
+      {
+        "statement": "弱电：网络接口 数量3、规格RJ45；电话接口 数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.755
+        ]
+      },
+      {
+        "statement": "强电：照明 数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；电插座 数量11、规格“220 V，50 Hz”、备注“五孔”；接地 数量2、规格“—”、备注“设备带”。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.755,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "给排水：上下水 数量1、规格“安装混水器”、备注“洗手盆”；地漏 数量“—”、规格“—”。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.822
+        ]
+      },
+      {
+        "statement": "暖通：湿度/% 值“30～60”；温度/℃ 值“18～26”、备注“宜优先采用自然通风”；净化 值“—”、备注“需采用一定的消毒方式，如紫外线灯”。三行数值均横跨数量与规格两列的合并单元格。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.822,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "专业类别列“医疗气体”“弱电”“强电”“给排水”“暖通”为纵向合并单元格，分别对应3、4、3、2、3行。",
+        "evidence_ids": [
+          "0090-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.32,
+          0.844
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。房间内需设置患儿保温设备、监控及拾音设备。",
+        "evidence_ids": [
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号与名称为“34. 接婴室”。",
+        "evidence_ids": [
+          "0089-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“34. 接婴室”的机电要求表（表题未显示，归属为推断）。接婴室用于新生儿病房及NICU患儿接收与医患交接，需设患儿保温、监控及拾音设备。机电配置：医疗气体氧气2个、负压2个，不设正压；弱电设网络接口3个（RJ45）、电话接口1个（RJ11或综合布线），不设电视与呼叫接口；照明照度300 lx、色温3300～5300 K、显色指数不低于80；五孔电插座11个（220 V、50 Hz），接地2处（设备带，推断气体终端与插座集成于设备带）；上下水1处配混水器供洗手盆，不设地漏；室内湿度30%～60%、温度18～26 ℃，宜优先采用自然通风；无净化级别要求，但需采用一定的消毒方式（如紫外线灯）。表中“—”表示不设置或无要求。"
+  }
+}

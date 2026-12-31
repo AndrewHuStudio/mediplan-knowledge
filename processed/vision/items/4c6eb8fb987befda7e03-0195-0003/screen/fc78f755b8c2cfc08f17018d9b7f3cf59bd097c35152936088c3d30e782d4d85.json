@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "fc78f755b8c2cfc08f17018d9b7f3cf59bd097c35152936088c3d30e782d4d85",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0195-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "title": "大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0195-0003",
+      "page": 195,
+      "bbox": [
+        0.669,
+        0.406,
+        0.962,
+        0.576
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0195-0003.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 430,
+        "sha256": "08a742c850b593e6ec3584c6dd6bb48b170e4d6f791a7c8b2d26863a800d8bc2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0195.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "401ed363891734770d5b182b72ea410da42e39e9e528f53de5b4ff784f5cffc2"
+      },
+      "captions": [
+        "玻璃桥连接到既有建筑 | 通往新大楼主入口的人行通道 | 带阳台和大窗户病房的4号楼 | 享有日光的手术室"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0195-0007",
+      "page": 195,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.668,
+        0.717,
+        0.965,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "以直接抵达大楼顶部的停机坪，救护车入口也在旁边。附近是重症监护病房，与外科和影像科联系便捷。让人联想到经典的医院类型“火柴盒”，即塔台式（Breitfuß）。底层裙房为诊断与治疗区，患者病房位于中部，建筑顶部是向外悬挑的四个条形体块。其中两个体块有2层，另外两个为3层。出挑的条形体块以及白色的水平条纹构成建筑独特的外观效果。南北朝向的病房采用双廊布局，双廊间设"
+    },
+    {
+      "id": "0195-0005",
+      "page": 195,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.361,
+        0.717,
+        0.659,
+        0.897
+      ],
+      "origin": "source_transcription",
+      "text": "于基地中央一个两层的矩形体量中，包括诊断区与治疗区。一条狭长的被称为“Magistrale”的中央街道从北至南贯穿整个建筑，联系着三个内部庭院以及二层的门诊设施。它占据了东侧体量的全部高度，通过玻璃幕墙与外部世界进行分隔，室内光线良好。医院配有自助餐厅、冥想空间与娱乐厅，供病人、访客以及工作人员消遣娱乐。"
+    },
+    {
+      "id": "0195-0006",
+      "page": 195,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.395,
+        0.902,
+        0.658,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "建筑南侧的一层是急诊科，直升机可"
+    },
+    {
+      "id": "0195-0004",
+      "page": 195,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.055,
+        0.717,
+        0.353,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "存在内在逻辑，完全由众多医疗部门的需要决定。其入口缺乏公共空间，存在设计缺失的问题。新设计的大楼将外科、神经外科、皮肤科与眼科整合，这些部门的原有设施被取代。该综合体由海因勒（Heinle）、维舍（Wischer）以及他们的合作伙伴设计，具有城市空间的特点并鼓励人们积极步行，试图通过创造一种崭新而清晰的交通结构来改善综合体的整体组织。门诊部是综合体的中心枢纽，位"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "手术室带外窗与吊塔设备布置的实景，直接说明手术室自然采光这一非常规设计策略，值得增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

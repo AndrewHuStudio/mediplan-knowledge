@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "signature": "a014d96a3d8e32b145b6b4fe687932dde61052634c497d62f69f5c2540a90098",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:56:40+00:00",
+  "id": "821f3359ce1a56bb527e-0026-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3799e60efaa30bf530498fae",
+      "title": "急诊诊室（双入口）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0026-0006",
+      "page": 26,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0026-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "d7b2c4a10ae82bc2ddede89d4f5fd1820f7a5b0394bf3616170affa54caa5d49"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0026.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "18d20e1973ab2314bc00925f37b99ce1072bbd15830763599ec14de33dcb4c05"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0025-0005",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:急诊诊室是用于急诊问询、诊查并完成记录的场所。根据医疗行为特点，可考虑检查床外置。诊室入口处预留一定的活动空间，更利于推床进出及医生观察下一位患者情况。需保证平车、轮椅的使用及无障碍需求。房间对静音要求不高，患者入口侧可设隔帘，建议净面积不小于 $11\\mathrm{m}^2$ 。"
+    },
+    {
+      "id": "0025-0003",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.149,
+        0.122,
+        0.33,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "2. 急诊诊室（双入口）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "510987db834a7164a86fe512bb4f55cba5fdca46ecd1dceb83bb4da6240d1ee1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/d7003c13271642deaf416a056562a1ba",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "机电要求表（急诊诊室（双入口））",
+    "table_number": null,
+    "table_purpose": "以房间信息卡形式列出急诊诊室（双入口）所需的医疗气体、弱电、强电、给排水、暖通等机电配置项目、数量、规格及备注，供设计选型与机电点位布置参照。",
+    "applicability": "适用于医疗功能房间详图中的“急诊诊室（双入口）”房间类型（图册房间信息卡的机电要求部分）；表中未标注医院等级、科室规模等进一步限定条件。",
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "name": "专业分类（医疗气体／弱电／强电／给排水／暖通）",
+            "merged_vertically": true
+          },
+          {
+            "level": 2,
+            "name": "具体项目（氧气(O)、负压(V)、正压(A)、网络接口、电话接口、电视接口、呼叫接口、照明、电插座、接地、上下水、地漏、湿度/%、温度/℃、净化）",
+            "merged_vertically": false
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "name": "数量",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "name": "规格",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "name": "备注",
+        "span_columns": 1,
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_notes": "规格文字横向延伸，疑与备注列合并为一格",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "11",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "cell_notes": "数值“30～60”居中于数量与规格两列之间，疑为跨列合并单元格",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cell_notes": "数值“18～26”疑为数量与规格跨列合并单元格",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": null,
+        "cell_notes": "“—”疑为数量与规格跨列合并单元格",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "色温",
+        "unit": "K",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（指数值）",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "电压",
+        "unit": "V",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "频率",
+        "unit": "Hz",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "湿度",
+        "unit": "%",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "温度",
+        "unit": "℃",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "item": "接口／插座／上下水数量",
+        "unit": "个（表中仅列数字，未标单位）",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "notes": "图像证据 footnotes 为空，页面未见续表标签。"
+    },
+    "design_knowledge": [
+      "急诊诊室（双入口）不设医疗气体终端：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”。",
+      "弱电配置为网络接口3个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）；电视接口与呼叫接口为“—”。",
+      "照明指标：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座11个，220 V、50 Hz，备注为五孔插座；接地项为“—”。",
+      "给排水设上下水1处，规格“安装混水器”，备注“洗手盆”；地漏为“—”。",
+      "暖通环境参数：湿度30～60%，温度18～26℃，备注“宜优先采用自然通风”；净化为“—”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”“数量”“规格”“备注”，其中“机电要求”下分为专业分类列与具体项目列两级。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "“医疗气体”分类合并覆盖氧气(O)、负压(V)、正压(A)三行，三行数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.68
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”分类合并覆盖网络接口、电话接口、电视接口、呼叫接口四行；网络接口数量3、规格RJ45；电话接口数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "region": [
+          0.212,
+          0.66,
+          0.816,
+          0.74
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "“强电”分类合并覆盖照明、电插座、接地三行；照明数量“—”，规格文字为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.212,
+          0.72,
+          0.816,
+          0.79
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "电插座行数量11、规格“220 V，50 Hz”、备注“五孔”；接地行数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.8
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "“给排水”分类合并覆盖上下水、地漏两行；上下水数量1、规格“安装混水器”、备注“洗手盆”；地漏数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.78,
+          0.816,
+          0.82
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”分类合并覆盖湿度/%、温度/℃、净化三行；湿度值“30～60”，温度值“18～26”且备注“宜优先采用自然通风”，净化为“—”。",
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "湿度、温度、净化三行的数值居中于数量列与规格列之间，未见两列之间的竖向分隔线，呈跨列合并形态。",
+        "region": [
+          0.35,
+          0.8,
+          0.6,
+          0.844
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "照明行的规格文字延伸至备注列范围，该行规格与备注之间未见竖线。",
+        "region": [
+          0.35,
+          0.72,
+          0.816,
+          0.76
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "表内所有备注列除“或综合布线”“五孔”“洗手盆”“宜优先采用自然通风”外均为空白。",
+        "region": [
+          0.6,
+          0.594,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：急诊诊室是用于急诊问询、诊查并完成记录的场所；根据医疗行为特点，可考虑检查床外置。",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：诊室入口处预留一定的活动空间，更利于推床进出及医生观察下一位患者情况；需保证平车、轮椅的使用及无障碍需求。",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：房间对静音要求不高，患者入口侧可设隔帘，建议净面积不小于11 m²（属正文建议指标，非表内数据）。",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该机电要求表归属“急诊诊室（双入口）”房间信息卡：表本身无表题，依据同一单元标题与相邻页说明判定。",
+        "evidence_ids": [
+          "0026-0006",
+          "0025-0003",
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "表中“—”可理解为该房间不配置或不做要求的项目（医疗气体三项、电视接口、呼叫接口、接地、地漏、净化）。",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "照明与暖通行的长文本／数值居中排布，推断为跨列合并单元格，故其数值不对应“数量”列。",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "上下水1处对应洗手盆给排水，与正文强调诊查、记录功能及诊室基本卫生设施需求相符；面积不小于11 m²的要求来自正文而非本表。",
+        "evidence_ids": [
+          "0026-0006",
+          "0025-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图像未显示表题与表编号，无法确认原书表格正式名称与编号。",
+        "cell": "表题区域",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "照明行“规格”与“备注”是否合并、以及合并范围无法完全确认，现按规格单元格记录全部文字。",
+        "cell": "强电—照明—规格/备注",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行数值究竟位于“规格”列还是数量+规格合并列无法确认，数量列按空值记录。",
+        "cell": "暖通—湿度/温度/净化—数量",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "色温上限“5300 K”与常见表述（如5000 K）不同，按图面原值保留，未做修正。",
+        "cell": "强电—照明—规格",
+        "evidence_ids": [
+          "0026-0006"
+        ]
+      },
+      {
+        "statement": "table_structure 标注 reviewed_against_page=false，合并单元格与续表关系未经原页复核。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为“急诊诊室（双入口）”房间信息卡中的机电要求表（表题与编号未见于图面，房间归属为依据单元标题的推断）。表头为机电要求（含专业分类与具体项目两级）、数量、规格、备注。医疗气体：氧气(O)、负压(V)、正压(A)数量与规格均为“—”。弱电：网络接口3个RJ45；电话接口1个RJ11，备注“或综合布线”；电视接口、呼叫接口均为“—”。强电：照明数量“—”，规格为照度300 lx、色温3300～5300 K、显色指数不低于80；电插座11个，220 V、50 Hz，备注五孔；接地“—”。给排水：上下水1处，安装混水器，备注洗手盆；地漏“—”。暖通：湿度30～60%，温度18～26℃，备注“宜优先采用自然通风”；净化“—”。照明与暖通行的长文本及数值疑为跨列合并单元格（推断），“—”推断为该房间不设置或无要求。相邻页正文另提出：急诊诊室用于问询、诊查与记录，可考虑检查床外置，入口预留活动空间以利推床进出，需满足平车、轮椅及无障碍需求，静音要求不高、患者入口侧可设隔帘，建议净面积不小于11 m²（该面积为正文建议，不在本表内）。"
+  }
+}

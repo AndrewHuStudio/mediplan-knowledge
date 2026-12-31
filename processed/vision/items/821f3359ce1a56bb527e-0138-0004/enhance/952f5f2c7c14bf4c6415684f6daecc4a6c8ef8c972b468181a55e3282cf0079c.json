@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "signature": "952f5f2c7c14bf4c6415684f6daecc4a6c8ef8c972b468181a55e3282cf0079c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:21+00:00",
+  "id": "821f3359ce1a56bb527e-0138-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "title": "结肠水疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0138-0004",
+      "page": 138,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0138-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "acdc3665d0d8d374ab3e114d7dd4bce0a01995585a47ab28dc00e53a28daf55d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0138.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "59666312e9a3139167b52af6b9546995ccaf2c526729f9bf93f62d0a67b9e0aa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0137-0005",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结肠水疗室是通过水疗仪对患者进行治疗的场所。可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。"
+    },
+    {
+      "id": "0137-0003",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "58. 结肠水疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "51a5d59a2b72a76acbb24f444b1f02c1626fd6f2924447bce737b2250d2d2571",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ffa36d1f374646cf81c592f1cb1c7a8c",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "结肠水疗室 建筑要求—规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定结肠水疗室的净尺寸、装修、门窗与安全私密等建筑设计要求，供医疗功能房间设计选用。",
+    "applicability": "适用于医疗建筑中通过水疗仪对患者进行治疗的结肠水疗室（功能房间编号58）；表中尺寸为净尺寸要求。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行",
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，表头居中；对应右侧全部规格内容",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "label_cell_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "开间×进深：3000×5000",
+            "value": {
+              "开间": 3000,
+              "进深": 5000
+            },
+            "unit": "mm（图中未标注单位，按建筑净尺寸惯例推断）",
+            "condition": "净尺寸",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          },
+          {
+            "column": "规格",
+            "raw_value": "面积：15 m²，高度：不小于2.6 m",
+            "value": {
+              "面积": 15,
+              "高度": "不小于2.6"
+            },
+            "unit": "面积 m²；高度 m",
+            "condition": "净尺寸；高度为下限值“不小于”",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "label_cell_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "condition": "约束性表述“应”",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          },
+          {
+            "column": "规格",
+            "raw_value": "顶棚应采用吸声材料",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "condition": "约束性表述“应”",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "label_cell_merged": false,
+        "label_rowspan": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "—",
+            "value": null,
+            "unit": null,
+            "condition": "以破折号“—”占位，表示该项未提出具体规格要求",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "label_cell_merged": false,
+        "label_rowspan": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "需设置隔帘保护患者隐私",
+            "value": "需设置隔帘保护患者隐私",
+            "unit": null,
+            "condition": "约束性表述“需”",
+            "evidence_ids": [
+              "0138-0004"
+            ]
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm",
+        "note": "图中数值3000×5000未直接标注单位，按建筑制图惯例推断为毫米"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "note": "图中标注为15 m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "note": "图中标注为不小于2.6 m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本表为结肠水疗室建筑要求表的局部（建筑要求部分），未见续表标签。"
+    },
+    "design_knowledge": [
+      "结肠水疗室净开间×进深为3000×5000（mm），对应净面积15 m²。",
+      "房间净高度不应低于2.6 m（表中表述为“高度：不小于2.6 m”）。",
+      "墙面与地面材料应便于清扫、擦洗，且不污染环境。",
+      "顶棚应采用吸声材料，以满足设备运行时的声环境要求。",
+      "门窗一栏为“—”，本表未给出门窗的具体规格要求。",
+      "安全私密要求：需设置隔帘保护患者隐私。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深3000×5000的单位为毫米，换算后3.0 m×5.0 m=15 m²，与表中“面积：15 m²”一致，可佐证该尺寸为净尺寸且单位为mm。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "顶棚要求吸声材料，推断与水疗仪运行噪声控制有关；隔帘要求推断用于患者治疗时的视线遮挡与隐私保护。",
+        "evidence_ids": [
+          "0138-0004",
+          "0137-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：3000×5000”未在图中标注单位，mm为推断值。",
+        "cell": "净尺寸 / 规格 第1子行",
+        "evidence_ids": [
+          "0138-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“—”，无法确认是无要求还是要求列于本表之外的其他部分（如装备清单或详图）。",
+        "cell": "门窗 / 规格",
+        "evidence_ids": [
+          "0138-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”（居中）。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标签纵向合并两子行，右列分别为“开间×进深：3000×5000”和“面积：15 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行标签纵向合并两子行，右列分别为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行右列内容为破折号“—”。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行右列为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0138-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：结肠水疗室是通过水疗仪对患者进行治疗的场所。可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。",
+        "evidence_ids": [
+          "0137-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“58. 结肠水疗室”。",
+        "evidence_ids": [
+          "0137-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“58. 结肠水疗室”的建筑要求—规格表（第138页局部）。表格两列，左列为建筑要求项目，右列为对应规格：净尺寸要求开间×进深3000×5000（单位未标注，推断为mm）、面积15 m²、高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗一栏为“—”，未给出具体要求；安全私密要求需设置隔帘保护患者隐私。正文说明该房间是通过水疗仪对患者进行治疗的场所，可用于治疗肠道疾病、排除肠道毒素、改善便秘、纠正腹泻、调节肠道菌群失调、预防肠癌。推断部分：3000×5000按mm换算恰为15 m²，与表面积一致；吸声顶棚与隔帘分别对应设备噪声控制与患者隐私保护需求。该表可作为结肠水疗室净尺寸、净高、装修材料及隐私设施配置的设计依据。"
+  }
+}

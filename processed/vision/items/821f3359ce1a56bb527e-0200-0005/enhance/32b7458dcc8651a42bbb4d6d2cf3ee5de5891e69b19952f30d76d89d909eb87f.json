@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "signature": "32b7458dcc8651a42bbb4d6d2cf3ee5de5891e69b19952f30d76d89d909eb87f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:40+00:00",
+  "id": "821f3359ce1a56bb527e-0200-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "title": "医生休息室（沙发）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0200-0005",
+      "page": 200,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0200-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "5f039835229f54187da89349a8c5f03a72bf236eaf6239af3cfb895b4723262f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0200.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "36de01063499ad42ad7fddcd90fba7b8124e0f35e65e473eb6cb654c3dd674bc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0199-0005",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.785,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:手术室的医生休息室，专供医生在每台手术间隙休息。可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量，并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。"
+    },
+    {
+      "id": "0199-0003",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "86. 医生休息室（沙发）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b52e7e153fbb0fc52aa5b506c476544990e35d779ba49a49b1f3a09d3f2e28a5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/002e4c907af9489a8c996d2e0a741c74",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "医生休息室（沙发）装备清单",
+    "table_number": null,
+    "table_purpose": "列出医生休息室（沙发）房间内应配置的家具与设备名称、数量、规格及备注，作为医疗功能房间详图的装备配置依据。",
+    "applicability": {
+      "room_unit": "医生休息室（沙发）",
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "catalog_number": "86",
+      "scope": "手术室区医生休息室（沙发型）功能房间的装备配置",
+      "conditions": [
+        "表内家具规格未给出具体数值，备注统一为“尺寸根据产品型号”",
+        "设备冰箱给出参考规格 525×475×1208，备注仍为“尺寸根据产品型号”"
+      ],
+      "evidence_ids": [
+        "0200-0005",
+        "0199-0003"
+      ]
+    },
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "colspan": 2,
+          "note": "表头“装备清单”横跨类别列与名称列"
+        },
+        {
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "装备清单",
+          "label": "（类别列，表头无文字）",
+          "values": [
+            "家具",
+            "设备"
+          ],
+          "merged_vertically": true
+        },
+        {
+          "parent": "装备清单",
+          "label": "（名称列，表头无文字）"
+        }
+      ],
+      "structure_note": "首列为纵向合并的类别单元格（家具、设备），第二列为具体装备名称；表头仅一行文字，其下两列无独立标题。",
+      "evidence_ids": [
+        "0200-0005"
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "边台",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "水槽",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "沙发",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行（约7行）",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "冰箱",
+        "quantity": "1",
+        "spec": "525×475×1208",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行（约2行）",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "计数（表中未标注单位）",
+      "spec": "表中未标注单位；冰箱规格 525×475×1208 的单位未在图面注明",
+      "spec_placeholder": "家具规格栏以“—”表示未给出",
+      "evidence_ids": [
+        "0200-0005"
+      ]
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_other_page": false,
+      "note": "表结构信息标注 continuation=false，本表为完整单页装备清单。",
+      "evidence_ids": [
+        "0200-0005"
+      ]
+    },
+    "design_knowledge": [
+      "医生休息室（沙发）家具配置为边台1、水槽1、沙发1，形成“操作台面+洗涤水槽+软体休息座椅”的基本组合。",
+      "设备配置为冰箱1台，参考规格 525×475×1208，用于存放饮料、食品等补给品。",
+      "全部装备备注均为“尺寸根据产品型号”，即家具与设备尺寸随选型确定，设计需按选定产品核算占地与净空。",
+      "表内预留多行空白，表明该清单为可扩充的标准格式，可按工程实际增补装备。"
+    ],
+    "inferences": [
+      {
+        "statement": "冰箱规格“525×475×1208”按建筑装备表惯例应为宽×深×高，单位毫米（mm）；图面未标注单位与方向，属推断。",
+        "basis": "表格规格栏三数值形式及医疗建筑装备表常用 mm 计量惯例",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "边台与水槽组合用于支撑正文所述咖啡机、饮水机及饮料点心的摆放与取用清洗，冰箱用于食品饮品冷藏。",
+        "basis": "表内家具/设备构成与正文房间功能描述对应",
+        "evidence_ids": [
+          "0200-0005",
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "沙发数量按1件计，实际工程中宜按休息人数与房间面积增配；表中数量为该详图示例配置而非规范强制指标。",
+        "basis": "表格为图册示例清单，且备注将尺寸交由产品型号确定",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "正文提到房间内设置咖啡机、饮水机，但装备清单“设备”类仅列冰箱1台，未列咖啡机与饮水机；二者是否属未列入清单的补充配置无法确认。",
+        "cell": "设备类各行 / 装备清单名称列",
+        "evidence_ids": [
+          "0200-0005",
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "家具与设备类别下空白行的确切行数（家具约7行、设备约2行）依据图面网格估读，未经逐行校核。",
+        "cell": "家具类第4行起、设备类第2行起的空白行",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "冰箱规格数值的长度单位及宽/深/高对应顺序在图面未标注，无法确认。",
+        "cell": "设备—冰箱—规格",
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "表格自身无表题与表号，表名依据同单元正文标题“86. 医生休息室（沙发）”归属确定。",
+        "cell": "表格标题区（图面缺失）",
+        "evidence_ids": [
+          "0200-0005",
+          "0199-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列文字为“装备清单”，横向合并覆盖类别列与名称列；其余表头依次为“数量”“规格”“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "首列纵向合并单元格文字为“家具”，其下名称列依次为边台、水槽、沙发，数量均为1，规格均为“—”，备注均为“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.5
+        ],
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "首列纵向合并单元格文字为“设备”，其下名称列为冰箱，数量1，规格 525×475×1208（无单位标注），备注“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.5,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      },
+      {
+        "statement": "家具类与设备类下方均存在多行完全空白的预留行，无任何文字或数值。",
+        "region": [
+          0.212,
+          0.44,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0200-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "手术室的医生休息室，专供医生在每台手术间隙休息。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“86. 医生休息室（沙发）”的装备清单（图面证据 0200-0005）。表头“装备清单”横向合并两列（类别列+名称列），另有数量、规格、备注三列；类别列纵向合并为“家具”和“设备”。家具类列边台1、水槽1、沙发1，规格均以“—”表示未给出，备注统一为“尺寸根据产品型号”；设备类列冰箱1，规格 525×475×1208，备注同为“尺寸根据产品型号”。两类之下均留有多行空白备用行。表内未标注规格单位（推断为毫米、按宽×深×高排列，属推断）。关联正文（0199-0005）说明该房间专供手术间隙医生休息，可设在手术区但需严格控制污染、房间需经过消毒，医生仅脱最外层外科消毒衣即可进入，并设咖啡机、饮水机及饮料点心与柔软沙发；正文所述咖啡机、饮水机未出现在本清单中，属图文待核事项。设计参考上，该房间宜按“边台+水槽+沙发+冰箱”的最小配置组织，具体尺寸随产品选型确定（此配置解读为推断）。"
+  }
+}

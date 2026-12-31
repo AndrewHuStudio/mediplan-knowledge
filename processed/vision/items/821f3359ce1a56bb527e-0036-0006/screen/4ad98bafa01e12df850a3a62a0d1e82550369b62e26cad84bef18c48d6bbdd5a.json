@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "4ad98bafa01e12df850a3a62a0d1e82550369b62e26cad84bef18c48d6bbdd5a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:17+00:00",
+  "id": "821f3359ce1a56bb527e-0036-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b3c70622acf459408e46ce01",
+      "title": "皮肤科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0036-0006",
+      "page": 36,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0036-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "7522a577ecd0cddd3b134abad7905c3ad9995d661b68fb7d1fd11a8c0f0391fa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0036.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4ac3e133e4847d59f90e6223efbd6688bcd513014a3dca1530472209cd1fee51"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0035-0005",
+      "page": 35,
+      "unit_id": "b3c70622acf459408e46ce01",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:皮肤科诊室是用于医患交流、初步检查、初步诊断，并完成诊查记录的场所。一般为一医一患，需要一定的活动空间。皮肤科诊查中脱衣检查较多，房间内需设置隔帘，保护患者隐私。诊疗中常会有异味产生，需排风设施及时排除异味。"
+    },
+    {
+      "id": "0035-0003",
+      "page": 35,
+      "unit_id": "b3c70622acf459408e46ce01",
+      "bbox": [
+        0.151,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "7. 皮肤科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求给出网络/电话接口数、照度色温显色指标、插座6个、给排水与温湿度18~26℃等设计参数，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e75a0511f2bc48ef8e77475731e217fa",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

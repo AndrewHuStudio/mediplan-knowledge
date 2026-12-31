@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "signature": "8cf8990721a4060744fd18823bf7f445bd998dfb0f7294a35fc83120e44cbe47",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:58:42+00:00",
+  "id": "821f3359ce1a56bb527e-0068-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "title": "核素病房（双人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0068-0004",
+      "page": 68,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0068-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "47e3698b69248618a92cbb5766994208855810b31b0dd32898f9468e153e874a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0068.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8a44378e94dedc6401842cbf075cb73c2f2d4a1f2fb2d6576b09817e513e943b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0067-0005",
+      "page": 67,
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核素病房（双人）是用于核医学科的特殊护理病房。患者注射药物后在一定时间内对周边有辐射，病房区应与医护辅助区分开设置，保护医护安全。活性期内患者排泄物也有辐射，坐便器排放管路需防辐射，汇流至衰变池。"
+    },
+    {
+      "id": "0067-0003",
+      "page": 67,
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "bbox": [
+        0.15,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "23. 核素病房（双人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "df83028fa9c9fa9b9ec532438798753de6a700acdb5536bb00771ba2d2f2fc7c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/22f37b42a0fc47d194cc3d836289cf33",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "核素病房（双人）建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定核医学科核素病房（双人）的净尺寸、面积、净高、装修材料及安全私密等建筑设计要求，作为该类特殊护理病房的房间设计控制指标。",
+    "applicability": "适用于核医学科核素病房（双人）；患者注射放射性药物后在一定时间内对周边有辐射，病房区应与医护辅助区分开设置。表中指标为双人核素病房的建筑要求，非普通病房通用指标。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "净尺寸",
+            "merged": "纵向合并2个子行"
+          },
+          {
+            "header": "规格",
+            "value": "开间×进深：8500×4300",
+            "unit": "mm（推断）",
+            "note": "原表未标注单位"
+          }
+        ]
+      },
+      {
+        "row_label": "净尺寸（续子行）",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": null,
+            "merged": "与上一行“净尺寸”合并"
+          },
+          {
+            "header": "规格",
+            "value": "面积：36 m²，高度：不小于2.6 m",
+            "unit": "m²、m",
+            "note": "高度为下限值“不小于2.6 m”"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "装修",
+            "merged": "纵向合并2个子行"
+          },
+          {
+            "header": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境"
+          }
+        ]
+      },
+      {
+        "row_label": "装修（续子行）",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": null,
+            "merged": "与上一行“装修”合并"
+          },
+          {
+            "header": "规格",
+            "value": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "门窗"
+          },
+          {
+            "header": "规格",
+            "value": "—",
+            "note": "原表以破折号表示无具体要求/未规定"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "安全私密"
+          },
+          {
+            "header": "规格",
+            "value": "需设置隔帘保护患者隐私"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "原表未标注，按建筑详图惯例推断为 mm"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为“建筑要求—规格”两列结构，未见续表标签；表结构标记 merged=true、continuation=false。"
+    },
+    "design_knowledge": [
+      "核素病房（双人）净尺寸控制：开间×进深 8500×4300，面积 36 m²，净高不小于 2.6 m。",
+      "装修要求：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "门窗一栏为“—”，本表未给出门窗的具体建筑要求。",
+      "核素病房属核医学科特殊护理病房，患者注射药物后一定时间内对周边有辐射，病房区应与医护辅助区分开设置以保护医护安全。",
+      "活性期内患者排泄物有辐射，坐便器排放管路需防辐射并汇流至衰变池。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“8500×4300”未标单位，按房间净尺寸惯例应为毫米（8.5 m×4.3 m）。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "8.5 m×4.3 m 计算面积约 36.55 m²，与表列 36 m² 基本吻合，表中面积应为取整后的净面积指标。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“顶棚应采用吸声材料”“墙地面材料应便于清扫、擦洗”属放射性污染易去污与噪声控制的装修做法要求，与核素病房需反复清洁去污的使用特点一致。",
+        "evidence_ids": [
+          "0068-0004",
+          "0067-0005"
+        ]
+      },
+      {
+        "statement": "双人病房设置隔帘用于两床之间的视线遮挡，属患者隐私保护措施，而非辐射屏蔽措施。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“净尺寸—开间×进深：8500×4300”单元格未标注长度单位，mm 为推断而非原表标注。",
+        "evidence_ids": [
+          "0068-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“—”，无法确认是表示无要求、不作规定还是内容在其他表中给出。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "本页图像仅截取“建筑要求”部分，是否另有家具设备、装备清单等续表内容无法从当前证据确认。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0068-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行规格为“开间×进深：8500×4300”，原表未标单位。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行规格为“面积：36 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格内容为破折号“—”。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”各纵向合并覆盖两个规格子行，表格为含合并单元格的网格。",
+        "evidence_ids": [
+          "0068-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：核素病房（双人）是用于核医学科的特殊护理病房。",
+        "evidence_ids": [
+          "0067-0005"
+        ]
+      },
+      {
+        "statement": "患者注射药物后在一定时间内对周边有辐射，病房区应与医护辅助区分开设置，保护医护安全。",
+        "evidence_ids": [
+          "0067-0005"
+        ]
+      },
+      {
+        "statement": "活性期内患者排泄物也有辐射，坐便器排放管路需防辐射，汇流至衰变池。",
+        "evidence_ids": [
+          "0067-0005"
+        ]
+      },
+      {
+        "statement": "该房间条目编号为“23. 核素病房（双人）”。",
+        "evidence_ids": [
+          "0067-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第68页“核素病房（双人）”房间详图中的“建筑要求—规格”表（房间条目编号23）。表格两列，左列建筑要求含净尺寸、装修、门窗、安全私密四项，其中净尺寸与装修各合并两个子行。净尺寸要求开间×进深8500×4300（原表未标单位，推断为mm），面积36 m²，高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗一栏为“—”，未给出具体要求；安全私密要求需设置隔帘保护患者隐私。关联正文说明该病房用于核医学科，患者注射药物后一定时间内对周边有辐射，病房区应与医护辅助区分开设置以保护医护安全；活性期内患者排泄物有辐射，坐便器排放管路需防辐射并汇流至衰变池。推断部分：尺寸单位为毫米、8.5×4.3 m 计算面积36.55 m²与表列36 m²取整一致、隔帘为隐私遮挡而非辐射屏蔽，均为依据图面与正文的推断，非原表标注。"
+  }
+}

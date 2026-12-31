@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "signature": "9a553c81fdd06b6e2bf078e775f71806f483571b87980bd986d31060bf66a17e",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:00:50+00:00",
+  "id": "821f3359ce1a56bb527e-0078-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "title": "儿童活动室（含宣讲）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0078-0006",
+      "page": 78,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0078-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "345ce76da8c03d91c245455109b10bba0a908ca5a8a210dc4349ca1ee8e8c5e3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0078.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a9eaf068a02e80f924f80a94d1d30ff0bab80372f1dc1cbe19d81cfc221144fb"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0077-0005",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童活动室一般设置在儿科候诊区附近，为候诊期间的儿童患者提供游戏、活动的场所。可以吸引患儿注意力，减轻患儿家属候诊压力。活动区设置单出入口便于安全管理，并设置监控。外围设置沙发供家长休息和看护幼儿。室内应保证良好的通风，根据需要可采取一定的空气消毒措施。"
+    },
+    {
+      "id": "0077-0003",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "28. 儿童活动室（含宣讲）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "7caadb6058dfe75b65b958951c5a77c63cd0e53fb589a83ae20f6f2423565d23",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a5dfc889b4f54ade84da8e7e76a45c82",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童活动室（含宣讲）机电要求表（表题未在图面出现，依据所属房间单元命名）",
+    "table_number": null,
+    "table_purpose": "列出儿童活动室（含宣讲）房间的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括数量、规格与备注，供医疗功能房间详图的机电设计与装备配置对照使用。",
+    "applicability": "适用于医疗建筑中儿科候诊区附近设置的儿童活动室（含宣讲功能）房间；表中指标为该房间的机电配置要求，非诊疗用房气体终端配置。",
+    "headers": {
+      "level_1": [
+        "机电要求",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "level_2": {
+        "机电要求": [
+          "专业分类（合并单元格，纵向跨行）",
+          "具体机电项目"
+        ]
+      },
+      "structure_notes": [
+        "“机电要求”列由左侧专业分类列与右侧项目列组成，专业分类为纵向合并单元格：医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行）。",
+        "暖通专业的“湿度/%”“净化”两行中，“数量”与“规格”两列合并为一个单元格填写数值或“—”。",
+        "“温度/℃”行“数量”与“规格”合并填写“18～26”，“备注”列填“宜优先采用自然通风”。"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "2",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "remark_state": "空白",
+        "cell_note": "“数量”与“规格”合并单元格，值为30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "remark_state": "有内容",
+        "cell_note": "“数量”与“规格”合并单元格，值为18～26"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白",
+        "cell_note": "“数量”与“规格”合并单元格，值为“—”"
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（Ra）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "接口/插座数量": "个"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "图面未见“续表”标签；本表为完整的机电要求表，位于房间详图页（第78页）下部。"
+    },
+    "design_knowledge": [
+      "儿童活动室（含宣讲）不设医疗气体终端：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”。",
+      "弱电配置网络接口1个，规格RJ45；电话接口数量为“—”，规格RJ11，备注“或综合布线”；电视接口、呼叫接口均为“—”。",
+      "照明要求：照度300 lx，色温3300～5300 K，显色指数不低于80；照明“数量”栏为“—”。",
+      "电插座2个，220 V、50 Hz，备注为五孔插座；接地栏为“—”。",
+      "给排水设上下水，规格栏注明“安装混水器”，备注为“洗手盆”；地漏为“—”。",
+      "暖通环境参数：湿度30～60%，温度18～26℃；备注“宜优先采用自然通风”；净化要求为“—”。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“—”应理解为该房间不配置该项设施或无相应要求，而非数据缺失。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "暖通三行的“数量”与“规格”合并填写环境参数（湿度、温度）而非设备数量，说明该表在暖通专业以室内环境控制指标表达要求。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "该房间为儿科候诊配套的活动/宣讲空间而非诊疗房间，故不设医疗气体与呼叫接口，且强调自然通风，与正文所述设置于儿科候诊区附近、应保证良好通风一致。",
+        "evidence_ids": [
+          "0078-0006",
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆给排水注明“安装混水器”，推断为提供冷热混合水并控制出水温度，以适应儿童使用的安全性需求。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.755,
+          0.816,
+          0.79
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未出现表题与表编号，表名依据所属房间单元“儿童活动室（含宣讲）”推定。",
+        "evidence_ids": [
+          "0078-0006",
+          "0077-0003"
+        ]
+      },
+      {
+        "statement": "“氧气(O)”括号内字符按图面转录为“O”，其确切含义（如氧气代号）无法确认。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.24,
+          0.615,
+          0.34,
+          0.645
+        ]
+      },
+      {
+        "statement": "“净化”行数量为“—”，无法确认是无净化要求还是允许按需设置；正文提到“根据需要可采取一定的空气消毒措施”，与表中“—”的关系需设计时判定。",
+        "evidence_ids": [
+          "0078-0006",
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "多数“备注”单元格为空白，未见附注编号或表下注释。",
+        "evidence_ids": [
+          "0078-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求 | 数量 | 规格 | 备注”，其中“机电要求”分为专业分类与项目两列，专业分类为纵向合并单元格。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.625
+        ]
+      },
+      {
+        "statement": "医疗气体分类含氧气(O)、负压(V)、正压(A)三行，数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.685
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量1，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.71
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量“—”，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.71,
+          0.816,
+          0.732
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口：数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.732,
+          0.816,
+          0.775
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.71
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量2，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格为“—”。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.71,
+          0.816,
+          0.755
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量“—”，规格“安装混水器”，备注“洗手盆”；地漏行数量与规格为“—”。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.755,
+          0.816,
+          0.79
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量与规格合并单元格填“30～60”，备注空白。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.812
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：合并单元格填“18～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.812,
+          0.816,
+          0.832
+        ]
+      },
+      {
+        "statement": "暖通—净化：合并单元格填“—”，备注空白。",
+        "evidence_ids": [
+          "0078-0006"
+        ],
+        "region": [
+          0.212,
+          0.832,
+          0.816,
+          0.844
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：儿童活动室一般设置在儿科候诊区附近，为候诊期间的儿童患者提供游戏、活动的场所，可以吸引患儿注意力，减轻患儿家属候诊压力。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：活动区设置单出入口便于安全管理，并设置监控；外围设置沙发供家长休息和看护幼儿。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：室内应保证良好的通风，根据需要可采取一定的空气消毒措施。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第78页“28. 儿童活动室（含宣讲）”房间的机电要求表（表题与编号未在图面出现，名称为推定）。表头为机电要求（含专业分类与项目两级）、数量、规格、备注，共5个专业15行。医疗气体的氧气(O)、负压(V)、正压(A)均为“—”；弱电设网络接口1个（RJ45），电话接口数量“—”、规格RJ11、备注“或综合布线”，电视接口与呼叫接口为“—”；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座2个（220 V、50 Hz，五孔），接地为“—”；给排水上下水注明“安装混水器”、备注“洗手盆”，地漏为“—”；暖通湿度30～60%、温度18～26℃，备注“宜优先采用自然通风”，净化为“—”。暖通行的数量与规格列合并填写环境参数。推断：“—”表示不配置或无要求；该房间属儿科候诊配套活动空间，故无医疗气体与呼叫接口；混水器用于提供温度可控的洗手用水。正文补充其位置宜靠近儿科候诊区、单出入口并设监控、外围设家长沙发、室内应保证良好通风并可按需空气消毒；表中“净化—”与正文“可采取空气消毒措施”的关系需设计判定。"
+  }
+}

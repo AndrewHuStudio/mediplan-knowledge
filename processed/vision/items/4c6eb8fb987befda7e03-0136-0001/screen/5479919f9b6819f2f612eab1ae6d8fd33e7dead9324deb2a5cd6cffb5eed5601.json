@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "5479919f9b6819f2f612eab1ae6d8fd33e7dead9324deb2a5cd6cffb5eed5601",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:06+00:00",
+  "id": "4c6eb8fb987befda7e03-0136-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0136-0001",
+      "page": 136,
+      "bbox": [
+        0.033,
+        0.062,
+        0.526,
+        0.355
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0136-0001.png",
+        "dpi": 216,
+        "width": 882,
+        "height": 741,
+        "sha256": "d7e2711a0149d74f37d9ed058ea3f59e52d1ba08eaef460c0389573acb719414"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0136.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f06ff2e24e9ef364d469fbb84408be026da8c0f74a2b79a22b1b7e967b6a5653"
+      },
+      "captions": [
+        "0 20 50 100m 总平面及首层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0136-0004",
+      "page": 136,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.037,
+        0.714,
+        0.17,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "AZ Groeninge医院"
+    },
+    {
+      "id": "0136-0005",
+      "page": 136,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.038,
+        0.733,
+        0.144,
+        0.748
+      ],
+      "origin": "source_transcription",
+      "text": "AZ Groeninge"
+    },
+    {
+      "id": "0136-0006",
+      "page": 136,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.038,
+        0.75,
+        0.131,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "比利时科特赖克"
+    },
+    {
+      "id": "0136-0008",
+      "page": 136,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.649,
+        0.703,
+        0.946,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "在比利时的科特赖克市（Kortrijk），著名的鲍姆施拉格·埃伯利建筑事务所（Baumschlager Eberle Architekten）的迪特马尔·埃伯尔（Dietmar Eberle）设计了一家医院，取代了现有的四家设施。因此，规模宏大是该建筑最显著的特征:它具有小城市的规模与复杂性。该医院占地15公顷；立面长达1.5千米，最终形成3层高的低层综合体的建筑形象。显然，如此规模的建筑很难融入科特赖克历史悠久的城市环境中，即"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带比例尺的总平面及首层平面，可读出四翼围合庭院、中央医技部与入口大厅的功能拓扑，需高清提取房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c744c4e3a6c6413bb6d1f1c7609a6bcc",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:44.227570+00:00",
+    "elapsed_s": 23.817,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-d9ea20d9-79b6-98ac-9825-e7735e4e3f93",
+    "usage": {
+      "prompt_tokens": 9492,
+      "total_tokens": 10969,
+      "completion_tokens": 1477,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2809,
+        "text_tokens": 6683
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 467
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611474414119519496e93ae387dldcJC",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c1bc469285847ada654d4e6d625e3cf",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-d9ea20d9-79b6-98ac-9825-e7735e4e3f93\",\"object\":\"chat.completion\",\"created\":1796557667,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Equipment list table with dimensions, merged cells, not reviewed against page → A, enhance.\\nS02: MEP requirements table, merged → A, enhance.\\nS03: Continuation table header (空间类别/房间名称/编码) — small header, minimal info but room code R3320105. This is a table header repeat, low substantive design info. Grade B? It's just identification header. Could be C (publication-like info) — but it carries room code. Typically these continuation headers are low value; grade C skip? Hmm. The header contains room name and code, which is metadata, already in associated text/unit title. I'd say C skip with reason: 续表表头仅重复房间名称与编码，无设计信息. Actually grade B might be safer but rules say C needs clear low-value basis; repeated header is clear. I'll go C skip.\\nS04: Cable trench dimensions 300×50, 100×50, locations → A enhance.\\nS05: Power requirements 380V, peak power 118kVA → A enhance.\\nS06: Shielding requirements concrete thickness per GBZ/T 201.3 → A enhance.\\nS07: Ventilation/temp/humidity requirements with notes → A enhance.\\nS08: continuation header again → C skip.\\nS09: Cooling water requirements, complex merged with long notes → A enhance.\\nS10: Transport requirements dimensions → A enhance.\\nS11: header for 后装治疗室 (not continuation, first header) — still just name/code. C skip.\\nS12: Plan layout drawing with dimensions → A enhance.\\nS13: header 后装治疗室 装备及环境 → C skip.\\nS14: Building requirements net dimensions, finishes, doors → A enhance.\\nS15: Equipment list → A enhance.\\nS16: MEP requirements → A enhance.\\nS17: header → C skip.\\nS18: Plan drawing → A enhance.\\n\\nAll merged tables not reviewed → enhance.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"MRI-GRT 装备清单含家具设备数量、规格尺寸与功率电流等关键指标，合并单元格且未与页面核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"医疗气体、弱电强电、给排水机电要求表载有照度、色温、插座数量与接地做法等设计约束，合并表头需高清提取。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"续表表头仅重复空间类别、房间名称与编码 R3320105，无尺寸或设计信息，正文已含房间标识。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"电缆沟尺寸 300×50、100×50 及位置与敷设内容属土建预留关键约束，合并单元格表需高清复核。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"直线加速器电源输入电压、制式、峰值/标准功率与电流为核心机电指标，合并表头需高清提取核对。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"依据 GBZ/T 201.3 给出主屏蔽墙、迷路内墙、外墙及顶板厚度等辐射防护关键数据，需高清复核数值。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"治疗室/控制室/机房温湿度、散热量、换气次数及风管穿越迷路的设计说明，是重要暖通约束，合并表需高清提取。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"续表表头重复房间名称与编码，无实质设计参数，信息已由房间单元与正文覆盖。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"冷却水热负荷、压力、距离限值与水质条件及补充说明含大量数值与布管要求，复杂合并表需高清复核。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"运输通道尺寸、回转半径与最大设备尺寸质量直接决定走道与门洞设计，合并表需高清提取。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为房间信息卡表头，含空间类别、名称与编码 R3330103，无尺寸或配置信息。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"后装治疗室平面详图标注治疗区/控制区尺寸、屏蔽墙厚、电缆沟走向与设备点位，属核心功能房间详图。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"表头仅重复房间名称与编码，无设计参数，可由正文与房间单元识别。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"净尺寸、面积、层高、装修与放射防护门窗等建筑要求为关键设计约束，合并单元格表需高清复核。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"后装治疗室家具设备清单含规格尺寸与后装机功率、含放射源等备注，合并表未核对需高清提取。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"医疗气体、弱电、照明照度色温、插座数量与暖通温湿度等机电指标齐全，合并表头需高清复核。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"房间信息卡表头仅给出名称与编码 R3330206，无实质设计信息。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"甲状腺摄碘率测定室平面详图含 2700×4100 尺寸、操作/检查分区、设备与防护门点位，属功能房间详图。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9492,\"total_tokens\":10969,\"completion_tokens\":1477,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2809,\"text_tokens\":6683},\"completion_tokens_details\":{\"reasoning_tokens\":467}}}",
+  "prompt_hash": "0593064e98312a1c6ea166446cb7fe0e3a52a3d874a33dcc6db40863cc22e942",
+  "request_model": "qwen4-max"
+}

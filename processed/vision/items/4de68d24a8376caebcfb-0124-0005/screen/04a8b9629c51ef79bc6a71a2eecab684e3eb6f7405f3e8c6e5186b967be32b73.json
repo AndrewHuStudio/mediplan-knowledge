@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "04a8b9629c51ef79bc6a71a2eecab684e3eb6f7405f3e8c6e5186b967be32b73",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0124-0005",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "065a5ae8e6ba31a7d1fc4c12",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0124-0005",
+      "page": 124,
+      "bbox": [
+        0.169,
+        0.464,
+        0.869,
+        0.769
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0124-0005.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 514,
+        "sha256": "c3ef29b566f7dee8c6717d0ee099982edc0ee63ca166e01e478a8315c1895cd3"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0124.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "43c81da1888e08938df375acd210842f21616a3809613d6dc43106d632a3004c"
+      },
+      "captions": [
+        "表 2 手术部洁污分区"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0124-0006",
+      "page": 124,
+      "unit_id": "065a5ae8e6ba31a7d1fc4c12",
+      "bbox": [
+        0.166,
+        0.777,
+        0.872,
+        0.826
+      ],
+      "origin": "source_transcription",
+      "text": "5.7.3 手术部用房可根据手术部的规模及经济条件合理配置,本条内容是手术部最低配置要求。其他根据需要配置。"
+    },
+    {
+      "id": "0124-0004",
+      "page": 124,
+      "unit_id": "065a5ae8e6ba31a7d1fc4c12",
+      "bbox": [
+        0.166,
+        0.386,
+        0.871,
+        0.434
+      ],
+      "origin": "source_transcription",
+      "text": "手术部平面组合的重要原则是功能流程合理、洁污流线分明并便于疏散,这样有利于减少交叉感染。表 2 为手术部洁污分区表。"
+    },
+    {
+      "id": "0124-0007",
+      "page": 124,
+      "unit_id": "065a5ae8e6ba31a7d1fc4c12",
+      "bbox": [
+        0.167,
+        0.831,
+        0.874,
+        0.879
+      ],
+      "origin": "source_transcription",
+      "text": "5.7.3A 必要时,手术部可设置负压手术室,负压手术室出入口处应设准备室作为缓冲室,缓冲室应充分考虑污物暂存所需的空间。"
+    },
+    {
+      "id": "0124-0003",
+      "page": 124,
+      "unit_id": "065a5ae8e6ba31a7d1fc4c12",
+      "bbox": [
+        0.164,
+        0.305,
+        0.87,
+        0.381
+      ],
+      "origin": "source_transcription",
+      "text": "手术部设在首层易受到污染与干扰，而高层建筑的顶层又不利于节能和防漏。在大、中型医院中宜与相关部门同层或近层布置；在较小规模医院宜采用独层布置。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表2手术部洁污分区以合并单元格列出污染区至洁净区各类用房归属，直接指导手术部功能拓扑与洁污流线，结构复杂需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

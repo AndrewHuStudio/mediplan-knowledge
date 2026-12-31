@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "signature": "115ba8949a593a48b5b704f267de1316de790258b339577e5ee953739d5387ea",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:12:12+00:00",
+  "id": "821f3359ce1a56bb527e-0142-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "title": "DR 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0142-0004",
+      "page": 142,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0142-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "5686c9cbea32da8855b22016059da7be200fbf7241d1bcb95e72565bc3d6d7ad"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0142.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4f9b2023831ed22274197f786b74858ea001bdb8bf6d33b8725264cd1c028095"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0005",
+      "page": 141,
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "bbox": [
+        0.205,
+        0.231,
+        0.79,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:DR室是通过将X射线信号透射过人体获得数字影像，并将影像数据文件传送到计算机进行储存、处理、打印的房间。房间门宽应保证可以抬入担架病人，房间的布置要保证病床可以顺利拐弯。本房间为常规要求的单板DR设备布局，房间的射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工。"
+    },
+    {
+      "id": "0141-0003",
+      "page": 141,
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "bbox": [
+        0.151,
+        0.123,
+        0.228,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "60.DR 室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1c02bcfab36802495c7ee4ced3cf4f884452746875710362b15a47109dde449c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/0339eee4e9b9407182da329a6b28f626",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "DR 室建筑要求表（建筑要求—规格）",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式，规定 DR 室（数字 X 射线摄影室）在净尺寸、装修、门窗、安全私密四方面的建筑设计要求与指标。",
+    "applicability": "适用于医疗建筑中常规单板 DR 设备布局的 DR 室（含检查室与控制室）设计；射线防护设计应符合《放射诊断放射防护要求》GBZ 130 的相关规定，并需经国家相关部门审核，满足要求后方可施工。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_id": "C1",
+          "label": "建筑要求",
+          "parent": null,
+          "role": "要求类别（行标题列）"
+        },
+        {
+          "col_id": "C2",
+          "label": "规格",
+          "parent": null,
+          "role": "对应要求的具体规格、指标与文字规定"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "净尺寸",
+          "column": "C1",
+          "row_span": 2,
+          "note": "“净尺寸”行标题纵向合并，对应“开间×进深”和“面积/高度”两条规格"
+        },
+        {
+          "cell": "装修",
+          "column": "C1",
+          "row_span": 2,
+          "note": "“装修”行标题纵向合并，对应顶棚墙地面做法和室内环境两条规格"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_id": "R1",
+        "category": "净尺寸",
+        "sub_items": [
+          {
+            "cell": "R1a-C2",
+            "raw_text": "开间×进深：检查室6000×5000；控制室6000×3000",
+            "parameters": [
+              {
+                "space": "检查室",
+                "item": "开间×进深",
+                "value": "6000×5000",
+                "unit": "mm（图中未标注单位，按建筑净尺寸惯例推断）",
+                "qualifier": "净尺寸"
+              },
+              {
+                "space": "控制室",
+                "item": "开间×进深",
+                "value": "6000×3000",
+                "unit": "mm（图中未标注单位，按建筑净尺寸惯例推断）",
+                "qualifier": "净尺寸"
+              }
+            ]
+          },
+          {
+            "cell": "R1b-C2",
+            "raw_text": "面积：48 m²，高度：不小于2.80 m",
+            "parameters": [
+              {
+                "space": "DR 室（表中未区分检查室/控制室）",
+                "item": "面积",
+                "value": "48",
+                "unit": "m²",
+                "qualifier": null
+              },
+              {
+                "space": "DR 室",
+                "item": "高度",
+                "value": "不小于2.80",
+                "unit": "m",
+                "qualifier": "不小于（下限值）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "category": "装修",
+        "sub_items": [
+          {
+            "cell": "R2a-C2",
+            "raw_text": "顶棚应做活动吊顶，便于检修。墙地面装修应便于擦洗和消毒",
+            "parameters": [
+              {
+                "item": "顶棚",
+                "requirement": "应做活动吊顶，便于检修",
+                "constraint_word": "应"
+              },
+              {
+                "item": "墙地面装修",
+                "requirement": "应便于擦洗和消毒",
+                "constraint_word": "应"
+              }
+            ]
+          },
+          {
+            "cell": "R2b-C2",
+            "raw_text": "室内环境应轻松舒适，以缓解病患心理压力",
+            "parameters": [
+              {
+                "item": "室内环境",
+                "requirement": "应轻松舒适，以缓解病患心理压力",
+                "constraint_word": "应"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "category": "门窗",
+        "sub_items": [
+          {
+            "cell": "R3-C2",
+            "raw_text": "门及观察窗应为防辐射防护专业门窗",
+            "parameters": [
+              {
+                "item": "门及观察窗",
+                "requirement": "应为防辐射防护专业门窗",
+                "constraint_word": "应"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "category": "安全私密",
+        "sub_items": [
+          {
+            "cell": "R4-C2",
+            "raw_text": "放射线安全防护为设计的首要内容，需满足医护和患者两个人群的安全需求",
+            "parameters": [
+              {
+                "item": "放射线安全防护",
+                "requirement": "为设计的首要内容，需满足医护和患者两个人群的安全需求",
+                "constraint_word": "需"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（原表未标注单位，推断）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本表为完整的“建筑要求—规格”表，未见续表标识。"
+    },
+    "design_knowledge": [
+      "DR 室按检查室与控制室两部分控制净尺寸：检查室开间×进深 6000×5000，控制室开间×进深 6000×3000。",
+      "DR 室面积指标 48 m²，净高不小于 2.80 m。",
+      "顶棚应做活动吊顶以便检修；墙地面装修应便于擦洗和消毒，满足医疗清洁消毒要求。",
+      "室内环境应轻松舒适，以缓解病患心理压力。",
+      "门及观察窗应采用防辐射防护专业门窗。",
+      "放射线安全防护是 DR 室设计的首要内容，需同时满足医护与患者两类人群的安全需求。",
+      "房间门宽应保证可以抬入担架病人，房间布置要保证病床可以顺利拐弯（正文说明）。",
+      "射线防护设计应符合《放射诊断放射防护要求》GBZ 130，并经国家相关部门审核合格后方可施工（正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“面积：48 m²”应为检查室与控制室的合计面积：6.0 m×5.0 m=30 m² 与 6.0 m×3.0 m=18 m² 相加恰为 48 m²。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "表内开间×进深数值换算与面积数值的算术一致性"
+      },
+      {
+        "statement": "开间×进深数值 6000×5000、6000×3000 的单位应为毫米（mm），原表未标注单位。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "与同表面积 48 m²、高度 2.80 m 的量级换算一致，符合建筑制图毫米标注惯例"
+      },
+      {
+        "statement": "检查室与控制室开间同为 6000，推断两室沿进深方向并列贴邻布置，便于控制室通过防护观察窗观察检查室。",
+        "evidence_ids": [
+          "0142-0004",
+          "0141-0005"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "表中两室开间相同、门窗要求含观察窗；本条为布局推断，非表内明示"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值未标注单位，mm 为推断而非原表标注。",
+        "cell": "R1a-C2",
+        "evidence_ids": [
+          "0142-0004"
+        ]
+      },
+      {
+        "statement": "“面积：48 m²”未明确是否为检查室与控制室合计面积，亦未说明是否为净面积或使用面积。",
+        "cell": "R1b-C2",
+        "evidence_ids": [
+          "0142-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.80 m”未注明是净高还是层高，本表行标题为“净尺寸”，倾向于净高但未明示。",
+        "cell": "R1b-C2",
+        "evidence_ids": [
+          "0142-0004"
+        ]
+      },
+      {
+        "statement": "本页表格无表题与表号，表名依据关联正文“60.DR 室”归纳。",
+        "cell": null,
+        "evidence_ids": [
+          "0142-0004",
+          "0141-0003"
+        ]
+      },
+      {
+        "statement": "表格未给出防护铅当量、门窗具体宽度等参数，无法从本表确认。",
+        "cell": "R3-C2",
+        "evidence_ids": [
+          "0142-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”和“规格”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（行标题纵向合并两行）规格第一行为“开间×进深：检查室6000×5000；控制室6000×3000”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格第二行为“面积：48 m²，高度：不小于2.80 m”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.305
+        ]
+      },
+      {
+        "statement": "“装修”行（行标题纵向合并两行）规格为“顶棚应做活动吊顶，便于检修。墙地面装修应便于擦洗和消毒”与“室内环境应轻松舒适，以缓解病患心理压力”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门及观察窗应为防辐射防护专业门窗”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“放射线安全防护为设计的首要内容，需满足医护和患者两个人群的安全需求”。",
+        "evidence_ids": [
+          "0142-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "DR 室是通过将 X 射线信号透射过人体获得数字影像，并将影像数据文件传送到计算机进行储存、处理、打印的房间。",
+        "evidence_ids": [
+          "0141-0005"
+        ]
+      },
+      {
+        "statement": "房间门宽应保证可以抬入担架病人，房间的布置要保证病床可以顺利拐弯。",
+        "evidence_ids": [
+          "0141-0005"
+        ]
+      },
+      {
+        "statement": "本房间为常规要求的单板 DR 设备布局。",
+        "evidence_ids": [
+          "0141-0005"
+        ]
+      },
+      {
+        "statement": "房间的射线防护设计应符合《放射诊断放射防护要求》GBZ 130 的相关规定，并需经国家相关部门审核，满足要求后方可进行施工。",
+        "evidence_ids": [
+          "0141-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号与名称为“60.DR 室”。",
+        "evidence_ids": [
+          "0141-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“60.DR 室”的建筑要求表，采用“建筑要求—规格”两列对照，行标题“净尺寸”“装修”各纵向合并两条规格。净尺寸方面：检查室开间×进深 6000×5000、控制室开间×进深 6000×3000（单位未标注，推断为 mm），面积 48 m²，高度不小于 2.80 m；推断 48 m² 为检查室 30 m² 与控制室 18 m² 之和。装修方面：顶棚应做活动吊顶便于检修，墙地面装修应便于擦洗和消毒，室内环境应轻松舒适以缓解病患心理压力。门窗方面：门及观察窗应为防辐射防护专业门窗。安全私密方面：放射线安全防护为设计的首要内容，需满足医护和患者两个人群的安全需求。关联正文补充：DR 室用于 X 射线数字成像与影像储存处理打印，门宽应保证抬入担架病人、布置应保证病床顺利拐弯，本房间为常规单板 DR 设备布局，射线防护应符合 GBZ 130 并经国家相关部门审核合格后方可施工。表中未给出防护铅当量、门窗具体宽度等参数。"
+  }
+}

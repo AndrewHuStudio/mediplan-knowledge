@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "7551ce7df87c18a4870d35294f43c712fef0deec93bb9b79e57660ba617cceb3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "f2dfdcb76cacf8cd58e9-0017-0012",
+  "source": {
+    "path": "guidelines/民用建筑通用规范.pdf",
+    "document_id": "f2dfdcb76cacf8cd58e9",
+    "sha256": "048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557",
+    "foundation_build": "814f72e16429-f5eeb9760f4b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "0ed2b577599347f9c4608828",
+      "title": "5.6.4",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0012",
+      "page": 17,
+      "bbox": [
+        0.127,
+        0.628,
+        0.871,
+        0.713
+      ],
+      "crop": {
+        "path": "figures/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/0017-0012.png",
+        "dpi": 144,
+        "width": 592,
+        "height": 98,
+        "sha256": "7e4e3a674788016583c5af9dad7348cb9eefaaf9377cf912e515b26d84c5aa48"
+      },
+      "page_image": {
+        "path": "figures/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/page-0017.png",
+        "dpi": 144,
+        "width": 794,
+        "height": 1150,
+        "sha256": "cddb6b31107f12da6ebd81897e4054aaf6e5d8c174fabe64edb96809396ca5da"
+      },
+      "captions": [
+        "表 5.6.4 公共厕所（卫生间）隔间的平面最小净尺寸"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0011",
+      "page": 17,
+      "unit_id": "0ed2b577599347f9c4608828",
+      "bbox": [
+        0.124,
+        0.541,
+        0.874,
+        0.591
+      ],
+      "origin": "source_transcription",
+      "text": "5.6.4 公共厕所（卫生间）隔间的平面净尺寸应根据使用特点合理确定，并不应小于表 5.6.4 的规定值。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 类别 | 平面最小净尺寸(净宽度 m × 净深度 m) |\n| --- | --- |\n| 外开门的隔间 | 0.90×1.30(坐便)、0.90×1.20(蹲便) |\n| 内开门的隔间 | 0.90×1.50(坐便)、0.90×1.40(蹲便) |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "表5.6.4给出厕所隔间平面最小净尺寸，直接影响卫生间布置；简单两列表，转录与图像一致（0.90×1.30等），无需enhance。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

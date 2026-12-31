@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "signature": "6a47fd53d1c6597a5e2c8e7b630605804496ec7c463762fbe9e38b7071bd7bf0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:24:32+00:00",
+  "id": "821f3359ce1a56bb527e-0206-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "689d569940ad209984a26ece",
+      "title": "无障碍卫生间（助浴）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0005",
+      "page": 206,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0206-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "67dbfdfc1cc7c411ff5d32bd45f70efcae885343422ee9d2d633e20809f5c72b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0206.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "951782e17209176a6334d3d40c56f5a597099cea0d2327bac815713138353765"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0205-0005",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:助浴式无障碍卫生间具备卫生间、助浴的功能。助浴是对行动不便、洗浴困难的患者进行辅助洗浴的服务。通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求。房间需满足无障碍需求。"
+    },
+    {
+      "id": "0205-0003",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "89. 无障碍卫生间（助浴）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "58c62b0fd745f69bedab869035354091cf05fd5998cd359978e4fc4ecc01330b",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/81304ad7b37a4b01ad5b08ae86322437",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "无障碍卫生间（助浴）装备清单",
+    "table_number": null,
+    "table_purpose": "列出无障碍卫生间（助浴）功能房间所需的家具与设备装备，明确各项数量、规格尺寸及配置备注，供医疗建筑功能房间设计与装备配置参考。",
+    "applicability": "适用于具备卫生间与助浴功能的无障碍卫生间（助浴）房间；房间需满足无障碍需求，服务行动不便、洗浴困难的患者。表中未注明面积、房间尺寸等适用条件。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "text": "（分类列，无表头文字，内容为“家具”“设备”）"
+          },
+          {
+            "level": 2,
+            "text": "（名称列，无表头文字，内容为具体装备名称）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "备注",
+        "span_columns": 1,
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "category_rowspan": 9,
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "坐便器",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "小便器",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "淋浴花洒",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "移动洗浴车",
+        "quantity": "1",
+        "specification": "1900×700",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": "天轨系统",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留）"
+      }
+    ],
+    "units": [
+      {
+        "field": "规格",
+        "unit": null,
+        "note": "表中未标注单位；按建筑装备表惯例推断为毫米（mm），属推断而非原表标注"
+      },
+      {
+        "field": "数量",
+        "unit": "件/套（表中仅以数字表示，未注明单位）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "table_structure.continuation 为 false，未见续表标签"
+    },
+    "design_knowledge": [
+      "无障碍卫生间（助浴）的基本装备由家具类（洗手盆、坐便器、小便器、淋浴花洒、移动洗浴车）与设备类（天轨系统）组成，各配置数量均为 1。",
+      "洗手盆规格 500×450×800，配套防水板、洗手液，镜子为可选项。",
+      "移动洗浴车规格 1900×700，是助浴房间的核心家具，其尺寸随产品型号变化。",
+      "坐便器、小便器、淋浴花洒、天轨系统均未给出固定规格，注明“尺寸根据产品型号”，设计时需按选定产品核对尺寸与安装条件。",
+      "房间需满足无障碍需求，并配备手持喷淋头，喷淋管长度应满足患者全身冲洗要求（来自关联说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格栏数值（500×450×800、1900×700）的单位推断为毫米（mm），因原表未标注单位。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "“天轨系统”对应说明中的“悬吊移动设备”，用于患者移乘转运，与移动洗浴车配合完成助浴流程。",
+        "evidence_ids": [
+          "0206-0005",
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "移动洗浴车 1900×700 的平面尺寸可作为助浴区净空间与回转空间校核的依据；房间还需容纳轮椅回转与护理人员操作空间。",
+        "evidence_ids": [
+          "0206-0005",
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "表内“家具”分类包含淋浴花洒与移动洗浴车，说明该表分类以装备归属习惯划分，而非严格的固定家具/设备区分。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中给出，mm 为推断值。",
+        "cell": "规格列全部数值",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "表格无独立表号；房间序号“89”来自关联正文标题，非表内标注。",
+        "cell": "表格标题区",
+        "evidence_ids": [
+          "0205-0003"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下的两个子列无独立表头文字，分类列与名称列的层级为按图面版式还原。",
+        "cell": "表头第一列",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（横跨分类列与名称列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "第一分类为“家具”，纵向合并覆盖 9 行（5 行有内容，4 行空白）。",
+        "region": [
+          0.212,
+          0.4,
+          0.3,
+          0.55
+        ],
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆｜数量 1｜规格 500×450×800｜备注“防水板、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "家具行：坐便器｜数量 1｜规格 —｜备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "家具行：小便器｜数量 1｜规格 —｜备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "家具行：淋浴花洒｜数量 1｜规格 —｜备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "家具行：移动洗浴车｜数量 1｜规格 1900×700｜备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "第二分类为“设备”，纵向合并覆盖 3 行（1 行有内容，2 行空白）。",
+        "region": [
+          0.212,
+          0.55,
+          0.3,
+          0.583
+        ],
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "设备行：天轨系统｜数量 1｜规格 —｜备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "表中规格列以“—”表示未给出固定尺寸；表内未出现面积指标或房间尺寸标注。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：助浴式无障碍卫生间具备卫生间、助浴的功能。助浴是对行动不便、洗浴困难的患者进行辅助洗浴的服务。通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。",
+        "evidence_ids": [
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求。房间需满足无障碍需求。",
+        "evidence_ids": [
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "关联正文标题为“89. 无障碍卫生间（助浴）”，表明该装备清单对应图册第 89 号功能房间。",
+        "evidence_ids": [
+          "0205-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第 206 页“无障碍卫生间（助浴）”（图册房间序号 89）的装备清单表。表头为装备清单（含分类与名称两子列）、数量、规格、备注。家具类配置：洗手盆 1 件，规格 500×450×800，配防水板、洗手液，镜子可选；坐便器 1、小便器 1、淋浴花洒 1，规格均为“—”，备注“尺寸根据产品型号”；移动洗浴车 1，规格 1900×700，尺寸随产品型号。设备类配置天轨系统 1 套，规格“—”，尺寸根据产品型号。家具与设备分类下均留有空白预留行。表中未标注规格单位（推断为 mm）、未给出房间面积与净尺寸。关联说明指出该房间兼具卫生间与助浴功能，服务对象为行动不便、洗浴困难患者，通常配合移动洗浴床、移动洗浴车、悬吊移动设备；需配备手持喷淋头，喷淋管长度应满足全身冲洗要求，房间需满足无障碍需求。推断部分：天轨系统即说明中的悬吊移动设备，与移动洗浴车配合完成患者移乘与助浴；移动洗浴车 1900×700 可作为助浴区空间与护理操作空间校核依据。该表为助浴型无障碍卫生间的装备配置与产品选型提供直接参考。"
+  }
+}

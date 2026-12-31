@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "signature": "7fd809f59aac945a820aaa3fd27e65f4467088925dffdadeb55a38086637ed29",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:46+00:00",
+  "id": "821f3359ce1a56bb527e-0046-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "title": "儿科诊室（小儿）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0046-0006",
+      "page": 46,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0046-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "3f78c38a6832a334e49c8cf38275330d96004f70fceb33014c675600bd881c1b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0046.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "466da010bb9727516af2eb144cb78f6a9e883a089e13d133a6ec340dc2a94b49"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0045-0005",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所。针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪。通常需要一名家长陪同，陪伴并介绍患儿病情。"
+    },
+    {
+      "id": "0045-0003",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "12. 儿科诊室（小儿）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "256705acc103210dde6a9e4d8a42c544abda3a7ded814d3d03f1f0bc5540571c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/59776f0607fd4c3782a19398800b3625",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿科诊室（小儿）机电要求表",
+    "table_number": null,
+    "table_purpose": "规定儿科诊室（小儿）功能房间的医疗气体、弱电、强电、给排水及暖通等机电配置要求，包括接口数量、规格参数及备注条件，作为房间装备与机电设计的依据。",
+    "applicability": "适用于儿科诊室（小儿）功能房间，即医生对较小幼儿进行问诊、检查、诊断并完成诊查记录的场所；通常需一名家长陪同。",
+    "headers": {
+      "level_1": [
+        "机电要求（含分类列与项目列）",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "level_2": {
+        "机电要求": [
+          "分类（医疗气体、弱电、强电、给排水、暖通）",
+          "项目"
+        ]
+      },
+      "merged_cells": [
+        "分类列按医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行）纵向合并",
+        "暖通-湿度行：数值“30～60”横跨数量与规格列",
+        "暖通-温度行：数值“冬季:20～24; 夏季:23～26”横跨数量与规格列",
+        "暖通-净化行：文字“新风量满足要求（有外窗，过渡季可采用自然通风）”横跨数量、规格与备注列"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "7",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60（横跨数量与规格列）",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24; 夏季:23～26（横跨数量与规格列）",
+        "remark": "机械排风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足要求（有外窗，过渡季可采用自然通风）（横跨数量、规格与备注列）",
+        "remark": null
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "接口及插座": "个（数量）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": null
+    },
+    "design_knowledge": [
+      "儿科诊室（小儿）不配置氧气、负压、正压等医疗气体终端（表中均为“—”）。",
+      "弱电配置网络接口2个（RJ45）、电话接口1个（RJ11，或采用综合布线）；电视接口与呼叫接口不设置。",
+      "照明要求照度300 lx、色温3300～5300 K、显色指数不低于80。",
+      "强电配置五孔电插座7个，220 V、50 Hz；接地项表中为“—”。",
+      "给排水设上下水1处，用于洗手盆并安装混水器；不设地漏。",
+      "暖通要求相对湿度30%～60%，冬季温度20～24℃、夏季23～26℃，采用机械排风。",
+      "净化要求新风量满足要求，有外窗时过渡季可采用自然通风。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“儿科诊室（小儿）”房间的机电要求清单，表名依据关联正文标题“12. 儿科诊室（小儿）”及房间说明确定，图面本身未印表题。",
+        "evidence_ids": [
+          "0046-0006",
+          "0045-0003",
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "表中“—”表示该房间不要求配置相应机电终端或接口（如医疗气体、电视/呼叫接口、地漏），而非数据缺失。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      },
+      {
+        "statement": "上下水配混水器的洗手盆供医生诊查前后洗手使用，与正文所述医生就近检查幼儿的工作流程相适应。",
+        "evidence_ids": [
+          "0046-0006",
+          "0045-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气项标注为“氧气(O)”，括号内符号按图面原样记录为O，是否为O₂的简写无法确认。",
+        "evidence_ids": [
+          "0046-0006"
+        ],
+        "cell": "医疗气体-氧气 项目列"
+      },
+      {
+        "statement": "表格编号未在图面或关联正文中出现，无法确认。",
+        "evidence_ids": [],
+        "cell": null
+      },
+      {
+        "statement": "“接地”行数量与规格均为“—”，是否表示沿用通用接地做法而不单列要求，图面未说明。",
+        "evidence_ids": [
+          "0046-0006"
+        ],
+        "cell": "强电-接地行"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求、数量、规格、备注”，其中“机电要求”下分分类列与项目列，分类列纵向合并为医疗气体、弱电、强电、给排水、暖通五组。",
+        "evidence_ids": [
+          "0046-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "医疗气体组：氧气(O)、负压(V)、正压(A)三行的数量与规格均为“—”，备注为空。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      },
+      {
+        "statement": "弱电组：网络接口数量2、规格RJ45；电话接口数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      },
+      {
+        "statement": "强电组：照明数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；电插座数量7、规格“220 V，50 Hz”、备注“五孔”；接地数量与规格均为“—”。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      },
+      {
+        "statement": "给排水组：上下水数量1、规格“安装混水器”、备注“洗手盆”；地漏数量与规格均为“—”。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      },
+      {
+        "statement": "暖通组：湿度/%行数值“30～60”横跨数量与规格列；温度/℃行“冬季:20～24; 夏季:23～26”横跨数量与规格列，备注“机械排风”；净化行“新风量满足要求（有外窗，过渡季可采用自然通风）”横跨数量、规格与备注列。",
+        "evidence_ids": [
+          "0046-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所；针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪；通常需要一名家长陪同，陪伴并介绍患儿病情。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“儿科诊室（小儿）”房间的机电要求表（表名据关联正文标题推断，图面未印表题与编号）。表格按医疗气体、弱电、强电、给排水、暖通五类列出配置：医疗气体（氧气、负压、正压）均不设置；弱电设网络接口2个（RJ45）、电话接口1个（RJ11，或综合布线），不设电视与呼叫接口；强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80，设五孔插座7个（220 V、50 Hz）；给排水设上下水1处供洗手盆并安装混水器，不设地漏；暖通要求湿度30%～60%、冬季20～24℃、夏季23～26℃，机械排风，新风量满足要求且有外窗时过渡季可采用自然通风。表中“—”推断为不配置该项。结合正文，该房间用于医生对幼儿问诊检查，应设软面打包台面，墙面可设卡通形象缓解患儿情绪，通常一名家长陪同。该表可作为儿科诊室机电设计与装备清单核对的直接依据。"
+  }
+}

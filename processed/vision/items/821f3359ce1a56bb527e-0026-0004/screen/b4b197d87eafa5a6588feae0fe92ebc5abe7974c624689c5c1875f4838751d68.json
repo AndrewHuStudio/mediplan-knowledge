@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "b4b197d87eafa5a6588feae0fe92ebc5abe7974c624689c5c1875f4838751d68",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0026-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3799e60efaa30bf530498fae",
+      "title": "急诊诊室（双入口）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0026-0004",
+      "page": 26,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0026-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "d3a9f69a0e7999f2a4076340158cbabb300c1784acd757551f167a296d8f9d2b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0026.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "18d20e1973ab2314bc00925f37b99ce1072bbd15830763599ec14de33dcb4c05"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0025-0005",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:急诊诊室是用于急诊问询、诊查并完成记录的场所。根据医疗行为特点，可考虑检查床外置。诊室入口处预留一定的活动空间，更利于推床进出及医生观察下一位患者情况。需保证平车、轮椅的使用及无障碍需求。房间对静音要求不高，患者入口侧可设隔帘，建议净面积不小于 $11\\mathrm{m}^2$ 。"
+    },
+    {
+      "id": "0025-0003",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.149,
+        0.122,
+        0.33,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "2. 急诊诊室（双入口）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表含净尺寸3300×4500、面积15㎡及装修隐私约束，关键设计指标合并表，需enhance。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

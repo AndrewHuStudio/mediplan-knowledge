@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "99218b816d3b18f864c736e7608f4f0af4fff2299ad3b93562eb4ac214dfab41",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0019-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "title": "范式转变？患者视角",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0019-0004",
+      "page": 19,
+      "bbox": [
+        0.356,
+        0.184,
+        0.955,
+        0.617
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0019-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 1095,
+        "sha256": "d0bbc7f0a00f95864b18577a8941c0e831f0ac6b9716486ce7761698ddf1ce64"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0019.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "26da914047917b8995683ee0dbad5997a64cf11d28ed9d9d46c0283262cf3af0"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0019-0003",
+      "page": 19,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.047,
+        0.53,
+        0.345,
+        0.619
+      ],
+      "origin": "source_transcription",
+      "text": "意大利画家多梅尼科·迪·巴托罗（Domenico di Bartolo）的画作《治愈病人》（Cura e governo degli infermi），在意大利锡耶纳（Siena）阶梯圣母教堂中朝圣者大厅的壁画，1440—1441年（资料来源:Episodes from the Life of Blessed Sorore）"
+    },
+    {
+      "id": "0019-0005",
+      "page": 19,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.356,
+        0.633,
+        0.958,
+        0.773
+      ],
+      "origin": "source_transcription",
+      "text": "医院起源于中世纪的社会机构。它们持续几个世纪以来作为社会公共设施，解决了当时诸多公共问题，如:照顾生病的穷人，提供食物、住所与救助。但是几乎没有任何所谓现代意义的治疗作用。当时穷人的生活十分悲惨，尤其是当疾病使其无法正常生活的时候。只有当慈善机构介入时，这种状况才有所改善。与当地居民的贫穷状态形成鲜明对比的是，医院大楼很快就发展成为富有的、具有代表性的地标性建筑。通常赞助人会为医院提供绘画与雕塑，以及给管理人员使用的豪华房间。一些医院甚至还成了艺术领域的赞助方。 $^{17}$"
+    },
+    {
+      "id": "0019-0006",
+      "page": 19,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.356,
+        0.777,
+        0.959,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "然而，即使是最富有的医院仍然是救济院，也无法提供当时普遍缺乏的治疗方法。直到19世纪末，它们才发展成为提供最好医疗服务的机构。主要是因为1897年伦琴X射线机的引进为患者带来治疗的机会。在那之前，富裕的人们不惜一切代价避免住院治疗，而现在他们别无选择。与此同时，医院的治疗费用也开始上涨。尽管慈善机构援助一般是医院的主要经济来源，但病人通常还是不得不支付医疗费用。由于穷人无法支付这些费用，导致医院一时失去了作为社会机构的公共职能。在引入公共卫生系统之前，这种情况在大多数国家普遍存在。引入之后，医院使许多公共利益的标"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "15世纪锡耶纳壁画《治愈病人》，历史艺术图像，无可用于当代医疗建筑设计的空间或工艺信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

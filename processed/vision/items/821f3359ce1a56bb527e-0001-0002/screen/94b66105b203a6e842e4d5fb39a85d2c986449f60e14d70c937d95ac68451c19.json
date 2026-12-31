@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "94b66105b203a6e842e4d5fb39a85d2c986449f60e14d70c937d95ac68451c19",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0001-0002",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35ea092a6fd41b0e6d28c9c0",
+      "title": "",
+      "kind": "page_context",
+      "scope": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0001-0002",
+      "page": 1,
+      "bbox": [
+        0.101,
+        0.184,
+        0.914,
+        0.697
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0001-0002.png",
+        "dpi": 216,
+        "width": 1439,
+        "height": 1270,
+        "sha256": "d2acc4f09c1f8c454d69fd2529d729b21042c577d505f5193b562545432a0a4d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0001.png",
+        "dpi": 216,
+        "width": 1769,
+        "height": 2475,
+        "sha256": "e75667d22f815590bd16a4832b8f55b1c0b59cbab07696f04cf3de1043961c2b"
+      },
+      "captions": [
+        "杨磊 编著"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0001-0003",
+      "page": 1,
+      "unit_id": "35ea092a6fd41b0e6d28c9c0",
+      "bbox": [
+        0.131,
+        0.824,
+        0.226,
+        0.852
+      ],
+      "origin": "source_transcription",
+      "text": "“8+3″"
+    },
+    {
+      "id": "0001-0005",
+      "page": 1,
+      "unit_id": "35ea092a6fd41b0e6d28c9c0",
+      "bbox": [
+        0.334,
+        0.826,
+        0.427,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "6大类"
+    },
+    {
+      "id": "0001-0007",
+      "page": 1,
+      "unit_id": "35ea092a6fd41b0e6d28c9c0",
+      "bbox": [
+        0.565,
+        0.826,
+        0.66,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "100幅"
+    },
+    {
+      "id": "0001-0009",
+      "page": 1,
+      "unit_id": "35ea092a6fd41b0e6d28c9c0",
+      "bbox": [
+        0.775,
+        0.826,
+        0.871,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "100个"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "封面标题装饰图，仅书名与图标，无功能房间或设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

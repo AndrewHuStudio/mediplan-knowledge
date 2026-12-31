@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "signature": "64e25097c8de3499df507ac53e3404bdcfac98db1775969aa0dc67bfb4cb5df0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:46+00:00",
+  "id": "821f3359ce1a56bb527e-0046-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "title": "儿科诊室（小儿）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0046-0004",
+      "page": 46,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0046-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "a1983985bcd6f4caa213b9ce647a57396b1ef0e8951535319f203ec58abe3692"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0046.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "466da010bb9727516af2eb144cb78f6a9e883a089e13d133a6ec340dc2a94b49"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0045-0005",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所。针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪。通常需要一名家长陪同，陪伴并介绍患儿病情。"
+    },
+    {
+      "id": "0045-0003",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "12. 儿科诊室（小儿）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "22b38b0f941dfaf0e2b3b440e0009fe8302787175d8079aa5361c6d0e935f390",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7679d786ff3247509a40a7c4e1160d70",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿科诊室（小儿）建筑要求—规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定儿科（小儿）诊室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计与核查使用。",
+    "applicability": "适用于儿科门诊中面向较小幼儿的小儿诊室（单医生诊查、通常一名家长陪同的房间）；表中数值为该房间的建筑专业控制指标，不含家具设备配置。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "label": "建筑要求",
+          "level": 1,
+          "role": "row_header",
+          "span": null
+        },
+        {
+          "label": "规格",
+          "level": 1,
+          "role": "value",
+          "span": "跨右侧全部数据区（单列）"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "建筑要求列“净尺寸”",
+          "row_span": 2,
+          "note": "对应“开间×进深”与“面积/高度”两行规格"
+        },
+        {
+          "cell": "建筑要求列“装修”",
+          "row_span": 2,
+          "note": "对应“墙地面材料”与“顶棚”两行规格"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_header": "净尺寸",
+        "sub_row": 1,
+        "item": "开间×进深",
+        "value": "4100×3800",
+        "unit": "mm",
+        "raw_text": "开间×进深:4100×3800",
+        "constraint": null
+      },
+      {
+        "row_header": "净尺寸",
+        "sub_row": 2,
+        "item": "面积",
+        "value": "16",
+        "unit": "m²",
+        "raw_text": "面积:16 m²",
+        "constraint": null
+      },
+      {
+        "row_header": "净尺寸",
+        "sub_row": 2,
+        "item": "高度",
+        "value": "不小于2.6",
+        "unit": "m",
+        "raw_text": "高度:不小于2.6 m",
+        "constraint": "不小于（下限控制）"
+      },
+      {
+        "row_header": "装修",
+        "sub_row": 1,
+        "item": "墙地面材料",
+        "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "unit": null,
+        "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "constraint": "应"
+      },
+      {
+        "row_header": "装修",
+        "sub_row": 2,
+        "item": "顶棚",
+        "value": "顶棚应采用吸声材料",
+        "unit": null,
+        "raw_text": "顶棚应采用吸声材料",
+        "constraint": "应"
+      },
+      {
+        "row_header": "门窗",
+        "sub_row": null,
+        "item": "门、窗",
+        "value": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+        "unit": null,
+        "raw_text": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+        "constraint": "应"
+      },
+      {
+        "row_header": "安全私密",
+        "sub_row": null,
+        "item": "隐私保护",
+        "value": "需设置隔帘保护患者隐私",
+        "unit": null,
+        "raw_text": "需设置隔帘保护患者隐私",
+        "constraint": "需"
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm",
+        "basis": "表中未标注单位，按建筑净尺寸惯例为毫米（推断）"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "basis": "表中原标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "basis": "表中原标注"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本页表格为“建筑要求”部分，未见续表标签；同房间其他信息（如家具设备、说明）位于相邻页。"
+    },
+    "design_knowledge": [
+      "小儿诊室净开间×进深按4100×3800控制，净面积约16 m²，净高不小于2.6 m。",
+      "墙地面装修材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料，体现儿科诊室易清洁与声环境控制要求。",
+      "门应设非透视窗与U形门把手；外窗设置应满足自然采光与通风需要。",
+      "室内需设置隔帘以保护患儿隐私，属安全私密类建筑要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深4100×3800的乘积约15.58 m²，表中面积16 m²应为取整后的控制指标，二者不构成矛盾。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“开间×进深:4100×3800”未注单位，按医疗建筑净尺寸表惯例推断为毫米（mm）。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "隔帘与非透视门窗要求与正文所述“一名家长陪同、需缓解患儿紧张情绪”的诊查场景相配合，用于视线遮挡与隐私保护（解释性推断）。",
+        "evidence_ids": [
+          "0046-0004",
+          "0045-0005"
+        ],
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无独立表题与表号，标题依据同单元房间名“儿科诊室（小儿）”与表头“建筑要求/规格”归纳。",
+        "evidence_ids": [
+          "0046-0004",
+          "0045-0003"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“4100×3800”未标注单位，单位归属为推断而非原表标注。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”，右列为单一数据列。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并2行）第一子行：开间×进深:4100×3800（未注单位）。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行：面积:16 m²，高度:不小于2.6 m。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并2行）第一子行：墙地面材料应便于清扫、擦洗，不污染环境。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.318,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行：顶棚应采用吸声材料。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.333,
+          0.816,
+          0.348
+        ]
+      },
+      {
+        "statement": "“门窗”行：门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.36
+        ]
+      },
+      {
+        "statement": "“安全私密”行：需设置隔帘保护患者隐私。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.358,
+          0.816,
+          0.375
+        ]
+      },
+      {
+        "statement": "表内共4项建筑要求（净尺寸、装修、门窗、安全私密），其中净尺寸与装修各含2条规格，合计6条规格行；无表注行。",
+        "evidence_ids": [
+          "0046-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.375
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文房间标题为“12. 儿科诊室（小儿）”。",
+        "evidence_ids": [
+          "0045-0003"
+        ],
+        "region": null
+      },
+      {
+        "statement": "说明：儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所；针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。",
+        "evidence_ids": [
+          "0045-0005"
+        ],
+        "region": null
+      },
+      {
+        "statement": "说明：房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪；通常需要一名家长陪同，陪伴并介绍患儿病情。",
+        "evidence_ids": [
+          "0045-0005"
+        ],
+        "region": null
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第46页“儿科诊室（小儿）”的建筑要求—规格表，两列结构（建筑要求｜规格），含4项要求6条规格，其中“净尺寸”“装修”为纵向合并单元格。净尺寸：开间×进深4100×3800（单位未标注，推断为mm），面积16 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗：门应设置非透视窗、U形门把手，窗户设置应保证自然采光和通风的需要；安全私密：需设置隔帘保护患者隐私。关联正文（第45页）说明该房间用于问诊、检查、诊断与诊查记录，针对较小幼儿应设置软面打包台面，墙面可设彩色图形、卡通形象缓解患儿紧张情绪，通常一名家长陪同。推断部分：4100×3800约合15.58 m²，16 m²为取整指标；尺寸单位按惯例为毫米；隔帘与非透视门窗配合家长陪同场景实现隐私遮挡。表无表号、表注与续表标记。"
+  }
+}

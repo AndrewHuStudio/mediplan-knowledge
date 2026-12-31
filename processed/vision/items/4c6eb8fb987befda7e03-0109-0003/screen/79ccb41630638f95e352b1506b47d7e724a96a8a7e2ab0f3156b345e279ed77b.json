@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "signature": "79ccb41630638f95e352b1506b47d7e724a96a8a7e2ab0f3156b345e279ed77b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0109-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e776ceda7b28ce13c32cdf87",
+      "title": "部门",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0109-0003",
+      "page": 109,
+      "bbox": [
+        0.291,
+        0.397,
+        0.553,
+        0.549
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0109-0003.png",
+        "dpi": 216,
+        "width": 469,
+        "height": 385,
+        "sha256": "53118f2f47d3c123eb41c118cb0f0ef4fc2b423113f78b361b053cf0bda13887"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0109.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "afc20fa6c2b188a6a83c7438b1979dfc82ed32961d1c9f3148185560dbd89414"
+      },
+      "captions": [
+        "C"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0109-0006",
+      "page": 109,
+      "unit_id": "aaae933ea5647fb5432d2e2c",
+      "bbox": [
+        0.658,
+        0.819,
+        0.789,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "ICU部门的典型布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "ICU典型布局C：竖向双侧病房条带与端部支持区、主要交通路线的组织关系图，具明确平面设计参考价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

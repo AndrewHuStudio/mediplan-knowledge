@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "723d2e4d9e06853c88e0375e26008f0a870b703ac18a9bec2542b5c7d4fef72d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:08+00:00",
+  "id": "821f3359ce1a56bb527e-0148-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "title": "MRI-GRT（8 MV 直线加速器）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0003",
+      "page": 148,
+      "bbox": [
+        0.18,
+        0.164,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0148-0003.png",
+        "dpi": 216,
+        "width": 1190,
+        "height": 140,
+        "sha256": "cbeae75b53ad124ab8750a90b1a52ce4a1d22040781f27804d273d02d3ad83a5"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0148.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "317fb203fe238dd271ffb9ac1004c707200dc6720f99aa932b67cef166b5a8fa"
+      },
+      "captions": [
+        "续表"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "续表表头仅重复空间类别、房间名称与编码 R3320105，无尺寸或设计信息，正文已含房间标识。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c1bc469285847ada654d4e6d625e3cf",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

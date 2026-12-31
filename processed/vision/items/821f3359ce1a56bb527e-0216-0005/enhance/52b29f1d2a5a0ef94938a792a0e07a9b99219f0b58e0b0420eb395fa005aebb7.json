@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "signature": "52b29f1d2a5a0ef94938a792a0e07a9b99219f0b58e0b0420eb395fa005aebb7",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:26:35+00:00",
+  "id": "821f3359ce1a56bb527e-0216-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "title": "核素废物暂存间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0216-0005",
+      "page": 216,
+      "bbox": [
+        0.212,
+        0.361,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0216-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 550,
+        "sha256": "46af02447412c6513af33b753bc176e88bacc981f9c33ccd504220e2ec75a665"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0216.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ca74a538aecca426c1d350e5708d26f3146e248b7c85fa641fdd4252b997797e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0215-0005",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核素废物暂存间是暂存医用放射性核素废物的场所。房间需具备防护条件，内设专用容器用于盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需要分批存放至衰变周期。房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施，并建立相应的管理制度。接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施，并佩戴个人剂量计。"
+    },
+    {
+      "id": "0215-0003",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.15,
+        0.122,
+        0.314,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "94. 核素废物暂存间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "175cfc25eeb1924583b13d317b307f7f864f1c5da0290f3b30e0daf071cc0aff",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/80c6697ed81e4bf48833d9c80419e018",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "核素废物暂存间装备清单",
+    "table_number": null,
+    "table_purpose": "列出核素废物暂存间所需家具与设备的名称、数量、规格及配置备注，作为该功能房间装备配置与采购、设计布置的依据。",
+    "applicability": "适用于医疗建筑核医学部门中暂存医用放射性核素废物的核素废物暂存间（《医疗功能房间详图3》第94项房间，第216页装备清单表）。房间需具备放射防护条件，具体尺寸随所选产品型号确定。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "colspan": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "（类别列，表头空白，行内取值为“家具”“设备”）",
+            "colspan": 1
+          },
+          {
+            "level": 2,
+            "label": "（装备名称列，表头空白，行内取值为垃圾桶、铅防护桶、铅柜）",
+            "colspan": 1
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "colspan": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "colspan": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "colspan": 1,
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "cells": {
+          "category": {
+            "value": "家具",
+            "merged": true,
+            "rowspan_note": "“家具”为竖向合并单元格，覆盖家具类全部行（含空白行）"
+          },
+          "item": {
+            "value": "垃圾桶"
+          },
+          "quantity": {
+            "value": "2"
+          },
+          "specification": {
+            "value": "—",
+            "note": "原表以破折号表示未给定规格"
+          },
+          "remark": {
+            "value": "尺寸根据产品型号"
+          }
+        }
+      },
+      {
+        "row_index": 2,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 3,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 4,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 5,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 6,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 7,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 8,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 9,
+        "category": "家具（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      },
+      {
+        "row_index": 10,
+        "category": "设备",
+        "item": "铅防护桶",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "cells": {
+          "category": {
+            "value": "设备",
+            "merged": true,
+            "rowspan_note": "“设备”为竖向合并单元格，覆盖设备类全部行（含末尾空白行）"
+          },
+          "item": {
+            "value": "铅防护桶"
+          },
+          "quantity": {
+            "value": "2"
+          },
+          "specification": {
+            "value": "—",
+            "note": "原表以破折号表示未给定规格"
+          },
+          "remark": {
+            "value": "尺寸根据产品型号"
+          }
+        }
+      },
+      {
+        "row_index": 11,
+        "category": "设备（合并单元格延续）",
+        "item": "铅柜",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "应设置独立分隔，分批存放",
+        "cells": {
+          "item": {
+            "value": "铅柜"
+          },
+          "quantity": {
+            "value": "1"
+          },
+          "specification": {
+            "value": "—",
+            "note": "原表以破折号表示未给定规格"
+          },
+          "remark": {
+            "value": "应设置独立分隔，分批存放"
+          }
+        }
+      },
+      {
+        "row_index": 12,
+        "category": "设备（合并单元格延续）",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cells": {
+          "item": {
+            "value": null,
+            "state": "空白行"
+          },
+          "quantity": {
+            "value": null,
+            "state": "空白行"
+          },
+          "specification": {
+            "value": null,
+            "state": "空白行"
+          },
+          "remark": {
+            "value": null,
+            "state": "空白行"
+          }
+        }
+      }
+    ],
+    "units": [
+      {
+        "column": "数量",
+        "unit": "个/台（原表未标注单位，仅为计数值）",
+        "note": "原表数量列只给出数字 2、2、1，未书写计量单位"
+      },
+      {
+        "column": "规格",
+        "unit": null,
+        "note": "全部为“—”，未给出尺寸或单位"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表格结构标记 continuation=false，本表为单页完整装备清单，无跨页续表标识。"
+    },
+    "design_knowledge": [
+      "核素废物暂存间的家具配置为垃圾桶 2 个，尺寸随所选产品型号确定。",
+      "核素废物暂存间的设备配置为铅防护桶 2 个、铅柜 1 个；铅防护桶尺寸随产品型号确定。",
+      "铅柜备注明确“应设置独立分隔，分批存放”，即铅柜内部须做独立分隔以按批次分区存放放射性废物。",
+      "该房间以铅制屏蔽容器（铅防护桶、铅柜）为核心装备，体现放射性废物暂存的屏蔽防护要求。",
+      "本表未给出房间面积、开间进深等尺寸指标，装备规格均留待产品选型确定。"
+    ],
+    "inferences": [
+      {
+        "statement": "铅柜“应设置独立分隔，分批存放”与正文“需要分批存放至衰变周期”对应，推断铅柜的独立分隔用于按衰变批次分区暂存放射性废物，便于按到期批次清出。",
+        "evidence_ids": [
+          "0216-0005",
+          "0215-0005"
+        ],
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.583
+        ],
+        "type": "专业推断"
+      },
+      {
+        "statement": "表中垃圾桶（家具）与铅防护桶（设备）分列，推断普通垃圾桶用于非放射性或外包装类废物，铅防护桶用于需屏蔽的放射性废物；表与正文均未明示此分工。",
+        "evidence_ids": [
+          "0216-0005",
+          "0215-0005"
+        ],
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.583
+        ],
+        "type": "专业推断（依据不足，仅供设计参考）"
+      },
+      {
+        "statement": "家具类与设备类均预留多行空白，推断此为该系列房间装备清单的统一模板格式，空白行为预留可扩展条目，而非漏印。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.583
+        ],
+        "type": "专业推断"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“装备清单”表头下方第一列（类别列）与第二列（名称列）无独立子表头文字，其层级关系依据合并表头与行内容判断。",
+        "cell": "表头第1—2列（装备清单下方）",
+        "evidence_ids": [
+          "0216-0005"
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（个/台/件），单位信息无法从图面确认。",
+        "cell": "数量列各行（2、2、1）",
+        "evidence_ids": [
+          "0216-0005"
+        ]
+      },
+      {
+        "statement": "“家具”合并单元格覆盖的空白行数量按图面横线计为 8 行，若原表行高划分不同可能存在 ±1 行误差；空白行不含任何数据。",
+        "cell": "家具类第2—9行",
+        "evidence_ids": [
+          "0216-0005"
+        ]
+      },
+      {
+        "statement": "本表未提供房间面积、平面尺寸、防护铅当量等参数，无法确认屏蔽厚度要求。",
+        "cell": "规格列全部“—”",
+        "evidence_ids": [
+          "0216-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（跨类别列与名称列两列）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具类第一行：名称“垃圾桶”，数量“2”，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.43
+        ]
+      },
+      {
+        "statement": "“家具”为竖向合并单元格，位于表格最左列，其下除垃圾桶一行外均为空白行。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.32,
+          0.53
+        ]
+      },
+      {
+        "statement": "设备类第一行：名称“铅防护桶”，数量“2”，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.53,
+          0.816,
+          0.556
+        ]
+      },
+      {
+        "statement": "设备类第二行：名称“铅柜”，数量“1”，规格“—”，备注“应设置独立分隔，分批存放”。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.556,
+          0.816,
+          0.575
+        ]
+      },
+      {
+        "statement": "“设备”为竖向合并单元格，覆盖铅防护桶、铅柜及其下一行空白行。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.53,
+          0.32,
+          0.583
+        ]
+      },
+      {
+        "statement": "规格列所有已填写行均为破折号“—”，表中无任何数值尺寸或单位标注。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.4,
+          0.4,
+          0.6,
+          0.583
+        ]
+      },
+      {
+        "statement": "表格无表注文字，也无“续表”标签。",
+        "evidence_ids": [
+          "0216-0005"
+        ],
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：核素废物暂存间是暂存医用放射性核素废物的场所，房间需具备防护条件。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：内设专用容器用于盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需要分批存放至衰变周期。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施，并建立相应的管理制度。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施，并佩戴个人剂量计。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名为“94. 核素废物暂存间”。",
+        "evidence_ids": [
+          "0215-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第216页“核素废物暂存间”（图册第94项房间）的装备清单表，表头为“装备清单（含类别列与装备名称列）／数量／规格／备注”，采用左侧类别竖向合并的多级表格形式。家具类配置垃圾桶2个，规格“—”，备注“尺寸根据产品型号”；设备类配置铅防护桶2个（规格“—”，备注“尺寸根据产品型号”）与铅柜1个（规格“—”，备注“应设置独立分隔，分批存放”）。家具类与设备类另有多行空白预留行，无任何数据；全表未给出尺寸数值、单位、房间面积或铅当量，亦无表注与续表。关联正文（第215页）说明该房间用于暂存医用放射性核素废物，需具备防护条件，内设专用容器盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需分批存放至衰变周期；房间应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施并建立管理制度，接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施并佩戴个人剂量计。【推断】铅柜的“独立分隔、分批存放”与正文按衰变周期分批存放的要求相对应，用于按批次分区暂存与到期清出；普通垃圾桶与铅防护桶可能按非屏蔽废物与需屏蔽废物分工使用，此分工图表均未明示；空白行为系列清单模板的预留扩展行。设计参考价值在于明确该房间以铅制屏蔽容器为核心装备、装备数量基线（垃圾桶2、铅防护桶2、铅柜1）及铅柜必须独立分隔的强制性表述“应”，具体规格需结合产品选型与防护计算确定。"
+  }
+}

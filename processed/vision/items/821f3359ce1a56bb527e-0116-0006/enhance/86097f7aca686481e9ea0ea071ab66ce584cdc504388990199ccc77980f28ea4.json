@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "signature": "86097f7aca686481e9ea0ea071ab66ce584cdc504388990199ccc77980f28ea4",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:07:29+00:00",
+  "id": "821f3359ce1a56bb527e-0116-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "title": "语言治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0116-0006",
+      "page": 116,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0116-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "e8b1f636b3855623e0d77b1639c233a00b0208cf1898e88d978c3ffa3555c0f0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0116.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e475438455faecd53e84cd4b702f67fb3c7fd0e575eb0b537bd3979d56d2c9b2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0115-0005",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.205,
+        0.231,
+        0.785,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所。其内容包括对各种言语障碍进行评定、诊断、治疗和研究，对象是存在各类言语障碍的成人和儿童。"
+    },
+    {
+      "id": "0115-0003",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.15,
+        0.123,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "47. 语言治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "6da8414d08d64110e3613ae91b009986fdd43be8d2167f4c17a59d34a9b3b503",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/0348c9ee4de94d4284f16f05a07ad367",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "语言治疗室机电要求表（表题未在图面显示，据所属房间单元推定）",
+    "table_number": null,
+    "table_purpose": "列出语言治疗室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置要求、数量、规格及备注，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": {
+      "room": "语言治疗室",
+      "scope": "康复/言语治疗类功能房间的机电配置",
+      "conditions": "适用于对各类言语障碍者（成人和儿童）进行评定、诊断、治疗和研究的治疗室；表中“—”表示该项无配置要求或不作规定。"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "机电要求",
+              "colspan": 2,
+              "note": "第一列为专业分类（合并单元格），第二列为具体机电项目"
+            },
+            {
+              "label": "数量",
+              "colspan": 1
+            },
+            {
+              "label": "规格",
+              "colspan": 1
+            },
+            {
+              "label": "备注",
+              "colspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "label": "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+              "parent": "机电要求"
+            },
+            {
+              "label": "机电项目",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        "“机电要求”表头横跨专业分类列与机电项目列",
+        "“医疗气体”纵向合并3行",
+        "“弱电”纵向合并4行",
+        "“强电”纵向合并3行",
+        "“给排水”纵向合并2行",
+        "“暖通”纵向合并3行",
+        "暖通—湿度行的“30～60”横跨规格与备注列",
+        "暖通—净化行的“新风量满足规定要求”横跨规格与备注列"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "4",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度：300 lx，色温：3300～5300 K，显色指数：不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "8",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "note": "数值横跨规格与备注列"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季：20～24；夏季：23～26",
+        "remark": "机械排风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "新风量满足规定要求",
+        "remark": null,
+        "note": "文字横跨规格与备注列"
+      }
+    ],
+    "units": {
+      "数量": "个/处（表头未注明单位，按接口、插座、上下水点位计）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "图面未见“续表”标签；表底“净化”行下方有截断迹象，是否存在后续行无法确认。"
+    },
+    "design_knowledge": [
+      "语言治疗室不设医疗气体终端：氧气、负压、正压三项均为“—”。",
+      "弱电按4个RJ45网络接口、1个RJ11电话接口配置，电话接口可采用综合布线替代；电视接口与呼叫接口不作要求。",
+      "光环境要求：照度300 lx，色温3300～5300 K，显色指数不低于80，兼顾儿童与成人言语训练的辨色与视觉舒适。",
+      "强电配置8个五孔电插座，220 V、50 Hz，满足言语评定与治疗设备（含多媒体、听力/言语训练设备）用电。",
+      "给排水设1处上下水，配洗手盆并安装混水器，防止水温过高造成烫伤；不设地漏。",
+      "暖通控制相对湿度30%～60%，冬季温度20～24 ℃、夏季23～26 ℃，采用机械排风；净化按新风量满足规定要求控制。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“语言治疗室”的机电要求表，属于该房间信息卡的组成部分。",
+        "evidence_ids": [
+          "0115-0003",
+          "0115-0005",
+          "0116-0006"
+        ],
+        "basis": "关联正文标题“47. 语言治疗室”及说明段落与该表同属一个房间单元，表内项目均为机电类配置。"
+      },
+      {
+        "statement": "表中“—”应理解为该项不配置或无要求，而非数据缺失。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "basis": "医疗气体、电视/呼叫接口、接地、地漏等行的数量与规格同时为“—”，呈系统性留空。"
+      },
+      {
+        "statement": "照度原文“300 1x”为“300 lx”的印刷/识别形式，单位勒克斯。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "basis": "照明行与色温、显色指数并列，符合照度单位表达。"
+      },
+      {
+        "statement": "洗手盆混水器与儿童使用对象相关，属防烫伤与水温控制措施。",
+        "evidence_ids": [
+          "0115-0005",
+          "0116-0006"
+        ],
+        "basis": "说明指出服务对象包含儿童，表中给排水备注为洗手盆并要求安装混水器。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表底“净化”行以下是否还有行（如空调形式、换气次数等）无法确认，图面下缘被截断。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "cell": "暖通—净化行以下"
+      },
+      {
+        "statement": "“数量”列的单位（个/处/套）表头未注明，仅能按点位理解。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "cell": "表头 数量"
+      },
+      {
+        "statement": "湿度行与净化行的数值/文字是否确为跨“规格—备注”合并单元格，或仅居中排版，无法完全确认。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "cell": "暖通—湿度、暖通—净化"
+      },
+      {
+        "statement": "表格正式名称与编号未在图面出现，无法确认。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "cell": "表题区域"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”（跨两列）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注为空。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.68
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量4，规格RJ45，备注空。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.7
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.7,
+          0.816,
+          0.72
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.72,
+          0.816,
+          0.75
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度：300 lx，色温：3300～5300 K，显色指数：不低于80”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.77
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量8，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.77,
+          0.816,
+          0.79
+        ]
+      },
+      {
+        "statement": "强电—接地：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量1，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.82,
+          0.816,
+          0.83
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数值“30～60”，位于规格与备注合并区域。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.84
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：规格“冬季：20～24；夏季：23～26”，备注“机械排风”。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.835,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "暖通—净化：文字“新风量满足规定要求”，横跨规格与备注区域。",
+        "evidence_ids": [
+          "0116-0006"
+        ],
+        "region": [
+          0.212,
+          0.84,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所。",
+        "evidence_ids": [
+          "0115-0005"
+        ]
+      },
+      {
+        "statement": "其内容包括对各种言语障碍进行评定、诊断、治疗和研究，对象是存在各类言语障碍的成人和儿童。",
+        "evidence_ids": [
+          "0115-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“47. 语言治疗室”房间信息卡的机电要求表（表题与编号未在图面出现，属推断），采用两级表头：机电要求（专业分类＋机电项目）、数量、规格、备注，含多处纵向合并及暖通行的横向合并。医疗气体（氧气O、负压V、正压A）全部为“—”，即不设气体终端（“—”含义为不配置属推断）。弱电配4个RJ45网络接口、1个RJ11电话接口（备注“或综合布线”），电视与呼叫接口为“—”。强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80；电插座8个，220 V、50 Hz，五孔；接地为“—”。给排水设1处上下水，安装混水器，用于洗手盆，不设地漏。暖通要求相对湿度30%～60%，冬季温度20～24 ℃、夏季23～26 ℃，备注机械排风；净化要求新风量满足规定要求。正文说明该房间用于对成人和儿童各类言语障碍进行评定、诊断、治疗和研究，可解释其高照度、高显色与较多网络/电源点位以及混水器防烫伤的配置取向（此因果关联为推断）。表底“净化”行以下是否续有内容无法确认。"
+  }
+}

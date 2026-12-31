@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "signature": "c63a34e990ef84c90124b1351893b9a7e5bdfa6890461389f50dbe6fb52e80b1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:30+00:00",
+  "id": "821f3359ce1a56bb527e-0084-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7bea775641448374cd3e41f3",
+      "title": "处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0084-0004",
+      "page": 84,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0084-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "bc41ad051cd0e0e2b0ca6b1a7a8ce66fa54288db5af37eb58dea4d489a6675e9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0084.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ab35c48197322c7357b8a23968521db6a0ae258e409a459ed71bc9e6c810545e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0083-0005",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.204,
+        0.23,
+        0.785,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "说明:处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。"
+    },
+    {
+      "id": "0083-0003",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "31. 处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "4cb853137cdb257cd70ad8824a140570e07a1f604ddd5f89368dbc9dbe0e3a61",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/3ad139828d7845c9b6f503cbf6f113ae",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式列出处置室的净尺寸、装修、门窗、安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "医疗建筑功能房间“处置室”（用于垃圾处理、治疗车消毒及污染治疗操作的房间）；表中尺寸为该房间详图的推荐净尺寸规格，非通用强制规范条文。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "建筑要求",
+        "span": "第1列，纵向为表头行",
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span": "第2列（右侧整栏），表头行居中",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "row_label_merge": "第1列“净尺寸”纵向合并，对应右侧2个子行",
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "开间×进深:2500×4100",
+            "parameter": "开间×进深",
+            "value": "2500×4100",
+            "unit": null,
+            "unit_note": "原表未标注单位，按建筑制图惯例推断为mm",
+            "qualifier": null
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "面积:10 m²，高度:不小于2.6 m",
+            "parameter": "面积 / 高度",
+            "value": "面积 10 m²；高度 不小于2.6 m",
+            "unit": "m²（面积）；m（高度）",
+            "qualifier": "高度为“不小于”下限控制"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "row_label_merge": "第1列“装修”纵向合并，对应右侧2个子行",
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "parameter": "墙面、地面材料",
+            "value": "应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "qualifier": "应"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "顶棚应采用吸声材料",
+            "parameter": "顶棚材料",
+            "value": "应采用吸声材料",
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "row_label_merge": null,
+        "cells": [
+          {
+            "sub_row": null,
+            "column": "规格",
+            "raw_text": "—",
+            "parameter": "门窗要求",
+            "value": "—",
+            "unit": null,
+            "qualifier": "原表以破折号表示无专门要求/未列出"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "row_label_merge": null,
+        "cells": [
+          {
+            "sub_row": null,
+            "column": "规格",
+            "raw_text": "—",
+            "parameter": "安全私密要求",
+            "value": "—",
+            "unit": null,
+            "qualifier": "原表以破折号表示无专门要求/未列出"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "开间×进深",
+        "unit": null,
+        "source": "表内未标注单位（推断为mm）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图像证据标记 continuation=false，本表为该房间建筑要求表的完整片段，未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "处置室推荐净尺寸开间×进深为2500×4100，面积约10 m²，室内净高不小于2.6 m。",
+      "处置室墙面、地面材料应便于清扫、擦洗且不污染环境，符合污染操作房间的易清洁要求。",
+      "处置室顶棚应采用吸声材料，用于控制室内噪声。",
+      "本表对门窗、安全私密未提出专门要求（以“—”表示）。",
+      "处置室的功能定位为垃圾处理、治疗车消毒及污染治疗操作，房间内应采取一定的消毒措施（见关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“31. 处置室”功能房间的建筑要求（规格）表，表题未在截取图像中出现，房间归属依据同单元正文标题与说明判定。",
+        "evidence_ids": [
+          "0084-0004",
+          "0083-0003",
+          "0083-0005"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“开间×进深:2500×4100”未注单位，按建筑详图惯例推断为毫米（mm），即2.5 m×4.1 m。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "2500 mm×4100 mm 计算面积为10.25 m²，与表列“面积:10 m²”基本一致，说明面积指标为取整后的控制值。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "墙地面易清扫擦洗、顶棚吸声的装修要求，与处置室承担垃圾处理、治疗车消毒等污染操作的功能定位相匹配。",
+        "evidence_ids": [
+          "0084-0004",
+          "0083-0005"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.33
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2500×4100”的单位在原表中缺失，mm为推断值，需核对原书图例或单位说明。",
+        "cell": "净尺寸 / 规格 第1子行",
+        "evidence_ids": [
+          "0084-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”两行内容为“—”，无法确认是“无要求”还是“见其他条文/另表”，原表未给出注释。",
+        "cell": "门窗 / 规格；安全私密 / 规格",
+        "evidence_ids": [
+          "0084-0004"
+        ]
+      },
+      {
+        "statement": "表格上方可能存在被裁切的表题或其他行（如房间名称行），当前图像仅含“建筑要求—规格”表头及以下四组行，无法确认表格是否完整起始。",
+        "cell": "表头以上区域",
+        "evidence_ids": [
+          "0084-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”（右列标题居中）。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.253
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第1子行原始值为“开间×进深:2500×4100”，未标注单位。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.253,
+          0.816,
+          0.275
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行原始值为“面积:10 m²，高度:不小于2.6 m”，面积单位m²、高度单位m，高度带“不小于”限定。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.275,
+          0.816,
+          0.295
+        ]
+      },
+      {
+        "statement": "“装修”行第1子行原始值为“墙地面材料应便于清扫、擦洗，不污染环境”，使用约束词“应”。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.295,
+          0.816,
+          0.315
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行原始值为“顶棚应采用吸声材料”，使用约束词“应”。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.313,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列内容为“—”（破折号），未给出具体门窗尺寸或做法。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.342
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列内容为“—”（破折号）。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.342,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "第1列“净尺寸”“装修”均为纵向合并单元格，各对应右侧两个子行；“门窗”“安全私密”为单行。",
+        "evidence_ids": [
+          "0084-0004"
+        ],
+        "region": [
+          0.212,
+          0.253,
+          0.32,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作；房间内应采取一定的消毒措施。",
+        "evidence_ids": [
+          "0083-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在正文中的条目编号与名称为“31. 处置室”。",
+        "evidence_ids": [
+          "0083-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间“处置室”（正文条目31）的建筑要求—规格对照表，属房间详图配套指标表，无表号与表题（房间归属为据同单元正文推断）。表分两列：左列“建筑要求”，右列“规格”。净尺寸行（合并单元格，含两子行）给出开间×进深2500×4100（原表未注单位，推断为mm）、面积10 m²、高度不小于2.6 m；装修行（合并单元格，含两子行）要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗、安全私密两行均为“—”，即未提出专门要求（含义待确认）。关联正文说明处置室用于垃圾处理、治疗车消毒及污染治疗操作，房间内应采取一定的消毒措施。设计参考价值：处置室可按约2.5 m×4.1 m（约10 m²）净空间、净高≥2.6 m控制，装修以易清洁、不污染环境及顶棚吸声为原则；其中2500×4100的单位为mm、面积10 m²为10.25 m²的取整值均属推断。"
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "signature": "873ca4831f441f36808e2a2ffcd975aa430b34af1df798c342c19da5140da32f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:05:36+00:00",
+  "id": "821f3359ce1a56bb527e-0106-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "title": "袋鼠式护理病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0106-0004",
+      "page": 106,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0106-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "6550a7f3ea9017da2cf4693c491762ad31b6d77862204f7026405752f39036c0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0106.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5948d24f201549f0ab8bc6e75d341bfb6319493aae67cf4bcc43a85d739d9413"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0105-0005",
+      "page": 105,
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "bbox": [
+        0.205,
+        0.23,
+        0.798,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:袋鼠式护理是指早产儿的母（父）亲以类似于袋鼠、无尾熊等有袋动物抚育幼崽的方式照顾婴儿。此方法能够减少或减轻产后抑郁症，同时促进乳汁的分泌，有利于母乳喂养，在保温方面的效果也比暖箱好。更重要的是，这种方法有助于婴儿的心理发育。"
+    },
+    {
+      "id": "0105-0003",
+      "page": 105,
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "bbox": [
+        0.15,
+        0.122,
+        0.314,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "42. 袋鼠式护理病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d9430f8a716c390c94a1399438fa8f46a47e4a77cb42bb4a3c4937b425c869ba",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/980f9a465283493fadcfc60fab9e0f97",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "袋鼠式护理病房 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定袋鼠式护理病房的净尺寸（开间×进深、面积、净高）及装修、门窗、安全私密等建筑要求，作为该功能房间的设计与核查依据。",
+    "applicability": {
+      "room_type": "袋鼠式护理病房",
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "catalog_number": "42",
+      "conditions": "适用于医疗功能房间详图图册中“42. 袋鼠式护理病房”条目；表中数值为净尺寸口径，装修条款使用“应”的强制性措辞；门窗与安全私密栏为“—”（未给出具体要求）。",
+      "source": "books/医疗功能房间详图3.pdf，第106页表格，关联说明见第105页"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "R1",
+        "row_header": "净尺寸",
+        "row_header_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "开间×进深：3650×6800",
+            "parameters": [
+              {
+                "name": "开间",
+                "value": 3650,
+                "unit": null,
+                "unit_note": "表中未标注单位，按建筑制图惯例推断为 mm"
+              },
+              {
+                "name": "进深",
+                "value": 6800,
+                "unit": null,
+                "unit_note": "表中未标注单位，按建筑制图惯例推断为 mm"
+              }
+            ]
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "面积：23.5 m²，高度：不小于2.8 m",
+            "parameters": [
+              {
+                "name": "面积",
+                "value": 23.5,
+                "unit": "m²"
+              },
+              {
+                "name": "高度",
+                "value": 2.8,
+                "unit": "m",
+                "constraint": "不小于",
+                "raw_constraint_text": "不小于2.8 m"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "row_header": "装修",
+        "row_header_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint_wording": "应"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "顶棚应采用吸声材料",
+            "constraint_wording": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "row_header": "门窗",
+        "row_header_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "—",
+            "status": "原文为破折号，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "row_header": "安全私密",
+        "row_header_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "—",
+            "status": "原文为破折号，未给出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": null,
+        "note": "原表未标注长度单位，3650×6800 推断为 mm"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continues_to": null,
+      "note": "table_structure.continuation 为 false，本表未见跨页续表标记"
+    },
+    "design_knowledge": [
+      "袋鼠式护理病房的净开间×净进深为 3650×6800（单位未标注，按惯例为 mm），净面积 23.5 m²，室内高度不应小于 2.8 m（原表表述为“不小于2.8 m”，位于“净尺寸”行）。",
+      "墙面与地面材料“应便于清扫、擦洗，不污染环境”，即要求易清洁、耐擦洗且不产生环境污染的饰面材料。",
+      "顶棚“应采用吸声材料”，说明该病房对声环境（控制噪声、利于早产儿及产妇休息）有明确要求。",
+      "门窗、安全私密两栏在本表中以“—”表示，未提出专门规格；不得据此推断该房间无门窗或无私密要求。",
+      "该表属于“建筑要求”类指标表，与装备清单、平面详图配合使用；本表不含家具设备配置信息。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“3650×6800”未标单位，结合面积 23.5 m² 与高度以 m 计，可判断长度数值单位为 mm（3.65 m×6.8 m）。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.3
+        ],
+        "basis": "同一行内面积以 m² 表示，数值量级与 mm 制建筑尺寸一致"
+      },
+      {
+        "statement": "3.65 m×6.8 m≈24.8 m² 大于表列面积 23.5 m²，差额可能来自轴线/结构尺寸与净使用面积口径不同或局部管井、墙体占位；本表未说明计算口径。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.35
+        ],
+        "basis": "对表内两组数值进行几何核算得到的差异，属推断而非原文说明"
+      },
+      {
+        "statement": "顶棚要求吸声材料、墙地面要求易清洁不污染环境，与袋鼠式护理需母婴长时间同室、安静休息及院感控制的使用特点相符。",
+        "evidence_ids": [
+          "0106-0004",
+          "0105-0005"
+        ],
+        "basis": "表内装修条款与第105页袋鼠式护理说明的功能关联解释"
+      },
+      {
+        "statement": "“安全私密”栏虽为“—”，但袋鼠式护理涉及母（父）亲敞胸怀抱婴儿，实际设计通常仍需视线遮挡措施；此为设计经验提示，非本表规定。",
+        "evidence_ids": [
+          "0105-0005"
+        ],
+        "basis": "由正文护理方式描述引出的设计经验，表内未提出该项要求"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值未标注单位，mm 为推断；如原图册另有统一单位说明，需以总说明为准。",
+        "cell": "净尺寸 / 规格 第1子行",
+        "evidence_ids": [
+          "0106-0004"
+        ]
+      },
+      {
+        "statement": "面积 23.5 m² 与 3650×6800 的乘积不一致，净面积计算口径（是否扣除墙体、卫生间、壁柜等）无法从本表确认。",
+        "cell": "净尺寸 / 规格 第1、2子行",
+        "evidence_ids": [
+          "0106-0004"
+        ]
+      },
+      {
+        "statement": "末行行首文字读作“安全私密”，是否为“安全私密”或“安全隐私”等原图册用词，需核对原页；含义按“安全与私密性要求”理解。",
+        "cell": "第4行行首",
+        "evidence_ids": [
+          "0106-0004"
+        ]
+      },
+      {
+        "statement": "本表未见表号与表题文字，表名依据单元标题“袋鼠式护理病房”与表头“建筑要求/规格”命名，非原图标注。",
+        "cell": "表格整体",
+        "evidence_ids": [
+          "0106-0004",
+          "0105-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第1子行规格为“开间×进深：3650×6800”，原文未标长度单位。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行规格为“面积：23.5 m²，高度：不小于2.8 m”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”行第1子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "末行行首“安全私密”，规格栏为“—”。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”行首单元格纵向合并，各对应两条规格子行。",
+        "evidence_ids": [
+          "0106-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.32,
+          0.34
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文条目标题为“42. 袋鼠式护理病房”。",
+        "evidence_ids": [
+          "0105-0003"
+        ]
+      },
+      {
+        "statement": "说明：袋鼠式护理是指早产儿的母（父）亲以类似于袋鼠、无尾熊等有袋动物抚育幼崽的方式照顾婴儿。",
+        "evidence_ids": [
+          "0105-0005"
+        ]
+      },
+      {
+        "statement": "此方法能够减少或减轻产后抑郁症，同时促进乳汁的分泌，有利于母乳喂养，在保温方面的效果也比暖箱好；更重要的是有助于婴儿的心理发育。",
+        "evidence_ids": [
+          "0105-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第106页“42. 袋鼠式护理病房”的建筑要求规格表，两列（建筑要求 / 规格），行首“净尺寸”“装修”为纵向合并单元格。净尺寸：开间×进深 3650×6800（原文未标单位，推断为 mm），面积 23.5 m²，高度不小于 2.8 m。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗、安全私密两栏均为“—”，即本表未提出具体规格。关联正文（第105页）说明袋鼠式护理由早产儿父母以皮肤接触方式怀抱照顾婴儿，可减轻产后抑郁、促进泌乳与母乳喂养、保温效果优于暖箱并利于婴儿心理发育。推断部分：长度单位为 mm；3.65×6.8≈24.8 m² 与 23.5 m² 的差额或源于净面积计算口径不同（表内未说明）；吸声顶棚与易清洁饰面对应母婴同室安静休息与院感控制需求；虽“安全私密”栏为空，实际设计仍宜考虑视线遮挡（属设计经验，非本表要求）。不确定项：长度单位、面积口径、末行行首用词及表名（表内无表题表号，表名依单元标题命名）。"
+  }
+}

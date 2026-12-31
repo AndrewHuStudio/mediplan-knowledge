@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "signature": "14ef26d4141322c7033f98f4ef442dea3a9a4a1a4f28b7591f7cb241b77de127",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:29+00:00",
+  "id": "821f3359ce1a56bb527e-0198-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "title": "护士长办公室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0198-0006",
+      "page": 198,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0198-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "8378633f0f3780f8bc403c2645b2c5aaaa2b7a4363664e8f52f21d9405da01f5"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0198.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3aec44556a29d0d0bc43a68a5d84d3d8576eccab1df0c60f5c651286485fe9e1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0197-0005",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系。室内除工位外还需布置储物柜，用于储存物品。"
+    },
+    {
+      "id": "0197-0003",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "85. 护士长办公室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e09369660ea3853a9c4217182dbb08796190363e5ac2568b406e073f820ac810",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/10dfba619e214108a967e54479e3509e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "护士长办公室机电要求表（表题未在图面显示，按所属功能房间命名）",
+    "table_number": null,
+    "table_purpose": "列出护士长办公室的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括各接口/设备数量、规格参数及备注，供医疗功能房间机电设计与装备配置选用。",
+    "applicability": "适用于医疗功能房间详图中的“护士长办公室”（图集编号85）机电配置；表中“—”表示该项无配置要求或不作规定。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "span_columns": 2,
+          "note": "该表头下含两列：左侧专业分类列（合并单元格），右侧具体项目列"
+        },
+        {
+          "label": "数量",
+          "span_columns": 1
+        },
+        {
+          "label": "规格",
+          "span_columns": 1
+        },
+        {
+          "label": "备注",
+          "span_columns": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "机电要求",
+          "label": "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+          "merged_vertically": true
+        },
+        {
+          "parent": "机电要求",
+          "label": "具体项目（氧气、负压、正压、网络接口等）"
+        }
+      ],
+      "column_count": 5,
+      "merged_cells": [
+        "医疗气体：纵向合并3行（氧气、负压、正压）",
+        "弱电：纵向合并4行（网络接口、电话接口、电视接口、呼叫接口）",
+        "强电：纵向合并3行（照明、电插座、接地）",
+        "给排水：纵向合并2行（上下水、地漏）",
+        "暖通：纵向合并3行（湿度/%、温度/℃、净化）",
+        "暖通-湿度/%：数量与规格两列横向合并，值“30～60”",
+        "暖通-净化：数量与规格两列横向合并，值“—”"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度：300 lx，色温：3300～5300 K，显色指数：不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "7",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "note": "数量与规格列合并，统一填写30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季：20～24；夏季：23～26",
+        "remark": "宜优先采用自然通风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "note": "数量与规格列合并，填写“—”"
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "相对湿度": "%",
+      "温度": "℃",
+      "接口/插座/上下水": "个（数量列，无单位标注）"
+    },
+    "footnotes": [
+      {
+        "source": "表内备注列",
+        "content": "电话接口：或综合布线"
+      },
+      {
+        "source": "表内备注列",
+        "content": "电插座：五孔"
+      },
+      {
+        "source": "表内备注列",
+        "content": "上下水：洗手盆"
+      },
+      {
+        "source": "表内备注列",
+        "content": "温度：宜优先采用自然通风"
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "请求提供的 table_structure 标注 continuation=false；图面下边缘为“净化”行，未见续表标签。"
+    },
+    "design_knowledge": [
+      "护士长办公室不设医疗气体终端（氧气、负压、正压均为“—”），亦不设电视接口、呼叫接口、地漏与净化要求。",
+      "弱电配置：网络接口2个（RJ45）、电话接口1个（RJ11，或采用综合布线）。",
+      "强电配置：照明照度300 lx，色温3300～5300 K，显色指数不低于80；电插座7个，220 V、50 Hz，五孔型。",
+      "给排水配置：上下水1处，用于洗手盆并安装混水器。",
+      "暖通参数：相对湿度30%～60%；温度冬季20～24 ℃、夏季23～26 ℃；宜优先采用自然通风。",
+      "房间布局要求（关联正文）：护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系；室内除工位外还需布置储物柜。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“护士长办公室”（图集第85项）的机电要求清单。",
+        "evidence_ids": [
+          "0197-0003",
+          "0198-0006"
+        ],
+        "basis": "请求 unit 标题为“护士长办公室”，相邻页图名为“85. 护士长办公室”，表内容为机电要求专业分类。"
+      },
+      {
+        "statement": "表中“—”表示该项无设置要求或不作规定，而非数据缺失。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "basis": "医疗气体、电视/呼叫接口、接地、地漏、净化等项在数量与规格列统一填写“—”，符合装备清单表达惯例。"
+      },
+      {
+        "statement": "办公室按单人办公工位加储物、洗手功能配置，插座7个满足办公及小型设备用电。",
+        "evidence_ids": [
+          "0198-0006",
+          "0197-0005"
+        ],
+        "basis": "正文提出工位与储物柜要求，表内插座数量7、上下水1处（洗手盆）。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(0)”括号内字符为数字0还是字母O无法确认，医疗气体标识惯例应为字母O。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "cell": "医疗气体—氧气 项目名"
+      },
+      {
+        "statement": "表格正式名称与编号未在图面出现，现名称为依据所属房间推断。",
+        "evidence_ids": [
+          "0198-0006",
+          "0197-0003"
+        ],
+        "cell": "表题区域（图面未含）"
+      },
+      {
+        "statement": "图面仅截取表格本体，是否存在表上/表下附注或续表无法确认。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "cell": "表格上下边缘"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求（含分类列与项目列）｜数量｜规格｜备注”，共5列。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ]
+      },
+      {
+        "statement": "医疗气体分类下：氧气(0)、负压(V)、正压(A)三行，数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量2，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.71
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.705,
+          0.816,
+          0.73
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.725,
+          0.816,
+          0.765
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度：300 lx，色温：3300～5300 K，显色指数：不低于80”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.76,
+          0.816,
+          0.785
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量7，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.78,
+          0.816,
+          0.805
+        ]
+      },
+      {
+        "statement": "强电—接地：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量1，规格“安装混水器”，备注“洗手盆”；地漏行数量与规格为“—”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.85
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量与规格列合并填写“30～60”，备注空白。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.845,
+          0.816,
+          0.865
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：规格“冬季：20～24；夏季：23～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.86,
+          0.816,
+          0.885
+        ]
+      },
+      {
+        "statement": "暖通—净化：数量与规格列合并填写“—”，备注空白。",
+        "evidence_ids": [
+          "0198-0006"
+        ],
+        "region": [
+          0.212,
+          0.88,
+          0.816,
+          0.9
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系；室内除工位外还需布置储物柜，用于储存物品。",
+        "evidence_ids": [
+          "0197-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第198页“护士长办公室”（图集第85项）的机电要求表，表题与编号未在图面显示（推断自所属房间与相邻页图名）。表分5列：机电要求（专业分类＋具体项目）、数量、规格、备注，分类列纵向合并为医疗气体、弱电、强电、给排水、暖通五组。医疗气体（氧气、负压、正压）、电视接口、呼叫接口、接地、地漏、净化均以“—”表示无要求（“—”含义为推断）。弱电设网络接口2个（RJ45）、电话接口1个（RJ11，或综合布线）。强电照明照度300 lx、色温3300～5300 K、显色指数不低于80；电插座7个，220 V/50 Hz，五孔。给排水上下水1处，安装混水器，供洗手盆。暖通相对湿度30%～60%，温度冬季20～24 ℃、夏季23～26 ℃，宜优先采用自然通风。关联正文要求该房间应与护士站、主任办公室、医生办公室相邻或成组布置，室内除工位外还需布置储物柜。氧气项括号内字符（0或O）及是否存在续表无法确认。"
+  }
+}

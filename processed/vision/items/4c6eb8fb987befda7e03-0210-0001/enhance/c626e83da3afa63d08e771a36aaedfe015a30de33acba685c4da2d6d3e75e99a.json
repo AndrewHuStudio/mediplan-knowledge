@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "signature": "c626e83da3afa63d08e771a36aaedfe015a30de33acba685c4da2d6d3e75e99a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:43:46+00:00",
+  "id": "4c6eb8fb987befda7e03-0210-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0210-0001",
+      "page": 210,
+      "bbox": [
+        0.043,
+        0.065,
+        0.734,
+        0.355
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0210-0001.png",
+        "dpi": 216,
+        "width": 1235,
+        "height": 733,
+        "sha256": "7fc534cd9cf6827e53f9c85e63a58752d8677d7db8a3c312816855d5db99972c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0210.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2fc6f0635d6051754f293bc7ffe3dcbc82a12b1619b18be151da927bf275285d"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0210-0012",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.659,
+        0.703,
+        0.955,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "伊拉斯谟医学中心医院是一个翻新项目，全称是伊拉斯谟大学医学中心（Erasmus University Medical Center）。它是荷兰第二大医院（容纳1320床），也是伊拉斯谟大学的附属教学医院。最初是由荷兰建筑师阿里·哈古特（Arie Hagoort）在20世纪60年代与让·普鲁维（Jean Prouvé）合作设计的代尔夫特OD205办公室（Delft office OD205），因为面积太小不能满足现在的需求。因此，原有建筑的一部分被一个代表"
+    },
+    {
+      "id": "0210-0003",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.046,
+        0.714,
+        0.29,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "伊拉斯谟医学中心医院和教育中心"
+    },
+    {
+      "id": "0210-0007",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.354,
+        0.716,
+        0.641,
+        0.746
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 EGM architects; KAAN Architecten (教育中心)"
+    },
+    {
+      "id": "0210-0004",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.047,
+        0.734,
+        0.34,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Erasmus MC Hospital and Education"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e41d4a3d99483285adf5ae8cbfd44191a380d3d8dd467a10f5d0cf3e79bb5c31",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ff372e6acb0b4a62b63be401e0508e97",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "建筑一层平面图（彩色功能分区/功能色块分析图，叠加于现状线稿底图之上）",
+    "title": "伊拉斯谟医学中心医院和教育中心 一层平面（Erasmus MC Hospital and Education，图注：一层平面）",
+    "spatial_functions": [
+      {
+        "name": "Main traffic structure（主要交通结构/主交通骨架）",
+        "function": "以浅黄绿色表示的主干走道与交通空间，构成串联各功能块的骨架",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Emergency department（急诊部）",
+        "function": "以品红/玫红色表示的成组医疗功能区块，位于水平主廊中段偏右",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Radiotherapy（放射治疗）",
+        "function": "以紫色表示的条状功能块，位于竖向交通臂顶端",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Laboratories and pharmacy（实验室与药房）",
+        "function": "以深蓝色表示的功能块，位于水平主廊上方、急诊部西侧",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Services（服务/供应类空间）",
+        "function": "以橙红色表示的功能块，分布于竖向臂中段及水平主廊沿线",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Shared spaces（共享空间）",
+        "function": "以红色表示的功能块，与 Services 色相邻，成组布置于交通主轴两侧",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Technical spaces（技术/设备空间）",
+        "function": "以深灰色表示的设备机房类空间，紧邻急诊部及竖向臂下段",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Shaft（竖井/管井）",
+        "function": "以斜线填充灰色表示的竖向井道，沿交通主轴与功能块边界成串布置",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Sluice（闸式过渡空间/缓冲间，含义待核）",
+        "function": "以近黑深蓝色表示的小体量空间，位于左上独立体块与竖向臂交接处",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "name": "Reserve（预留/未着色区域）",
+        "function": "图例中以白色表示，对应图中未着色的大片区域（含右侧大面积柱网空间与中部庭院轮廓）",
+        "source": "图例及图面着色",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "dimensions": [],
+    "equipment_and_furniture": [],
+    "spatial_layout": "平面整体呈倒 L 形（Γ 形）功能带：左侧为一条南北向（图面竖向）长条体量，底部为一条东西向（图面横向）长条体量，二者在左下角转折相连。浅黄绿色的 Main traffic structure 沿两条长条体量的外侧贯通，形成连续的主交通脊柱，并在右端继续向东延伸至图幅右下角的另一处黄绿色交通节点。各功能色块（急诊、放射治疗、实验室与药房、服务、共享空间、技术空间）均以“贴廊布置”的方式挂靠在这条主脊柱内侧；斜线填充的竖井与深灰技术空间多夹在功能块与主廊之间或功能块端部。图中部与右侧保留大面积白色未着色区域：中部为带斜向轮廓的空场（似庭院/广场或保留用地），右侧为带密集柱网的大跨度空间轮廓，属背景现状或预留部分。",
+    "spatial_relationships": [
+      {
+        "relation": "急诊部（品红）西侧紧邻实验室与药房（深蓝）及技术空间（深灰），三者共同贴靠水平主廊",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "relation": "放射治疗（紫）位于竖向交通臂最北端端头，与服务/共享空间块串联",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "relation": "左上角独立小体块通过深色 Sluice 空间与竖向主廊相连，形成一处受控接入点",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "relation": "主交通脊柱在左下角转折，将竖向臂各功能与水平臂急诊等功能连为一条连续路径，并向东延伸出主体量之外",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "circulation": "图面未绘制流线箭头。依据浅黄绿色 Main traffic structure 的连续着色可推断：主交通为一条 L 形贯通主廊，承担各部门之间的主要水平联系；各功能块（急诊、放射治疗、实验室与药房、服务、共享空间）均直接开向该主廊，形成“单一主街 + 部门尽端/侧向接入”的可达模式；左上体块经 Sluice 过渡空间接入主廊，提示该处为需要缓冲/控制的进出关系。患者、医护、洁污分流的具体组织在本层平面色块图中未表达。",
+    "design_knowledge": [
+      {
+        "knowledge": "以一条连续的“主交通结构（main traffic structure）”作为医院平面的组织骨架，将急诊、放射治疗、实验室与药房、服务、共享空间、技术空间等按色块清晰分部门贴廊布置，是大型综合医院便于识别、分期建设与后续扩展的组织策略。",
+        "basis": "图例分类与图面 L 形贯通黄绿色主廊及其两侧功能块的布置方式",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "knowledge": "将技术空间（深灰）与竖井（斜线填充）集中夹在功能块与主廊之间或功能块端部，可使设备与竖向管线贴近使用部门又不占用主廊界面，利于医疗建筑的设备可达与检修。",
+        "basis": "深灰与斜线填充色块在图中的分布位置",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "knowledge": "在既有院区中进行翻新扩建时，用彩色功能分区叠加于现状线稿底图，可直观区分新建/重组功能与保留、预留（Reserve）区域，是改扩建项目常用的表达与决策方式。",
+        "basis": "彩色功能块叠加于淡色现状平面与柱网底图；正文说明该项目为翻新项目、原有建筑面积不足",
+        "evidence_ids": [
+          "0210-0001",
+          "0210-0012"
+        ]
+      },
+      {
+        "knowledge": "急诊部作为大体量连续色块直接贴靠水平主廊，并与实验室/药房相邻，可缩短急诊与检验、取药之间的水平距离（属基于图面邻接关系的推断，非规范强制要求）。",
+        "basis": "品红急诊块与深蓝实验室及药房块的相邻位置",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "visible_text": [
+      "Main traffic structure",
+      "Sluice",
+      "Radiotherapy",
+      "Reserve",
+      "Services",
+      "Shared spaces",
+      "Laboratories and pharmacy",
+      "Emergency department",
+      "Technical spaces",
+      "Shaft",
+      "一层平面",
+      "伊拉斯谟医学中心医院和教育中心",
+      "Erasmus MC Hospital and Education",
+      "建筑设计 EGM architects; KAAN Architecten (教育中心)"
+    ],
+    "image_facts": [
+      {
+        "statement": "图左侧设英文图例，自上而下列出 10 类功能色：Main traffic structure（浅黄绿）、Sluice（近黑深蓝）、Radiotherapy（紫）、Reserve（白）、Services（橙红）、Shared spaces（红）、Laboratories and pharmacy（深蓝）、Emergency department（品红）、Technical spaces（深灰）、Shaft（斜线填充灰）。",
+        "region": "图面左侧中部图例栏",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "浅黄绿色 Main traffic structure 呈 L 形连续贯通：沿左侧竖向长条体量外缘南北贯通，在左下角转折后沿底部东西向贯通，并延伸至图幅右下角另一处黄绿色块。",
+        "region": "左侧竖向臂外缘 + 底部水平带 + 右下角",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "品红色 Emergency department 为图中面积最大的单一功能色块，位于水平主廊上方中段偏右，其西侧与深蓝色 Laboratories and pharmacy 块、深灰色 Technical spaces 块相邻。",
+        "region": "图面中右部",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "紫色 Radiotherapy 色块为一条水平窄条，位于左侧竖向臂的最上端端头。",
+        "region": "图面左上偏中、竖向臂顶部",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "近黑深蓝色 Sluice 色块位于左上独立小体块与竖向主廊之间的连接部位。",
+        "region": "图面左上角",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "深灰色 Technical spaces 与斜线填充 Shaft 成串出现于功能块与主廊交界处及功能块端部（如竖向臂中下段、急诊块西侧与东侧）。",
+        "region": "竖向臂中下段、水平主廊中段",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "图中部与右侧存在大片未着色（白色）区域：中部为带斜向折线轮廓的空场轮廓，右侧为带密集规则柱网点的大跨度平面轮廓，均以淡色线稿绘制。",
+        "region": "图面中部及右侧",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "图面未见任何尺寸标注、面积标注、比例尺、指北针或房间名称文字（除左侧英文图例外）。",
+        "region": "全图",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明伊拉斯谟医学中心医院是一个翻新项目，全称为伊拉斯谟大学医学中心（Erasmus University Medical Center）。",
+        "evidence_ids": [
+          "0210-0012"
+        ]
+      },
+      {
+        "statement": "正文称其为荷兰第二大医院（容纳 1320 床），也是伊拉斯谟大学的附属教学医院。",
+        "evidence_ids": [
+          "0210-0012"
+        ]
+      },
+      {
+        "statement": "正文称原有建筑最初由荷兰建筑师阿里·哈古特（Arie Hagoort）在 20 世纪 60 年代与让·普鲁维（Jean Prouvé）合作设计（代尔夫特 OD205 办公室），因面积太小不能满足现在的需求，故原有建筑的一部分被替换（正文在此处截断）。",
+        "evidence_ids": [
+          "0210-0012"
+        ]
+      },
+      {
+        "statement": "项目建筑设计为 EGM architects，教育中心部分为 KAAN Architecten。",
+        "evidence_ids": [
+          "0210-0007"
+        ]
+      },
+      {
+        "statement": "项目名称记为“伊拉斯谟医学中心医院和教育中心 / Erasmus MC Hospital and Education”。",
+        "evidence_ids": [
+          "0210-0003",
+          "0210-0004"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "可推断本层采用“主街式（main street）”交通组织：一条 L 形主廊承担各部门间的主要水平联系，各部门作为尽端或侧向单元贴廊接入；依据为浅黄绿色主交通色块的连续贯通及各功能块均与之直接相接，图面并未绘制流线箭头。",
+        "region": "L 形黄绿色主廊及沿线功能块",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "可推断急诊部与实验室、药房紧邻布置意在缩短急诊检验与取药的步行距离；依据为品红急诊块与深蓝实验室及药房块的直接邻接，图中未标注距离或流程说明。",
+        "region": "图面中右部急诊块西邻",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "可推断右侧带密集柱网的大跨度淡色区域及中部空场为既有建筑/保留或预留部分（对应图例 Reserve 白色），本次功能重组集中在 L 形彩色带内；依据为着色范围与底图线稿的对比，以及正文所述“翻新项目、原建筑面积不足”。",
+        "region": "图面中部与右侧未着色区",
+        "evidence_ids": [
+          "0210-0001",
+          "0210-0012"
+        ]
+      },
+      {
+        "statement": "可推断左上体块经 Sluice（缓冲/过渡）空间接入主廊，属需控制的进出关系（如洁污或物流过渡）；依据为该深色小体块所处“连接颈部”位置，具体用途图中未注明。",
+        "region": "图面左上角连接部位",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "可推断主廊向东延伸至右下角黄绿色节点，意味着该主交通与院区其他建筑或另一出入口相连；依据为主廊色带越出主体量轮廓并向图幅边缘延续，连接对象在图中不可辨。",
+        "region": "图面右下角",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图例中 Services（橙红）与 Shared spaces（红）两色在图面上极为接近，部分大色块（竖向臂中段、水平主廊沿线的红色块）究竟归属哪一类无法确切判定。",
+        "region": "竖向臂中段、水平主廊沿线红色块",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "图例术语“Sluice”在本医疗建筑语境中的确切含义（缓冲间/传递闸/洁污过渡间/船闸式联系体）无法从图面确认。",
+        "region": "左侧图例第 2 项及左上深色块",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "全图无尺寸、面积、净宽、比例尺与指北针，无法给出任何空间指标与真实朝向；文中“竖向/水平”“东西/南北”仅为图面方位描述。",
+        "region": "全图",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "图中未标注具体房间名称、出入口位置、医疗设备与家具，亦无患者/医护/洁污流线标识，相关字段无法填充。",
+        "region": "全图",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "右侧大跨度柱网空间与中部斜向轮廓空场的具体性质（保留建筑、停车场、广场或新建预留）无法确认。",
+        "region": "图面中部与右侧",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      },
+      {
+        "statement": "关联正文 0210-0012 在“原有建筑的一部分被一个代表……”处截断，改建的具体策略描述不完整。",
+        "evidence_ids": [
+          "0210-0012"
+        ]
+      },
+      {
+        "statement": "本图属设计案例的功能分区表达，其中的主街式布局、部门邻接与竖井布置方式仅为参考经验，不构成强制性规范要求。",
+        "evidence_ids": [
+          "0210-0001"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为荷兰伊拉斯谟医学中心医院与教育中心（Erasmus MC Hospital and Education，设计：EGM architects，教育中心 KAAN Architecten）的一层平面彩色功能分区图，图注为“一层平面”。图面以左侧英文图例区分 10 类空间：主要交通结构（浅黄绿）、Sluice（近黑深蓝）、放射治疗（紫）、预留 Reserve（白）、服务 Services（橙红）、共享空间（红）、实验室与药房（深蓝）、急诊部（品红）、技术空间（深灰）、竖井 Shaft（斜线灰）。彩色功能带整体呈 L 形：左侧竖向长臂顶端布置放射治疗，臂内串联服务/共享空间与技术空间、竖井；底部水平长臂上自西向东布置实验室与药房、技术空间与大体量急诊部；浅黄绿色主交通结构沿两臂外缘连续贯通并在左下角转折，向东延伸至图幅右下角另一交通节点。左上独立小体块经深色 Sluice 空间接入主廊。图中部与右侧为未着色的淡色底图区域（中部斜向轮廓空场、右侧密集柱网大跨度空间）。全图无尺寸、面积、比例尺、指北针及房间名称标注。正文补充：该项目为翻新工程，医院容纳 1320 床，为荷兰第二大医院及伊拉斯谟大学附属教学医院，原建筑由 Arie Hagoort 与 Jean Prouvé 于 20 世纪 60 年代设计（代尔夫特 OD205 办公室），因面积不足而部分替换。基于图面的专业推断（非图面直接标注）：本层采用单一 L 形“主街式”交通骨架，各部门贴廊接入以获得清晰可达性；急诊与实验室、药房相邻可缩短检验取药距离；技术空间与竖井夹于功能块与主廊之间便于设备检修；未着色区域可能为保留或预留部分。上述均为案例经验，不作强制性规范要求；Services 与 Shared spaces 两色难以确切区分、Sluice 的确切含义、右侧大跨度空间性质及具体流线组织均待核实。"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "signature": "8b1ad2e0db2a934935e0c56be264d97c500d7a8f4ae4878407d36c4608fce960",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:57:33+00:00",
+  "id": "821f3359ce1a56bb527e-0034-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "title": "心理评估室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0034-0004",
+      "page": 34,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0034-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "505cd64eb3f3d849c5dd6ccf88a46bdc2e83a1df12c628338bb3a58ecf7450ce"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0034.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "282c93c07afa4787ba1f572a6fe5fb78afa9cc14c99c89f8c102407c760ba129"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0033-0005",
+      "page": 33,
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "bbox": [
+        0.204,
+        0.231,
+        0.784,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心理评估是指在生物、心理、社会、医学模式的共同指导下，综合运用谈话、观察、测验的方法，对个体的心理现象进行全面、系统、深入分析的总称。"
+    },
+    {
+      "id": "0033-0003",
+      "page": 33,
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "bbox": [
+        0.15,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "6. 心理评估室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f9c34f0c7f7a3ee43a9a289b685d9ae0e787f03e8fc41e50104fcb4575680c53",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/1d90ffdc54a84cc787f0d60ae9cbb792",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式列出心理评估室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间设计与核查使用。",
+    "applicability": "适用于医疗建筑中“心理评估室”功能房间（所属单元：心理评估室，第6项）；表中要求为该房间的建筑专业设计条件。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1,
+            "role": "行首项目名称列"
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1,
+            "role": "要求内容/指标列"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "R1",
+        "item": "净尺寸",
+        "item_row_span": 2,
+        "sub_rows": [
+          {
+            "row_id": "R1-1",
+            "value": "开间×进深：2700×4100",
+            "unit": "未标注（推断为 mm）"
+          },
+          {
+            "row_id": "R1-2",
+            "value": "面积：11 m²，高度：不小于2.6 m",
+            "unit": "面积 m²；高度 m"
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "item": "装修",
+        "item_row_span": 2,
+        "sub_rows": [
+          {
+            "row_id": "R2-1",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null
+          },
+          {
+            "row_id": "R2-2",
+            "value": "顶棚应采用吸声材料",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "item": "门窗",
+        "item_row_span": 1,
+        "sub_rows": [
+          {
+            "row_id": "R3-1",
+            "value": "—",
+            "unit": null,
+            "note": "原文为破折号，未给出具体门窗要求"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "item": "安全私密",
+        "item_row_span": 1,
+        "sub_rows": [
+          {
+            "row_id": "R4-1",
+            "value": "需设置隔帘保护患者隐私",
+            "unit": null
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "图中未标注",
+        "note": "按图集尺寸标注惯例推断为 mm，属推断"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图像仅为“建筑要求/规格”局部表格，未见表题、编号及续表标签；页面标注 continuation=false。"
+    },
+    "design_knowledge": [
+      "心理评估室净尺寸控制指标：开间×进深 2700×4100，面积 11 m²，净高不小于 2.6 m。",
+      "装修要求：墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "门窗一栏为“—”，表中未提出专门的门窗规格要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“2700×4100”未标单位，按医疗建筑图集尺寸标注惯例推断为毫米（mm）。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "2.7 m×4.1 m≈11.07 m²，与表中“面积：11 m²”一致，说明面积为按净尺寸计算的取整值。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "顶棚吸声材料与隔帘隐私要求共同表明心理评估室需安静、避免干扰并保护谈话私密性的环境，与心理评估以谈话、观察、测验为主的工作方式相适应。",
+        "evidence_ids": [
+          "0034-0004",
+          "0033-0005"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“门窗：—”推断为该表未对门窗提出特殊规格要求，而非无门窗。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图像中未出现表题与表编号，table_title、table_number 无法确认，仅能依据所属单元“心理评估室”判断其归属。",
+        "evidence_ids": [
+          "0034-0004",
+          "0033-0003"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "开间×进深数值的单位在图中未标注，mm 为推断值。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为破折号“—”，其确切含义（无要求/详见他处）无法从本图确认。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "本表是否包含装备清单、家具设备等其他部分未在本图范围内显示，无法确认。",
+        "evidence_ids": [
+          "0034-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.255
+        ]
+      },
+      {
+        "statement": "“净尺寸”行左列为跨两子行的合并单元格，右列第一子行为“开间×进深：2700×4100”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二子行为“面积：11 m²，高度：不小于2.6 m”，面积单位 m²、高度单位 m，高度为下限值“不小于”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行左列为跨两子行的合并单元格，右列分别为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”，均使用“应”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“门窗”行右列内容为“—”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“安全私密”行右列为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0034-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：心理评估是指在生物、心理、社会、医学模式的共同指导下，综合运用谈话、观察、测验的方法，对个体的心理现象进行全面、系统、深入分析的总称。",
+        "evidence_ids": [
+          "0033-0005"
+        ],
+        "region": [
+          0.204,
+          0.231,
+          0.784,
+          0.26
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“心理评估室”（第6项）的建筑要求表，采用“建筑要求—规格”两列结构，其中“净尺寸”和“装修”为跨子行合并单元格。表中给出：开间×进深 2700×4100（单位未标注，推断为 mm），面积 11 m²，高度不小于 2.6 m；装修方面墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗栏为“—”，未提出具体要求（推断为无特殊要求）；安全私密方面需设置隔帘保护患者隐私。关联正文说明心理评估是在生物、心理、社会、医学模式指导下综合运用谈话、观察、测验方法分析个体心理现象。由此推断（非图上标注）：该房间约 2.7 m×4.1 m≈11.07 m²，与表面积取整一致；吸声顶棚与隔帘要求对应谈话测验所需的安静与私密环境。表题、编号及尺寸单位在图中缺失，已记入不确定项。"
+  }
+}

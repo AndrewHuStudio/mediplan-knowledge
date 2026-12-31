@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "signature": "a61b05aa0f7553644eab0243b1e0ce703e5cfa3b135f006423b2b488bd9c5028",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:23+00:00",
+  "id": "821f3359ce1a56bb527e-0044-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "title": "妇科体检诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0044-0004",
+      "page": 44,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0044-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "cc06471dfe6b97ddc7bd42d2cf0b2c164164f3893ecbc8e403706139bae3e6e0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0044.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2429934b0f49b03b244870a2b5e82ebd8e7f2b1b1228e6c62e49bfddf1745667"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0043-0005",
+      "page": 43,
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:在妇科体检诊室，医生对患者进行妇科内诊检查、取液、刮片等处置，并记录患者情况。室内色调应柔和，以减轻患者紧张感。房间需设置隔帘以保护患者隐私。"
+    },
+    {
+      "id": "0043-0003",
+      "page": 43,
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "bbox": [
+        0.151,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "11. 妇科体检诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c4ecae23d5f07bef4eccca74db327d2eea8bb282a43e98392a0a70884bc9ac89",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/208b860513ec40a681b43cc909fadf8b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "妇科体检诊室 建筑要求",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照表形式规定妇科体检诊室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中妇科体检诊室（医生进行妇科内诊检查、取液、刮片等处置并记录患者情况的房间）的建筑设计；表中数值为该房间的建筑要求指标。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "建筑要求",
+        "span": "第1列",
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span": "第2列",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深:2800×4000",
+            "unit": "mm（图中未标注单位，按建筑制图惯例推断）",
+            "raw_text": "开间×进深:2800×4000"
+          }
+        ]
+      },
+      {
+        "row_label": "净尺寸（续行，标签合并）",
+        "merged_label": true,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "面积:11 m²，高度:不小于2.6 m",
+            "unit": "面积 m²；高度 m",
+            "raw_text": "面积:11 m², 高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "raw_text": "墙地面材料应便于清扫、擦洗, 不污染环境"
+          }
+        ]
+      },
+      {
+        "row_label": "装修（续行，标签合并）",
+        "merged_label": true,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "raw_text": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "unit": null,
+            "raw_text": "—",
+            "note": "原表以破折号表示，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "需设置隔帘保护患者隐私",
+            "unit": null,
+            "raw_text": "需设置隔帘保护患者隐私"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（推断，图中未标单位）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null
+    },
+    "design_knowledge": [
+      "妇科体检诊室净尺寸开间×进深为2800×4000，面积11 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "门窗栏为“—”，未提出专门要求。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "房间用途为妇科内诊检查、取液、刮片等处置并记录患者情况；室内色调应柔和以减轻患者紧张感（来自关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深2800×4000的单位应为毫米（mm），因2.8 m×4.0 m=11.2 m²，与表中面积11 m²（取整）相符。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "该表为“11. 妇科体检诊室”功能房间信息卡的建筑要求部分，与第43页房间说明配套使用。",
+        "evidence_ids": [
+          "0043-0003",
+          "0044-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“净尺寸”行“开间×进深:2800×4000”未标注单位，mm为推断值。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为破折号“—”，无法确认是“无特殊要求”还是内容缺失。",
+        "evidence_ids": [
+          "0044-0004"
+        ]
+      },
+      {
+        "statement": "表格自身无表题与编号，名称依据关联正文标题“11. 妇科体检诊室”确定。",
+        "evidence_ids": [
+          "0043-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：第1列“建筑要求”，第2列“规格”。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（标签纵向合并两行）规格第一行为“开间×进深:2800×4000”，图中未标单位。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格第二行为“面积:11 m²，高度:不小于2.6 m”，面积单位m²、高度单位m，高度为下限值“不小于”。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行（标签纵向合并两行）规格为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”，均使用约束词“应”。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“—”。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0044-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：在妇科体检诊室，医生对患者进行妇科内诊检查、取液、刮片等处置，并记录患者情况；室内色调应柔和，以减轻患者紧张感；房间需设置隔帘以保护患者隐私。",
+        "evidence_ids": [
+          "0043-0005"
+        ]
+      },
+      {
+        "statement": "正文列出房间条目“11. 妇科体检诊室”，表明该房间在图册中的编号为11。",
+        "evidence_ids": [
+          "0043-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“妇科体检诊室”（图册编号11）的建筑要求表，采用“建筑要求—规格”两列结构，其中“净尺寸”“装修”标签纵向合并对应两条规格。净尺寸：开间×进深2800×4000（单位mm为推断，2.8 m×4.0 m≈11.2 m²与表面积11 m²取整相符），面积11 m²，高度不小于2.6 m。装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料。门窗栏为“—”，未给出具体要求。安全私密：需设置隔帘保护患者隐私。关联正文说明该室用于妇科内诊检查、取液、刮片等处置并记录患者情况，室内色调应柔和以减轻患者紧张感。该表可作为妇科体检诊室净尺寸、净高、装修材料与隐私保护设计的参考指标；其中尺寸单位与门窗栏含义为推断或待确认项。"
+  }
+}

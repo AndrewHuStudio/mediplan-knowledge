@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "6f357154d57385b325a816294f50a306f310b2957afb1b76034be3df4a8e72a3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:06+00:00",
+  "id": "4c6eb8fb987befda7e03-0138-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0138-0002",
+      "page": 138,
+      "bbox": [
+        0.523,
+        0.067,
+        0.788,
+        0.312
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0138-0002.png",
+        "dpi": 216,
+        "width": 475,
+        "height": 620,
+        "sha256": "ded3cfd7dc7c1163c247ba86de605e526c45b4b458430922c3786753ce6391e7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0138.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f1b34dec2cbb716eb6fb0b8420349a90f5639e7ddee040ae4c0531d60dd4ab96"
+      },
+      "captions": [
+        "单人病房布局"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "单人病房平面详图，床位、卫生间前室与家具布置明确，需高清提取开间进深与设施关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c744c4e3a6c6413bb6d1f1c7609a6bcc",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

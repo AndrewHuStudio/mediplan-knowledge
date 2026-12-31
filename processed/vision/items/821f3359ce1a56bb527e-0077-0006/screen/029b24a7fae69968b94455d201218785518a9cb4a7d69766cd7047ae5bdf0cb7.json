@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "029b24a7fae69968b94455d201218785518a9cb4a7d69766cd7047ae5bdf0cb7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:30+00:00",
+  "id": "821f3359ce1a56bb527e-0077-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "title": "儿童活动室（含宣讲）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0077-0006",
+      "page": 77,
+      "bbox": [
+        0.158,
+        0.317,
+        0.661,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0077-0006.png",
+        "dpi": 216,
+        "width": 895,
+        "height": 1179,
+        "sha256": "8d5883f94d210efdfb5a5051591d3fb10a4b931ea1c4388b0afc86dfd9bf7b89"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0077.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "81427ac53c61ed573053a6b9d05ed1d8f74404bd4388f7a83556bd9b97765c5b"
+      },
+      "captions": [
+        "儿童活动室（含宣讲）平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0077-0005",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童活动室一般设置在儿科候诊区附近，为候诊期间的儿童患者提供游戏、活动的场所。可以吸引患儿注意力，减轻患儿家属候诊压力。活动区设置单出入口便于安全管理，并设置监控。外围设置沙发供家长休息和看护幼儿。室内应保证良好的通风，根据需要可采取一定的空气消毒措施。"
+    },
+    {
+      "id": "0077-0003",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "28. 儿童活动室（含宣讲）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "儿童活动室平面布局图标注6500×10000、65㎡及阅读区/游戏区分区、玩具架滑梯跷跷板、投屏位距地1400等布置尺寸，需高清识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/bcfa5893a3e545ad92ee10f35c5eb644",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

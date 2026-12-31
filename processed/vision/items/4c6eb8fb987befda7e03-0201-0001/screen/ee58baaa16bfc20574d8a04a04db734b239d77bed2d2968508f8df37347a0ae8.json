@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "ee58baaa16bfc20574d8a04a04db734b239d77bed2d2968508f8df37347a0ae8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0201-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0201-0001",
+      "page": 201,
+      "bbox": [
+        0.081,
+        0.149,
+        0.932,
+        0.33
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0201-0001.png",
+        "dpi": 216,
+        "width": 1521,
+        "height": 458,
+        "sha256": "31ba651eb93ea1ca8c28f73b63663c6df264fc83afbf9095b88942d58868d01f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0201.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c220566f272de7d06324fcf5c07c1cac8c7284a2016daf4855998e86c8c21862"
+      },
+      "captions": [
+        "知识中心立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "知识中心立面图为线图，表达穿孔遮阳屏的菱形模块划分、开窗与阳台位置及底层通透界面，属立面构造措施，需高清辨识模块规律。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "f5f36f5a372db534b19fe9a2e5a336c3453da630d393432df6fb4fffb2b02481",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "821f3359ce1a56bb527e-0231-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "47c5741e86d349b74acb571d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "room_index"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0231-0003",
+      "page": 231,
+      "bbox": [
+        0.116,
+        0.178,
+        0.889,
+        0.898
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0231-0003.png",
+        "dpi": 216,
+        "width": 1375,
+        "height": 1783,
+        "sha256": "a4209457a42802eea1d68b4d847fb5715d3974821c0b74b5fdb17ada6a4b56ce"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0231.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1e7a6595309280c0a6a178cbcd9c3ca2d0b347c837dab1ea56bdc3138406846c"
+      },
+      "captions": [
+        "㐚㶕"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "医疗设备类与加工实验类房间编码对照，含MRI-GRT等专业条目，合并单元格表需复核编码与页码对应。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

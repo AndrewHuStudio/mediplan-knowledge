@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f829df086e1532132a0610e2f5acdcbf53a637c3d9bf622d12b38230a3791274",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0074-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "51c922d0e3fced1526c586bd",
+      "title": "空间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0074-0001",
+      "page": 74,
+      "bbox": [
+        0.035,
+        0.166,
+        0.325,
+        0.298
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0074-0001.png",
+        "dpi": 216,
+        "width": 519,
+        "height": 334,
+        "sha256": "6f02cee6fa1d1d57a7abac2657d644ed66b0ee2fd28d2cf015393577a45bf7bd"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0074.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "949ca07bd2ff56a21ac201e0bbbeffc17b8fce94c6e630dc8699195ac467784f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0074-0002",
+      "page": 74,
+      "unit_id": "51c922d0e3fced1526c586bd",
+      "bbox": [
+        0.033,
+        0.308,
+        0.328,
+        0.395
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿姆斯特丹的学术医疗中心（AMC），杜普涅建筑事务所（Architectengroep Duintjer）与迪克·范·穆里克合作设计，1981—1985年。图为瓦尔托斯建筑事务所（Valtos Architecten）对学术医疗中心等候区的翻新，等候区与接待处之间不再有明显的区别"
+    },
+    {
+      "id": "0074-0006",
+      "page": 74,
+      "unit_id": "497a9c5668274a92553c0aa7",
+      "bbox": [
+        0.34,
+        0.186,
+        0.942,
+        0.365
+      ],
+      "origin": "source_transcription",
+      "text": "典型的门诊病人一般是从家出发前往医院。在医院外部工作的全科医生通常在门诊病人第一次就诊前监督部分护理路径，其他在医院外工作的医疗保健提供者同样如此。一旦患者在医院就诊结束，这些医疗保健者就会接管。在前台挂号后，病人在指定的候诊区就座，等待通常是门诊部门最耗时的“活动”。医院的总体布局决定了门诊部的位置，决定了门诊部是否应有单独的入口，以及它们是否能作为单独的独立集群，作为医院中具有专用门诊单位的特定区域，或者作为分散的单元分布在医院大楼中。通常，门诊部与医院外部分护理路径的关系相比与医院内的部分更为密切，这使得将门诊部建设为卫星诊所，并与相对较小的社区卫生中心及其医疗服务结合起来成为可能。"
+    },
+    {
+      "id": "0074-0005",
+      "page": 74,
+      "unit_id": "497a9c5668274a92553c0aa7",
+      "bbox": [
+        0.342,
+        0.166,
+        0.414,
+        0.181
+      ],
+      "origin": "source_transcription",
+      "text": "患者角度"
+    },
+    {
+      "id": "0074-0007",
+      "page": 74,
+      "unit_id": "a22aa0ea0b30e42dea2a3461",
+      "bbox": [
+        0.342,
+        0.392,
+        0.398,
+        0.407
+      ],
+      "origin": "source_transcription",
+      "text": "检查台"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "候诊与接待边界模糊的概念正文已述，照片光线较暗且仅提供一般性室内印象，增量设计信息有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

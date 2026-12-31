@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "b9efa0642544f78f817c1e50ecfceb44582fcfebb594a03d45e073debcab8c0c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "ea0aca099e69d33b70d4-0017-0013",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0013",
+      "page": 17,
+      "bbox": [
+        0.706,
+        0.544,
+        0.797,
+        0.615
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0017-0013.png",
+        "dpi": 144,
+        "width": 109,
+        "height": 121,
+        "sha256": "db9cd43f7c7cc7d5552f0254348316b28ef70ac04d8f779b72ddbc44c9dac3e2"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0017.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "adb50eb9a7e4cf326e2874fffa30437e31013b038c66ad674de5b54d589f0b4a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0015",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.725,
+        0.644,
+        0.784,
+        0.659
+      ],
+      "origin": "source_transcription",
+      "text": "图 A.2"
+    },
+    {
+      "id": "0017-0016",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.666,
+        0.687,
+        0.682
+      ],
+      "origin": "source_transcription",
+      "text": "A.2.3 用另一只手将下方系带拉过头顶，放在颈后双耳下，如图 A.4。"
+    },
+    {
+      "id": "0017-0018",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.71,
+        0.851,
+        0.745
+      ],
+      "origin": "source_transcription",
+      "text": "A.2.5 将双手指尖放在金属鼻夹上，从中间位置开始，用手指向内按鼻夹，并分别向两侧移动和按压，根据鼻梁的形状塑造鼻夹，如图 A.6。"
+    },
+    {
+      "id": "0017-0011",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.507,
+        0.599,
+        0.523
+      ],
+      "origin": "source_transcription",
+      "text": "A.2.1 一手托住防护口罩，有鼻夹的一面向外，如图 A.2。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "手持口罩鼻夹塑形的手部示意线描，仅为防护用品佩戴操作图解，对医疗建筑设计无实质参考价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

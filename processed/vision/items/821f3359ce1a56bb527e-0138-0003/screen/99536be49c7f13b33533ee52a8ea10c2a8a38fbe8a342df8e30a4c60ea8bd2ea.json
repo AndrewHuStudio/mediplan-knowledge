@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "99536be49c7f13b33533ee52a8ea10c2a8a38fbe8a342df8e30a4c60ea8bd2ea",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:01+00:00",
+  "id": "821f3359ce1a56bb527e-0138-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "title": "结肠水疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0138-0003",
+      "page": 138,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0138-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "8d549a891d6b863c0d3dd613c1725c1f5698d35f622566fb96878aafba3dc50f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0138.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "59666312e9a3139167b52af6b9546995ccaf2c526729f9bf93f62d0a67b9e0aa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0137-0005",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结肠水疗室是通过水疗仪对患者进行治疗的场所。可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。"
+    },
+    {
+      "id": "0137-0003",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "58. 结肠水疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "跨页续表的房间名称/编码表头，仅重复标识信息，不含装备或环境参数。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/2a89065559f744e0b958e648da4ba626",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

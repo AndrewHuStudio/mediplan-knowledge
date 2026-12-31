@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "status": "processed",
+  "built_at": "2026-12-06T09:16:04+00:00",
+  "build_signature": "ed2b37d7895c0a2206562fa088bef14e705d54e41203a817d52dbc20a88c984c",
+  "source": {
+    "document_id": "c9933b580bf456940cb9",
+    "relative_path": "guidelines/建筑防火通用规范.pdf",
+    "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+    "pages": 66,
+    "size": 169376901,
+    "profile": "clause",
+    "tier": "standard",
+    "pdf_metadata": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "Aspose Ltd.",
+      "producer": "Aspose.PDF for .NET 19.12",
+      "creationDate": "D:20230213172301+08'00'",
+      "modDate": "D:20261206145853+08'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "edition": {
+    "label": null,
+    "effective_from": null,
+    "status": "source_identity_only",
+    "revision_notice": null,
+    "primary_source": null,
+    "body_pages": null,
+    "commentary_pages": null,
+    "native_evidence": {
+      "1": "",
+      "2": "",
+      "3": ""
+    },
+    "reported_identifiers": {}
+  },
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "backends": {
+    "small_model": "onnx",
+    "vlm": "llama-cpp",
+    "weights": "local"
+  },
+  "evidence_renderer": {
+    "name": "PyMuPDF",
+    "version": "2.1"
+  },
+  "source_snapshot": "metadata/cache/sources/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/source.pdf",
+  "products": {
+    "chunks": "chunks/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/units.jsonl",
+    "tables": "tables/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/tables.jsonl",
+    "markdown": "markdown/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/mineru.md",
+    "page_evidence": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/pages.jsonl",
+    "quality": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/quality.json",
+    "assets": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/ed2b37d7895c-8dd1c1321459/assets.json"
+  },
+  "quality": {
+    "passed": true,
+    "pages_expected": 66,
+    "pages_parsed": 66,
+    "pages_with_evidence": 66,
+    "pages_with_blocks": 66,
+    "blocks": 917,
+    "units_by_kind": {
+      "page_context": 66,
+      "clause": 241
+    },
+    "visual_blocks": {
+      "table": 4
+    },
+    "room_codes_from_index": 0,
+    "room_code_status_counts": {},
+    "visually_reviewed_recoveries": [],
+    "review_counts": {},
+    "blocking": []
+  }
+}

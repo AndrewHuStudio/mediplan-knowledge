@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "signature": "5d482116d5ae65f5308dbe313c5027074a7cebb8d522f1fd9dda4797c99a040d",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:48+00:00",
+  "id": "821f3359ce1a56bb527e-0096-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "title": "个人心理治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0096-0004",
+      "page": 96,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.336
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0096-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 256,
+        "sha256": "ecd1ae88b1c451a315bf103c98fd6fea9da4071dcecd157b4c4ae042a764e4cc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0096.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "91aa2bc510b688a753ad2728d434194d56bcf06530fa0aac0fe65e6a16b75031"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0095-0005",
+      "page": 95,
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心理治疗室应设置在安静、减少周边环境干扰的位置，远离门诊人群密集的区域，形成一种安全、温馨的氛围，有助于患者心态的调整及保护患者隐私。房间有一定的隔声要求，室内要整洁，光线要柔和。室内色调不宜大红大紫，应减少视觉刺激。房间装修应尽可能减少硬线条和棱角，可选用舒适沙发。"
+    },
+    {
+      "id": "0095-0003",
+      "page": 95,
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "37. 个人心理治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a31fe0bf49f8a2091c36475cade580de5c7e74a29b98893db09c313d6e21b402",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/01166df2d8664a8291b51340516423f3",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "个人心理治疗室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定个人心理治疗室的净尺寸、面积、净高、地面装修、门窗采光通风及安全私密等建筑设计控制指标，供房间方案设计与核查使用。",
+    "applicability": "适用于医疗建筑中“个人心理治疗室”功能房间（房间信息卡第37项）的建筑设计；表中尺寸为该房间的推荐/控制规格，非通用心理门诊其他房间指标。",
+    "headers": [
+      {
+        "level": 1,
+        "column": 1,
+        "text": "建筑要求",
+        "span": "1列"
+      },
+      {
+        "level": 1,
+        "column": 2,
+        "text": "规格",
+        "span": "1列（表头居中，跨越整行右侧宽度）"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "row_header": "净尺寸",
+        "merged": true,
+        "merge_note": "“净尺寸”单元格纵向合并，对应右侧两行规格内容",
+        "sub_rows": [
+          {
+            "item": "开间×进深",
+            "raw_value": "开间×进深:3000×4100",
+            "value": "3000×4100",
+            "unit": "图面未标注单位（按建筑制图惯例推断为 mm）",
+            "constraint": null
+          },
+          {
+            "item": "面积",
+            "raw_value": "面积: 12 m²",
+            "value": "12",
+            "unit": "m²",
+            "constraint": null
+          },
+          {
+            "item": "高度",
+            "raw_value": "高度: 宜不小于2.6 m",
+            "value": "≥2.6",
+            "unit": "m",
+            "constraint": "宜不小于（推荐性下限，非强制）"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "row_header": "装修",
+        "merged": false,
+        "raw_value": "地面装修应便于清扫,不污染环境",
+        "value": "地面装修应便于清扫，不污染环境",
+        "unit": null,
+        "constraint": "应（强制性措辞，仅针对地面装修）"
+      },
+      {
+        "row_index": 3,
+        "row_header": "门窗",
+        "merged": false,
+        "raw_value": "窗户设置应保证自然采光和通风的需要",
+        "value": "窗户设置应保证自然采光和通风的需要",
+        "unit": null,
+        "constraint": "应（针对窗户设置）"
+      },
+      {
+        "row_index": 4,
+        "row_header": "安全私密",
+        "merged": false,
+        "raw_value": "—",
+        "value": "—",
+        "unit": null,
+        "constraint": "以“—”表示，未给出具体规格"
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "未标注（推断 mm）",
+        "source": "图面 0096-0004 净尺寸行"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "source": "图面 0096-0004 净尺寸行"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "source": "图面 0096-0004 净尺寸行"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "cross_page_relation": "本表位于第96页，与第95页“37. 个人心理治疗室”标题及其说明属同一房间信息卡；表格上边缘在截图中被裁切，可能为该房间卡“建筑要求”部分的下半段。",
+      "note": "未提供同页其他表格分区（如家具设备/装备清单）内容。"
+    },
+    "design_knowledge": [
+      "个人心理治疗室净开间×进深按 3000×4100 控制，对应面积约 12 m²。",
+      "室内净高宜不小于 2.6 m。",
+      "地面装修应便于清扫、不污染环境。",
+      "窗户设置应保证自然采光和通风的需要。",
+      "“安全私密”一栏在本表中以“—”表示，未列出量化规格；相关私密与氛围要求见第95页说明文字。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行右侧第一子行标注“开间×进深:3000×4100”，图面未标注单位。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行右侧第二子行标注“面积: 12 m²，高度: 宜不小于2.6 m”，面积单位 m²、高度单位 m，高度使用“宜不小于”措辞。",
+        "region": [
+          0.212,
+          0.295,
+          0.816,
+          0.325
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”为纵向合并单元格，对应右侧两行规格。",
+        "region": [
+          0.212,
+          0.27,
+          0.32,
+          0.325
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行规格为“地面装修应便于清扫,不污染环境”。",
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.36
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“窗户设置应保证自然采光和通风的需要”。",
+        "region": [
+          0.212,
+          0.36,
+          0.816,
+          0.395
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为“—”。",
+        "region": [
+          0.212,
+          0.395,
+          0.816,
+          0.43
+        ],
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "第95页说明：心理治疗室应设置在安静、减少周边环境干扰的位置，远离门诊人群密集的区域，形成安全、温馨的氛围，有助于患者心态调整及保护患者隐私。",
+        "evidence_ids": [
+          "0095-0005"
+        ]
+      },
+      {
+        "statement": "第95页说明：房间有一定的隔声要求，室内要整洁，光线要柔和。",
+        "evidence_ids": [
+          "0095-0005"
+        ]
+      },
+      {
+        "statement": "第95页说明：室内色调不宜大红大紫，应减少视觉刺激。",
+        "evidence_ids": [
+          "0095-0005"
+        ]
+      },
+      {
+        "statement": "第95页说明：房间装修应尽可能减少硬线条和棱角，可选用舒适沙发。",
+        "evidence_ids": [
+          "0095-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“37. 个人心理治疗室”。",
+        "evidence_ids": [
+          "0095-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "表题“个人心理治疗室 建筑要求（规格）表”为依据房间卡标题与所属功能单元推定，图面截图内未印出表题与表号。",
+        "evidence_ids": [
+          "0096-0004",
+          "0095-0003"
+        ]
+      },
+      {
+        "statement": "“3000×4100”按建筑制图惯例推断单位为 mm，即 3.0 m×4.1 m，计算面积 12.3 m²，与表中“面积 12 m²”取整一致。",
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏的“—”推断为该表未给出量化规格，其私密性要求由第95页说明（安静位置、保护隐私、隔声）承担，而非表示无要求。",
+        "evidence_ids": [
+          "0096-0004",
+          "0095-0005"
+        ]
+      },
+      {
+        "statement": "本表与第95页说明同属一个房间信息卡的跨页组成部分（说明在95页、建筑要求表在96页）。",
+        "evidence_ids": [
+          "0096-0004",
+          "0095-0003",
+          "0095-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "截图上边缘被裁切，表头上方是否还有房间名称行或其他建筑要求行无法确认。",
+        "cell": "表格顶部（表头以上区域）",
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“开间×进深:3000×4100”未在图面标注单位，mm 为推断值。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密—”中破折号的确切含义（无要求／见说明／不适用）无法从图面确认。",
+        "cell": "安全私密 / 规格",
+        "evidence_ids": [
+          "0096-0004"
+        ]
+      },
+      {
+        "statement": "表格正式名称与编号未在提供证据中出现，无法确认。",
+        "cell": "表题、表号",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第96页“个人心理治疗室”（房间卡第37项）房间信息卡中的“建筑要求—规格”对照表，两列结构，“净尺寸”为纵向合并单元格。表中给出：开间×进深 3000×4100（图面未注单位，推断为 mm，即3.0 m×4.1 m）、面积 12 m²、高度宜不小于 2.6 m；装修要求“地面装修应便于清扫，不污染环境”；门窗要求“窗户设置应保证自然采光和通风的需要”；“安全私密”栏为“—”，未列量化指标。配套第95页说明补充选址与氛围要求：应设于安静、远离门诊人群密集区的位置，有一定隔声要求，室内整洁、光线柔和，色调不宜大红大紫、应减少视觉刺激，装修应尽可能减少硬线条和棱角，可选用舒适沙发。设计参考：单人心理治疗室按约12 m²、净高≥2.6 m 控制，重视隔声、私密与柔和光环境。其中尺寸单位、表题归属及“—”的含义为推断，图面顶部裁切部分与同页装备清单内容未提供。"
+  }
+}

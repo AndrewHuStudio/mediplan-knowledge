@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "80c66367ca0a7ef1119d87a96938cbb11c642f8de5a7a2b907506108ba911590",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:05+00:00",
+  "id": "821f3359ce1a56bb527e-0056-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "99b860856a98d083d2843c3a",
+      "title": "吞咽评估治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0056-0005",
+      "page": 56,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0056-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a49e0aa69f1596d86430fb0efcf99a7fc3ecc250d7333476bc6e2ef24b5052ea"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0056.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "294a82c1f0034d7248acde826afa927c2a89567742d4dae5fcb61457b96a59a8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0055-0005",
+      "page": 55,
+      "unit_id": "99b860856a98d083d2843c3a",
+      "bbox": [
+        0.204,
+        0.231,
+        0.794,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:主要用于有吞咽障碍的患者的治疗。一般采取康复训练、物理因子治疗、针灸治疗、替代进食和手术治疗。"
+    },
+    {
+      "id": "0055-0003",
+      "page": 55,
+      "unit_id": "99b860856a98d083d2843c3a",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "17. 吞咽评估治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单含办公桌700×1400、洗手盆500×450×800、储物柜900×400×1850及吞咽障碍治疗仪390×370×120、显示屏规格，属关键装备数据，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d9da30286d3b43db8a8e0d6f1e9b0d68",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

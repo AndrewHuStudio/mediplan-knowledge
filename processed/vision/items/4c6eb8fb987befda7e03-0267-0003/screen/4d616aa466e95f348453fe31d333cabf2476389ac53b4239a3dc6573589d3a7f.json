@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "4d616aa466e95f348453fe31d333cabf2476389ac53b4239a3dc6573589d3a7f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0267-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0267-0003",
+      "page": 267,
+      "bbox": [
+        0.099,
+        0.522,
+        0.611,
+        0.678
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0267-0003.png",
+        "dpi": 216,
+        "width": 916,
+        "height": 395,
+        "sha256": "afa6516b2a9a0269fa179ac20709f1e89f293a31fbcef1e4229549ef1ccb2f1f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0267.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "95c4b4c4261e87be26d1392ddd1e355c22d457527362ec8539f5502a55616ee2"
+      },
+      "captions": [
+        "剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "标注“剖面”的图纸表达坡屋顶下治疗活动空间与底层功能分隔，是空间与尺度设计的重要依据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

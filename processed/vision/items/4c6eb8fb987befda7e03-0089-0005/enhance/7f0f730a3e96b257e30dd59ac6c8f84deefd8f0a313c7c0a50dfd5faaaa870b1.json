@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "signature": "7f0f730a3e96b257e30dd59ac6c8f84deefd8f0a313c7c0a50dfd5faaaa870b1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:32:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0089-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "83a921b2ec4a8be4156d13c0",
+      "title": "未来设计面临的挑战",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0089-0005",
+      "page": 89,
+      "bbox": [
+        0.062,
+        0.634,
+        0.353,
+        0.913
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0089-0005.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 705,
+        "sha256": "1e9cdcf93daf4d768567e5b2616843e8c53d726d491cf6237cef7cc43653c88c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0089.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "dadc5bedcb005672be54aa1e1bdc25da75a995fac54826a49e1c2a7b0a601fca"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0089-0004",
+      "page": 89,
+      "unit_id": "83a921b2ec4a8be4156d13c0",
+      "bbox": [
+        0.059,
+        0.596,
+        0.353,
+        0.624
+      ],
+      "origin": "source_transcription",
+      "text": "英国巴斯的巴斯圆形医院，Foster+Partners建筑事务所设计，2009年。手术室有自然光"
+    },
+    {
+      "id": "0089-0010",
+      "page": 89,
+      "unit_id": "09736df874c334645c5b5cb2",
+      "bbox": [
+        0.366,
+        0.612,
+        0.969,
+        0.751
+      ],
+      "origin": "source_transcription",
+      "text": "手术室的设计经常进行调整，以适应不断变化的医疗需求。由于运营部门是每一家医院中的高投资领域，其设计应为最佳工作流程做出重大贡献，以实现最大的投资回报。通常通过将病人的使用设施最优化来实现价值。由于始终存在感染的危险，患者在手术室中暴露于病原体中的风险必须最小化。正如1982年著名的Lidwell研究所描述的那样，在过去的几十年里，先进的卫生制度，包括清洁的空气流动系统和严格的卫生协议，已经发展起来，以降低术后感染率。 $^{123}$ 然而，应该指出的是，在高端清洁空气条件下进行的手术，与术前及时使用抗生素预防的手术之间的感染率差异在统计学上并不显著。"
+    },
+    {
+      "id": "0089-0012",
+      "page": 89,
+      "unit_id": "c021c971f818f3a11c0e457b",
+      "bbox": [
+        0.367,
+        0.797,
+        0.97,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "手术室由三个不同的区域组成，区别在于所需的无菌水平。其一是必须符合最高卫生标准且包含手术室的限制区域；其二是半封闭区域，用于储存、仪器灭菌（这是早期设计中普遍存在的特征，现在的灭菌部门位于一个单独的区域，甚至是非现场）和仪器的准备；其三是在某些情况下甚至允许访客的非限制性区域。患者准备手术的位置是手术室的特征之一。另一个特征是手术室的数量。患者可以在自己的房间或手术室的指定区域准备（甚至在手术台本身）。手术室的配置取决于手术室的数量:单廊"
+    },
+    {
+      "id": "0089-0011",
+      "page": 89,
+      "unit_id": "c021c971f818f3a11c0e457b",
+      "bbox": [
+        0.368,
+        0.777,
+        0.408,
+        0.792
+      ],
+      "origin": "source_transcription",
+      "text": "空间"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "ba502a173ad4b90168b263bd4731a83393f1c5f0599b753b1f58d3da0d5dbe32",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/348660dec7fd4e238c848797f7256137",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_image_facts_evidence",
+  "knowledge": null
+}

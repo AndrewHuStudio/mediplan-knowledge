@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "bb0aa8d2c32b8a0866aa8012024616d0d1d584fe21e8881ace054d06af79d985",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0053-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "fa07360358597b73ee4b1214",
+      "title": "高层医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0053-0006",
+      "page": 53,
+      "bbox": [
+        0.524,
+        0.426,
+        0.967,
+        0.651
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0053-0006.png",
+        "dpi": 216,
+        "width": 792,
+        "height": 570,
+        "sha256": "077557777caeee6ca8d83582bd8e56cbcbe82ed7b475d965aed108a5e70ef6e8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0053.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e71fe87b4ccfeada14a0dd0174c7707f668750c74eeb27c90582357bace913b0"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0053-0008",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.83,
+        0.662,
+        0.972,
+        0.808
+      ],
+      "origin": "source_transcription",
+      "text": "瑞典斯德哥尔摩的南方医院，赫赫马尔·塞斯特斯壮和古斯塔夫·比尔奇-林德格伦设计，1944年。建筑师的主要设计原则是配置“医技部”。门诊部和病房之间有明显区别，他们通常因引入了护理单元而备受赞誉"
+    },
+    {
+      "id": "0053-0002",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.06,
+        0.425,
+        0.356,
+        0.484
+      ],
+      "origin": "source_transcription",
+      "text": "法国巴黎克里希市博乔恩医院，让·沃尔特（Jean Walter），乌尔班·卡桑（Urbain Cassan）设计，1932—1935年。这所医院是美国高层紧凑型医院的欧洲版本，使得沃尔特成为医疗健康体系的专家"
+    },
+    {
+      "id": "0053-0005",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.266,
+        0.844,
+        0.513,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "美国加利福尼亚州旧金山的迈蒙尼德斯医院，埃里希·门德尔松设计，1946—1950年。这家医院将加利福尼亚州开放的充满阳光的建筑与欧洲现代主义的抽象建筑特征相互结合"
+    },
+    {
+      "id": "0053-0004",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.064,
+        0.776,
+        0.358,
+        0.819
+      ],
+      "origin": "source_transcription",
+      "text": "瑞士巴塞尔的公民医院，赫尔曼·鲍尔设计，1937—1946年。这是最早综合现代主义的H型医院实例之一"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "南方医院模型照片带瑞典文功能标注（医技、门诊、病房等），可补充功能分区拓扑，需高清图复核标注文字。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

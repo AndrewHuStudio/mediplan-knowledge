@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "signature": "83ec013d01b8d6bf24bbed25d6c05a50b88a57cdc11b8b43907868ce6413c14a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:52+00:00",
+  "id": "821f3359ce1a56bb527e-0046-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "title": "儿科诊室（小儿）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0046-0005",
+      "page": 46,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0046-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "9984c43201ca2dd2555aa80557e69fbb81f12a0b8a0b2b6ffc666df13dddfd48"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0046.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "466da010bb9727516af2eb144cb78f6a9e883a089e13d133a6ec340dc2a94b49"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0045-0005",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所。针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪。通常需要一名家长陪同，陪伴并介绍患儿病情。"
+    },
+    {
+      "id": "0045-0003",
+      "page": 45,
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "12. 儿科诊室（小儿）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f49bda4a9af3a02b940b489cc42bb2d5444243795214c927e7b139c06542e53c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/64c488c76dd34ac59fb3e8d96bf6e5b5",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "装备清单（儿科诊室（小儿））",
+    "table_number": null,
+    "table_purpose": "列出儿科诊室（小儿）内应配置的家具与设备名称、数量、规格尺寸及配置备注，用于房间装备选型与采购、设计布置参考。",
+    "applicability": "适用于儿科（小儿）诊室的家具与设备配置；规格中标注“尺寸根据产品型号”的项目需按实际选定产品确定，洗手盆配件中的镜子为可选项。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "colspan": 2,
+          "children": [
+            "分类（家具／设备）",
+            "名称"
+          ]
+        },
+        {
+          "label": "数量",
+          "colspan": 1,
+          "children": []
+        },
+        {
+          "label": "规格",
+          "colspan": 1,
+          "children": []
+        },
+        {
+          "label": "备注",
+          "colspan": 1,
+          "children": []
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "装备清单",
+          "type": "表头横向合并",
+          "covers": "分类列 + 名称列"
+        },
+        {
+          "cell": "家具",
+          "type": "分类列纵向合并",
+          "covers": "诊桌、诊椅、储物柜、诊床、衣架、帘轨、洗手盆、垃圾桶、圆凳及其后一空行"
+        },
+        {
+          "cell": "设备",
+          "type": "分类列纵向合并",
+          "covers": "工作站、显示屏及其后一空行"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "带软包"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "1",
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "储物柜",
+        "quantity": "1",
+        "spec": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "诊床",
+        "quantity": "1",
+        "spec": "1850×700",
+        "remark": "宜安装一次性床垫卷筒纸"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "L形"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "2",
+        "spec": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行（家具分类末尾预留空行，无内容）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行（设备分类末尾预留空行，无内容）"
+      }
+    ],
+    "units": {
+      "quantity": "件／个（表中未标注计数单位）",
+      "spec_length_width_height": "表中未标注单位（按家具规格惯例推断为 mm）",
+      "spec_diameter": "表中未标注单位（备注注明为“直径”，按惯例推断为 mm）",
+      "explicit_unit_in_table": null
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标注 continuation=false，未见跨页续表标签。"
+    },
+    "design_knowledge": [
+      "儿科（小儿）诊室家具基本配置为：诊桌1、诊椅1、储物柜1、诊床1、衣架1、帘轨1、洗手盆1、垃圾桶1、圆凳2。",
+      "诊桌要求“带软包”，与幼儿诊查安全、防碰撞需求相关。",
+      "诊椅规格526×526，要求带靠背、可升降、可移动。",
+      "诊床规格1850×700，备注“宜安装一次性床垫卷筒纸”，属推荐性做法（“宜”）。",
+      "帘轨备注为“L形”，提示诊床区需L形围帘轨道形成遮挡。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子为“可选”。",
+      "垃圾桶规格300（直径）、圆凳规格380（直径），为圆形器物直径指标，不可当作长宽尺寸。",
+      "设备配置为工作站1（包括显示器、主机、打印机）与显示屏1。",
+      "储物柜（900×450×1850）、衣架、显示屏均注明“尺寸根据产品型号”，属可变指标。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“儿科诊室（小儿）”房间的装备清单，表题未在截取图面中单独显示，依据所属单元标题与表头“装备清单”判定。",
+        "evidence_ids": [
+          "0046-0005",
+          "0045-0003"
+        ]
+      },
+      {
+        "statement": "规格栏数值（526×526、900×450×1850、1850×700、500×450×800、300、380）单位推断为毫米（mm），因表内未标注单位。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "诊桌“带软包”与正文“针对较小幼儿的诊查，应设置软面打包台面”相呼应，推断软包用于幼儿就近检查与安全防护。",
+        "evidence_ids": [
+          "0046-0005",
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "圆凳数量为2，结合正文“通常需要一名家长陪同”，推断其中至少一张供陪同家长使用（图面未注明用途）。",
+        "evidence_ids": [
+          "0046-0005",
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "帘轨“L形”与诊床组合，推断诊床靠墙布置并以L形帘形成检查区私密遮挡；表内未给出布置图或流线箭头。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未标注规格尺寸单位，mm 为推断值，无法从图面确认。",
+        "cell": "规格列全部数值",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具分类与设备分类末尾各有一行完全空白，无法确认是预留填写行还是排版留白。",
+        "cell": "家具末行、设备末行",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "截取图面未显示独立表题与表编号，表名称为依据单元标题的组合表述。",
+        "cell": "表标题区域",
+        "evidence_ids": [
+          "0046-0005",
+          "0045-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头第一列标题为“装备清单”，横向合并覆盖“分类”和“名称”两列；其余表头依次为“数量”“规格”“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：诊桌，数量1，规格“—”，备注“带软包”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：诊椅，数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：储物柜，数量1，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：诊床，数量1，规格1850×700，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：衣架，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：帘轨，数量1，规格“—”，备注“L形”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "家具行：圆凳，数量2，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "设备行：工作站，数量1，规格“—”，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "设备行：显示屏，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "分类列“家具”“设备”为纵向合并单元格，分别统领其下各明细行；两分类末尾各有一空白行。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      },
+      {
+        "statement": "表内所有规格数值均未附单位符号。",
+        "evidence_ids": [
+          "0046-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "通常需要一名家长陪同，陪伴并介绍患儿病情。",
+        "evidence_ids": [
+          "0045-0005"
+        ]
+      },
+      {
+        "statement": "正文条目标题为“12. 儿科诊室（小儿）”。",
+        "evidence_ids": [
+          "0045-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“儿科诊室（小儿）”的装备清单（表题与编号未在截取图面单独显示，名称依据单元标题“12. 儿科诊室（小儿）”推断组合）。表头为“装备清单（分类＋名称，横向合并）／数量／规格／备注”，分类列以“家具”“设备”纵向合并。家具共9项：诊桌1（带软包）、诊椅1（526×526，带靠背、可升降、可移动）、储物柜1（900×450×1850，尺寸根据产品型号）、诊床1（1850×700，宜安装一次性床垫卷筒纸）、衣架1（尺寸根据产品型号）、帘轨1（L形）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液、镜子可选）、垃圾桶1（300，直径）、圆凳2（380，直径）；设备2项：工作站1（包括显示器、主机、打印机）、显示屏1（尺寸根据产品型号）。两分类末尾各有一空白行。表内未标注尺寸单位，毫米为推断；垃圾桶与圆凳的300、380为直径而非长宽。正文说明该房间用于问诊、检查、诊断与诊查记录，针对较小幼儿“应设置软面打包台面”，墙面“可”设置彩色图形与卡通形象缓解患儿紧张，通常需一名家长陪同。推断内容：诊桌软包对应幼儿安全与就近检查需求；圆凳2张中至少一张供陪同家长使用；L形帘轨与诊床组合形成检查区遮挡（表内无布置图或流线标注）。该清单可作为儿科小儿诊室家具设备选型、数量核定与空间尺寸预留的设计参考，其中“尺寸根据产品型号”项目与“可选”镜子需按实际产品与需求确定。"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "fdc93100778fa86656421c62227fe97ba56b47ff442e33e68bf449461277b043",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0185-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1259a288a1fe61ced9572352",
+      "title": "安与罗伯特·H. 卢里儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0185-0002",
+      "page": 185,
+      "bbox": [
+        0.32,
+        0.371,
+        0.697,
+        0.624
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0185-0002.png",
+        "dpi": 216,
+        "width": 674,
+        "height": 640,
+        "sha256": "f31b201cba4964ac66a27b01c0269be4a79a37ccf481d0299e692e03c63d907a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0185.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9e83efd4fe108d3cfa7c7ef2a68f3d3a915fde7e12872b204e42e13dc065893e"
+      },
+      "captions": [
+        "七层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "七层手术部平面，含手术室、洁净走道与核心筒关系，是工艺流线关键图纸，需高清识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

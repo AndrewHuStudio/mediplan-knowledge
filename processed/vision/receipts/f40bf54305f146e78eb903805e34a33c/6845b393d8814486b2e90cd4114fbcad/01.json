@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T13:21:02.223102+00:00",
+    "elapsed_s": 25.743,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-6f18fda6-449b-9a4e-bf06-05489ecdf307",
+    "usage": {
+      "prompt_tokens": 1642,
+      "total_tokens": 3425,
+      "completion_tokens": 1783,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 299,
+        "text_tokens": 1343
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 265
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120613210359644983096e93ae3xB9iY9XO",
+    "request": "receipts/f40bf54305f146e78eb903805e34a33c/6845b393d8814486b2e90cd4114fbcad",
+    "stage": "enhance",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-6f18fda6-449b-9a4e-bf06-05489ecdf307\",\"object\":\"chat.completion\",\"created\":1796563267,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me carefully parse the table image.\\n\\nTable headers: 建筑要求 | 规格\\n\\nRows:\\n- 净尺寸 (merged across two sub-rows):\\n  - 开间×进深:5200×5000\\n  - 面积:25 m²，高度:不小于2.6 m\\n- 装修 (merged across two sub-rows):\\n  - 墙地面材料应便于清扫、擦洗，不污染环境\\n  - 屋顶应采用洁净材料\\n- 门窗: —\\n- 安全私密: —\\n\\nNote area 25 m² vs 5200×5000 = 26 m². Slight discrepancy — record as uncertain? 5.2×5.0=26 m². The table states 25 m². I should note this discrepancy in uncertain_items or note it faithfully. Record original values, flag discrepancy.\\n\\nUnits: mm for 开间×进深 (implied), m² for area, m for height.\\n\\nAssociated text: 0189-0005 说明, 0189-0003 图名 \\\"81. 细胞培养室\\\".\\n\\nLet me construct JSON.\",\"content\":\"{\\n  \\\"table_title\\\": \\\"细胞培养室建筑要求表\\\",\\n  \\\"table_number\\\": \\\"81\\\",\\n  \\\"table_purpose\\\": \\\"规定细胞培养室的净尺寸、装修、门窗及安全私密等建筑设计要求与规格指标\\\",\\n  \\\"applicability\\\": \\\"适用于进行组织细胞或血细胞体外培养的细胞培养室，室内有洁净度要求、需净化处理\\\",\\n  \\\"headers\\\": [\\n    {\\\"level\\\": 1, \\\"label\\\": \\\"建筑要求\\\"},\\n    {\\\"level\\\": 1, \\\"label\\\": \\\"规格\\\"}\\n  ],\\n  \\\"rows\\\": [\\n    {\\n      \\\"建筑要求\\\": \\\"净尺寸\\\",\\n      \\\"merged\\\": true,\\n      \\\"sub_rows\\\": [\\n        {\\\"规格\\\": \\\"开间×进深:5200×5000\\\"},\\n        {\\\"规格\\\": \\\"面积:25 m²，高度:不小于2.6 m\\\"}\\n      ]\\n    },\\n    {\\n      \\\"建筑要求\\\": \\\"装修\\\",\\n      \\\"merged\\\": true,\\n      \\\"sub_rows\\\": [\\n        {\\\"规格\\\": \\\"墙地面材料应便于清扫、擦洗，不污染环境\\\"},\\n        {\\\"规格\\\": \\\"屋顶应采用洁净材料\\\"}\\n      ]\\n    },\\n    {\\\"建筑要求\\\": \\\"门窗\\\", \\\"规格\\\": \\\"—\\\"},\\n    {\\\"建筑要求\\\": \\\"安全私密\\\", \\\"规格\\\": \\\"—\\\"}\\n  ],\\n  \\\"units\\\": {\\n    \\\"开间×进深\\\": \\\"mm（表中未标注单位，按建筑惯例推断）\\\",\\n    \\\"面积\\\": \\\"m²\\\",\\n    \\\"高度\\\": \\\"m\\\"\\n  },\\n  \\\"footnotes\\\": [],\\n  \\\"continuation\\\": {\\\"is_continuation\\\": false, \\\"note\\\": null},\\n  \\\"design_knowledge\\\": [\\n    \\\"细胞培养室净尺寸开间×进深为5200×5000，面积25 m²，净高不小于2.6 m\\\",\\n    \\\"墙地面材料应便于清扫、擦洗且不污染环境，屋顶应采用洁净材料，以满足洁净度要求\\\",\\n    \\\"门窗、安全私密两项在表中以“—”表示，未提出专门要求\\\"\\n  ],\\n  \\\"inferences\\\": [\\n    {\\\"statement\\\": \\\"开间×进深数值5200×5000的单位为毫米(mm)，符合建筑尺寸标注惯例\\\", \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"装修要求采用洁净、易清洁材料，与说明中细胞培养室的洁净度与净化处理需求相呼应\\\", \\\"evidence_ids\\\": [\\\"0190-0004\\\", \\\"0189-0005\\\"]}\\n  ],\\n  \\\"uncertain_items\\\": [\\n    {\\\"statement\\\": \\\"表中面积为25 m²，而开间×进深5200×5000按毫米计算约为26 m²，两者存在数值差异，忠实保留原表数据\\\", \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"门窗、安全私密单元格为“—”，含义为无专门规定或未列出，无法确认具体设计约束\\\", \\\"evidence_ids\\\": [\\\"0190-0004\\\"]}\\n  ],\\n  \\\"image_facts\\\": [\\n    {\\\"statement\\\": \\\"表头为“建筑要求”和“规格”两列\\\", \\\"region\\\": [0.214, 0.233, 0.816, 0.28], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"净尺寸行（合并两子行）：开间×进深:5200×5000\\\", \\\"region\\\": [0.214, 0.28, 0.816, 0.31], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"净尺寸行第二子行：面积:25 m²，高度:不小于2.6 m\\\", \\\"region\\\": [0.214, 0.31, 0.816, 0.34], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"装修行（合并两子行）第一子行：墙地面材料应便于清扫、擦洗，不污染环境\\\", \\\"region\\\": [0.214, 0.34, 0.816, 0.37], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"装修行第二子行：屋顶应采用洁净材料\\\", \\\"region\\\": [0.214, 0.37, 0.816, 0.4], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"门窗行规格为“—”\\\", \\\"region\\\": [0.214, 0.4, 0.816, 0.43], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]},\\n    {\\\"statement\\\": \\\"安全私密行规格为“—”\\\", \\\"region\\\": [0.214, 0.43, 0.816, 0.46], \\\"evidence_ids\\\": [\\\"0190-0004\\\"]}\\n  ],\\n  \\\"text_facts\\\": [\\n    {\\\"statement\\\": \\\"细胞培养室是进行组织细胞或血细胞体外培养的实验室，为染色体核型分析、基因检测等后续实验提供样品；室内有洁净度要求，需要净化处理，设置超净层流台、培养箱等设备\\\", \\\"evidence_ids\\\": [\\\"0189-0005\\\"]},\\n    {\\\"statement\\\": \\\"房间编号与名称为“81. 细胞培养室”\\\", \\\"evidence_ids\\\": [\\\"0189-0003\\\"]}\\n  ],\\n  \\\"semantic_summary\\\": \\\"本表为编号81“细胞培养室”的建筑要求表，含“建筑要求”与“规格”两列。净尺寸：开间×进深5200×5000（单位推断为mm），面积25 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，屋顶应采用洁净材料；门窗、安全私密均以“—”表示无专门要求。据关联说明，细胞培养室用于组织细胞或血细胞体外培养，为染色体核型分析、基因检测等提供样品，有洁净度要求需净化处理，配置超净层流台、培养箱等设备（此设备与用途信息来自正文说明）。推断：尺寸单位为毫米；装修洁净要求与净化需求相呼应。注意：表面积25 m²与5200×5000推算的约26 m²存在差异，已忠实保留原值。\\\"\\n}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":1642,\"total_tokens\":3425,\"completion_tokens\":1783,\"prompt_tokens_details\":{\"cached_tokens\":768,\"image_tokens\":299,\"text_tokens\":1343},\"completion_tokens_details\":{\"reasoning_tokens\":265}}}",
+  "prompt_hash": "10028653af8fe163c4e2399f79dcb38f17e4aa783dd31774478bd6749883a8ef",
+  "request_model": "qwen4-max"
+}

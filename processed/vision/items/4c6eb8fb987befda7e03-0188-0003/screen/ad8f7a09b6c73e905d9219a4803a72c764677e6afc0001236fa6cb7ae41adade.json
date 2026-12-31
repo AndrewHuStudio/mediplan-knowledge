@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "ad8f7a09b6c73e905d9219a4803a72c764677e6afc0001236fa6cb7ae41adade",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0188-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e080549bf7d839306fe0de92",
+      "title": "典型急诊室",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0188-0003",
+      "page": 188,
+      "bbox": [
+        0.338,
+        0.392,
+        0.936,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0188-0003.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 710,
+        "sha256": "e54699e83dd099f712d82f2387905852a7c979abe4fecb0fb9700ed7b9fccad4"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0188.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "adef1cee06a6ab2a64a5c447742e482f6ebbb6e91100318607ceb9aa61bf6b5e"
+      },
+      "captions": [
+        "立面 | 建筑周边环境 | 广阔的公园 | 内部街道"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0188-0012",
+      "page": 188,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.643,
+        0.703,
+        0.939,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "自然是皇家儿童医院的设计主题。儿童医院取代了邻近一座厂房式的老建筑，它不美观而且不能让孩子们感到轻松，具有建筑师想要规避的所有特征。拆除后，该遗址成为皇家公园的一部分。负责总体规划的罗恩·比拉德（Ron Billard）以设计一个综合性的公园-医院系统为目标，设想将建筑与这片绿洲紧密相连。设计理念反映了循证设计（Evidence-based Design）的一些主要原则，尤其是自然对"
+    },
+    {
+      "id": "0188-0007",
+      "page": 188,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.337,
+        0.716,
+        0.621,
+        0.745
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Billard Leece Partnership; Bates Smart"
+    },
+    {
+      "id": "0188-0008",
+      "page": 188,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.338,
+        0.762,
+        0.502,
+        0.776
+      ],
+      "origin": "source_transcription",
+      "text": "业主 维多利亚州政府"
+    },
+    {
+      "id": "0188-0009",
+      "page": 188,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.338,
+        0.793,
+        0.613,
+        0.807
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2011年（一期），2015年（二期）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "航拍显示医院嵌入皇家公园的选址关系，可佐证公园-医院策略，但正文已充分描述，图像无额外可读设计细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

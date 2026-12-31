@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "e82cdd56b2fad2d0f1c0307229caff138b86b958b1beb1feaa61d92a1a426fb3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0096-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6a19eb05201995506376f476",
+      "title": "手术区",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0096-0005",
+      "page": 96,
+      "bbox": [
+        0.377,
+        0.54,
+        0.948,
+        0.667
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0096-0005.png",
+        "dpi": 216,
+        "width": 1020,
+        "height": 322,
+        "sha256": "88939c21bf6e4bed60b22cd3930e93166c33d4c8b518ae3b99bc70d5f0074b7c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0096.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c8f53e09740edfaf0dc2368ad8d7dc1a0033688b4f21aa68edf85ed50f18092e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0096-0007",
+      "page": 96,
+      "unit_id": "0f2a535fdba37b47875ccbd7",
+      "bbox": [
+        0.042,
+        0.824,
+        0.233,
+        0.837
+      ],
+      "origin": "source_transcription",
+      "text": "运营部门布局模式和交通路线"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部布局模式C平面，中央准备/走廊与两侧手术室关系及编号流线，属关键功能拓扑，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

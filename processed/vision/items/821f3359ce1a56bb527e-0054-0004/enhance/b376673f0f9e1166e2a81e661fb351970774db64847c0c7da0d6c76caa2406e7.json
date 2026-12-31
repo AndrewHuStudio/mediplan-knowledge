@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "signature": "b376673f0f9e1166e2a81e661fb351970774db64847c0c7da0d6c76caa2406e7",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:56:13+00:00",
+  "id": "821f3359ce1a56bb527e-0054-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "title": "体格发育监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0054-0004",
+      "page": 54,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0054-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "de1f1f540fb9f83230edf8fcf9b3f8cde50b54161120e41b20c583f9ccd8e7fa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0054.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "fc5ba896882907c69c4f7dfeb356e79ee1e64abf52822adaa4681b3a828fcb25"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0053-0005",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.204,
+        0.23,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:体格发育监测室是为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的功能用房。"
+    },
+    {
+      "id": "0053-0003",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "16. 体格发育监测室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "7cce48f2fecfa3a23a051fecd5b5a706e4a786078e649490c3a63a2420ad8579",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b56ef124242e44a0bfc5223650d2240f",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "体格发育监测室 建筑要求表（表题未在图面标注，据所属房间信息卡命名）",
+    "table_number": null,
+    "table_purpose": "规定体格发育监测室的建筑专业设计要求，包括房间净尺寸（开间×进深、面积、净高）、装修材料、门窗及安全私密措施，供医疗建筑设计中该功能房间的土建设计与装修选材参考。",
+    "applicability": "适用于为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的体格发育监测室；本表为图册中该房间信息卡的“建筑要求”部分，属设计推荐性指标与要求，非直接引用的强制性规范条文。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_index": 1,
+          "label": "建筑要求",
+          "parent": null,
+          "note": "左列为要求类别（净尺寸、装修、门窗、安全私密）"
+        },
+        {
+          "col_index": 2,
+          "label": "规格",
+          "parent": null,
+          "note": "右列为对应的具体规格与要求内容"
+        }
+      ],
+      "merged_cells": [
+        {
+          "description": "“净尺寸”为纵向合并单元格，对应右侧两行内容（开间×进深；面积、高度）",
+          "span_rows": 2,
+          "span_cols": 1,
+          "column": "建筑要求"
+        },
+        {
+          "description": "“装修”为纵向合并单元格，对应右侧两行内容（墙地面材料；顶棚材料）",
+          "span_rows": 2,
+          "span_cols": 1,
+          "column": "建筑要求"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "sub_row": 1,
+        "content_raw": "开间×进深：4700×5400",
+        "parameters": [
+          {
+            "name": "开间",
+            "value": 4700,
+            "unit": "mm（单位未在表中标注，按建筑制图惯例推断）",
+            "qualifier": null
+          },
+          {
+            "name": "进深",
+            "value": 5400,
+            "unit": "mm（单位未在表中标注，按建筑制图惯例推断）",
+            "qualifier": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "sub_row": 2,
+        "content_raw": "面积：25 m²，高度：不小于2.6 m",
+        "parameters": [
+          {
+            "name": "面积",
+            "value": 25,
+            "unit": "m²",
+            "qualifier": null
+          },
+          {
+            "name": "高度",
+            "value": 2.6,
+            "unit": "m",
+            "qualifier": "不小于"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "sub_row": 1,
+        "content_raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "parameters": [
+          {
+            "name": "墙地面材料",
+            "value": "便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "sub_row": 2,
+        "content_raw": "顶棚应采用吸声材料",
+        "parameters": [
+          {
+            "name": "顶棚材料",
+            "value": "吸声材料",
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "sub_row": 1,
+        "content_raw": "—",
+        "parameters": [
+          {
+            "name": "门窗",
+            "value": "—",
+            "unit": null,
+            "qualifier": "表中以破折号表示，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "sub_row": 1,
+        "content_raw": "需设置隔帘保护患者隐私",
+        "parameters": [
+          {
+            "name": "隐私保护措施",
+            "value": "设置隔帘保护患者隐私",
+            "unit": null,
+            "qualifier": "需"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "表中未标注单位，数值4700×5400按mm理解（推断）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本页仅截取到“建筑要求—规格”部分表格，未见续表标签；同房间信息卡的其他栏目（如家具设备清单）不在本图证据范围内。"
+    },
+    "design_knowledge": [
+      "体格发育监测室推荐净开间×进深为4700mm×5400mm，面积约25 m²，室内净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，符合儿童保健用房的卫生与环保要求。",
+      "顶棚应采用吸声材料，以控制室内噪声，利于婴幼儿体格发育评估检测。",
+      "门窗一栏为“—”，本表未提出专门的门窗建筑要求。",
+      "需设置隔帘保护患者隐私，体现体检、测量过程中的私密性要求。",
+      "该房间服务对象为体格发育迟缓的婴儿、儿童，功能包括保健服务、评估检测、诊断和干预指导。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”与“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.262
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并两行）对应“开间×进深：4700×5400”，数值未标注单位。",
+        "region": [
+          0.212,
+          0.262,
+          0.816,
+          0.288
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行为“面积：25 m²，高度：不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.308
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并两行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.325
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.322,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为“需设置隔帘保护患者隐私”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.36
+        ],
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：体格发育监测室是为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的功能用房。",
+        "evidence_ids": [
+          "0053-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“16. 体格发育监测室”。",
+        "evidence_ids": [
+          "0053-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深4700×5400的单位应为mm：4.7 m×5.4 m=25.38 m²，与表中面积25 m²量级一致，故面积25 m²应为取整后的净面积指标。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”推断指房间室内净高（装修完成后地面至顶棚下皮），因该行归入“净尺寸”类别。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "门窗栏“—”推断为该房间无特殊门窗建筑要求，按一般医疗用房通用做法执行，而非门窗缺失。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料与设置隔帘，推断是为满足婴幼儿发育评估（含听力、行为测查）所需的安静环境与体检隐私保护。",
+        "evidence_ids": [
+          "0054-0004",
+          "0053-0005"
+        ]
+      },
+      {
+        "statement": "本表为图册房间信息卡中的推荐性设计指标，其中“应”“需”等措辞为图册编写要求，非直接摘录的工程建设标准强制条文。",
+        "evidence_ids": [
+          "0054-0004",
+          "0053-0003"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未见表题与表号，表名依据同房间信息卡标题“16. 体格发育监测室”命名，非图面原有标注。",
+        "evidence_ids": [
+          "0054-0004",
+          "0053-0003"
+        ]
+      },
+      {
+        "statement": "“开间×进深：4700×5400”未标注单位，mm为推断结果，需与图册其他房间表格单位惯例核对。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "表中面积25 m²与4700×5400计算值25.38 m²不完全相等，是否为取整或扣除墙体、柱等因素无法确认。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行“—”的确切含义（无要求／另有通用规定）在本页证据中无说明。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      },
+      {
+        "statement": "隔帘的设置位置、数量与轨道形式未在表中给出，需参照同房间平面详图，本图证据不含平面图。",
+        "evidence_ids": [
+          "0054-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间图册中“16. 体格发育监测室”信息卡的建筑要求部分（第54页），采用“建筑要求—规格”两列结构，其中“净尺寸”“装修”为纵向合并单元格各对应两条内容。净尺寸：开间×进深4700×5400（单位未标注，推断为mm），面积25 m²，高度不小于2.6 m（推断为室内净高）。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗：—（未提出专门要求，推断按通用做法）。安全私密：需设置隔帘保护患者隐私。据正文说明，该房间是为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的功能用房，因此吸声顶棚与隔帘设置可推断为服务于安静的检测环境与体检隐私保护。表中4700×5400推算面积25.38 m²与标注25 m²的差异应为取整（推断）。本表属图册推荐性设计指标，可用于儿童保健科室体格发育监测房间的面积取值、净高控制、装修选材与隐私设施配置参考；图面未标注表题表号，亦无表注与续表。"
+  }
+}

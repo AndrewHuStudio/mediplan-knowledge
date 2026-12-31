@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "signature": "41e7e78c1befecad09a5153a6a9758e958064993d1de11e1bd163fdb06b756fe",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0144-0004",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0144-0004",
+      "page": 144,
+      "bbox": [
+        0.165,
+        0.755,
+        0.865,
+        0.873
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0144-0004.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 199,
+        "sha256": "abfd4d15ef11fc6d924983198ca04517786543b4164b8427047af9fcae556254"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0144.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "5d0fa4ccfc8efc6061e3e6fa47f4cfd6118e514039b386ec3e18e7dd17aba0bb"
+      },
+      "captions": [
+        "表 3 根据室内外空气等级确定新风空气过滤器配置要求的建议"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0144-0003",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.16,
+        0.489,
+        0.868,
+        0.725
+      ],
+      "origin": "source_transcription",
+      "text": "欧洲标准 EN 13779:2007 Ventilation for non-residential buildings-Performance requirements for ventilation and room-conditioning systems(2014修订版)也有类似本条文的相关规定,EN 13779:2007(2014修订版)提出集中空调系统的空气过滤器级数和效率应根据当地室外大气状态与室内控制要求设置,如表3所示,给出了根据室内、外空气等级确定新风空气过滤器配置要求的建议,表中 ODA1～ODA3 表示室外空气质量等级(Classification of outdoor air quality, ODA),IDA1～IDA3 表示室内空气质量等级(Classification of indoor air quality, IDA),F7 与 F8 过滤器相当于我国高中效过滤器。"
+    },
+    {
+      "id": "0144-0002",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.159,
+        0.301,
+        0.865,
+        0.483
+      ],
+      "origin": "source_transcription",
+      "text": "本条规定根据室外大气尘浓度确定新风过滤器级数,原规范依据的是室外可吸入颗粒物 PM10 的年平均值,修订后的标准依据的是细颗粒物 PM2.5 的年平均值。PM2.5 粒径小,比表面积大,活性强,易附带有毒、有害物质(如重金属、微生物等),且在大气中的停留时间长、输送距离远,对人体健康和大气环境质量的影响更大。近些年来,呼吸道疾病增多,PM2.5 对人们正常生活影响越来越厉害,与 PM10 相比,社会对 PM2.5 的关注度更高。"
+    },
+    {
+      "id": "0144-0001",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.158,
+        0.113,
+        0.865,
+        0.296
+      ],
+      "origin": "source_transcription",
+      "text": "内的空气应通过必要的过滤处理,新风、回风的源头控制为有效的控制技术措施;同时,为防止冷热盘管的表面积尘,严重影响其热湿交换性能,进入盘管的空气也需进行过滤处理。工程实践表明,设置一级粗效过滤器时,室内空气清洁度有时不易满足要求。工艺性空调,尤其净化空调,其空气过滤器应按有关规范要求设置,如医院手术室,其空调过滤器的设置应符合现行国家标准《医院洁净手术部建筑技术规范》GB 50333—2013的规定。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表3按室内外空气质量等级给出新风过滤器配置（F5~F9组合），是空调净化系统配置约束；含合并表头且跨页，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

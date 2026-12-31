@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "edf5694bd0568eedefe3ea04385551c31129f53a904d50de4279259a0e0021ab",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0216-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8e048200b4366b083eb82cf5",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0216-0005",
+      "page": 216,
+      "bbox": [
+        0.349,
+        0.393,
+        0.95,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0216-0005.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 716,
+        "sha256": "e1fae7b67c6513e8e777cc0d2da8e1023c06bede0d953e2576577a65c7ef151f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0216.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c8800c9afc3b33b8a38def45285ad9ed88e9f6dad51606edf7a146610958c56a"
+      },
+      "captions": [
+        "外部视图与入口景观 | 总视图 | 内部视图 | 天花板 | 主大堂 | 户外休息区 | 入口"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0216-0015",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.653,
+        0.704,
+        0.951,
+        0.865
+      ],
+      "origin": "source_transcription",
+      "text": "大脑会在人身上耍些奇怪的把戏:有时我们会看到一些不存在的或者认为与现实不同的东西。当路人看到克利夫兰诊所卢鲁沃脑健康中心和毗邻的“保持记忆活力”（Keep Memory Alive）活动中心时，这座海市蜃楼般的建筑可能会让他们怀疑看到的是否真实，因其起伏的墙壁上有199扇形态各异的窗户，没有一扇是一样的。"
+    },
+    {
+      "id": "0216-0009",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.348,
+        0.718,
+        0.605,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 弗兰克·盖里（Frank Gehry）"
+    },
+    {
+      "id": "0216-0007",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.042,
+        0.734,
+        0.334,
+        0.766
+      ],
+      "origin": "source_transcription",
+      "text": "Cleveland Clinic Lou Ruvo Center for Brain Health"
+    },
+    {
+      "id": "0216-0010",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.349,
+        0.749,
+        0.546,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Keep Memory Alive"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "建筑总体外观照片，表现起伏立面与窗洞造型，属普通外观图，缺乏实质设计参考价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

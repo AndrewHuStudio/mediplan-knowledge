@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "signature": "0905e83c60601db7ebe3c6ca35f0d6b811d5fbeda77e127a899376eba3605d43",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:27:15+00:00",
+  "id": "821f3359ce1a56bb527e-0220-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "68030095c6721098303d43c6",
+      "title": "自动发药窗口",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0220-0004",
+      "page": 220,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0220-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "1c1ff550f4c1c8c5d3c24ff2013a76e52e26f28e0476c0107d2c79d6fdd37ce3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0220.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "176c657d3e9ad8027c57d4324f86c5896fb9aa2045da6b335434e1803023d495"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0219-0005",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.205,
+        0.231,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:药房自动发药是应用自动化设备替代人工摆药，对盒装药品进行自动化储存、出药和发送。自动发药机采用计算机管理和自动控制系统，可以减少药房取药的工作量、降低错发误发概率。医院应根据发药量、设备型号确定房间面积和预留条件。"
+    },
+    {
+      "id": "0219-0003",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "96. 自动发药窗口"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c1c9caf78d5e82c946bf773fe6c3922c37ba2d6c758ad75884ff310ccd1b5d2d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/3c5914b249c3424a950effea62da96d2",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "自动发药窗口 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定自动发药窗口房间的净尺寸、装修、门窗与安全私密等建筑设计要求，供医疗功能房间设计参照。",
+    "applicability": {
+      "room": "自动发药窗口（药房自动发药区）",
+      "catalog_unit_id": "68030095c6721098303d43c6",
+      "scope": "医院药房采用自动发药机（自动化储存、出药、发送盒装药品）的功能房间建筑设计",
+      "conditions": "正文指出医院应根据发药量、设备型号确定房间面积和预留条件，故本表规格为参考性房间指标，需结合设备选型核定。",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 220
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_index": 1,
+          "label": "建筑要求",
+          "role": "要求项目（行标题列）"
+        },
+        {
+          "col_index": 2,
+          "label": "规格",
+          "role": "对应规格/要求内容"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "净尺寸",
+          "column": "建筑要求",
+          "row_span": 2,
+          "covered_values": [
+            "开间×进深:7500×6000",
+            "面积:45 m²，高度:不小于2.8 m"
+          ]
+        },
+        {
+          "cell": "装修",
+          "column": "建筑要求",
+          "row_span": 2,
+          "covered_values": [
+            "墙地面材料应便于清扫、擦洗，不污染环境",
+            "顶棚应采用吸声材料"
+          ]
+        }
+      ],
+      "simple_grid": false
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "item": "开间×进深",
+        "value_raw": "开间×进深:7500×6000",
+        "value_parsed": {
+          "开间": 7500,
+          "进深": 6000
+        },
+        "unit_raw": null,
+        "unit_assumed": "mm（原表未标注单位，按建筑制图惯例推断）",
+        "constraint_wording": null,
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "item": "面积",
+        "value_raw": "面积:45 m²",
+        "value_parsed": {
+          "面积": 45
+        },
+        "unit_raw": "m²",
+        "constraint_wording": null,
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "item": "高度",
+        "value_raw": "高度:不小于2.8 m",
+        "value_parsed": {
+          "高度_min": 2.8
+        },
+        "unit_raw": "m",
+        "constraint_wording": "不小于",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "装修",
+        "item": "墙地面材料",
+        "value_raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "value_parsed": null,
+        "unit_raw": null,
+        "constraint_wording": "应",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "装修",
+        "item": "顶棚",
+        "value_raw": "顶棚应采用吸声材料",
+        "value_parsed": null,
+        "unit_raw": null,
+        "constraint_wording": "应",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 5,
+        "category": "门窗",
+        "item": "门禁",
+        "value_raw": "药房区域应设置门禁",
+        "value_parsed": null,
+        "unit_raw": null,
+        "constraint_wording": "应",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "row_index": 6,
+        "category": "安全私密",
+        "item": "监控摄像",
+        "value_raw": "发药区应设置监控摄像，避免用药纠纷",
+        "value_parsed": null,
+        "unit_raw": null,
+        "constraint_wording": "应",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间、进深",
+        "unit_in_table": null,
+        "unit_used": "mm（推断）",
+        "note": "原表“7500×6000”未标单位"
+      },
+      {
+        "indicator": "面积",
+        "unit_in_table": "m²",
+        "unit_used": "m²"
+      },
+      {
+        "indicator": "高度（净高）",
+        "unit_in_table": "m",
+        "unit_used": "m",
+        "note": "限值表述为“不小于2.8 m”"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面无“续表”标签；本表为“96. 自动发药窗口”房间信息卡中的“建筑要求”部分，信息卡其他部分（如装备清单、平面图）不在本图证据范围内。"
+    },
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（合并两子行）规格为“开间×进深:7500×6000”。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行规格为“面积:45 m²，高度:不小于2.8 m”。",
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.32
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（合并两子行）规格为“墙地面材料应便于清扫、擦洗，不污染环境”与“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.37
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“药房区域应设置门禁”。",
+        "region": [
+          0.212,
+          0.37,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“发药区应设置监控摄像，避免用药纠纷”。",
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.43
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”两个行标题在左列为跨两行的合并单元格，右列对应两条独立规格。",
+        "region": [
+          0.212,
+          0.27,
+          0.32,
+          0.37
+        ],
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "药房自动发药是应用自动化设备替代人工摆药，对盒装药品进行自动化储存、出药和发送。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "自动发药机采用计算机管理和自动控制系统，可以减少药房取药的工作量、降低错发误发概率。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "医院应根据发药量、设备型号确定房间面积和预留条件。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名称与序号为“96. 自动发药窗口”。",
+        "evidence_ids": [
+          "0219-0003"
+        ]
+      }
+    ],
+    "design_knowledge": [
+      "自动发药窗口房间参考净尺寸为开间7500×进深6000（推断单位mm），面积约45 m²，净高不小于2.8 m。",
+      "装修要求：墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料（控制自动发药设备运行噪声）。",
+      "门窗与安全要求：药房区域应设置门禁；发药区应设置监控摄像，以避免用药纠纷。",
+      "房间面积与预留条件需按发药量与自动发药机型号核定，表中45 m²为参考指标而非固定值。"
+    ],
+    "inferences": [
+      {
+        "statement": "“7500×6000”未标单位，按建筑制图惯例推断为mm，即7.5 m×6.0 m，其乘积45 m²与表面积值一致，可相互校核。",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "表面积45 m²应为“净尺寸”项下的房间净面积，而非建筑面积或含设备的占地指标。",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "本表为图册“96. 自动发药窗口”房间信息卡中的建筑要求分表，表题由条目名称与表头组合推得，图面本身未印表题与表号。",
+        "evidence_ids": [
+          "0220-0004",
+          "0219-0003"
+        ]
+      },
+      {
+        "statement": "顶棚吸声与门禁、监控要求可推断为针对自动发药设备噪声及药品管理安全（防差错、防纠纷）的设计对策。",
+        "evidence_ids": [
+          "0220-0004",
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "表中“应”为强制性约束表述，“不小于”为下限控制；45 m²与7500×6000属参考性推荐指标，需按设备选型调整。",
+        "evidence_ids": [
+          "0220-0004",
+          "0219-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表格编号与完整表题，仅有“建筑要求/规格”表头，表名依所属条目推定。",
+        "cell": "表题/表号",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“开间×进深:7500×6000”单元格未标注计量单位，mm为推断值。",
+        "cell": "净尺寸—开间×进深",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.8 m”未明确为净高或层高，按“净尺寸”项归类推断为净高。",
+        "cell": "净尺寸—高度",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "本图仅为信息卡的建筑要求部分，是否另有装备清单、家具设备与平面详图等分表无法从本证据确认。",
+        "cell": "表格整体范围",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      },
+      {
+        "statement": "表下无表注，图面未见附注或例外条件文字。",
+        "cell": "表注区",
+        "evidence_ids": [
+          "0220-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第220页“96. 自动发药窗口”房间信息卡中的“建筑要求—规格”对照表（表题、表号未印于图面，为推断）。表分两列，行标题“净尺寸”“装修”为跨两行合并单元格。净尺寸：开间×进深7500×6000（未标单位，推断为mm）、面积45 m²、高度不小于2.8 m（推断为净高）；装修：墙地面材料应便于清扫、擦洗，不污染环境，顶棚应采用吸声材料；门窗：药房区域应设置门禁；安全私密：发药区应设置监控摄像，避免用药纠纷。关联正文说明自动发药以自动化设备替代人工摆药，实现盒装药品自动储存、出药与发送，采用计算机管理与自动控制以减少取药工作量、降低错发误发概率，并规定医院应根据发药量与设备型号确定房间面积和预留条件，故45 m²及7500×6000属参考指标。表中“应”“不小于”等约束性措辞已原样保留；无表注与续表标签。"
+  }
+}

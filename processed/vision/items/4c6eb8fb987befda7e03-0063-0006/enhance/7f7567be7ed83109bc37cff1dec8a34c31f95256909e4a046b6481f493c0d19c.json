@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "signature": "7f7567be7ed83109bc37cff1dec8a34c31f95256909e4a046b6481f493c0d19c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:31:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0063-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "title": "典型医院布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0063-0006",
+      "page": 63,
+      "bbox": [
+        0.36,
+        0.479,
+        0.959,
+        0.916
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0063-0006.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 1105,
+        "sha256": "c72da9a605a7e04d78e8ae0db3a2ea079c22c6d501f123faab86533c1d2e7d70"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0063.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "80e62793e21108d2473d8bce5e6a70f9979fc8d4de385bdcbdaf59d053ea4ce4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0063-0007",
+      "page": 63,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.052,
+        0.859,
+        0.348,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿莫斯福特市（Amersfoort）的米安德医疗中心（Meander Medisch Centrum），Atelier Pro事务所设计，2013年。宽敞大厅的接待区是圆形空间，色彩柔和"
+    },
+    {
+      "id": "0063-0004",
+      "page": 63,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.05,
+        0.481,
+        0.346,
+        0.539
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰代芬特尔市的代芬特尔医院（Deventer Ziekenhuis），De Jong Gortemaker Algra设计，2008年。夜晚停车场入口。停车场可以方便快捷地进入门诊部"
+    },
+    {
+      "id": "0063-0005",
+      "page": 63,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.05,
+        0.554,
+        0.346,
+        0.642
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰格罗宁根市的Academiach Ziekenhuis（现为格罗宁根大学医学中心，UMCG），Wytze Patijn设计，1997年。该医院的特点是拥有丰富的公共空间。主入口是一个宽敞的大厅，可通往两条带顶棚的街道，街道内有丰富的设施:超市，书店，餐厅"
+    },
+    {
+      "id": "0063-0003",
+      "page": 63,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.357,
+        0.426,
+        0.96,
+        0.462
+      ],
+      "origin": "source_transcription",
+      "text": "主要入口需要提供进入公共空间的通道，为每个人提供明确的方向，告诉他们下一步应该去哪里。 $^{101}$ 通常，参观医院开始于一片开阔的场地，场地可能会由景观设计师"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "e22e4e4e078cb72a65fcf3f26f9afad1db13f1d4116106bae6f6c93c952a60d3",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/684d49aee48346948452d5378d966518",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

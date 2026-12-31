@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "e71c963829d2c3a4a284ca4a9056de4861e4a2d2e4ed0e79b47987ca840052ab",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:57+00:00",
+  "id": "821f3359ce1a56bb527e-0214-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "title": "缓冲间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0214-0005",
+      "page": 214,
+      "bbox": [
+        0.214,
+        0.362,
+        0.818,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0214-0005.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 548,
+        "sha256": "5218b24d1e0b2b03705bd6eca6a1c6b107dcee5ea58a799d3d5f7438fc234beb"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0214.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0d05775b84cce42a22035c83cab30410f5a3516fe19eeaa82a088c661265ed0b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0213-0005",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.205,
+        0.23,
+        0.809,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:缓冲间是为医护人员跨越不同洁污分区设置的过渡隔间小室。其有组织气流并形成安全屏障的作用，需设置机械通风系统。门具有互锁功能，不能同时处于开启状态。通过换鞋、更衣、洗手等控制措施，保证从非洁净区到洁净区的净化过程。房间面积不应小于 $3\\mathrm{m}^2$ ，若通行流量增大，需酌情增加面积。"
+    },
+    {
+      "id": "0213-0003",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.15,
+        0.122,
+        0.24,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "93. 缓冲间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单列污衣桶、垃圾桶、洁衣柜900×450×1850、洗手盆500×450×800及配件，为设施配置核心数据，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/43fdd0373da04758824fce3a01a9290d",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

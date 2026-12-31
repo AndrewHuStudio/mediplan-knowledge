@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "signature": "4bcbe3ad180c609f2bef1e92b7e612d9311b7704b5f98bddd00009d7c4a4d39b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:15:34+00:00",
+  "id": "821f3359ce1a56bb527e-0158-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "title": "制水设备室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0158-0004",
+      "page": 158,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0158-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "b0b368852456be8c1c1b34279088b2e45a8b791c10c58270d64a42c9a81fb3e1"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0158.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c5573cbbb50933eeada56a8ad9bf701738977d9523581418dc9ed596911d9281"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0157-0005",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.205,
+        0.23,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:制水设备室是用于制取医疗特殊用水的房间。房间宜设置在清洁区，避免污染。水处理设备应避免日光直射。设计中需考虑设备运行噪声对周围房间的影响。地面承重应符合结构要求。"
+    },
+    {
+      "id": "0157-0003",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "66. 制水设备室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "bfcb2455d35255688898573d40f3d05b85f341a12bce85cfe7f1cf98c5470035",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/177e3bb804eb401492969648e9a762c0",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "制水设备室 建筑要求表（图面未印表题，名称依据所属房间“66. 制水设备室”）",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式，规定制水设备室的净尺寸、面积、净高及装修、门窗、安全私密等建筑设计要求，供医疗功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中制取医疗特殊用水的制水设备室（房间目录编号66）；表中数值为净尺寸、净面积与净高要求，装修条款含“应”类约束表述。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "key": "建筑要求",
+          "label": "建筑要求",
+          "level": 1,
+          "span_columns": 1,
+          "note": "左侧要求类别列，含合并单元格（净尺寸、装修各跨两行）"
+        },
+        {
+          "key": "规格",
+          "label": "规格",
+          "level": 1,
+          "span_columns": 1,
+          "note": "右侧内容列，表头居中，覆盖全部要求条目"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "建筑要求 / 净尺寸",
+          "row_span": 2,
+          "col_span": 1
+        },
+        {
+          "cell": "建筑要求 / 装修",
+          "row_span": 2,
+          "col_span": 1
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "row_label": "净尺寸",
+        "row_span": 2,
+        "cells": {
+          "建筑要求": "净尺寸",
+          "规格": "开间×进深：3500×4500"
+        },
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "规格": "开间×进深：3500×4500"
+          },
+          {
+            "sub_index": 2,
+            "规格": "面积：16 m²，高度：不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "row_label": "装修",
+        "row_span": 2,
+        "cells": {
+          "建筑要求": "装修",
+          "规格": "墙地面材料应便于清扫、擦洗，不污染环境"
+        },
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "规格": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "sub_index": 2,
+            "规格": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "row_label": "门窗",
+        "row_span": 1,
+        "cells": {
+          "建筑要求": "门窗",
+          "规格": "—"
+        },
+        "sub_rows": []
+      },
+      {
+        "row_index": 4,
+        "row_label": "安全私密",
+        "row_span": 1,
+        "cells": {
+          "建筑要求": "安全私密",
+          "规格": "—"
+        },
+        "sub_rows": []
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深（3500×4500）",
+        "unit": "表内未标注单位（按图集惯例推断为 mm）",
+        "explicit_in_table": false
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "explicit_in_table": true
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "explicit_in_table": true
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "表_structure 标注 continuation=false，图面未见“续表”标签"
+    },
+    "design_knowledge": [
+      "制水设备室净开间×进深按 3500×4500 控制，净面积 16 m²，净高不小于 2.6 m。",
+      "墙面、地面材料应便于清扫、擦洗且不污染环境，满足水处理房间的清洁与卫生要求。",
+      "顶棚应采用吸声材料，用于控制水处理设备运行噪声。",
+      "门窗、安全私密两项在本表中以“—”表示，未提出专门要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“66. 制水设备室”的建筑要求表，图面本身未印表题与表号，归属依据正文标题与房间单元信息。",
+        "evidence_ids": [
+          "0157-0003",
+          "0158-0004"
+        ],
+        "region": [
+          0.15,
+          0.122,
+          0.277,
+          0.139
+        ]
+      },
+      {
+        "statement": "开间×进深 3500×4500 的单位推断为 mm：3.5 m×4.5 m=15.75 m²，与表面积“16 m²”取整一致。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.12,
+          0.22,
+          1.0,
+          0.47
+        ]
+      },
+      {
+        "statement": "“顶棚应采用吸声材料”与正文“设计中需考虑设备运行噪声对周围房间的影响”相呼应，属降噪构造措施。",
+        "evidence_ids": [
+          "0158-0004",
+          "0157-0005"
+        ],
+        "region": [
+          0.12,
+          0.6,
+          1.0,
+          0.75
+        ]
+      },
+      {
+        "statement": "门窗、安全私密栏的“—”推断为该项无特殊要求，而非数据缺失。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.12,
+          0.75,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：3500×4500”单元格未标注长度单位，mm 为推断值。",
+        "cell": "净尺寸 / 规格（第1子行）",
+        "evidence_ids": [
+          "0158-0004"
+        ]
+      },
+      {
+        "statement": "图面无表题、表编号及表注，表格正式名称无法确认。",
+        "cell": "表整体",
+        "evidence_ids": [
+          "0158-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”未明确是否为净高，按“净尺寸”行归属推断为净高。",
+        "cell": "净尺寸 / 规格（第2子行）",
+        "evidence_ids": [
+          "0158-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”（居中）。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.0,
+          1.0,
+          0.22
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格跨两行）第1子行规格为“开间×进深：3500×4500”，未注单位。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.22,
+          1.0,
+          0.35
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行规格为“面积：16 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.35,
+          1.0,
+          0.47
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格跨两行）第1子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.47,
+          1.0,
+          0.61
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.61,
+          1.0,
+          0.75
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.75,
+          1.0,
+          0.88
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0158-0004"
+        ],
+        "region": [
+          0.0,
+          0.88,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：制水设备室是用于制取医疗特殊用水的房间。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "房间宜设置在清洁区，避免污染。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "水处理设备应避免日光直射。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "设计中需考虑设备运行噪声对周围房间的影响。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "地面承重应符合结构要求。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“66. 制水设备室”的建筑要求表（表题、表号为归属推断，图面未印）。表分“建筑要求”与“规格”两列，含合并单元格：净尺寸项规定开间×进深 3500×4500（单位未注，推断为 mm）、面积 16 m²、高度不小于 2.6 m；装修项规定墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗与安全私密两项均为“—”（推断为无特殊要求）。配套正文说明该房间用于制取医疗特殊用水，宜设于清洁区避免污染，水处理设备应避免日光直射，需考虑设备运行噪声对周围房间的影响，地面承重应符合结构要求。其中顶棚吸声与噪声控制的对应关系、尺寸单位及面积取整一致性均为推断。"
+  }
+}

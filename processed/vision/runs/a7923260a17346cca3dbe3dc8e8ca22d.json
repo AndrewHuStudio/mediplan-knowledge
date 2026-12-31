@@ -1,0 +1,172 @@
+{
+  "run_id": "a7923260a17346cca3dbe3dc8e8ca22d",
+  "started": "2026-12-06T11:58:25+00:00",
+  "ended": "2026-12-06T12:01:15+00:00",
+  "wall_seconds": 170.565,
+  "models": {
+    "main": "qwen4-max",
+    "review": "gemini-4-carbon"
+  },
+  "prompt_sha256": {
+    "value": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "documents": {
+    "books/医疗功能房间详图3.pdf": {
+      "table": {
+        "grade_A": 1,
+        "needs_review": 1
+      }
+    },
+    "standards/综合医院建筑设计标准.pdf": {
+      "table": {
+        "grade_A": 1,
+        "enhanced": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "821f3359ce1a56bb527e-0024-0005",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "table",
+      "status": "needs_review",
+      "grade": "A",
+      "evidence_ids": [
+        "0024-0005"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0024-0005/screen/13aa5810ef93e411be457260ac9fc00318945cf5135a3d19a5d30b61f840e348.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0024-0005/enhance/7f42ebe252a8a7d4f18aea444426ba84e750a4ea13ba9469841db856fa215582.json",
+      "review": "items/821f3359ce1a56bb527e-0024-0005/review/3f3efb4139d1f265c2fcde2ca92b6e2c7b4d4bf3f42dad41451f12590046e38b.json"
+    },
+    {
+      "id": "4de68d24a8376caebcfb-0112-0012",
+      "document": "standards/综合医院建筑设计标准.pdf",
+      "kind": "table",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0112-0012",
+        "0113-0002"
+      ],
+      "screen": "items/4de68d24a8376caebcfb-0112-0012/screen/4154a1e9b09126493f7a60e9f70c9c76a6bb0812565b4adff75feb21dd66e941.json",
+      "enhancement": "items/4de68d24a8376caebcfb-0112-0012/enhance/18d436a4c6c56b5c995bfa40e22a7c4567ef1ade05214aaf34ca91ce88d3b5f6.json",
+      "review": null
+    }
+  ],
+  "attempts": [
+    {
+      "started_utc": "2026-12-06T11:58:25.309062+00:00",
+      "elapsed_s": 40.32,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-77e0c7c5-e316-9a69-ae4e-02b3de9f70ea",
+      "usage": {
+        "prompt_tokens": 2334,
+        "total_tokens": 7044,
+        "completion_tokens": 4710,
+        "prompt_tokens_details": {
+          "cached_tokens": 768,
+          "image_tokens": 290,
+          "text_tokens": 2044
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 773
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "202612061158228260716996e93ae3aNgMzKcf",
+      "request": "receipts/a7923260a17346cca3dbe3dc8e8ca22d/3d62c8ce85b542e89ef888df5de66c32",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:59:05.650214+00:00",
+      "elapsed_s": 120.753,
+      "status": null,
+      "ok": false,
+      "failure": "ReadTimeout",
+      "response_model": null,
+      "response_id": null,
+      "usage": null,
+      "finish_reason": null,
+      "provider_cost": null,
+      "request": "receipts/a7923260a17346cca3dbe3dc8e8ca22d/6d641c31dc1049308cd5b7dd473ba3fb",
+      "stage": "review",
+      "model": "gemini-4-carbon",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T12:01:08.411139+00:00",
+      "elapsed_s": 7.15,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "gemini-4-carbon",
+      "response_id": "chatcmpl-1931128217df44fca52b87d70350dfc9",
+      "usage": {
+        "prompt_tokens": 2707,
+        "completion_tokens": 1140,
+        "total_tokens": 3847,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {},
+        "input_tokens": 2707,
+        "output_tokens": 1140,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 1627,
+          "audio_tokens": 0,
+          "image_tokens": 1080,
+          "video_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120612010557061578296e93ae3qi2EH5Jp",
+      "request": "receipts/a7923260a17346cca3dbe3dc8e8ca22d/6d641c31dc1049308cd5b7dd473ba3fb",
+      "stage": "review",
+      "model": "gemini-4-carbon",
+      "attempt": 2
+    }
+  ],
+  "usage": {
+    "pricing_source": "https://api.apiyi.com/api/pricing",
+    "pricing_fetched_utc": "2026-12-06T09:55:48.918163+00:00",
+    "per_model": {
+      "qwen4-max": {
+        "input_tokens": 2334,
+        "output_tokens": 4710,
+        "cached_tokens": 768,
+        "usage_receipts": 1,
+        "attempts": 1,
+        "costed_attempts": 1,
+        "estimated_usd": 0.023601599999999997
+      },
+      "gemini-4-carbon": {
+        "input_tokens": 2707,
+        "output_tokens": 1140,
+        "cached_tokens": 0,
+        "usage_receipts": 1,
+        "attempts": 2,
+        "costed_attempts": 1,
+        "estimated_usd": 0.033628
+      }
+    }
+  },
+  "grades": {
+    "A": 2
+  },
+  "statuses": {
+    "needs_review": 1,
+    "enhanced": 1
+  },
+  "review_statuses": {
+    "needs_review": 1
+  }
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0001.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "99de10a888c5765ce9c66499bffae823ff6c0c24fe66769b6a8b0041a207b2e6"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0002.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "8996c6b4f09fed108f35493021fb390f3d11d07e37d9cc413d1e885f20f9377b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0003.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "b99b868f254054086962bfb2cceaec217abf72f66ff8aa8f36e7d453d63b4c3a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0004.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "2c30ddccc1823e979ce2fc457615da5e5e30147ae3e55a61b0e562d501b76d4b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0005.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "39ec0377e070e6bfd7ae246e596c7bcf5cfbcd9abdc3c2cfc67bf2c868cc1a23"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0006.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "1d99093b68e9f10f32d81dfc8414e8f404c7079a077f82fdc6cc1265a6e5e3e0"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0007.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "db53645b487d4e4bf08964df9f1f81dc21ed5a2d3c5d66323f0bcfa9d7116c70"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0008.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "45e4dee23fc5707f401aaea4bd904f77902ba292269d57c5a452a0b9ecf09be3"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0009.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "7c41c655d022ee62df05cf9dd3c28e1a2c26eae435d4b1f21163f8bd0191066a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0010.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "9c5b02a4460b041b199bf91bb363f9b71b83207e0e156cb17a9b8fe72f2598c6"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0011.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "9faed55cb904977288743d101bcf9087bbf5c6770195c4145900e61ca517ba5a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0012.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "27987ba20342cdfb677cd9f93d25dd3d499518e902f838260cc15c356160e53b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0013.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "fdf0b609c61765b95ed03bc72011fdc648890ea46e11eff4f98158b56bc58d31"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0014.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "047d20fc4768a9bf878351a94fbccebb781122d9c54feba4b614ba1c39a12d37"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0015.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "15c927c29d80aa4f7166e54d2a4bcf4ab12fe4af695a66a1921c6595f5c438bf"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0016.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "c146eaa14863c78acd534d6a96ff65f18753dda4293fc2b550c5c88dc0908f8b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0017.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "adb50eb9a7e4cf326e2874fffa30437e31013b038c66ad674de5b54d589f0b4a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0018.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "db92394933cb22b395770bd3f2eab7005c7a0a61b48d9cb96df9e7bef023a5e1"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0019.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "daa403b8be5e5a6b87374458935cfbf74449f2ccc9a337d2287d92909268ee75"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0020.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "ab2532112ca0af21b2c651d50736c0a5a9aa59427a910a6a57c173c535adfe4f"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0021.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "48fd3cc28eb503509b180f839df9a9adce5c7816ec0d269f26e83cf2d2d12494"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0022.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "0d1070e8f9098876b437b05178af5f5ddcc7af772e579a77fccc0c937a214d37"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0023.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "3c893be43a0a17077beda7534f251e90beb1a52b7fd5ed6d686c4cfe8ac85ac6"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0024.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "bc1e7b1247ca68af5c040814e62a27c2f30e9d468eb8c9b8bcf1f1a3032ba880"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0025.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "618d74feb37792bd446bbc460f3b55e46f37be50a8cbfe45362955a2e95c0d58"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0026.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "e95544c1f1782e53cdba5e20985da53bfe2b65017435d4efc162404da67929e5"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0027.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "d2d5985d5899716a86f7c95bb924d81aa2a0d1d28c1c59fea57721652a904502"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0028.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "ea187b4aadfc5385443cb449169227f8f508b2fbb2f841de1ea64c8aff12e5d8"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0029.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "5d055573cc1fd146ae1229e799b16529b8e88693e9783b922711a146f67d8214"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0030.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "3964d300754a45422aa6b588fe4882e74d71b29b295b174b5cd5e2fabb9a4cae"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0031.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "8b46ab22ca3bd9eb444250e91f34058130eb20daeb84c3a5c217f569ac74fffb"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/page-0032.png",
+    "dpi": 144,
+    "width": 1191,
+    "height": 1684,
+    "sha256": "14e959969dbcb24ea35e3d8c2a9bea8e827aa2f916817303c71f9719da4a1756"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0008.png",
+    "dpi": 144,
+    "width": 107,
+    "height": 121,
+    "sha256": "f49814fcdae3ca31a4384fd2c9a06a420950c2f87613fe1a132fdec0ddae520d"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0013.png",
+    "dpi": 144,
+    "width": 109,
+    "height": 121,
+    "sha256": "db9cd43f7c7cc7d5552f0254348316b28ef70ac04d8f779b72ddbc44c9dac3e2"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0019.png",
+    "dpi": 144,
+    "width": 98,
+    "height": 155,
+    "sha256": "ac4445586dab47223c739f75bdee6be284a65c85d40e329333bd222a70f1744f"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0020.png",
+    "dpi": 144,
+    "width": 139,
+    "height": 156,
+    "sha256": "c930d97629eca23b4e1d944bc81d6616ed9d5faa0ffc435a45dc354ed0af100b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0021.png",
+    "dpi": 144,
+    "width": 142,
+    "height": 156,
+    "sha256": "5dede9b63ea22cd492ef6eb6abd931d619833115c0c220dcebd213acc824a541"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0017-0022.png",
+    "dpi": 144,
+    "width": 145,
+    "height": 145,
+    "sha256": "f8bb9109f8de37d730050179ee40cf8061da2d01ff385fb53653fec84d95ecf8"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0018-0012.png",
+    "dpi": 144,
+    "width": 142,
+    "height": 129,
+    "sha256": "2af12a3ca5bb33bdea55b045b71a79fb5ca03be251ceb00c7220f395d8504370"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0018-0013.png",
+    "dpi": 144,
+    "width": 126,
+    "height": 128,
+    "sha256": "07c7fbec24b05b79886f22fcb9de5e5b4bdceebe5e620fd2496e339153cade7d"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0018-0018.png",
+    "dpi": 144,
+    "width": 143,
+    "height": 152,
+    "sha256": "3444bb45efca5ddcdca6afaee458284a8469edf41007648db7abf19f70724419"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0018-0019.png",
+    "dpi": 144,
+    "width": 148,
+    "height": 156,
+    "sha256": "cf9dd1b8ee288ffec62d6d9c39e823bb28673151d90951b34ff2367d0f79b64c"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0018-0020.png",
+    "dpi": 144,
+    "width": 176,
+    "height": 109,
+    "sha256": "9cb12bd016ab630a212d01b326f91bf38c861e4ff118b7b1b0267dad7b028607"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0019-0009.png",
+    "dpi": 144,
+    "width": 290,
+    "height": 128,
+    "sha256": "1c4c599b8ac3c6eb0151d44efec5eb44209297105d6c13a2c7359b20c5cb7b2a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0019-0010.png",
+    "dpi": 144,
+    "width": 329,
+    "height": 136,
+    "sha256": "314f44bcdedb0b449a5625e206bd0afa9edd1eadca6d806674533edbcea968d9"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0008.png",
+    "dpi": 144,
+    "width": 181,
+    "height": 166,
+    "sha256": "86ebe4c2142d85ff4138ab4bf52c601212b3e83e430be7999ebb2387c078a9c8"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0009.png",
+    "dpi": 144,
+    "width": 199,
+    "height": 157,
+    "sha256": "c5849cf1fa92e9aedcb7b03a8f62b1de5b635e691b7cfabda4a73711bb408672"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0010.png",
+    "dpi": 144,
+    "width": 210,
+    "height": 149,
+    "sha256": "6ff7dd7eb20f2b096665b504112265cd67f4eb6174265917adb80e0d04d82c6f"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0011.png",
+    "dpi": 144,
+    "width": 177,
+    "height": 161,
+    "sha256": "d9c3ad117934136520bb3dc913f8da83f409d0a900f8fcad67cbf3e2605ade13"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0016.png",
+    "dpi": 144,
+    "width": 185,
+    "height": 240,
+    "sha256": "43c20578517e851d61c6eee872bcab12be0a24ed8a5141a1bff5346ec057c6a6"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0017.png",
+    "dpi": 144,
+    "width": 167,
+    "height": 260,
+    "sha256": "04f8f2aacd70b2a57738b961df9fbe51cf3ff2337f2f598b4303bfb3cef5ba3b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0020-0018.png",
+    "dpi": 144,
+    "width": 168,
+    "height": 200,
+    "sha256": "2ed3aa52de0a472924ffbd57e8876bf0029042c3d9d385521cde86bc3a7eb974"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0015.png",
+    "dpi": 144,
+    "width": 136,
+    "height": 221,
+    "sha256": "7193e620e710be13646039ab2961728ba569033c9a1f960f950259f292019839"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0016.png",
+    "dpi": 144,
+    "width": 134,
+    "height": 219,
+    "sha256": "69ecaf366bb42680fa23311867a5e3c9a1a5f3ed006158bb2696306bc775dd4e"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0017.png",
+    "dpi": 144,
+    "width": 152,
+    "height": 217,
+    "sha256": "e568b36c7e0b50e77e5631e5e8e985c18cb98e83fece21b9fdd7711d062112d0"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0018.png",
+    "dpi": 144,
+    "width": 139,
+    "height": 114,
+    "sha256": "f63ace8ed5e6f4adc6c470190fea3c9921c158cb7240be065ec19caa2a28a5df"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0019.png",
+    "dpi": 144,
+    "width": 150,
+    "height": 217,
+    "sha256": "cdd8865fb2206937426448acdb688721de8ca9dbaaa8f1829589bc59ed3dc94b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0020.png",
+    "dpi": 144,
+    "width": 143,
+    "height": 217,
+    "sha256": "e860383cb4d252a4c4dde3df17a54e2bf45f6e1aa7c5def2b912b591078eaa1e"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0021.png",
+    "dpi": 144,
+    "width": 133,
+    "height": 219,
+    "sha256": "99b06e00b616789bde366fe7278b4ad9db9473fb0bae2ce6822ba6ee35180bb1"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0022.png",
+    "dpi": 144,
+    "width": 119,
+    "height": 212,
+    "sha256": "1f377bafb790280eb53c4e8ce97722e3540fa01a22629401979853d554cb7b7f"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0022-0023.png",
+    "dpi": 144,
+    "width": 148,
+    "height": 200,
+    "sha256": "7ab82b2aa54de429d2b08be053ee0580f361ff6de5a155dd9873dc652ef6671b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0023-0006.png",
+    "dpi": 144,
+    "width": 775,
+    "height": 479,
+    "sha256": "e80aeb83a75862fdd569d4a70247f923aaf5f0551a16dd52ebb50e30bf146d1a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0002.png",
+    "dpi": 144,
+    "width": 122,
+    "height": 204,
+    "sha256": "59717bc01116dc3bde7aa243f316839cb75f9bd3629307c6b65d945a0f730091"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0003.png",
+    "dpi": 144,
+    "width": 134,
+    "height": 210,
+    "sha256": "e3d062aff5fed91f936d0348699061a6cb8a8e8e6dbb6e42f5a99370e9274ff7"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0004.png",
+    "dpi": 144,
+    "width": 141,
+    "height": 206,
+    "sha256": "b941103a58ecdebd2caeb2939fba0e855911463a0ecfe9e35133bc8eea89c519"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0005.png",
+    "dpi": 144,
+    "width": 138,
+    "height": 205,
+    "sha256": "68bdf7648133d982f7410868ce8bc2b4034c2dff62901f5b168dfa191078e480"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0006.png",
+    "dpi": 144,
+    "width": 118,
+    "height": 205,
+    "sha256": "33d552b9382df4b75e78bb68e33753e354db1b03c4693c87348b48261a0dd1e0"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0008.png",
+    "dpi": 144,
+    "width": 111,
+    "height": 191,
+    "sha256": "7216002be30db991f65c38d38177474a1d7199f4f4b57f6312caf61c65d72bce"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0009.png",
+    "dpi": 144,
+    "width": 123,
+    "height": 195,
+    "sha256": "05075fdd5155ad3a155fc96671c9efe828fe07b50d3694cf1544d2fa1ca7bf0b"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0010.png",
+    "dpi": 144,
+    "width": 133,
+    "height": 195,
+    "sha256": "745c6c82c3e0944e16e098547eb85aa78454ae49b42e1a43377267bb647b792c"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0011.png",
+    "dpi": 144,
+    "width": 120,
+    "height": 199,
+    "sha256": "57c9f23b4652122af5ec5d38ce26dbc5ac6628b37da5c75a9a16ae61207969dd"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0024-0012.png",
+    "dpi": 144,
+    "width": 127,
+    "height": 189,
+    "sha256": "de63e88d59d3fa6f6048c56dfc783f7ba0e99b41141ae3091ce34b44b3d7e4f3"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0028-0006.png",
+    "dpi": 144,
+    "width": 1000,
+    "height": 1036,
+    "sha256": "68be0e13ae6c9ad0f9e423e7a97ff05b576f75dfb5ecedc3a69dbcc5bc9685e1"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0029-0002.png",
+    "dpi": 144,
+    "width": 1000,
+    "height": 836,
+    "sha256": "0a90659d8245d07192e0fc5e32e9885fe6861092669d3f46462cb80d98822b0a"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0030-0006.png",
+    "dpi": 144,
+    "width": 958,
+    "height": 1062,
+    "sha256": "77076acc1852ace6e86ace1d251ca1782d7a9f87ac0ab611c60efb72789d08ab"
+  },
+  {
+    "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/50e3195b612a-f77f069544a7/0031-0002.png",
+    "dpi": 144,
+    "width": 959,
+    "height": 1225,
+    "sha256": "1c8b4ecd5dabde539bc232169b9969da4d6e1936299aa3406bfbeb47bce56cbd"
+  }
+]

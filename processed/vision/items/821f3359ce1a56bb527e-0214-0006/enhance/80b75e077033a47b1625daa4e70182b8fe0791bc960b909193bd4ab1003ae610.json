@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "signature": "80b75e077033a47b1625daa4e70182b8fe0791bc960b909193bd4ab1003ae610",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:26:12+00:00",
+  "id": "821f3359ce1a56bb527e-0214-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "title": "缓冲间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0214-0006",
+      "page": 214,
+      "bbox": [
+        0.214,
+        0.594,
+        0.818,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0214-0006.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 623,
+        "sha256": "d2d8dfd5eb40d4d3e6db02379b5773f440039c8f98a082603239f3b548c25cce"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0214.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0d05775b84cce42a22035c83cab30410f5a3516fe19eeaa82a088c661265ed0b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0213-0005",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.205,
+        0.23,
+        0.809,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:缓冲间是为医护人员跨越不同洁污分区设置的过渡隔间小室。其有组织气流并形成安全屏障的作用，需设置机械通风系统。门具有互锁功能，不能同时处于开启状态。通过换鞋、更衣、洗手等控制措施，保证从非洁净区到洁净区的净化过程。房间面积不应小于 $3\\mathrm{m}^2$ ，若通行流量增大，需酌情增加面积。"
+    },
+    {
+      "id": "0213-0003",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.15,
+        0.122,
+        0.24,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "93. 缓冲间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "38d2f1ab07262001959cf70eb31e36272857029033ecf66584288285257b9e04",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/22f5863c386947da9ddea369beefbf79",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "缓冲间机电要求表",
+    "table_number": null,
+    "table_purpose": "列出缓冲间（洁污分区过渡隔间）所需配置的医疗气体、弱电、强电、给排水及暖通各专业机电项目、数量、规格与备注要求，作为该功能房间装备与机电设计的配置清单。",
+    "applicability": {
+      "room": "缓冲间",
+      "scope": "医护人员跨越不同洁污分区设置的过渡隔间小室（非洁净区至洁净区的净化过渡空间）",
+      "conditions": [
+        "房间正负压需满足使用位置条件要求",
+        "净化洁净度满足规范要求"
+      ],
+      "evidence_ids": [
+        "0214-0006",
+        "0213-0005"
+      ]
+    },
+    "headers": {
+      "level_1": [
+        "机电要求",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "level_2": {
+        "机电要求": [
+          "专业分类（合并单元格列）",
+          "具体机电项目"
+        ],
+        "说明": "“机电要求”表头下分为两列：左侧为专业大类（医疗气体、弱电、强电、给排水、暖通），采用纵向合并单元格；右侧为具体项目名称。"
+      },
+      "merged_cells": [
+        "“机电要求”表头横跨专业分类列与项目列",
+        "医疗气体：纵向合并3行（氧气(O)、负压(V)、正压(A)）",
+        "弱电：纵向合并4行（网络接口、电话接口、电视接口、呼叫接口）",
+        "强电：纵向合并3行（照明、电插座、接地）",
+        "给排水：纵向合并2行（上下水、地漏）",
+        "暖通：纵向合并3行（湿度/%、温度/℃、净化）",
+        "暖通“湿度/%”行：数值“30~60”横跨“数量”与“规格”两列",
+        "暖通“温度/℃”行：数值“21~25”横跨“数量”与“规格”两列",
+        "暖通“净化”行：“净化洁净度满足规范要求”横跨“数量”与“规格”两列"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300~5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "2",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30~60",
+        "remark": null,
+        "note": "数值“30~60”位于横跨“数量”与“规格”的合并单元格内",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "21~25",
+        "remark": null,
+        "note": "数值“21~25”位于横跨“数量”与“规格”的合并单元格内",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "净化洁净度满足规范要求",
+        "remark": "房间正负压需满足使用位置条件要求",
+        "note": "“净化洁净度满足规范要求”位于横跨“数量”与“规格”的合并单元格内",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "房间面积（见关联正文）",
+        "unit": "m²"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本页表格为完整的机电要求表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "缓冲间不配置医疗气体终端（氧气、负压、正压均为“—”）。",
+      "弱电预留网络接口（RJ45）与电话接口（RJ11，可采用综合布线）；电视接口与呼叫接口不设置。",
+      "照明标准：照度300 lx，色温3300~5300 K，显色指数不低于80。",
+      "配置2个220 V、50 Hz五孔电插座，并设接地。",
+      "设1处上下水，配洗手盆并安装混水器；不设地漏。",
+      "室内环境控制：相对湿度30%~60%，温度21~25 ℃。",
+      "净化洁净度需满足规范要求，房间正负压需满足使用位置条件要求（即可按所处位置设为正压或负压缓冲）。",
+      "缓冲间面积不应小于3 m²，通行流量增大时需酌情增加面积（来自关联正文说明）。",
+      "缓冲间需设置机械通风系统形成有组织气流与安全屏障；门具有互锁功能，不能同时处于开启状态（来自关联正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格表头为“机电要求 | 数量 | 规格 | 备注”，其中“机电要求”下分专业分类列与项目列两栏。",
+        "region": [
+          0.214,
+          0.594,
+          0.818,
+          0.64
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体类下“氧气(O)”“负压(V)”“正压(A)”三行的数量与规格均为“—”，备注为空。",
+        "region": [
+          0.214,
+          0.63,
+          0.818,
+          0.7
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "弱电类“网络接口”规格为RJ45，“电话接口”规格为RJ11且备注“或综合布线”，“电视接口”“呼叫接口”数量与规格均为“—”。",
+        "region": [
+          0.214,
+          0.68,
+          0.818,
+          0.75
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "强电类“照明”行规格为“照度:300 lx，色温:3300~5300 K，显色指数:不低于80”，数量为“—”。",
+        "region": [
+          0.214,
+          0.735,
+          0.818,
+          0.765
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "强电类“电插座”行数量为2，规格为“220 V，50 Hz”，备注为“五孔”；“接地”行数量与规格均为“—”。",
+        "region": [
+          0.214,
+          0.76,
+          0.818,
+          0.795
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "给排水类“上下水”行数量为1，规格为“安装混水器”，备注为“洗手盆”；“地漏”行数量与规格均为“—”。",
+        "region": [
+          0.214,
+          0.79,
+          0.818,
+          0.82
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "暖通类“湿度/%”行数值为30~60，“温度/℃”行数值为21~25，数值单元格横跨“数量”与“规格”两列。",
+        "region": [
+          0.214,
+          0.815,
+          0.818,
+          0.845
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "暖通类“净化”行合并单元格内容为“净化洁净度满足规范要求”，备注为“房间正负压需满足使用位置条件要求”。",
+        "region": [
+          0.214,
+          0.835,
+          0.818,
+          0.845
+        ],
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:缓冲间是为医护人员跨越不同洁污分区设置的过渡隔间小室。其有组织气流并形成安全屏障的作用，需设置机械通风系统。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "门具有互锁功能，不能同时处于开启状态。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "通过换鞋、更衣、洗手等控制措施，保证从非洁净区到洁净区的净化过程。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "房间面积不应小于3 m²，若通行流量增大，需酌情增加面积。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“93. 缓冲间”房间详图配套的机电装备清单，表中“—”表示该项不配置或无要求。",
+        "evidence_ids": [
+          "0213-0003",
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "备注“房间正负压需满足使用位置条件要求”表明缓冲间可为正压或负压形式，其压差方向由所处洁污分区位置决定，与正文“有组织气流形成安全屏障”的功能定位一致。",
+        "evidence_ids": [
+          "0214-0006",
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "给排水配置洗手盆并安装混水器，对应正文所述“洗手”净化控制措施；不设地漏与缓冲间无冲洗排水需求相符。",
+        "evidence_ids": [
+          "0214-0006",
+          "0213-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格自身无表题与编号，房间归属依据关联正文标题“93. 缓冲间”及单位信息确定；表格是否为该房间详图页的完整装备表未在图面直接标注。",
+        "evidence_ids": [
+          "0213-0003",
+          "0214-0006"
+        ]
+      },
+      {
+        "statement": "“显色指数:不低于80”中的指标符号（Ra）未在图面标出，仅记录原始文字。",
+        "evidence_ids": [
+          "0214-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑“缓冲间”（医护人员跨越洁污分区的过渡隔间）的机电要求配置清单，表头为机电要求（含专业分类与项目两列）、数量、规格、备注，按医疗气体、弱电、强电、给排水、暖通五类分项。医疗气体的氧气(O)、负压(V)、正压(A)均不设置（“—”）。弱电设网络接口（RJ45）与电话接口（RJ11，或综合布线），电视与呼叫接口不设。强电照明要求照度300 lx、色温3300~5300 K、显色指数不低于80；设2个220 V、50 Hz五孔电插座并接地。给排水设1处上下水，配洗手盆并安装混水器，不设地漏。暖通要求相对湿度30%~60%、温度21~25 ℃，净化洁净度满足规范要求，备注房间正负压需满足使用位置条件要求。关联正文补充：缓冲间需设机械通风系统形成有组织气流与安全屏障，门具互锁功能不能同时开启，通过换鞋、更衣、洗手保证非洁净区到洁净区的净化过程，房间面积不应小于3 m²，通行流量增大时酌情增加。推断：本表为该房间详图的装备清单，“—”表示不配置；压差方向按所处洁污位置确定正压或负压缓冲。"
+  }
+}

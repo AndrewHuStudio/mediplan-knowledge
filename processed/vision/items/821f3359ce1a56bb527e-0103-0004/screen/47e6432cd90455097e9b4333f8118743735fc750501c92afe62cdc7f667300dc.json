@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "47e6432cd90455097e9b4333f8118743735fc750501c92afe62cdc7f667300dc",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0103-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "26a132183374cd07362c3052",
+      "title": "家化新生儿病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0103-0004",
+      "page": 103,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0103-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "3270d000d645086c3a88d8d63e477f8603d337ef66d4fe36836cae45160d2c27"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0103.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4e72ce23aef30089c229f78eac9da9c724ff10bc7eddd559a5f5bdbe5f5e3904"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0103-0005",
+      "page": 103,
+      "unit_id": "26a132183374cd07362c3052",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:家化新生儿病房即家庭化设置、布置的病房，内设沙发、茶几、储物柜、新生儿病床等设施，同时床头设置综合治疗带以满足医疗需求。房间内应温馨、明亮，且通风良好。"
+    },
+    {
+      "id": "0103-0003",
+      "page": 103,
+      "unit_id": "26a132183374cd07362c3052",
+      "bbox": [
+        0.149,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "41. 家化新生儿病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "页眉信息卡仅含房间名称与编码R2110404，无实质设计参数。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dbb7230376384f6eb633238cc06bb7fe",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

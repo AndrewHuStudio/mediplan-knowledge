@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "c4e844a34b0cde0bfc2e9bb2bd3751967053b0b9e610432bbd05796b66f77d34",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0144-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0144-0002",
+      "page": 144,
+      "bbox": [
+        0.037,
+        0.391,
+        0.484,
+        0.648
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0144-0002.png",
+        "dpi": 216,
+        "width": 799,
+        "height": 650,
+        "sha256": "0cc4f8238d6039e6f82c7802e9f7e526362973ad43e21494eda7d3802ff10ab9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0144.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "387eedf28db57aa2407af7c31b179e78b59c58f15289eedf55c5688ca904ffba"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "接待台室内氛围照片，无图注与尺寸信息，未说明具体设施配置或流线策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

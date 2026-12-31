@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "signature": "789b23a891609765230d5b95863c79ab54c78dc9ad7756033581a962416c1e63",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:56+00:00",
+  "id": "821f3359ce1a56bb527e-0140-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "title": "沙盘治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0140-0006",
+      "page": 140,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0140-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "cdca5bbdb45dd62cab91f9f8b080a645e9b30b2b46be067db8461b0a650cd196"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0140.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "829af045b2a15a070a67950d5a25187e59d1044c796c281583cdf96ce06ddd45"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0139-0006",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.264,
+        0.232,
+        0.777,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "沙盘治疗室是利用沙盘和玩具进行儿童心理疗法的功能用房，能够触及儿童内心深层的问题，使得儿童在游戏中能平衡外在现实和内在现实，逐步达到自我治愈，改变行为的目的。适用于儿童自闭症、多动症、抑郁症、攻击行为、注意力不集中、作业拖拉、自控力差、恐惧症等。"
+    },
+    {
+      "id": "0139-0005",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.198,
+        0.231,
+        0.246,
+        0.244
+      ],
+      "origin": "source_transcription",
+      "text": "说明:"
+    },
+    {
+      "id": "0139-0003",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "59. 沙盘治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "837c37f3b5b11e7df810ce3be04bbed4c2b8a4dbcf30ec32f56063283c6c2506",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1ace30230c1142beab6d09b8b330d6ad",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "沙盘治疗室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出沙盘治疗室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置依据。",
+    "applicability": {
+      "room": "沙盘治疗室",
+      "catalog_item": "59. 沙盘治疗室",
+      "conditions": "适用于利用沙盘和玩具进行儿童心理疗法的功能用房；表中“—”表示该项不设置或无要求。",
+      "evidence_ids": [
+        "0140-0006",
+        "0139-0003",
+        "0139-0006"
+      ]
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "机电要求",
+              "colspan": 2,
+              "rowspan": 1
+            },
+            {
+              "label": "数量",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "label": "规格",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "label": "备注",
+              "colspan": 1,
+              "rowspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "label": "专业分类（医疗气体／弱电／强电／给排水／暖通，纵向合并单元格）",
+              "parent": "机电要求"
+            },
+            {
+              "label": "具体项目（氧气、负压、正压、网络接口等）",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "description": "“机电要求”表头横跨专业分类与具体项目两列",
+          "region": [
+            0.212,
+            0.594,
+            0.816,
+            0.64
+          ]
+        },
+        {
+          "description": "专业分类列按医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行）纵向合并",
+          "region": [
+            0.212,
+            0.64,
+            0.32,
+            0.844
+          ]
+        },
+        {
+          "description": "暖通“湿度/%”“温度/℃”“净化”行的数量列与规格列合并，数值居中显示",
+          "region": [
+            0.32,
+            0.79,
+            0.6,
+            0.844
+          ]
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "spec": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "4",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "spec_note": "数量与规格列合并，数值30～60居中",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "20～26",
+        "spec_note": "数量与规格列合并，数值20～26居中",
+        "remark": "宜优先采用自然通风",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "spec_note": "数量与规格列合并",
+        "remark": null,
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "数量": "个／处（表内未注明计数单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "notes": "图像仅含机电要求部分，未见续表标签；同房间说明文字位于第139页。"
+    },
+    "design_knowledge": [
+      "沙盘治疗室不设医疗气体（氧气、负压、正压均为“—”）。",
+      "弱电配置网络接口2个（RJ45）；电话接口规格列为RJ11但数量为“—”，电视、呼叫接口不设置。",
+      "照明要求照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "设置五孔电插座4个，220 V、50 Hz。",
+      "设上下水1处，安装混水器，用于洗手盆；不设地漏。",
+      "室内湿度宜控制在30%～60%，温度20～26 ℃，宜优先采用自然通风；无净化要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求／数量／规格／备注”，其中“机电要求”跨两列，下分专业分类与具体项目。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”，备注为空。",
+        "region": [
+          0.212,
+          0.64,
+          0.816,
+          0.7
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "弱电“网络接口”数量2，规格RJ45；“电话接口”数量“—”，规格RJ11；电视接口、呼叫接口数量与规格均“—”。",
+        "region": [
+          0.212,
+          0.7,
+          0.816,
+          0.755
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "强电“照明”规格为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，数量“—”。",
+        "region": [
+          0.212,
+          0.755,
+          0.816,
+          0.775
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "强电“电插座”数量4，规格“220 V，50 Hz”，备注“五孔”；“接地”数量与规格均“—”。",
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.795
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "给排水“上下水”数量1，规格“安装混水器”，备注“洗手盆”；“地漏”数量与规格均“—”。",
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.815
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "暖通“湿度/%”行数值30～60，“温度/℃”行数值20～26并备注“宜优先采用自然通风”，“净化”为“—”；三行数量与规格列合并。",
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "沙盘治疗室是利用沙盘和玩具进行儿童心理疗法的功能用房，能够触及儿童内心深层的问题，使儿童在游戏中平衡外在现实和内在现实，逐步达到自我治愈、改变行为的目的。",
+        "evidence_ids": [
+          "0139-0006"
+        ]
+      },
+      {
+        "statement": "适用于儿童自闭症、多动症、抑郁症、攻击行为、注意力不集中、作业拖拉、自控力差、恐惧症等。",
+        "evidence_ids": [
+          "0139-0006"
+        ]
+      },
+      {
+        "statement": "该房间在目录中编号为“59. 沙盘治疗室”。",
+        "evidence_ids": [
+          "0139-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为第139页“59. 沙盘治疗室”房间信息卡的机电要求部分，故表名定为沙盘治疗室机电要求表（图像内无表题）。",
+        "evidence_ids": [
+          "0140-0006",
+          "0139-0003"
+        ]
+      },
+      {
+        "statement": "表中“—”推断为该项不配置或无要求；电话接口列出RJ11规格但数量为“—”，推断为预留规格参考而不实际设置。",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "照度单位原图显示为“1x”，推断为lx（勒克斯）的字形识别差异。",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "上下水备注“洗手盆”推断该给排水点服务于治疗师／儿童操作沙盘后的洗手需求。",
+        "evidence_ids": [
+          "0140-0006",
+          "0139-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“宜优先采用自然通风”备注在温度行，是否同时适用于湿度行或整个暖通专业无法确认。",
+        "cell": "暖通-温度/℃-备注",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      },
+      {
+        "statement": "图像未见表格标题与编号，表名为依据关联正文的推断。",
+        "cell": "表题",
+        "evidence_ids": [
+          "0140-0006",
+          "0139-0003"
+        ]
+      },
+      {
+        "statement": "“接地”行数量与规格为“—”，是否表示按常规电气接地做法另行处理无法从表中确认。",
+        "cell": "强电-接地",
+        "evidence_ids": [
+          "0140-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第140页“59. 沙盘治疗室”房间信息卡的机电要求表（表名为推断，图内无表题）。沙盘治疗室用于以沙盘和玩具开展儿童心理治疗，适用于自闭症、多动症、抑郁症、注意力不集中等儿童。机电配置：不设医疗气体（氧气、负压、正压均“—”）；弱电设网络接口2个（RJ45），电话接口列RJ11规格但数量“—”，电视与呼叫接口不设；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，五孔电插座4个（220 V、50 Hz），接地“—”；给排水设上下水1处并安装混水器，供洗手盆使用，不设地漏；暖通要求湿度30%～60%、温度20～26 ℃，宜优先采用自然通风，无净化要求。表中“—”推断为不配置或无要求；“宜优先采用自然通风”是否覆盖整个暖通专业尚不确定。"
+  }
+}

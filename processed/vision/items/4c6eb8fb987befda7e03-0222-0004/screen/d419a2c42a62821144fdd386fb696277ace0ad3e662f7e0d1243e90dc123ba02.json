@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "d419a2c42a62821144fdd386fb696277ace0ad3e662f7e0d1243e90dc123ba02",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0222-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0004",
+      "page": 222,
+      "bbox": [
+        0.346,
+        0.393,
+        0.639,
+        0.674
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0222-0004.png",
+        "dpi": 216,
+        "width": 525,
+        "height": 711,
+        "sha256": "7a2c17a71f7c7f15d5d69aed890fe7bfdcc02c0be2329be557e9bcc7da36c4c2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0222.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ff8f61b329c9145f5dbe0ff58bc9f5fd83d96e32f89b89cb7d22519d8c71c815"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "街道视角外观照片，表现玻璃体量造型，无平面、流线或尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4c0f543a86744c198ed10b0e3f6763cf",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

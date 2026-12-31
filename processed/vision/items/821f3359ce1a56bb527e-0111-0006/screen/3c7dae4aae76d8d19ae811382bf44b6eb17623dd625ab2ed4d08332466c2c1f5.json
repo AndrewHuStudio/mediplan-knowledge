@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "3c7dae4aae76d8d19ae811382bf44b6eb17623dd625ab2ed4d08332466c2c1f5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:43+00:00",
+  "id": "821f3359ce1a56bb527e-0111-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "1cfdbc50db695c745783979d",
+      "title": "隔离分娩室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0111-0006",
+      "page": 111,
+      "bbox": [
+        0.156,
+        0.315,
+        0.799,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0111-0006.png",
+        "dpi": 216,
+        "width": 1144,
+        "height": 1184,
+        "sha256": "531a21de2e1c9f24c783052f7dec55b9b3c5368ffdea09c03e48596f602edd0f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0111.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "019228a4457b2e1650c3c538889cb5738de0c9c8292eeefb6fa06134de0c681c"
+      },
+      "captions": [
+        "隔离分娩室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0111-0005",
+      "page": 111,
+      "unit_id": "1cfdbc50db695c745783979d",
+      "bbox": [
+        0.198,
+        0.231,
+        0.795,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:隔离分娩室应恒温、恒湿，设置吊柜、矮柜、器械柜等储物空间。操作台上设置新生儿称重、打包设施。房间设置手术灯，并靠近抢救设备，可进行简单助产，并设有独立卫生间。房间内配新生儿复苏设备，含缓冲区，设置独立出入口。"
+    },
+    {
+      "id": "0111-0003",
+      "page": 111,
+      "unit_id": "1cfdbc50db695c745783979d",
+      "bbox": [
+        0.15,
+        0.123,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "45. 隔离分娩室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "隔离分娩室平面布局图，6000×7200，含分娩区30㎡、母婴区、缓冲间、刷手间、独立卫生间及污物出口流线，属功能拓扑详图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d7c3fd7a99b401f9f3257d80a974f8b",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

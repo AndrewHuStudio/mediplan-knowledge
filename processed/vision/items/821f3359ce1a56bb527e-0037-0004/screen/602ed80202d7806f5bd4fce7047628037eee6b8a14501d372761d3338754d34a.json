@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "602ed80202d7806f5bd4fce7047628037eee6b8a14501d372761d3338754d34a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:17+00:00",
+  "id": "821f3359ce1a56bb527e-0037-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cd515f4b380223a8b1aa6c0e",
+      "title": "皮肤镜检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0037-0004",
+      "page": 37,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0037-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "d702f1d764b77e083bfcd3208937de4b57d8070773b23d1f033fb349cc512013"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0037.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9d1319ef7d698b9474c88a249997fa06a5b36d3f769b52734065ff668739ebb9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0037-0005",
+      "page": 37,
+      "unit_id": "cd515f4b380223a8b1aa6c0e",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:皮肤镜检查室是皮肤科的专用医疗功能用房。利用电子皮肤镜进行无创的检查诊断，可以放大肉眼难以观察到的皮肤颜色和结构，可以提高黑素细胞性、非黑素细胞性及各种良恶性皮损、黑素瘤的临床诊断准确率。"
+    },
+    {
+      "id": "0037-0003",
+      "page": 37,
+      "unit_id": "cd515f4b380223a8b1aa6c0e",
+      "bbox": [
+        0.15,
+        0.122,
+        0.286,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "8. 皮肤镜检查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "皮肤镜检查室表头信息卡，仅类别与编码R1020205，简单表格已核对，无尺寸设备内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e75a0511f2bc48ef8e77475731e217fa",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

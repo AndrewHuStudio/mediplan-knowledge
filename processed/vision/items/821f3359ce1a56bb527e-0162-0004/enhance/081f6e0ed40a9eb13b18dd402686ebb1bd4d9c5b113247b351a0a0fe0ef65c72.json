@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "signature": "081f6e0ed40a9eb13b18dd402686ebb1bd4d9c5b113247b351a0a0fe0ef65c72",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:16:10+00:00",
+  "id": "821f3359ce1a56bb527e-0162-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "2370471a12cb6593f01a845c",
+      "title": "口腔VIP 诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0162-0004",
+      "page": 162,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0162-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "260692feafb12b7140e3a188c78631d065ee9381235a7fdcebd03b299c52bf53"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0162.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c32cd46e4b77fe1fcee0bd1785ecb15b0291b02fe5bef3bca285cd70dfe02279"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0161-0005",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.205,
+        0.231,
+        0.796,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。"
+    },
+    {
+      "id": "0161-0003",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "68. 口腔 VIP 诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1c1b22016a0aea374b6939bf1e7037c5aad60310101995b7f83a9c2dfc823bf1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c9c3c6a504fc4e999ae3ff1d2c04fce7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式规定口腔VIP诊室的净尺寸、装修、门窗及安全私密等建筑设计要求，作为该功能房间详图的建筑专业指标表。",
+    "applicability": {
+      "scope": "口腔专科VIP诊室（单牙椅、四手操作诊疗空间）的建筑设计",
+      "conditions": "依据所属单元“口腔VIP诊室”（编号68）及说明，房间需容纳一名医生与一名护士共同操作并设置牙椅；表中指标为该房间的建筑要求，非全院通用标准。",
+      "evidence_ids": [
+        "0162-0004",
+        "0161-0003",
+        "0161-0005"
+      ]
+    },
+    "headers": {
+      "structure": "两列单层表头；左列为要求类别，右列为规格内容；“净尺寸”“装修”为跨两行的合并单元格，右列对应两条子项。",
+      "columns": [
+        {
+          "level": 1,
+          "label": "建筑要求"
+        },
+        {
+          "level": 1,
+          "label": "规格"
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "建筑要求",
+          "label": "净尺寸",
+          "row_span": 2
+        },
+        {
+          "column": "建筑要求",
+          "label": "装修",
+          "row_span": 2
+        }
+      ]
+    },
+    "rows": [
+      {
+        "建筑要求": "净尺寸",
+        "规格": "开间×进深：3500×6100",
+        "sub_items": [
+          "开间×进深：3500×6100"
+        ],
+        "row_span": 2,
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "建筑要求": "净尺寸（续行，合并单元格）",
+        "规格": "面积：21 m²，高度：不小于2.6 m",
+        "sub_items": [
+          "面积：21 m²",
+          "高度：不小于2.6 m"
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "建筑要求": "装修",
+        "规格": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "sub_items": [
+          "墙地面材料应便于清扫、擦洗，不污染环境"
+        ],
+        "row_span": 2,
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "建筑要求": "装修（续行，合并单元格）",
+        "规格": "顶棚应采用吸声材料",
+        "sub_items": [
+          "顶棚应采用吸声材料"
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "建筑要求": "门窗",
+        "规格": "—",
+        "cell_state": "原表以破折号“—”占位，未给出具体要求",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "建筑要求": "安全私密",
+        "规格": "—",
+        "cell_state": "原表以破折号“—”占位，未给出具体要求",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "表中未标注单位，数值3500×6100按建筑制图惯例推断为mm",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "请求标注 continuation=false，图面未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "口腔VIP诊室净开间×进深为3500×6100，净面积21 m²，净高不小于2.6 m。",
+      "墙面与地面材料“应”便于清扫、擦洗且不污染环境，满足口腔诊疗的清洁与感控需求。",
+      "顶棚“应”采用吸声材料，用于控制牙椅设备噪声与室内混响。",
+      "门窗、安全私密两项在本表中以“—”表示，未提出专门指标。",
+      "房间需为牙椅预留电源、上下水、正压气体、负压气体、数据传输等条件，并按一名医生加一名护士四手操作组织空间（来自关联说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”与“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.256
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子项：开间×进深：3500×6100（表中未写单位）。",
+        "region": [
+          0.212,
+          0.256,
+          0.816,
+          0.274
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子项：面积：21 m²，高度：不小于2.6 m。",
+        "region": [
+          0.212,
+          0.274,
+          0.816,
+          0.288
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第一子项：墙地面材料应便于清扫、擦洗，不污染环境。",
+        "region": [
+          0.212,
+          0.288,
+          0.816,
+          0.303
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子项：顶棚应采用吸声材料。",
+        "region": [
+          0.212,
+          0.303,
+          0.816,
+          0.317
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列为“—”。",
+        "region": [
+          0.212,
+          0.317,
+          0.816,
+          0.331
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列为“—”。",
+        "region": [
+          0.212,
+          0.331,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”左列单元格各跨两行，与右列两条子项对应（合并单元格）。",
+        "region": [
+          0.212,
+          0.256,
+          0.32,
+          0.317
+        ],
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      },
+      {
+        "statement": "说明：室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深3500×6100的单位推断为mm，即3.5 m×6.1 m。",
+        "basis": "建筑详图尺寸惯例及与面积21 m²的量级一致性。",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "3.5 m×6.1 m=21.35 m²，表中“21 m²”为取整后的净面积指标，二者基本吻合。",
+        "basis": "表中开间进深与面积数值计算比对。",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "本表为“68. 口腔VIP诊室”单元的建筑要求表，适用于单牙椅四手操作诊室。",
+        "basis": "单元标题、unit_id关联及说明文字。",
+        "evidence_ids": [
+          "0161-0003",
+          "0161-0005",
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“—”推断为该表未对门窗、安全私密提出专项要求，而非数值为零或禁止设置。",
+        "basis": "同类房间指标表中破折号的常见用法；原表未另加注释。",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "顶棚吸声与墙地面易清洁要求推断与牙椅设备噪声控制及诊疗感控相关。",
+        "basis": "表内装修条文与说明中牙椅诊疗用途的结合。",
+        "evidence_ids": [
+          "0162-0004",
+          "0161-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表格名称与编号，table_title、table_number 置空。",
+        "cell": "表题位置",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“3500×6100”未在表中标注单位，mm为推断值。",
+        "cell": "净尺寸—开间×进深",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”为“—”，无法确认是“无特殊要求”还是内容在他处另行规定。",
+        "cell": "门窗、安全私密行规格列",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      },
+      {
+        "statement": "面积21 m²与3500×6100计算值21.35 m²存在取整差异，原表未说明取舍规则。",
+        "cell": "净尺寸—面积",
+        "evidence_ids": [
+          "0162-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“口腔VIP诊室”（单元68）的建筑要求表，两列结构“建筑要求/规格”，其中净尺寸与装修为跨两行合并单元格。净尺寸：开间×进深3500×6100（单位推断为mm），面积21 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗与安全私密均以“—”占位，未列专项指标（推断为无特殊要求）。关联说明指出该诊室面向特殊患者，设专业牙椅，按一名医生与一名护士四手操作考虑空间，并需预留电源、上下水、正压气体、负压气体及数据传输条件。表中“应”为约束性表述，予以保留；尺寸单位mm、面积取整及“—”含义均为标注明确的推断。"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "2b97d105c510425ac4976d1e9a88ab96d304049ab361a5c4de2f8e33caacc1c5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0161-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e38a929dbd6f13d034102acb",
+      "title": "病房布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0161-0004",
+      "page": 161,
+      "bbox": [
+        0.156,
+        0.524,
+        0.655,
+        0.815
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0161-0004.png",
+        "dpi": 216,
+        "width": 892,
+        "height": 736,
+        "sha256": "5b504c6f1226860c5018cbc32a2d9fe4b2d367e6e422260e884ce4be26b8372c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0161.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0ed7be8c4a8c1e75c05156878dc254fc720ba7913d35ee2478a43c0179bb5df7"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面带比例尺与编号分区（1-7），可提取护理单元房间布置与流线，需高清识别细部。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

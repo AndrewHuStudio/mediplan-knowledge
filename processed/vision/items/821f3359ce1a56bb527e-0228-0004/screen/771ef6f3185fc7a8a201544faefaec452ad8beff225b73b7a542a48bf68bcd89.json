@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "771ef6f3185fc7a8a201544faefaec452ad8beff225b73b7a542a48bf68bcd89",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:57+00:00",
+  "id": "821f3359ce1a56bb527e-0228-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f78cad3577f3975534615893",
+      "title": "体检备餐间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0228-0004",
+      "page": 228,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0228-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "ff428d3c29b618d045d917ab2e7490cfd6ff9d02644f55ae85f65f8ab1788e21"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0228.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8872554869ae4521b4eb82338aaf826a0e236af32c08c5a15709348ed2dce564"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0227-0005",
+      "page": 227,
+      "unit_id": "f78cad3577f3975534615893",
+      "bbox": [
+        0.204,
+        0.23,
+        0.792,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:体检备餐间是用于体检后套餐准备、发放的场所。备餐是厨房供餐、餐厅服务之中不可少的功能。可提供体检套餐，也可提供饮水、咖啡等服务。"
+    },
+    {
+      "id": "0227-0003",
+      "page": 227,
+      "unit_id": "f78cad3577f3975534615893",
+      "bbox": [
+        0.151,
+        0.122,
+        0.287,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "100. 体检备餐间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表给出2000×3500、7㎡、净高≥2.6m及墙地面易清洁、顶棚防潮等约束，合并单元格需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c052dcded1c3490fb8c5d3c5e90de35f",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

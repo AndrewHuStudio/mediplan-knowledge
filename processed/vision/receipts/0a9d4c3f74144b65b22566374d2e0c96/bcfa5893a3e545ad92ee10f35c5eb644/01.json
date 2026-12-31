@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:08.337135+00:00",
+    "elapsed_s": 22.604,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-10c13c54-54ab-9e3e-982c-0ecd3822ed73",
+    "usage": {
+      "prompt_tokens": 9622,
+      "total_tokens": 11296,
+      "completion_tokens": 1674,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2668,
+        "text_tokens": 6954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 445
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611470683905863296e93ae3bXv9lifl",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/bcfa5893a3e545ad92ee10f35c5eb644",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-10c13c54-54ab-9e3e-982c-0ecd3822ed73\",\"object\":\"chat.completion\",\"created\":1796557628,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to judge 18 items. Tables with merged cells, not reviewed against page, containing professional content → enhance for A-grade tables (building requirements, equipment lists, MEP requirements). Header tables (空间类别/房间名称/房间编码) are simple metadata; grade B or C? These carry room coding and classification — modest value. Typically header info card tables are simple; could be B skip since transcription matches thumbnail. But merged=true and reviewed_against_page=false. Guidance: \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". Header tables have merged cells but content is trivial metadata (room name, code). Could grade B and skip with reason simple content fully visible in thumbnail. Hmm, but policy says merged → enhance if professional content. Room code is design-relevant classification but minimal. I'd grade B skip for headers, noting content simple and legible.\\n\\nActually safer: header tables grade B, action skip, reason: 仅为房间类别/编码表头，信息简单且缩略图可核对，无复杂设计指标。\\n\\nS02 building requirements: A enhance (dimensions 8000×3500, 28m², height≥2.6, finishes).\\nS03 equipment list: A enhance.\\nS04 MEP: A enhance.\\nS05 header: B skip.\\nS06 plan drawing: A enhance.\\nS07 header B skip.\\nS08 building req A enhance.\\nS09 equipment A enhance.\\nS10 MEP A enhance.\\nS11 header B skip.\\nS12 plan A enhance.\\nS13 header B skip.\\nS14 building req A enhance (door lock safety).\\nS15 equipment A enhance.\\nS16 MEP A enhance.\\nS17 header B skip.\\nS18 header B skip.\\n\\nNote S02 dimension mismatch: 8000×3500=28m² ok. S08 10000×6500=65 ok.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别与房间编码表头（一般诊疗/装备及环境，R1230103），信息量少且缩略图文字清晰可核对，无尺寸或工艺指标。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表含净尺寸8000×3500、面积28㎡、净高不小于2.6m及装修防滑吸声等约束，属合并单元格专业表格，需高清复核数值。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"患者活动室家具设备清单含长桌4张600×1200、座椅7、报刊架2、水池及开水器电视等配置数量，合并表头需高清提取核对。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表给出照度300lx、色温3300~5300K、显色指数≥80、插座6个、温湿度及自然通风等关键指标，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"表头仅标明空间类别（一般诊疗/空间及行为）与编码R1230203，内容简单且与缩略图一致，无实质设计参数。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"儿童活动室平面布局图标注6500×10000、65㎡及阅读区/游戏区分区、玩具架滑梯跷跷板、投屏位距地1400等布置尺寸，需高清识别。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅房间名称与编码R1230203，缩略图可完整核对，无设计指标。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表载开间×进深10000×6500、面积65㎡、高度≥2.6m及墙地面顶棚做法，为设计约束型合并表格，需高清复核。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"儿童活动室装备清单列矮柜、滑梯、跷跷板、小桌椅3、玩具架、低位软座及投影设备数量，是配置依据，需高清提取。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表含网络接口1、照度300lx、色温与显色指数、插座2、湿度30~60%、温度18~26℃及自然通风建议，合并表头需复核。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为小型哺乳室空间类别与编码R1250102表头，信息简单、缩略图可核对，不含尺寸或设备内容。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"小型哺乳室平面详图标注2000×2000、4㎡、800通行尺寸及壁挂折叠护理台、哺乳椅、婴儿车停放位、呼叫距地700、男士禁入等布置要求。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅房间名称与编码R1250102，内容可与缩略图直接核对，无专业指标。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出2000×2000、4㎡、净高≥2.6m及门内反锁、应急外部可开启等安全约束，属关键设计条件，需高清复核。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"哺乳室装备清单含壁挂折叠式婴儿护理台、婴儿安全座椅、直径300垃圾桶、洗手盆配防水板纸巾盒镜子等配置备注，需高清提取。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电表含呼叫接口1、照度300lx、色温显色指数、插座2、上下水混水器及冬夏温度与机械排风、新风外窗要求，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"心肺复苏室空间类别（治疗处置/空间及行为）与编码R2010103表头，信息简单且缩略图清晰，无设计参数。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅治疗处置类别与编码R2010103，可与缩略图核对，不含实质设计信息。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9622,\"total_tokens\":11296,\"completion_tokens\":1674,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2668,\"text_tokens\":6954},\"completion_tokens_details\":{\"reasoning_tokens\":445}}}",
+  "prompt_hash": "311e35bcb4cd81b68f95d8d25c14003fd19669674e48799c280912c096d66323",
+  "request_model": "qwen4-max"
+}

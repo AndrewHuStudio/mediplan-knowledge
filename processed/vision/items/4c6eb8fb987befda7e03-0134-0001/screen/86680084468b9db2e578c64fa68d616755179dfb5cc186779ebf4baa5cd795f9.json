@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "86680084468b9db2e578c64fa68d616755179dfb5cc186779ebf4baa5cd795f9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0134-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f09be929488508bbd53abcb9",
+      "title": "维伦纽夫·德阿斯克私立医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0134-0001",
+      "page": 134,
+      "bbox": [
+        0.214,
+        0.062,
+        0.942,
+        0.366
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0134-0001.png",
+        "dpi": 216,
+        "width": 1301,
+        "height": 769,
+        "sha256": "96889cda2419951ec46a99cf757be1743e17f31bc78c41f5b90f9b1a6e59c4d1"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0134.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f6fe9ccf453285fbad00e11d954edaf8036efc88702cec12a472f1f6520fc06f"
+      },
+      "captions": [
+        "剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0134-0008",
+      "page": 134,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.648,
+        0.703,
+        0.945,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "丹麦医院建筑师率先为20世纪50年代流行的庞大、高层模型开发了替代类型。水平组织结构被取代，并快速传到其他国家。现存于日德兰半岛科灵的医院就是一个典型例子:中央街道连接三个街区，每个街区围绕一个中央庭院，一边是病房，另一边是医疗部门。丹麦政府在考虑重新分配卫生健康设施的过程中，选择将集中、相对较大的医院与卫生中心网络结合的策略。科灵已被指定为一个集中高端医"
+    },
+    {
+      "id": "0134-0005",
+      "page": 134,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.035,
+        0.733,
+        0.236,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Extension Kolding Hospital"
+    },
+    {
+      "id": "0134-0004",
+      "page": 134,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.035,
+        0.714,
+        0.169,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "科灵医院扩建工程"
+    },
+    {
+      "id": "0134-0006",
+      "page": 134,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.035,
+        0.75,
+        0.091,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "丹麦科灵"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "科灵医院剖面清楚表达高层病房塔楼与低层医院街/医技裙房的关系及中庭采光，值得高清提取层高与空间连接。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

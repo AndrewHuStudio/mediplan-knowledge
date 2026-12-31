@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "signature": "95d229caa261908f59573aa88c7f7cc8c147e82cf15a9e9dd5e60074d676ff8a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:27:53+00:00",
+  "id": "821f3359ce1a56bb527e-0224-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "title": "维修间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0224-0005",
+      "page": 224,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0224-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "8092cd44053234e00f34f5b014a2b34f6a04c2fa9d57ad374966771b4b7c33f4"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0224.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7251852a3b2986617386f4b2c9562445863efebb50e403d87a3160bb42b05bb7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0223-0005",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:维修间用于医院内设备设施的维修，需注意换气排风，控制粉尘及设备污染。根据维修内容，可灵活调整维修工具、设施。如:钻孔操作需配备台钻，用于呼吸机维护调试需增设氧气、正压。需控制维修产生的噪声。房间应设置消毒设施。"
+    },
+    {
+      "id": "0223-0003",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.24,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "98. 维修间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "27e13608e41efc8f46942929621192b617aab99ab693fb93e8b55b8df1904ea7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4e97d657cb084e039e8c19448d77f692",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "维修间装备清单",
+    "table_number": null,
+    "table_purpose": "列出医院维修间内应配置的家具与设备名称、数量、规格尺寸及备注要求，供房间装备配置与采购、设计布置参考。",
+    "applicability": "适用于医院内用于设备设施维修的维修间（图册功能房间编号98. 维修间）；具体工具设施可根据维修内容灵活调整。",
+    "headers": {
+      "level_1": [
+        {
+          "text": "装备清单",
+          "span_columns": 2,
+          "note": "合并表头，下设类别列与名称列"
+        },
+        {
+          "text": "数量",
+          "span_columns": 1
+        },
+        {
+          "text": "规格",
+          "span_columns": 1
+        },
+        {
+          "text": "备注",
+          "span_columns": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "装备清单",
+          "text": "（类别列，无表头文字）",
+          "values": [
+            "家具",
+            "设备"
+          ]
+        },
+        {
+          "parent": "装备清单",
+          "text": "（装备名称列，无表头文字）"
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "类别",
+          "value": "家具",
+          "row_span": 10,
+          "note": "含2行空白行"
+        },
+        {
+          "column": "类别",
+          "value": "设备",
+          "row_span": 3,
+          "note": "含2行空白行"
+        },
+        {
+          "column": "表头",
+          "value": "装备清单",
+          "col_span": 2
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "办公桌",
+        "quantity": 4,
+        "specification": "600×1100",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": 4,
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "资料柜",
+        "quantity": 3,
+        "specification": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "储物柜",
+        "quantity": 4,
+        "specification": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "维修台",
+        "quantity": 2,
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": 4,
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": 1,
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": 1,
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": 4,
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空白行"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空白行"
+      }
+    ],
+    "units": {
+      "数量": "件/个（表中未标单位，按计数理解）",
+      "规格": "表中未标注单位；按图册惯例推断为毫米(mm)",
+      "直径类规格": "表中未标注单位；推断为毫米(mm)"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": null
+    },
+    "design_knowledge": [
+      "维修间家具配置以4人工作位为基准：办公桌4、座椅4、圆凳4、工作站4。",
+      "维修台2台，规格未在表中给定（以“—”表示），备注尺寸根据产品型号确定。",
+      "资料柜3个、储物柜4个，规格均为900×450×1850，用于资料与维修物料存放。",
+      "洗手盆1个（500×450×800），配防水板、纸巾盒、洗手液，镜子为可选项。",
+      "垃圾桶1个，直径300。",
+      "工作站规格600×500×950，包含显示器、主机、打印机。",
+      "多项家具备注“尺寸根据产品型号”，表明表中规格为参考值，实际以选型产品为准。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值单位应为毫米(mm)，如办公桌600×1100、柜体900×450×1850符合常规家具毫米尺寸。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "办公桌、座椅、圆凳、工作站数量均为4，推断该维修间按4个维修工作位配置。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆及防水板、洗手液配置与正文“房间应设置消毒设施”“控制粉尘及设备污染”要求相呼应。",
+        "evidence_ids": [
+          "0224-0005",
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "维修台规格以“—”留空，结合正文可灵活调整维修工具的说明，推断其尺寸随维修内容（如台钻等）选型确定。",
+        "evidence_ids": [
+          "0224-0005",
+          "0223-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未在图面标注表名与编号，表题“维修间装备清单”系依据表头“装备清单”与所属房间单元推定。",
+        "evidence_ids": [
+          "0224-0005",
+          "0223-0003"
+        ]
+      },
+      {
+        "statement": "规格列单位未在表中标注，mm为推断。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "圆凳380、垃圾桶300仅给单值并备注“直径”，其高度未给出。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具类2行、设备类2行为空白预留行，用途不明。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单（合并2列）｜数量｜规格｜备注”，装备清单下分类别列（家具、设备）与名称列。",
+        "evidence_ids": [
+          "0224-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "statement": "家具-办公桌：数量4，规格600×1100，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-座椅：数量4，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-资料柜：数量3，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-储物柜：数量4，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-维修台：数量2，规格为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-圆凳：数量4，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-洗手盆：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具-垃圾桶：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "设备-工作站：数量4，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      },
+      {
+        "statement": "家具类别合并单元格含8个填写行和2个空白行；设备类别合并单元格含1个填写行和2个空白行。",
+        "evidence_ids": [
+          "0224-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "维修间用于医院内设备设施的维修，需注意换气排风，控制粉尘及设备污染。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "根据维修内容，可灵活调整维修工具、设施；如钻孔操作需配备台钻，用于呼吸机维护调试需增设氧气、正压。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "需控制维修产生的噪声；房间应设置消毒设施。",
+        "evidence_ids": [
+          "0223-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号为“98. 维修间”。",
+        "evidence_ids": [
+          "0223-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间图册第98项“维修间”的装备清单（第224页），表头为装备清单（分家具/设备类别与名称两列）、数量、规格、备注。家具类配置：办公桌4（600×1100）、座椅4（526×526，带靠背、可升降、可移动）、资料柜3与储物柜4（均900×450×1850）、维修台2（规格“—”）、圆凳4（直径380）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、垃圾桶1（直径300）；设备类配置工作站4（600×500×950，含显示器、主机、打印机）。多项备注“尺寸根据产品型号”，规格为参考值。规格单位未标注，推断为毫米；按桌、椅、凳、工作站均为4推断为4人维修工作位配置（推断）。配套正文说明维修间用于院内设备设施维修，需注意换气排风、控制粉尘与设备污染及噪声，房间应设置消毒设施，并可根据维修内容灵活增设台钻、氧气、正压等设施。表中家具与设备类别各留有空白行。"
+  }
+}

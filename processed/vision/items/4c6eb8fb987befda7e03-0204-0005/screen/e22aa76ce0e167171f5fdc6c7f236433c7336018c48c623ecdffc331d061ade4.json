@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "e22aa76ce0e167171f5fdc6c7f236433c7336018c48c623ecdffc331d061ade4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0204-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0204-0005",
+      "page": 204,
+      "bbox": [
+        0.595,
+        0.236,
+        0.942,
+        0.382
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0204-0005.png",
+        "dpi": 216,
+        "width": 621,
+        "height": 369,
+        "sha256": "f2f80b07e8777700c467a861faf01d35aba7d7bc096eeed9b9dc1030f7b1d19f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0204.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "94e32b3cbef18193184ef89365b3161fe6f21be9a77afc80f0149f46f369acf1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0204-0004",
+      "page": 204,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.593,
+        0.184,
+        0.943,
+        0.226
+      ],
+      "origin": "source_transcription",
+      "text": "内部玻璃廊道的景观 | 立面细节 | 木材和天然石材是内部空间的主要材料 | 综合大楼和前楼的外观，托尼·克拉格的艺术作品 | 餐厅"
+    },
+    {
+      "id": "0204-0009",
+      "page": 204,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.341,
+        0.702,
+        0.638,
+        0.841
+      ],
+      "origin": "source_transcription",
+      "text": "止病人和来访者迷路的关键因素。此外，医院街设有问询台提供服务，富有人情味。这家医院的设计目标之一是减少使用不可持续的技术，尤其是对化石能源的依赖。地热能是欧洲发电厂中使用最多的能源之一，该建筑使用地热能解决了建筑总能源消耗的40%。"
+    },
+    {
+      "id": "0204-0007",
+      "page": 204,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.035,
+        0.702,
+        0.329,
+        0.799
+      ],
+      "origin": "source_transcription",
+      "text": "尔·安德列松（Birgir Andrésson）设计。普通病房是黑色的，儿童病房镶嵌着橡木板，医院街主要使用木材。在建筑的两翼，采用同样的策略对不同功能区进行细分。"
+    },
+    {
+      "id": "0204-0008",
+      "page": 204,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.035,
+        0.805,
+        0.33,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "医院街设计成公共大道，包括从教堂到理发店的各种设施；其次，半公共街道从医院街延伸出分支，左侧是治疗区，右侧是病房区的入口大厅。艺术装置的置入使整体布局更加清晰，有助于寻路，是防"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "综合楼外观与艺术雕塑照片，属形象展示，无空间组织或设施配置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

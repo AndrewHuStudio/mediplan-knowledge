@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "c8be034205a81a6807a4c2028f9e3f61bd6c157217cd124c32f4730d4d8da7fd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0261-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5426b480fcc766daf94529af",
+      "title": "癌症治疗中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0261-0002",
+      "page": 261,
+      "bbox": [
+        0.049,
+        0.404,
+        0.649,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0261-0002.png",
+        "dpi": 216,
+        "width": 1073,
+        "height": 711,
+        "sha256": "82348a95e4749a649acbc000c2a1ceb66be7fa702d37b0c4e13cdc1b166971dd"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0261.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6233a5704893bf9f185138e921f9208a75122eba1afd46afa9f1574dd34d11ac"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0261-0004",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.049,
+        0.714,
+        0.343,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "分出两个庭院，每个庭院由两个相似但面宽很窄的建筑进行围合。"
+    },
+    {
+      "id": "0261-0006",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.355,
+        0.714,
+        0.651,
+        0.791
+      ],
+      "origin": "source_transcription",
+      "text": "在覆层后面，小心翼翼地不让任何东西扰乱它们简单的几何形状。白色也是建筑内部装饰的主要颜色，但地板和窗框由坚固的竹子制成。"
+    },
+    {
+      "id": "0261-0008",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.662,
+        0.714,
+        0.957,
+        0.771
+      ],
+      "origin": "source_transcription",
+      "text": "比实际厚得多。该咨询中心位于一家医院旁边，并对医院提供的干预性治疗和为患者提供的治疗参考框架表示认可与肯定。"
+    },
+    {
+      "id": "0261-0005",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.048,
+        0.756,
+        0.345,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "不同的屋顶高度，形成了不同等级的斜坡。白色是建筑内外的主色调，所有的外立面都覆盖着白色的水平条纹纤维水泥木板，唯一的例外是入口部分，它覆盖着狭窄的垂直木板。这些也用于所有面向内部庭院的山墙，目的是给来访者提供一个温暖的氛围。整个屋顶覆盖着与外立面相同的白板；建筑师将排水沟和雨水管隐藏"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "庭院木饰面山墙外观照片，属材质与氛围展示，庭院围合关系已由平面图纸表达。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

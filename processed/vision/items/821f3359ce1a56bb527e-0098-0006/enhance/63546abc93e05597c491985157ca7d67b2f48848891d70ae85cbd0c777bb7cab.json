@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "signature": "63546abc93e05597c491985157ca7d67b2f48848891d70ae85cbd0c777bb7cab",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:04:31+00:00",
+  "id": "821f3359ce1a56bb527e-0098-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "title": "早期发展治疗室（含培训）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0098-0006",
+      "page": 98,
+      "bbox": [
+        0.212,
+        0.593,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0098-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 622,
+        "sha256": "9b6fba2b8113c051270225e419195e3888046731476d6a464e03e7eb5b434d35"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0098.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4e727a473767d24706d2f4cdab6eaddc7db1654455f476347655f6e765aee5e7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0097-0005",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:早期综合发展治疗室包含喂养、感知、言语、运动、依恋等治疗项目，同时需要预留培训教育条件。将心理治疗原理同时应用于多人组中进行团体心理治疗（Group Psychotherapy），通过他们之间的互动和相互影响达到心理治疗目的。通常情况下由一位或两位团体治疗师主持一个小组的治疗。座位不分主次，随意入座，以创造放松的氛围。"
+    },
+    {
+      "id": "0097-0003",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.15,
+        0.122,
+        0.396,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "38. 早期发展治疗室（含培训）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ebbc76ade507861d34723d15e5f662a7e5a4db0b13d9146c02bc80cd8fba33ad",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b3d8736ce3224277a4a869ada7e309c8",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "早期发展治疗室（含培训）机电要求表",
+    "table_number": null,
+    "table_purpose": "以表格形式列出早期发展治疗室（含培训）所需的机电（医疗气体、弱电、强电、给排水、暖通）配置项目、数量、规格及备注，作为该功能房间机电设计与装备配置的指标依据。",
+    "applicability": {
+      "room": "早期发展治疗室（含培训）",
+      "catalog_item_number": "38",
+      "scope": "医疗建筑功能房间详图中的单间机电配置要求；表中指标针对本房间类型，非全院通用要求。",
+      "conditions": "表中“—”表示该项无数量/规格要求或未作规定；备注中出现“或综合布线”“宜优先采用自然通风”等选择性、推荐性表述。"
+    },
+    "headers": {
+      "level_1": [
+        {
+          "title": "机电要求",
+          "colspan": 2,
+          "note": "该表头下分为两列：左侧为机电专业分类（纵向合并单元格），右侧为具体项目名称"
+        },
+        {
+          "title": "数量",
+          "colspan": 1
+        },
+        {
+          "title": "规格",
+          "colspan": 1
+        },
+        {
+          "title": "备注",
+          "colspan": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "机电要求",
+          "title": "专业分类（医疗气体／弱电／强电／给排水／暖通）",
+          "merged_cells": true
+        },
+        {
+          "parent": "机电要求",
+          "title": "项目名称",
+          "merged_cells": false
+        }
+      ],
+      "merge_notes": [
+        "“医疗气体”纵向合并 3 行（氧气、负压、正压）",
+        "“弱电”纵向合并 4 行（网络接口、电话接口、电视接口、呼叫接口）",
+        "“强电”纵向合并 3 行（照明、电插座、接地）",
+        "“给排水”纵向合并 2 行（上下水、地漏）",
+        "“暖通”纵向合并 3 行（湿度/%、温度/℃、净化）",
+        "暖通三行的“数量”与“规格”两列横向合并为一个单元格，分别填写 30～60、18～26、—"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "4",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "cell_note": "数量与规格列合并，数值 30～60 填写于合并单元格内",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cell_note": "数量与规格列合并，数值 18～26 填写于合并单元格内",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "cell_note": "数量与规格列合并，合并单元格内为 —",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": null,
+        "note": "表中未标注计量单位（如个、处、组），仅为数字 4、6、1"
+      },
+      {
+        "field": "照度",
+        "unit": "lx"
+      },
+      {
+        "field": "色温",
+        "unit": "K"
+      },
+      {
+        "field": "显色指数",
+        "unit": null,
+        "note": "无量纲，表述为“不低于80”"
+      },
+      {
+        "field": "电压",
+        "unit": "V"
+      },
+      {
+        "field": "频率",
+        "unit": "Hz"
+      },
+      {
+        "field": "湿度",
+        "unit": "%"
+      },
+      {
+        "field": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本表为完整的机电要求表，未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "早期发展治疗室（含培训）不设医疗气体终端：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”。",
+      "弱电配置以网络为主：网络接口 4 个，规格 RJ45；电话接口数量“—”，规格 RJ11，备注“或综合布线”；电视接口、呼叫接口均为“—”。",
+      "照明质量指标：照度 300 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "强电配电插座 6 个，220 V、50 Hz，备注为五孔插座；接地项数量与规格为“—”。",
+      "给排水设 1 处上下水，规格为“安装混水器”，用途备注为“洗手盆”；地漏为“—”。",
+      "暖通环境控制区间：相对湿度 30～60 %，温度 18～26 ℃；备注“宜优先采用自然通风”；净化要求为“—”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”下再分专业分类列与项目名称列。",
+        "region": [
+          0.212,
+          0.593,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“医疗气体”分类下三行分别为氧气(O)、负压(V)、正压(A)，数量与规格列均填“—”，备注列为空白。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.68
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”分类下网络接口行：数量 4，规格 RJ45，备注空白。",
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.7
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”分类下电话接口行：数量“—”，规格 RJ11，备注“或综合布线”。",
+        "region": [
+          0.212,
+          0.7,
+          0.816,
+          0.715
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”分类下电视接口、呼叫接口两行的数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.715,
+          0.816,
+          0.74
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“强电”分类下照明行：数量“—”，规格为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.212,
+          0.74,
+          0.816,
+          0.76
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“强电”分类下电插座行：数量 6，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.76,
+          0.816,
+          0.775
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“强电”分类下接地行：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.79
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“给排水”分类下上下水行：数量 1，规格“安装混水器”，备注“洗手盆”。",
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.805
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“给排水”分类下地漏行：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.805,
+          0.816,
+          0.818
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”分类下湿度/%行，数量与规格两列合并为一个单元格，内填 30～60，备注空白。",
+        "region": [
+          0.212,
+          0.818,
+          0.816,
+          0.83
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”分类下温度/℃行，数量与规格两列合并为一个单元格，内填 18～26，备注“宜优先采用自然通风”。",
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.838
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”分类下净化行，数量与规格两列合并单元格内为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.838,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "该房间条目名称为“38. 早期发展治疗室（含培训）”。",
+        "evidence_ids": [
+          "0097-0003"
+        ]
+      },
+      {
+        "statement": "说明指出：早期综合发展治疗室包含喂养、感知、言语、运动、依恋等治疗项目，同时需要预留培训教育条件。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "说明指出：将心理治疗原理同时应用于多人组中进行团体心理治疗（Group Psychotherapy），通过他们之间的互动和相互影响达到心理治疗目的。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "说明指出：通常情况下由一位或两位团体治疗师主持一个小组的治疗；座位不分主次，随意入座，以创造放松的氛围。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表所属房间为“早期发展治疗室（含培训）”，表本身未印房间名，依据同单元条目标题与页面归属判断。",
+        "evidence_ids": [
+          "0097-0003",
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体三项均为“—”，可推断该房间按非侵入性、非生命支持类治疗空间考虑，不需设置气体终端。",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "备注“洗手盆”与规格“安装混水器”组合，可推断该处上下水为供洗手盆使用的冷热水混合给水点，而非治疗用洗涤池。",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "4 个 RJ45 网络接口与 6 个五孔插座的配置，结合正文“预留培训教育条件”，可推断需支持培训示教、多媒体与移动设备用电用网。",
+        "evidence_ids": [
+          "0098-0006",
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "“宜优先采用自然通风”属推荐性措辞，可推断该房间允许以自然通风为主要通风方式，机械通风非强制。",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "净化项为“—”，可推断该房间无洁净等级要求，不按洁净用房设计。",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“数量”列未标注计量单位（个／处／组），4、6、1 的具体计量口径无法从表内确认。",
+        "cell": "数量列（网络接口、电插座、上下水行）",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "符号“—”的确切含义（不设置／无要求／由设计确定）表中未给出图例说明。",
+        "cell": "全表多处“—”单元格",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "“氧气(O)”括号内字符为字母 O 还是数字 0，图面字形接近“0”，无法完全确认。",
+        "cell": "医疗气体—氧气行 项目名称",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "备注列多行为空白，未填写内容，非“—”，其是否表示无备注无法确认。",
+        "cell": "备注列（氧气、负压、正压、网络接口、电视接口、呼叫接口、照明、接地、地漏、湿度、净化行）",
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      },
+      {
+        "statement": "本表未包含房间面积、平面尺寸、家具与设备清单，无法据此判断房间规模与布局。",
+        "cell": null,
+        "evidence_ids": [
+          "0098-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间详图中“38. 早期发展治疗室（含培训）”的机电要求表，表头为机电要求（下分专业分类与项目名称两级）、数量、规格、备注。医疗气体的氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电设网络接口 4（RJ45），电话接口数量“—”、规格 RJ11、备注“或综合布线”，电视接口与呼叫接口均为“—”；强电照明规格为照度 300 lx、色温 3300～5300 K、显色指数不低于 80，电插座 6 个（220 V、50 Hz，备注五孔），接地为“—”；给排水设上下水 1（安装混水器，备注洗手盆），地漏为“—”；暖通三行的数量与规格列合并，湿度 30～60 %、温度 18～26 ℃（备注“宜优先采用自然通风”）、净化“—”。关联正文说明该室含喂养、感知、言语、运动、依恋等治疗项目并需预留培训教育条件，采用团体心理治疗方式，通常由一至两位治疗师主持，座位不分主次、随意入座以营造放松氛围。推断部分：该房间不设医疗气体终端与净化要求，属非侵入性治疗与培训空间；上下水点为洗手盆冷热水混合供水；较多网络与插座配置用于支持培训示教设备；自然通风为推荐而非强制。数量列单位、“—”的确切含义及房间面积尺寸未在本表中给出。"
+  }
+}

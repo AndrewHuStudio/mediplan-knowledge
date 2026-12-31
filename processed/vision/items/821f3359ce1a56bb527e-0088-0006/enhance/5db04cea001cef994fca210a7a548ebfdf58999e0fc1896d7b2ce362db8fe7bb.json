@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "signature": "5db04cea001cef994fca210a7a548ebfdf58999e0fc1896d7b2ce362db8fe7bb",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:43+00:00",
+  "id": "821f3359ce1a56bb527e-0088-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "title": "注射室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0088-0006",
+      "page": 88,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0088-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "f6a9c8c56e3c9a7b5b0ee0a13e3985400d0a911e360510e2413fe7466c55fe39"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0088.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a0906e6636e3f1088e3cb32072a039aeb65b5b3db39968de9803e5b9d11e3b61"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0087-0005",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.204,
+        0.231,
+        0.783,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:注射室用于门急诊注射针剂药品。患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。"
+    },
+    {
+      "id": "0087-0003",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "33. 注射室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "02edf5ec616925c2fc102ebf7f25fd1aca0d747e69e2c50c07f035dd8593f35c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/82b66db2a3bc4b7cb45f19d4e86c93d5",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "注射室机电要求表（表题未在本页图面出现，据所属房间标题“33. 注射室”确定）",
+    "table_number": null,
+    "table_purpose": "以机电专业分类列出注射室所需的医疗气体、弱电、强电、给排水、暖通各项配置的数量、规格与备注要求，作为该功能房间的机电装备与设计条件清单。",
+    "applicability": {
+      "room": "注射室",
+      "scope": "门急诊注射针剂药品的治疗房间；患者自行或在他人帮助下进入，护士按医嘱依规范进行注射治疗（据关联正文说明）",
+      "conditions": [
+        "表中数值为该房间的机电配置指标，非面积或土建尺寸指标",
+        "“—”单元格表示该项未列出数量或规格要求"
+      ],
+      "source": "books/医疗功能房间详图3.pdf 第88页表格；房间说明见第87页"
+    },
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "colspan": 2,
+          "note": "合并表头，下分“专业类别”与“具体项目”两列；两子列在原表中无独立表头文字"
+        },
+        {
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "机电要求",
+          "label": null,
+          "semantic_role": "专业类别（医疗气体、弱电、强电、给排水、暖通），纵向合并单元格"
+        },
+        {
+          "parent": "机电要求",
+          "label": null,
+          "semantic_role": "具体机电项目名称"
+        }
+      ],
+      "column_count": 5
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "cells_state": null
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "3",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "cells_state": null
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "cells_state": null
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "cells_state": "备注单元格空白"
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "cells_state": "数量与规格列之间未见分隔线，数值“30～60”位于合并单元格内；备注单元格空白"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cells_state": "数量与规格列之间未见分隔线，数值“18～26”位于合并单元格内"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": "需采用一定的消毒方式，如紫外线灯",
+        "cells_state": "数量与规格列之间未见分隔线，“—”位于合并单元格内"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx",
+        "value": "300"
+      },
+      {
+        "item": "色温",
+        "unit": "K",
+        "value": "3300～5300"
+      },
+      {
+        "item": "显色指数",
+        "unit": null,
+        "value": "不低于80"
+      },
+      {
+        "item": "电压",
+        "unit": "V",
+        "value": "220"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz",
+        "value": "50"
+      },
+      {
+        "item": "湿度",
+        "unit": "%（列于项目名“湿度/%”）",
+        "value": "30～60"
+      },
+      {
+        "item": "温度",
+        "unit": "℃（列于项目名“温度/℃”）",
+        "value": "18～26"
+      },
+      {
+        "item": "数量",
+        "unit": "原表未标注计量单位（个/处）",
+        "value": "1、3"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本页图面未见“续表”标签或表编号；表格是否为注射室装备清单的续表无法从证据确认"
+    },
+    "design_knowledge": [
+      "注射室机电要求按医疗气体、弱电、强电、给排水、暖通五类组织。",
+      "医疗气体氧气(O)、负压(V)、正压(A)的数量与规格均为“—”，即该房间未提出医用气体终端配置要求。",
+      "弱电配置网络接口1个，规格RJ45；电话接口规格RJ11，备注“或综合布线”，数量“—”；电视接口、呼叫接口均为“—”。",
+      "照明要求照度300 lx、色温3300～5300 K、显色指数不低于80。",
+      "电插座3个，220 V、50 Hz，备注五孔；接地项数量与规格为“—”。",
+      "给排水设上下水1处，规格为安装混水器，用途备注为洗手盆；地漏为“—”。",
+      "暖通控制指标：湿度30～60%，温度18～26℃，并“宜优先采用自然通风”。",
+      "净化项规格为“—”，但备注要求“需采用一定的消毒方式，如紫外线灯”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列为跨两子列的合并表头“机电要求”，其余表头依次为“数量”“规格”“备注”。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "“医疗气体”类别纵向合并，含氧气(O)、负压(V)、正压(A)三行，数量与规格均记为“—”，备注列空白。",
+        "region": [
+          0.212,
+          0.625,
+          0.816,
+          0.68
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "弱电类“网络接口”行：数量1，规格RJ45，备注空白。",
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.7
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "弱电类“电话接口”行：数量“—”，规格RJ11，备注“或综合布线”。",
+        "region": [
+          0.212,
+          0.7,
+          0.816,
+          0.715
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "弱电类“电视接口”“呼叫接口”两行数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.715,
+          0.816,
+          0.74
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "强电类“照明”行规格为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，数量为“—”。",
+        "region": [
+          0.212,
+          0.74,
+          0.816,
+          0.76
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "强电类“电插座”行：数量3，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.76,
+          0.816,
+          0.775
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "强电类“接地”行数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.79
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "给排水类“上下水”行：数量1，规格“安装混水器”，备注“洗手盆”；“地漏”行数量与规格为“—”。",
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.815
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "暖通类“湿度/%”行数值为30～60，“温度/℃”行数值为18～26且备注“宜优先采用自然通风”，“净化”行数值为“—”且备注“需采用一定的消毒方式，如紫外线灯”。",
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.845
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行在“数量”与“规格”列之间未绘制竖向分隔线，数值居中于两列合并区域。",
+        "region": [
+          0.29,
+          0.815,
+          0.6,
+          0.845
+        ],
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "注射室用于门急诊注射针剂药品；患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。",
+        "evidence_ids": [
+          "0087-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在资料中的条目名称为“33. 注射室”。",
+        "evidence_ids": [
+          "0087-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为注射室的机电（设备）要求清单，与该房间的家具/装备清单及平面详图配套使用。",
+        "evidence_ids": [
+          "0088-0006",
+          "0087-0003"
+        ]
+      },
+      {
+        "statement": "表中“—”推断为该项不设置或无明确数量/规格要求（如医用气体终端、电视与呼叫接口、地漏），而非数据缺失。",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "“净化”规格为“—”而备注要求消毒方式，推断该房间不要求净化空调等级，但需设置紫外线灯等空气/表面消毒措施。",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "上下水1处、备注洗手盆并安装混水器，推断注射室内应设一处带冷热水混合的洗手盆，用于注射操作前后的手卫生。",
+        "evidence_ids": [
+          "0088-0006",
+          "0087-0005"
+        ]
+      },
+      {
+        "statement": "温度备注“宜优先采用自然通风”推断该房间宜具备可开启外窗或自然通风条件，机械通风为次选。",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "本页图面未出现表题与表编号，表格名称依所属房间条目推定，正式表号无法确认。",
+        "cell": "表题/表号",
+        "evidence_ids": [
+          "0088-0006",
+          "0087-0003"
+        ]
+      },
+      {
+        "statement": "暖通三行（湿度、温度、净化）的数量与规格是否为合并单元格，仅据缺少竖线判断，存在识别不确定性。",
+        "cell": "暖通-湿度/温度/净化 的“数量”“规格”列",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "“机电要求”下两子列无独立表头文字，其“专业类别/项目”命名为语义归纳而非原表文字。",
+        "cell": "第二级表头",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "氧气(O)、负压(V)、正压(A)括号内字母含义（气体代号）在原表中未作解释。",
+        "cell": "医疗气体各行项目名",
+        "evidence_ids": [
+          "0088-0006"
+        ]
+      },
+      {
+        "statement": "无法确认本表是否为跨页续表或后接其他专业表格，本页无续表标签。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表出自《医疗功能房间详图3》第88页，为“33. 注射室”的机电要求清单（表题、表号未在图面出现，据房间条目推定）。表头为合并的“机电要求”（下分专业类别与具体项目两子列）加“数量”“规格”“备注”。医疗气体（氧气O、负压V、正压A）数量与规格均为“—”；弱电设网络接口1个（RJ45），电话接口规格RJ11、备注“或综合布线”，电视与呼叫接口为“—”；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座3个（220 V、50 Hz，五孔），接地为“—”；给排水上下水1处，安装混水器，备注洗手盆，地漏为“—”；暖通湿度30～60%、温度18～26℃，备注“宜优先采用自然通风”，净化规格“—”但备注“需采用一定的消毒方式，如紫外线灯”。关联正文说明注射室用于门急诊注射针剂药品，患者自行或在他人帮助下进入，护士按医嘱依规范实施注射治疗。推断部分：“—”表示不设置或无要求；该房间不要求净化空调等级但需紫外线灯等消毒措施；上下水对应一处带混水器的洗手盆用于手卫生；温度备注表明宜具备自然通风条件。暖通三行数量与规格是否为合并单元格、正式表号及续表关系尚不确定。",
+    "notes_on_constraints": [
+      "“宜优先采用自然通风”为推荐性表述，原样保留。",
+      "“需采用一定的消毒方式，如紫外线灯”为强制倾向表述，原样保留。",
+      "“显色指数:不低于80”为下限约束，原样保留。"
+    ]
+  }
+}

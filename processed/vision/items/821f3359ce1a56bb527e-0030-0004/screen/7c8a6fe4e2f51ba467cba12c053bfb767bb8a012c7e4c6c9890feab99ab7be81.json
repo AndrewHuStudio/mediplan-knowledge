@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "7c8a6fe4e2f51ba467cba12c053bfb767bb8a012c7e4c6c9890feab99ab7be81",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0030-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "title": "中医传承诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0030-0004",
+      "page": 30,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0030-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 288,
+        "sha256": "5b86db78bbfdb0251238dca409466072c9472ca45b85dfb7bd2febab60130145"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0030.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c292b2d5e43181e9898a1bc5e58eeb1af37b751478063583a9584c91acc17ec3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0029-0005",
+      "page": 29,
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "bbox": [
+        0.198,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医传承诊室用于中医诊查的房间，房间内需设置助手位或学生位，需基本满足3人以上开展工作的基本办公条件；诊断桌椅、文件柜等家具应体现中式风格、装饰装修应体现中医药传统文化特色。"
+    },
+    {
+      "id": "0029-0003",
+      "page": 29,
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "bbox": [
+        0.149,
+        0.122,
+        0.287,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "4. 中医传承诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表含6000×4500、27㎡、净高≥2.6m及非透视窗、U形门把手、自然采光通风与隔帘隐私等设计约束，合并单元格需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c9dcfa293e040f09d6178981c3bd192",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

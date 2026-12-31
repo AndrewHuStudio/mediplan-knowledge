@@ -1,0 +1,566 @@
+{
+  "schema_version": 1,
+  "signature": "88986469955790058a4f9915a0b0400894ce4b79307b4d922e8c4535500dbd41",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:25:35+00:00",
+  "id": "821f3359ce1a56bb527e-0210-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "99d1b4d60eca0f49086cea71",
+      "title": "亲子卫生间（单间）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0210-0006",
+      "page": 210,
+      "bbox": [
+        0.214,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0210-0006.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 620,
+        "sha256": "4b442d032e1edd911ec52fcf69fa0a054590f112693781cc0b198d76d7d12dda"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0210.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4dc5f57d30e5ae33c5eb15574d7f7f1b2ca695ef572ae72166bd091559273287"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0209-0005",
+      "page": 209,
+      "unit_id": "99d1b4d60eca0f49086cea71",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:亲子卫生间是供儿童及家长共同使用的卫生间，内设成人洁具和儿童用洁具。可设置婴儿护理台或婴儿椅，用于护理操作或安置婴儿。同时满足带婴儿上卫生间的条件，为家长提供方便，设计应合理且彰显人性化。此房型可兼顾儿童、家长两类人群的使用差异，单间更利于保护隐私。"
+    },
+    {
+      "id": "0209-0003",
+      "page": 209,
+      "unit_id": "99d1b4d60eca0f49086cea71",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "91. 亲子卫生间（单间）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d1e91cd8380624a3078f031f60823437d77df5021a470cbb96bf4a9f3b4ee1d5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c1a159a2f5bc44d7930f91bd7e06beac",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "亲子卫生间（单间）机电要求表",
+    "table_number": null,
+    "table_purpose": "列出亲子卫生间（单间）的医疗气体、弱电、强电、给排水、暖通五类机电专业的配置要求，包括数量、规格与备注，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": {
+      "room": "亲子卫生间（单间）",
+      "room_number": "91",
+      "scope": "供儿童及家长共同使用的单间卫生间，内设成人洁具和儿童用洁具，可设置婴儿护理台或婴儿椅",
+      "conditions": "单间形式，兼顾儿童、家长两类人群使用差异并保护隐私；表中未注明建筑等级或医院类型限定条件",
+      "evidence_ids": [
+        "0209-0003",
+        "0209-0005"
+      ]
+    },
+    "headers": {
+      "structure": "两级表头，第一列组“机电要求”下分为专业类别列与具体项目列（跨两列合并表头）",
+      "columns": [
+        {
+          "level": 1,
+          "name": "机电要求",
+          "span_columns": 2,
+          "children": [
+            {
+              "level": 2,
+              "name": "专业类别（医疗气体/弱电/强电/给排水/暖通）",
+              "merged_rows": true
+            },
+            {
+              "level": 2,
+              "name": "具体项目"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "name": "数量"
+        },
+        {
+          "level": 1,
+          "name": "规格"
+        },
+        {
+          "level": 1,
+          "name": "备注"
+        }
+      ],
+      "merged_cells": [
+        "表头“机电要求”横跨类别列与项目列",
+        "类别列按专业竖向合并：医疗气体3行、弱电4行、强电3行、给排水2行、暖通3行",
+        "暖通三行（湿度/%、温度/℃、净化）的“数量”与“规格”两列横向合并为一个数值单元格"
+      ],
+      "evidence_ids": [
+        "0210-0006"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:200 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "1",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "4",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "quantity_spec_merged": true,
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "quantity_spec_merged": true,
+        "remark": "需设置机械排风，排除异味",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "quantity_spec_merged": true,
+        "remark": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照明照度",
+        "unit": "lx",
+        "value": "200"
+      },
+      {
+        "item": "照明色温",
+        "unit": "K",
+        "value": "3300～5300"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲(Ra)",
+        "value": "不低于80"
+      },
+      {
+        "item": "电插座电压",
+        "unit": "V",
+        "value": "220"
+      },
+      {
+        "item": "电插座频率",
+        "unit": "Hz",
+        "value": "50"
+      },
+      {
+        "item": "湿度",
+        "unit": "%",
+        "value": "30～60"
+      },
+      {
+        "item": "温度",
+        "unit": "℃",
+        "value": "18～26"
+      },
+      {
+        "item": "数量（电插座、上下水、地漏）",
+        "unit": "表中未标注计量单位（个/处）",
+        "value": "1 / 4 / 2"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "本页表格为完整的机电要求表，未见续表标签"
+    },
+    "design_knowledge": [
+      "亲子卫生间（单间）不设医疗气体（氧气、负压、正压均为“—”）。",
+      "弱电按网络接口RJ45、电话接口RJ11（或综合布线）配置，另列电视接口与呼叫接口项，数量与规格为“—”。",
+      "照明标准：照度200 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电设1个五孔电插座，220 V、50 Hz；接地项为“—”。",
+      "给排水设上下水4处，安装混水器，备注为洗手盆；地漏2个。",
+      "暖通环境控制：相对湿度30～60%，温度18～26℃，需设置机械排风以排除异味；净化要求为“—”。",
+      "房间定位为成人与儿童洁具共存的单间卫生间，可设婴儿护理台或婴儿椅，兼顾隐私与人性化设计。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头依次为“机电要求”（跨类别列与项目列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.214,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体类别下氧气(O)、负压(V)、正压(A)三行的数量与规格均为“—”，备注列空白。",
+        "region": [
+          0.214,
+          0.63,
+          0.816,
+          0.68
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "弱电类别：网络接口规格RJ45；电话接口规格RJ11，备注“或综合布线”；电视接口、呼叫接口数量与规格均为“—”。",
+        "region": [
+          0.214,
+          0.67,
+          0.816,
+          0.735
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "强电类别：照明数量“—”，规格“照度:200 lx，色温:3300～5300 K，显色指数:不低于80”；电插座数量1，规格“220 V，50 Hz”，备注“五孔”；接地数量与规格均为“—”。",
+        "region": [
+          0.214,
+          0.73,
+          0.816,
+          0.79
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "给排水类别：上下水数量4，规格“安装混水器”，备注“洗手盆”；地漏数量2，规格“—”。",
+        "region": [
+          0.214,
+          0.78,
+          0.816,
+          0.815
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "暖通类别三行的“数量”“规格”列合并：湿度/% 为30～60；温度/℃ 为18～26，备注“需设置机械排风，排除异味”；净化为“—”。",
+        "region": [
+          0.214,
+          0.81,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "本页图像区域内未见表格标题、表编号或表注文字。",
+        "region": [
+          0.214,
+          0.594,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "该房间编号与名称为“91. 亲子卫生间（单间）”。",
+        "evidence_ids": [
+          "0209-0003"
+        ]
+      },
+      {
+        "statement": "说明：亲子卫生间是供儿童及家长共同使用的卫生间，内设成人洁具和儿童用洁具；可设置婴儿护理台或婴儿椅，用于护理操作或安置婴儿；同时满足带婴儿上卫生间的条件，为家长提供方便，设计应合理且彰显人性化；此房型可兼顾儿童、家长两类人群的使用差异，单间更利于保护隐私。",
+        "evidence_ids": [
+          "0209-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "表中“—”推断为该项不设置或无具体要求，而非数据缺失；依据为医疗气体、电视/呼叫接口、接地、净化等项统一以“—”占位。",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "上下水4处推断对应成人与儿童洁具（如成人洗手盆、儿童洗手盆及便器）的给排水点位，因备注仅注明“洗手盆”，正文说明内设成人洁具和儿童用洁具。",
+        "evidence_ids": [
+          "0210-0006",
+          "0209-0005"
+        ]
+      },
+      {
+        "statement": "混水器的设置推断用于控制出水温度、防止儿童烫伤，属人性化与安全考虑；表中仅写“安装混水器”，未给出温度限值。",
+        "evidence_ids": [
+          "0210-0006",
+          "0209-0005"
+        ]
+      },
+      {
+        "statement": "暖通备注“需设置机械排风，排除异味”推断适用于整个卫生间房间，而非仅温度控制行。",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "该表推断为“91. 亲子卫生间（单间）”房间信息卡中的机电要求部分，与前一页房间说明属同一房间条目。",
+        "evidence_ids": [
+          "0210-0006",
+          "0209-0003",
+          "0209-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格名称与编号未在图面出现，table_title为依据房间名称的归纳，非原始表题。",
+        "cell": "表标题",
+        "evidence_ids": [
+          "0210-0006",
+          "0209-0003"
+        ]
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个/处/套），1、4、2的计数口径无法确认。",
+        "cell": "数量列：电插座1、上下水4、地漏2",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "弱电各项数量均为“—”但给出接口规格，是否需预留接口及数量无法确认。",
+        "cell": "弱电—网络接口/电话接口/电视接口/呼叫接口 数量",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "“接地”数量与规格为“—”，是否要求局部等电位联结无法确认。",
+        "cell": "强电—接地",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "照度200 lx的参考平面（地面/工作面）未注明。",
+        "cell": "强电—照明 规格",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "多处备注单元格为空白，按空白记录，未作补全。",
+        "cell": "医疗气体各行、网络接口、电视接口、呼叫接口、照明、接地、地漏、湿度、净化 备注",
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      },
+      {
+        "statement": "本页未提供房间面积、尺寸与平面布局证据，无法从本表推断房间面积。",
+        "cell": null,
+        "evidence_ids": [
+          "0210-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“91. 亲子卫生间（单间）”房间条目的机电要求表，采用两级表头（机电要求下分专业类别与具体项目，另有数量、规格、备注列），按医疗气体、弱电、强电、给排水、暖通五类列出配置。医疗气体的氧气(O)、负压(V)、正压(A)均为“—”；弱电列网络接口（RJ45）、电话接口（RJ11，备注“或综合布线”）、电视接口与呼叫接口，数量均为“—”；强电照明要求照度200 lx、色温3300～5300 K、显色指数不低于80，电插座1个、220 V/50 Hz、五孔，接地为“—”；给排水上下水4处、安装混水器、备注洗手盆，地漏2个；暖通三行的数量与规格列合并，湿度30～60%、温度18～26℃，备注“需设置机械排风，排除异味”，净化为“—”。关联正文说明该卫生间供儿童与家长共同使用，内设成人与儿童洁具，可设婴儿护理台或婴儿椅，设计应合理且彰显人性化，单间更利于保护隐私。推断部分：“—”表示不设置或无要求；上下水4处与混水器可能对应成人/儿童洁具点位及防烫水温控制；机械排风要求适用于整个房间。表标题、数量计量单位、照度参考平面及弱电接口是否预留等在原始资料中未明确，已记入不确定项。"
+  }
+}

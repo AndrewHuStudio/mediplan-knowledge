@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "e11c987719e178d3ca147d4671d610057947919bd0306836eb134dabda9a3aba",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0060-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "title": "典型医院布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0060-0006",
+      "page": 60,
+      "bbox": [
+        0.494,
+        0.417,
+        0.941,
+        0.895
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0060-0006.png",
+        "dpi": 216,
+        "width": 799,
+        "height": 1208,
+        "sha256": "008d6355ec03e6c8b24e22650e4724a7a9ad9126aa293f4e375e45be31310b2b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0060.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "70e1641d2839549c753a2be080fc375b7bc2cf9d4932eacfd88befad3010e81a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0060-0003",
+      "page": 60,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.338,
+        0.372,
+        0.941,
+        0.408
+      ],
+      "origin": "source_transcription",
+      "text": "为了鼓励跨学科合作，现在多学科设施往往更靠近医院建筑的核心，而独立的设施远离核心地区。例如，后台办公区域不需要与患者直接接触，并且在某些情况下可"
+    },
+    {
+      "id": "0060-0002",
+      "page": 60,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.337,
+        0.248,
+        0.941,
+        0.366
+      ],
+      "origin": "source_transcription",
+      "text": "患者流线可以根据疾病类型或部门（母婴护理、老年人护理、肿瘤科、手术室和相关护理机构、内科、胃肠病学、神经病学、康复和门诊医学专业）划分。这样可以轻松访问专门的咨询和治疗区域，并体现以患者为中心的目标。通常建议在传染病部门内部进行单独隔离，尽量减少感染风险。另外对交通流线进行分区可以更便利地对医院内部区域进行定位。这对于患者和工作人员都很重要，因为他们可以在有限的空间内进行导航，而无需遍历整个区域。"
+    },
+    {
+      "id": "0060-0001",
+      "page": 60,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.337,
+        0.166,
+        0.941,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "疗的患者相遇可能引起不适，因此，将这些类型的患者流线分开可以增加隐私性并避免令人尴尬的情况。最后，门诊部通常每天工作8小时，每周工作5天。这导致在一天的某些时间里该区域是空的，住院病人不能使用此处的设施。到了晚上，这些地区也会变得黑暗、空旷、令人迷失方向。"
+    },
+    {
+      "id": "0060-0004",
+      "page": 60,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.032,
+        0.394,
+        0.269,
+        0.407
+      ],
+      "origin": "source_transcription",
+      "text": "医院内部功能区概述及可能的设计方法"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "后勤供应、办公与员工设施分区的设计方法表含合并单元格且无转录，需高清图提取医疗/非医疗、办公、员工设施各子项及对应设计定位。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

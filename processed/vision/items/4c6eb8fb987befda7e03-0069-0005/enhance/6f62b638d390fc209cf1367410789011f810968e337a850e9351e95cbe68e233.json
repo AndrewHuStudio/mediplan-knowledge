@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "signature": "6f62b638d390fc209cf1367410789011f810968e337a850e9351e95cbe68e233",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:31:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0069-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "title": "医院内外的公共空间:街道、广场、庭院、候诊区、医疗花园",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0069-0005",
+      "page": 69,
+      "bbox": [
+        0.056,
+        0.755,
+        0.349,
+        0.915
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0069-0005.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 405,
+        "sha256": "45715f25585ffb5019fff1de6dc383bc5c4adf94b8831c412d5574edae9b09dc"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0069.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "727b43fa247526635abb6cdee936e6f20143f6752fc9a45efa2c6cabfb351e33"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0069-0004",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.054,
+        0.702,
+        0.349,
+        0.745
+      ],
+      "origin": "source_transcription",
+      "text": "印度班加罗尔（Bangalore）的维多利亚和瓦尼维拉斯（Victoria and Vani Vilas）总医院，1935年。象形图和标牌系统"
+    },
+    {
+      "id": "0069-0008",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.714,
+        0.964,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "建筑中合理的物流规划是便于找到指定位置的基础。明确的分区规划和布局对人们了解他们所处位置以及如何到达目的地至关重要。此外，各区域拥有清晰识别的特征、标识系统、数字应用程序等为空间识别提供了补充。这些方面可能非常有用，但它们永远无法弥补混乱现象，也依然让人难以理解整体布局。人们如何识别地方？这个问题的答案所需的理论基础可以从凯文·林奇的开创性著作《城市意象》中找到。虽然他主要撰写关于城市的文章，但他的研究结果也适用于医院等大型多样化建筑。"
+    },
+    {
+      "id": "0069-0009",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.838,
+        0.964,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "成功找到解决方式的基本要求是有固定的参考点。无论人们在哪里，他们都应该意识到环境与参考点的空间关系。掌握寻路方式的关键是林奇称之为“认知地图”的过程。认知地图包含五个要素:（1）路径——人们在穿越城市时所遵循的路线；（2）边缘——边界和不连续；（3）区域——具有特定性质的地区，使其与其他区域"
+    },
+    {
+      "id": "0069-0007",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.549,
+        0.964,
+        0.709
+      ],
+      "origin": "source_transcription",
+      "text": "城市和医院有一个共同特点，就是参观者无法一眼就能确定如何到达目的地。通常情况下，由一个医院的主入口分流出不同路线分支。所有的走廊看起来都一样，带有许多医疗部门复杂名称的标识也让搜索目的地变得更加复杂。病人们在这样的医疗空间中漫步会增加更多的压力和刺激。实际上，基于循证设计的思想启发而得到的研究表明，这种找路问题的代价会非常高。因为患者和访客有权向工作人员询问方向，工作人员的精力则会从他们的工作中转移。克雷格·齐姆林（Craig Zimring）发现亚特兰大一家拥有300张床位医院的工作人员每年需花费4500小时处理这些问题，导致损失了22万美元。 $^{106}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "c3f8d96a2e735baba069b47a1e98fa24ef87415cc8b71ee20829f47436283a21",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b2c2784c642646f8b363fe0c93f4f2b7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "医院导视（标识）系统设计图版——象形图（pictogram）与标牌系统方案，非建筑平面图",
+    "title": "way finding and signage（寻路与标识）——印度班加罗尔 Victoria and Vani Vilas 总医院象形图与标牌系统（图注标注年份1935年）",
+    "spatial_functions": [
+      {
+        "function": "心血管/心脏相关诊疗（心脏+心电波形图标，并作为放大圆形主标识重复出现）",
+        "source": "图面图标，第一行第1个及第三行左侧圆形图案",
+        "note": "图面未标注具体科室英文名，功能为按图形推断"
+      },
+      {
+        "function": "卫生间 TOILETS（男/女并列人形）",
+        "source": "第一行第2个图标及其下方英文标注"
+      },
+      {
+        "function": "医生/诊室 DOCTOR（听诊器）",
+        "source": "第一行第3个图标及标注"
+      },
+      {
+        "function": "骨与关节 BONE JOINTS（关节图形）",
+        "source": "第一行第4个图标及标注"
+      },
+      {
+        "function": "骨骼/骨科 BONE（手部骨骼图形）",
+        "source": "第一行第5个图标及标注"
+      },
+      {
+        "function": "信息中心 INFORMATION（字母 i）",
+        "source": "第二行第2个图标及标注"
+      },
+      {
+        "function": "性病/性健康门诊 STD SECTION（男女符号交叠）",
+        "source": "第二行第3个图标及标注"
+      },
+      {
+        "function": "脑/神经科 BRAIN（头部侧影含脑轮廓）",
+        "source": "第二行第4个图标及标注"
+      },
+      {
+        "function": "眼科/视觉 EYE VISION（眼睛）",
+        "source": "第二行第5个图标及标注"
+      },
+      {
+        "function": "皮肤科 SKIN（毛发与毛囊剖面）",
+        "source": "第三行右侧图标及标注"
+      },
+      {
+        "function": "疑似咳嗽/呼吸或言语相关图标（人物侧身张口发声图形）",
+        "source": "第二行第1个图标",
+        "note": "下方英文标注模糊，无法确认科室名称"
+      }
+    ],
+    "dimensions": [],
+    "equipment_and_furniture": [],
+    "spatial_layout": "图版为网格式图标陈列：深色（墨绿/深蓝绿）圆角方形底板上放置白色象形图，共两行各5个图标，第三行右侧1个（SKIN），左下为一个放大的圆形心脏+心电波形标识，中下为英文说明文字块，底部为标题文字“way finding and signage”。图标下方以小号英文大写字母标注科室/设施名称。图面表达的是标识图形体系，而非房间平面布局。",
+    "spatial_relationships": [
+      {
+        "description": "心脏+心电波形图形既作为第一行的科室图标出现，又在左下方以圆形放大形式重复，构成统一的品牌/主标识与科室图标同源关系",
+        "source": "图面第一行第1图标与第三行左侧圆形图案对比（推断）"
+      },
+      {
+        "description": "图标体系同时覆盖诊疗科室（DOCTOR、BONE JOINTS、BONE、BRAIN、EYE VISION、SKIN、STD SECTION）与公共服务设施（TOILETS、INFORMATION），形成科室导视+服务导视两类信息层级",
+        "source": "图面图标标注归类（推断）"
+      }
+    ],
+    "circulation": [
+      {
+        "type": "寻路（wayfinding）支持",
+        "description": "图版本身不表达流线箭头；其作用是通过统一象形图与色彩编码帮助患者与访客识别目的地。正文指出医院常由主入口分流出多条路线分支、走廊外观雷同、科室名称复杂，导致寻路困难。",
+        "source": "图面标题“way finding and signage”＋正文 0069-0007（推断性关联）"
+      }
+    ],
+    "design_knowledge": [
+      {
+        "knowledge": "以跨语言的象形图（pictogram）替代/补充文字科室名称，降低语言与识字门槛；图面英文说明明确其为“Common language to be followed (color coding for Victoria Hospital)”，即以统一图形语言＋色彩编码作为标识策略。",
+        "source": "图面中下部英文说明文字块"
+      },
+      {
+        "knowledge": "项目目标为改造医院既有标识与寻路系统（improvising the signage and way finding systems currently in use），以方便患者及其他使用者，属于既有医院导视更新类设计案例，而非规范强制要求。",
+        "source": "图面英文说明文字块"
+      },
+      {
+        "knowledge": "正文提出：合理的物流/流线规划是易于找到目的地的基础，明确的分区规划与布局比标识本身更关键；区域特征识别、标识系统、数字应用只能作为补充，无法弥补混乱的整体布局。",
+        "source": "正文 0069-0008"
+      },
+      {
+        "knowledge": "正文引用凯文·林奇《城市意象》理论，认为其结论适用于医院等大型复杂建筑；寻路的关键是形成“认知地图”，并需有固定参考点，使人随时意识到自身与参考点的空间关系。",
+        "source": "正文 0069-0008、0069-0009"
+      },
+      {
+        "knowledge": "循证设计视角：寻路困难会占用医护工作时间并产生经济代价（正文引用 Craig Zimring 对亚特兰大一家300床医院的调查）。",
+        "source": "正文 0069-0007"
+      }
+    ],
+    "visible_text": [
+      "way finding and signage",
+      "TOILETS",
+      "DOCTOR",
+      "BONE JOINTS",
+      "BONE",
+      "INFORMATION",
+      "STD SECTION",
+      "BRAIN",
+      "EYE VISION",
+      "SKIN",
+      "Common language to be followed (color coding for Victoria Hospital)",
+      "This project was aimed at improvising the signage and way finding systems that are currently in use at the \"Victoria and VaniVilas general hospital\", so as to make life easy for the patients and other stakeholders"
+    ],
+    "image_facts": [
+      {
+        "statement": "图版底部标题文字为“way finding and signage”，表明该图表达寻路与标识系统设计。",
+        "region": [
+          0.06,
+          0.88,
+          0.62,
+          0.96
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "图面以深色圆角方形底板＋白色象形图构成图标网格：第一行5个、第二行5个、第三行右侧1个，共11个方形图标。",
+        "region": [
+          0.05,
+          0.05,
+          0.97,
+          0.78
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "第一行图标下方英文标注依次为：（心脏+心电波形，无文字标注）、TOILETS、DOCTOR、BONE JOINTS、BONE。",
+        "region": [
+          0.05,
+          0.05,
+          0.97,
+          0.32
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "第二行图标下方英文标注依次为：（人物张口发声图形，标注模糊）、INFORMATION、STD SECTION、BRAIN、EYE VISION。",
+        "region": [
+          0.05,
+          0.32,
+          0.97,
+          0.55
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "第三行右侧图标为毛发/毛囊剖面图形，标注为 SKIN。",
+        "region": [
+          0.78,
+          0.55,
+          0.97,
+          0.78
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "图面中下部英文说明：红色标题“Common language to be followed (color coding for Victoria Hospital)”，正文说明该项目旨在改进“Victoria and VaniVilas general hospital”现行标识与寻路系统，以方便患者及其他相关使用者。",
+        "region": [
+          0.45,
+          0.6,
+          0.8,
+          0.86
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "左下方为白底圆形放大的红色心脏＋心电波形图形，与第一行第1个图标图形一致，圆形图案本身无文字标注。",
+        "region": [
+          0.17,
+          0.58,
+          0.45,
+          0.86
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "图面为标识图形版面，未出现任何房间平面、尺寸标注、面积数值或流线箭头。",
+        "region": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文指出：城市和医院的共同特点是参观者无法一眼确定如何到达目的地；通常由医院主入口分流出不同路线分支，所有走廊看起来都一样，带有许多医疗部门复杂名称的标识使搜索目的地更复杂，病人在此漫步会增加压力与刺激。",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "正文引用基于循证设计思想的研究：患者与访客向工作人员问路会转移工作人员精力；Craig Zimring 发现亚特兰大一家拥有300张床位的医院，工作人员每年需花费4500小时处理问路问题，导致损失22万美元（文献注106）。该数据为特定医院调查案例，非通用指标。",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "正文认为：建筑中合理的物流规划是便于找到指定位置的基础；明确的分区规划和布局对人们了解所处位置及如何到达目的地至关重要；各区域清晰识别的特征、标识系统、数字应用程序等只是补充，永远无法弥补混乱现象。",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "正文指出寻路的理论基础可参考凯文·林奇《城市意象》，虽其主要论述城市，但研究结果也适用于医院等大型多样化建筑。",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "正文提出成功寻路的基本要求是有固定的参考点，人们无论身处何处都应意识到环境与参考点的空间关系；掌握寻路的关键是林奇所称的“认知地图”过程。",
+        "evidence_ids": [
+          "0069-0009"
+        ]
+      },
+      {
+        "statement": "正文列出认知地图包含五个要素，但转录文本仅呈现前三个：（1）路径——人们穿越城市所遵循的路线；（2）边缘——边界和不连续；（3）区域——具有特定性质、区别于其他区域的地区；后两个要素在本页文本中被截断。",
+        "evidence_ids": [
+          "0069-0009"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "心脏＋心电波形图标可推断对应心血管/心脏相关诊疗单元；圆形放大版本可能作为该院导视系统的主标识或核心图形母题。依据：图形语义及与小图标的一致性。",
+        "region": [
+          0.05,
+          0.05,
+          0.45,
+          0.86
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "该图标体系可推断为“科室级导视＋公共服务导视”双层信息结构：DOCTOR/BONE JOINTS/BONE/BRAIN/EYE VISION/SKIN/STD SECTION 指向诊疗目的地，TOILETS/INFORMATION 指向公共服务与求助点，后者可充当正文所述“固定参考点”。依据：图面标注分类与正文关于参考点的论述。",
+        "evidence_ids": [
+          "0069-0005",
+          "0069-0009"
+        ]
+      },
+      {
+        "statement": "统一底板形状、统一白色图形与深色底色的高对比配色，可推断是为提高远距离与弱视力条件下的可辨识性；结合说明中的 color coding，可推断不同科室/区域拟以色彩区分。依据：图面视觉一致性与说明文字，色彩编码的具体分色方案图面未表达。",
+        "region": [
+          0.05,
+          0.05,
+          0.97,
+          0.78
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "该图作为案例说明“标识系统是对清晰空间布局的补充而非替代”，可用于医疗建筑导视设计策略参考，不构成强制性规范要求。依据：图面项目说明与正文 0069-0008 的限制性表述。",
+        "evidence_ids": [
+          "0069-0005",
+          "0069-0008"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "第二行第1个图标（人物张口/咳嗽状）下方英文标注模糊，转录近似“COU PHOTACON”，无法确认其对应的科室或功能名称。",
+        "region": [
+          0.05,
+          0.32,
+          0.22,
+          0.55
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "第一行第5个图标标注读作“BONE”，与第4个“BONE JOINTS”存在语义重叠，是否为骨科细分或标注误读无法确认。",
+        "region": [
+          0.78,
+          0.05,
+          0.97,
+          0.32
+        ],
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "图注标注“1935年”与图中现代象形图/色彩编码设计项目描述存在时间上的疑点：1935年可能为医院建院年份而非该导视设计年份，无法确认。",
+        "evidence_ids": [
+          "0069-0004",
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "正文所述认知地图“五个要素”仅转录出三项（路径、边缘、区域），其余两项（通常为节点、标志物）在本页文本中缺失，未作补全。",
+        "evidence_ids": [
+          "0069-0009"
+        ]
+      },
+      {
+        "statement": "图面未给出任何尺寸、面积、色彩色号或图标制作规格，相关空间与制作指标无法确认。",
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为《医院建筑设计指南》第69页的导视系统设计图版，标题“way finding and signage”，对应印度班加罗尔 Victoria and Vani Vilas 总医院的象形图与标牌系统改造案例（图注标注1935年，该年份归属存疑）。图面以11个深色圆角方形底板＋白色象形图组成网格，覆盖 TOILETS、DOCTOR、BONE JOINTS、BONE、INFORMATION、STD SECTION、BRAIN、EYE VISION、SKIN 等标注，以及心脏＋心电波形图标（推断为心血管相关科室）和一个标注模糊的发声/咳嗽类图标；左下以圆形放大重复心脏图形（推断为主标识母题）。中下英文说明明确项目目标为建立“通用语言”并对 Victoria Hospital 采用色彩编码，改进现行标识与寻路系统，方便患者与其他使用者。图面不含平面、尺寸、面积或流线箭头。配套正文提出：清晰的分区与布局是寻路的基础，标识、区域特征与数字应用仅为补充，不能弥补混乱布局；引用凯文·林奇《城市意象》的“认知地图”与固定参考点理论（本页仅列出路径、边缘、区域三项，其余被截断）；并引用循证设计研究——Craig Zimring 对亚特兰大一家300床医院的调查显示员工每年耗费4500小时应答问路、损失22万美元。可提取的设计参考为：统一图形语言＋高对比配色＋色彩编码的科室与服务双层导视体系，其中 INFORMATION、TOILETS 等公共服务图标可推断承担“固定参考点”作用。以上均为案例经验与推断，非强制性规范要求。"
+  }
+}

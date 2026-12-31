@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "signature": "19768ee9e9b3cfcfdb1073ec4778fb635a16eb91cb051fda22dbfb26f04ebffd",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:28:55+00:00",
+  "id": "821f3359ce1a56bb527e-0228-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f78cad3577f3975534615893",
+      "title": "体检备餐间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0228-0006",
+      "page": 228,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0228-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "fd65e1066e54ced82451125494bd3d18c26b2d28619bb9acbcfe3666c6b1c542"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0228.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8872554869ae4521b4eb82338aaf826a0e236af32c08c5a15709348ed2dce564"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0227-0005",
+      "page": 227,
+      "unit_id": "f78cad3577f3975534615893",
+      "bbox": [
+        0.204,
+        0.23,
+        0.792,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:体检备餐间是用于体检后套餐准备、发放的场所。备餐是厨房供餐、餐厅服务之中不可少的功能。可提供体检套餐，也可提供饮水、咖啡等服务。"
+    },
+    {
+      "id": "0227-0003",
+      "page": 227,
+      "unit_id": "f78cad3577f3975534615893",
+      "bbox": [
+        0.151,
+        0.122,
+        0.287,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "100. 体检备餐间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "12a181a13f0e54eff59098583c398dfbf4a20b6a29524d59f43057ae8b307874",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/576fc321ced943259fd3e594bfbf4349",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "列出体检备餐间的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括数量、规格与备注，作为该功能房间机电设计的装备/参数清单。",
+    "applicability": "适用于医疗建筑体检中心内的体检备餐间（房间编号100，见关联正文标题）；表中“—”表示该项无配置或无要求。",
+    "headers": {
+      "level_1": [
+        "机电要求",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "level_2": {
+        "机电要求": [
+          "分类（纵向合并单元格）",
+          "项目"
+        ],
+        "说明": "“机电要求”表头下分为左侧分类列与右侧项目列；分类列按医疗气体、弱电、强电、给排水、暖通纵向合并。"
+      }
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "merge_note": "该行规格文字横跨“规格”与“备注”两列，疑为合并单元格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "水槽"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "merge_note": "数值“30～60”横跨“数量”与“规格”两列，疑为合并单元格"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "需设置机械排风",
+        "merge_note": "数值“18～26”横跨“数量”与“规格”两列，疑为合并单元格"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": null,
+        "merge_note": "“—”横跨“数量”与“规格”两列，疑为合并单元格"
+      }
+    ],
+    "units": {
+      "数量": "个/处（计数，原表未注单位）",
+      "照度": "lx",
+      "色温": "K",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "显色指数": "无量纲（不低于80）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "notes": null
+    },
+    "design_knowledge": [
+      "体检备餐间不配置医疗气体（氧气、负压、正压均为“—”）。",
+      "弱电预留网络接口（RJ45）与电话接口（RJ11，或综合布线），电视接口、呼叫接口无要求。",
+      "照明要求照度300 lx、色温3300～5300 K、显色指数不低于80。",
+      "配置6个五孔电插座，220 V、50 Hz；接地无单独要求。",
+      "给排水设1处上下水，备注为水槽；地漏无要求。",
+      "暖通要求相对湿度30～60%、温度18～26℃，备注需设置机械排风；净化无要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“100. 体检备餐间”的机电要求表，表格本身未印表题与编号，归属依据关联正文标题与说明。",
+        "evidence_ids": [
+          "0227-0003",
+          "0227-0005",
+          "0228-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”推断为该项不设置或无要求，而非数据缺失。",
+        "evidence_ids": [
+          "0228-0006"
+        ]
+      },
+      {
+        "statement": "“需设置机械排风”推断与备餐/供餐产生的气味、湿气排除需求有关，属设计经验解释，原表仅给出要求。",
+        "evidence_ids": [
+          "0228-0006",
+          "0227-0005"
+        ]
+      },
+      {
+        "statement": "上下水数量1与备注“水槽”对应，推断为1处水槽给排水点位。",
+        "evidence_ids": [
+          "0228-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”括号内符号按图面转录为O，是否原意为O₂无法确认。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.12,
+          0.11,
+          0.25,
+          0.17
+        ]
+      },
+      {
+        "statement": "照明行及暖通三行的跨列合并关系依据图面无竖线判断，未经原书复核（reviewed_against_page=false）。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.212,
+          0.52,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "表格无可见表题、编号与表注，名称为推断归属。",
+        "evidence_ids": [
+          "0228-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（含分类与项目两个子列）、数量、规格、备注。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.0,
+          1.0,
+          0.11
+        ]
+      },
+      {
+        "statement": "医疗气体分类下氧气(O)、负压(V)、正压(A)三行的数量与规格均为“—”，备注为空。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.11,
+          1.0,
+          0.29
+        ]
+      },
+      {
+        "statement": "弱电：网络接口规格RJ45；电话接口规格RJ11、备注“或综合布线”；电视接口、呼叫接口规格为“—”；四项数量均为“—”。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.29,
+          1.0,
+          0.52
+        ]
+      },
+      {
+        "statement": "强电-照明行：数量“—”，规格文字“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”横跨规格与备注列。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.52,
+          1.0,
+          0.58
+        ]
+      },
+      {
+        "statement": "强电-电插座行：数量6，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格为“—”。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.58,
+          1.0,
+          0.7
+        ]
+      },
+      {
+        "statement": "给排水-上下水行：数量1，规格“—”，备注“水槽”；地漏行数量与规格为“—”。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.7,
+          1.0,
+          0.81
+        ]
+      },
+      {
+        "statement": "暖通-湿度/%行数值30～60、温度/℃行数值18～26（备注“需设置机械排风”）、净化行“—”，数值均横跨数量与规格两列。",
+        "evidence_ids": [
+          "0228-0006"
+        ],
+        "region": [
+          0.0,
+          0.81,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：体检备餐间是用于体检后套餐准备、发放的场所。备餐是厨房供餐、餐厅服务之中不可少的功能。可提供体检套餐，也可提供饮水、咖啡等服务。",
+        "evidence_ids": [
+          "0227-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为体检中心“体检备餐间”（房间编号100，归属为推断，依据关联正文标题与说明）的机电要求清单，按医疗气体、弱电、强电、给排水、暖通五类列出数量、规格与备注。医疗气体（氧气O、负压V、正压A）均不设置；弱电预留网络接口RJ45、电话接口RJ11（或综合布线），电视与呼叫接口无要求；强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80，配6个220 V/50 Hz五孔电插座；给排水设1处上下水（备注水槽，推断为1处水槽点位），地漏无要求；暖通要求湿度30～60%、温度18～26℃，并需设置机械排风（与备餐气味排除相关的解释为推断），净化无要求。表中“—”推断为不设置或无要求。该表可作为体检备餐间机电设计与装备配置的参考指标。"
+  }
+}

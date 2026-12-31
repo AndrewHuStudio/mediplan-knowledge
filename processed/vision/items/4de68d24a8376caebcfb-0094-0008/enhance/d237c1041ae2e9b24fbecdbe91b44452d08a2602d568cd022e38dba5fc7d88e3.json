@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "d237c1041ae2e9b24fbecdbe91b44452d08a2602d568cd022e38dba5fc7d88e3",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:51:31+00:00",
+  "id": "4de68d24a8376caebcfb-0094-0008",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "f3d1bee5be6e2bbfdcd86ab1",
+      "title": "10.4.2",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0094-0008",
+      "page": 94,
+      "bbox": [
+        0.135,
+        0.439,
+        0.839,
+        0.698
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0094-0008.png",
+        "dpi": 144,
+        "width": 839,
+        "height": 437,
+        "sha256": "8e5442b3af6fe848843ea57ae8690bdbe527c31a47eb8fbe7c998f15d5f99982"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0094.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "ec4307f53097315a0f31d5aa212c9316cb2f442b6685323f6b56ed91d22addd0"
+      },
+      "captions": [
+        "表 10.4.2 医用气体的终端压力"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0094-0007",
+      "page": 94,
+      "unit_id": "f3d1bee5be6e2bbfdcd86ab1",
+      "bbox": [
+        0.134,
+        0.389,
+        0.741,
+        0.41
+      ],
+      "origin": "source_transcription",
+      "text": "10.4.2 医用气体的终端压力应符合表 10.4.2 的规定。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8d78fffb458fc62d773953677922cf5228efbd242f09972d53ba13e9849f2758",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/205ad8bc12f4418c91d276b45ed5077b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

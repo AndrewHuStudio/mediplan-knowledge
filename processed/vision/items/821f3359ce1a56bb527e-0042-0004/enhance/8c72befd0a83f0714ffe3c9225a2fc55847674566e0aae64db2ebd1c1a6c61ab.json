@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "signature": "8c72befd0a83f0714ffe3c9225a2fc55847674566e0aae64db2ebd1c1a6c61ab",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:09+00:00",
+  "id": "821f3359ce1a56bb527e-0042-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9958924916a82f8be6469494",
+      "title": "妇科诊室（双床）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0042-0004",
+      "page": 42,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0042-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 288,
+        "sha256": "7f06b531489b434a5ce2c1843488a71a3f372eb755432b4a856e303fd758cbf8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0042.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1f10c39fa32001710f927b9d9d24f327975ffc2032c900d787a41bb1c7918244"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0041-0005",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:妇科诊室适用于妇科、产科、计划生育科。医生在问诊区了解患者的病情，必要时进入检查区对患者进行检查，患者卧于妇科检查床上，医生对患者进行检查和取液、刮片等处置。室内环境应柔和舒适，房间内应设置隔帘以保护患者隐私。"
+    },
+    {
+      "id": "0041-0003",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "10. 妇科诊室（双床）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "56d90decb2208332ed36e8b893ceaa1b9a53a0c503e07042813528bb89d5bebd",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/0d6b588247c6484cacede16aa7b4f0ea",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "妇科诊室（双床）建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式规定妇科诊室（双床）的净尺寸、装修、门窗及安全私密等建筑设计要求，作为该功能房间详图的建筑专业指标依据。",
+    "applicability": "适用于妇科、产科、计划生育科的妇科诊室（双床）房间；表中数值为净尺寸控制指标，装修、门窗、隐私要求为对该类诊室的建筑做法规定。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "key": "建筑要求",
+          "label": "建筑要求",
+          "role": "row_category",
+          "note": "左侧类别列，含合并单元格（净尺寸、装修各纵向合并两行）"
+        },
+        {
+          "key": "规格",
+          "label": "规格",
+          "role": "value",
+          "note": "右侧内容列，逐条列出对应要求"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "建筑要求 / 净尺寸",
+          "span_rows": 2,
+          "span_cols": 1
+        },
+        {
+          "cell": "建筑要求 / 装修",
+          "span_rows": 2,
+          "span_cols": 1
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "净尺寸",
+        "sub_row": 1,
+        "规格": "开间×进深：3300×5000",
+        "raw_value": "3300×5000",
+        "unit": "未标注（按建筑制图惯例为 mm）"
+      },
+      {
+        "category": "净尺寸",
+        "sub_row": 2,
+        "规格": "面积：16.5 m²，高度：不小于2.6 m",
+        "raw_value": "16.5；不小于2.6",
+        "unit": "m²；m"
+      },
+      {
+        "category": "装修",
+        "sub_row": 1,
+        "规格": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "raw_value": null,
+        "unit": null
+      },
+      {
+        "category": "装修",
+        "sub_row": 2,
+        "规格": "顶棚应采用吸声材料",
+        "raw_value": null,
+        "unit": null
+      },
+      {
+        "category": "门窗",
+        "sub_row": 1,
+        "规格": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+        "raw_value": null,
+        "unit": null
+      },
+      {
+        "category": "安全私密",
+        "sub_row": 1,
+        "规格": "需设置隔帘保护患者隐私",
+        "raw_value": null,
+        "unit": null
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "表中未标注单位",
+        "note": "数值 3300×5000，按建筑制图惯例推断为 mm"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页仅截取到“建筑要求—规格”部分的完整表格，未见续表标签。"
+    },
+    "design_knowledge": [
+      "妇科诊室（双床）净开间×净进深控制为 3300×5000，净面积 16.5 m²，净高度不小于 2.6 m。",
+      "墙、地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料，以控制诊室噪声。",
+      "门应设置非透视窗与 U 形门把手；窗户设置应保证自然采光和通风需要。",
+      "房间需设置隔帘保护患者隐私，与双床检查布局相配合。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 3300×5000 的单位应为 mm，换算 3.3 m×5.0 m=16.5 m²，与表中面积 16.5 m² 一致，可互相校核。",
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "表中“净尺寸”“高度：不小于2.6 m”应理解为房间净空控制指标（净高而非层高）。",
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“双床”指室内设两张妇科检查床，故隔帘为床位间及问诊区与检查区之间的隐私分隔措施。",
+        "evidence_ids": [
+          "0042-0004",
+          "0041-0003",
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "该表属于“妇科诊室（双床）”房间信息卡的建筑要求部分，与同单元的说明文字配套使用。",
+        "evidence_ids": [
+          "0041-0003",
+          "0042-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：3300×5000”单元格未标注长度单位，mm 为推断值。",
+        "cell": "净尺寸 / 第1子行 / 规格",
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "图像范围内未见表格编号与表题，表名依据关联正文标题“10. 妇科诊室（双床）”归纳。",
+        "cell": "表头上方",
+        "evidence_ids": [
+          "0042-0004",
+          "0041-0003"
+        ]
+      },
+      {
+        "statement": "末行“安全私密”左侧单元格边框在截图中似被裁切，无法确认原表是否还有后续行。",
+        "cell": "安全私密 / 建筑要求列",
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第1子行：开间×进深：3300×5000（未标单位）。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行：面积：16.5 m²，高度：不小于2.6 m。",
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第1子行：墙地面材料应便于清扫、擦洗，不污染环境。",
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行：顶棚应采用吸声材料。",
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.349
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行：门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.349
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行：需设置隔帘保护患者隐私。",
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.349
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”为纵向合并单元格，各对应右侧两条规格内容。",
+        "region": [
+          0.212,
+          0.27,
+          0.32,
+          0.349
+        ],
+        "evidence_ids": [
+          "0042-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "妇科诊室适用于妇科、产科、计划生育科。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "医生在问诊区了解患者病情，必要时进入检查区对患者进行检查；患者卧于妇科检查床上，医生进行检查和取液、刮片等处置。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "室内环境应柔和舒适，房间内应设置隔帘以保护患者隐私。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "关联正文房间标题为“10. 妇科诊室（双床）”。",
+        "evidence_ids": [
+          "0041-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为“妇科诊室（双床）”房间信息卡中的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为合并单元格。净尺寸规定开间×进深 3300×5000（表中未标单位，推断为 mm）、面积 16.5 m²、高度不小于 2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗要求门应设置非透视窗和 U 形门把手，窗户设置应保证自然采光和通风需要；安全私密要求需设置隔帘保护患者隐私。关联说明指出该诊室适用于妇科、产科、计划生育科，医生在问诊区问诊、必要时进入检查区在妇科检查床上进行检查及取液、刮片等处置，室内环境应柔和舒适并应设隔帘。推断内容：尺寸单位为 mm 且 3.3 m×5.0 m 与 16.5 m² 相互吻合；“高度”指净高；“双床”指两张妇科检查床，隔帘用于床位与分区间隐私分隔；表名依据正文标题归纳，图内未见表号与续表标签。"
+  }
+}

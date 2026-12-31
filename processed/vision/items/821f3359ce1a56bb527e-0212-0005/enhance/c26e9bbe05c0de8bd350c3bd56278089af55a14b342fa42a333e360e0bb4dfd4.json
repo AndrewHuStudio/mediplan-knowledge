@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "signature": "c26e9bbe05c0de8bd350c3bd56278089af55a14b342fa42a333e360e0bb4dfd4",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:25:48+00:00",
+  "id": "821f3359ce1a56bb527e-0212-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c67594134fd7b3d11500c082",
+      "title": "更衣室（18 柜）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0212-0005",
+      "page": 212,
+      "bbox": [
+        0.212,
+        0.361,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0212-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 550,
+        "sha256": "3ffe063ba42885675311b5d6f41960ff184b9ce5d6a72f8f014da9c2df7deb19"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0212.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "da678d39aa9dcbc3d89d5338e2e6d72aa66e6290cca59dbaa62ae5b254fa6a60"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0211-0005",
+      "page": 211,
+      "unit_id": "c67594134fd7b3d11500c082",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:更衣室为医护人员更换衣服使用。房间功能与患者更衣室不同，可按照使用人数确定房间大小。可作为独立空间使用，也可与淋浴或卫生间等功能组合。可设置门禁保护医护人员及物品安全。"
+    },
+    {
+      "id": "0211-0003",
+      "page": 211,
+      "unit_id": "c67594134fd7b3d11500c082",
+      "bbox": [
+        0.15,
+        0.122,
+        0.31,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "92. 更衣室 (18 柜)"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "02ec45b011916aa7c5dbfee5c02060b56b1d342a75160e19e06b1f72f2e519e5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c1ce0484c90f4fcdb34894d4babfef24",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "更衣室（18 柜）装备清单",
+    "table_number": null,
+    "table_purpose": "列出医护人员更衣室（18 柜规模）所需家具与设备的名称、数量、规格及备注，作为该功能房间详图的配套装备配置依据。",
+    "applicability": {
+      "room_type": "更衣室（18 柜）",
+      "room_number": "92",
+      "users": "医护人员",
+      "conditions": "房间功能与患者更衣室不同，可按照使用人数确定房间大小；可作为独立空间使用，也可与淋浴或卫生间等功能组合（依据关联正文说明）。",
+      "evidence_ids": [
+        "0211-0003",
+        "0211-0005"
+      ]
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "name": "装备清单",
+          "span_columns": 2,
+          "sub_columns": [
+            {
+              "name": "分类（家具／设备）",
+              "note": "原表此列无独立表头文字，为“装备清单”合并表头下的分类列，纵向合并单元格"
+            },
+            {
+              "name": "装备名称",
+              "note": "原表此列无独立表头文字，为“装备清单”合并表头下的名称列"
+            }
+          ]
+        },
+        {
+          "name": "数量",
+          "span_columns": 1
+        },
+        {
+          "name": "规格",
+          "span_columns": 1
+        },
+        {
+          "name": "备注",
+          "span_columns": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "description": "表头“装备清单”横向合并覆盖分类列与装备名称列",
+          "evidence_ids": [
+            "0212-0005"
+          ]
+        },
+        {
+          "description": "“家具”纵向合并，覆盖衣架、鞋架、更衣柜、帘轨及其后 6 个空白行，共 10 行",
+          "evidence_ids": [
+            "0212-0005"
+          ]
+        },
+        {
+          "description": "“设备”纵向合并，覆盖 3 个空白行",
+          "evidence_ids": [
+            "0212-0005"
+          ]
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "2",
+        "spec": "组",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "家具",
+        "item": "鞋架",
+        "quantity": "1",
+        "spec": "组",
+        "remark": "尺寸根据产品型号",
+        "status": "有数据",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "家具",
+        "item": "更衣柜",
+        "quantity": "6",
+        "spec": "900×450×1850",
+        "remark": "3门更衣柜",
+        "status": "有数据",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "spec": "2100",
+        "remark": "直线形",
+        "status": "有数据",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 5,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 6,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 7,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 8,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 9,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 10,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 11,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 12,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "row_index": 13,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "衣架、鞋架以“组”计（“组”字填于规格列）；更衣柜数量 6、帘轨数量 1 未注计数单位",
+      "spec_dimension": "表内未标注尺寸单位；更衣柜 900×450×1850、帘轨 2100 按建筑装备清单惯例推断为毫米（mm）",
+      "explicit_unit_label_in_table": false,
+      "evidence_ids": [
+        "0212-0005"
+      ]
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本页表格为完整单表，未见“续表”标签或跨页衔接标识。",
+      "evidence_ids": [
+        "0212-0005"
+      ]
+    },
+    "design_knowledge": [
+      "18 柜规模的医护更衣室家具配置为：衣架 2 组、鞋架 1 组、更衣柜 6 组（每组 3 门，规格 900×450×1850）、直线形帘轨 1 根（规格 2100）。",
+      "更衣柜采用 3 门柜形式，单柜外形尺寸 900×450×1850，可据此推算更衣区柜体排列长度与房间进深。",
+      "衣架、鞋架规格以“组”表述，具体尺寸随产品型号确定，设计时需按选定产品复核占位。",
+      "帘轨为直线形，规格 2100，可用于更衣遮挡或入口分隔。",
+      "该房间装备清单中“设备”类为空，表明标准配置下无专用设备。",
+      "更衣室按使用人数确定房间大小，可独立设置或与淋浴、卫生间组合，并可设门禁保障医护人员及物品安全（关联正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”“数量”“规格”“备注”，其中“装备清单”横向合并覆盖左侧分类列与装备名称列。",
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第 1 行：衣架，数量 2，规格“组”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.385,
+          0.816,
+          0.405
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第 2 行：鞋架，数量 1，规格“组”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.405,
+          0.816,
+          0.425
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第 3 行：更衣柜，数量 6，规格 900×450×1850，备注“3门更衣柜”。",
+        "region": [
+          0.212,
+          0.425,
+          0.816,
+          0.445
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第 4 行：帘轨，数量 1，规格 2100，备注“直线形”。",
+        "region": [
+          0.212,
+          0.445,
+          0.816,
+          0.465
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "“家具”为纵向合并单元格，除 4 行有数据外，其下另有 6 行完全空白；“设备”为纵向合并单元格，下辖 3 行全部空白。",
+        "region": [
+          0.212,
+          0.465,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "表格未出现尺寸单位标注（如 mm），亦无表注文字。",
+        "region": [
+          0.212,
+          0.361,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：更衣室为医护人员更换衣服使用。房间功能与患者更衣室不同，可按照使用人数确定房间大小。可作为独立空间使用，也可与淋浴或卫生间等功能组合。可设置门禁保护医护人员及物品安全。",
+        "evidence_ids": [
+          "0211-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "房间名称中的“18 柜”与表中更衣柜数量 6、备注“3门更衣柜”相吻合，推断为 6 组×3 门＝18 个储物柜位，即该房间按 18 人使用规模配置。",
+        "evidence_ids": [
+          "0212-0005",
+          "0211-0003"
+        ]
+      },
+      {
+        "statement": "更衣柜规格 900×450×1850 与帘轨规格 2100 推断以毫米为单位，分别对应柜体宽×深×高与帘轨长度，符合家具装备清单常用表达习惯；表内未明示单位。",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "按 6 组 900 宽更衣柜单排布置推断，柜体沿墙连续长度约 5400 mm，可作为更衣区墙面长度与房间开间的设计参考（非表内标注值）。",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "“设备”分类全部留空，推断该更衣室标准配置不含专用设备，空白行为图册统一模板的预留填写行。",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列数值 900×450×1850 与 2100 未标注单位，毫米为推断而非原表标注。",
+        "cell": "家具/更衣柜·规格；家具/帘轨·规格",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "衣架、鞋架的“组”填于规格列而非数量列，其计数单位与规格表述在原表中混用，具体每组构成不明。",
+        "cell": "家具/衣架·规格；家具/鞋架·规格",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "更衣柜数量 6、帘轨数量 1 的计数单位（组／个／根）原表未注明。",
+        "cell": "家具/更衣柜·数量；家具/帘轨·数量",
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      },
+      {
+        "statement": "本页图像证据仅含表格区域，未见房间面积、开间进深等建筑指标，无法从本表确认房间尺寸。",
+        "cell": null,
+        "evidence_ids": [
+          "0212-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第 212 页“92. 更衣室（18 柜）”的装备清单表，用于配置医护人员更衣室的家具与设备。表头为“装备清单（合并覆盖分类列与名称列）／数量／规格／备注”，行分为“家具”“设备”两个纵向合并分类。家具类填写 4 项：衣架 2（规格“组”，备注尺寸根据产品型号）、鞋架 1（规格“组”，备注尺寸根据产品型号）、更衣柜 6（规格 900×450×1850，备注 3门更衣柜）、帘轨 1（规格 2100，备注直线形）；家具类另有 6 行空白，设备类 3 行全部空白，无表注、无续表。关联正文说明该更衣室供医护人员更换衣服，功能不同于患者更衣室，可按使用人数确定房间大小，可独立设置或与淋浴、卫生间组合，并可设门禁保护人员与物品安全。推断内容：18 柜对应 6 组×3 门＝18 个柜位，即约 18 人使用规模；规格数值单位推断为毫米；6 组 900 宽柜单排布置沿墙长度约 5400 mm，可作开间参考；设备类留空表明标准配置无专用设备。表内未标注尺寸单位、部分计数单位缺失，房间面积与平面尺寸不能由本表确认。"
+  }
+}

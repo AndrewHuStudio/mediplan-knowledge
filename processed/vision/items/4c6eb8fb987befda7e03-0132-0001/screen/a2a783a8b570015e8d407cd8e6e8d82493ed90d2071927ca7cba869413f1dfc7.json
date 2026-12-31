@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "a2a783a8b570015e8d407cd8e6e8d82493ed90d2071927ca7cba869413f1dfc7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0132-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f09be929488508bbd53abcb9",
+      "title": "维伦纽夫·德阿斯克私立医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0132-0001",
+      "page": 132,
+      "bbox": [
+        0.039,
+        0.066,
+        0.947,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0132-0001.png",
+        "dpi": 216,
+        "width": 1623,
+        "height": 1542,
+        "sha256": "6ebebbd83482be8ba9046ba59f31e25bd60bc4518448f08f9963b80dc6152d4f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0132.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "37a8983c43564c45c131816752360162c7ae6662d679224beb164fb6fec6d785"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0132-0002",
+      "page": 132,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.038,
+        0.703,
+        0.334,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "术室。外科位于三层，而心脏病科位于四层。室内主要使用柔和的色彩。医院提供不同级别的酒店般服务。最豪华的客房配有睡眠沙发；相较之前的设施，单人卧室的数量有所增加，餐厅还可以进行点餐。标识系统由多米尼克·皮耶罗·康塞尔（Dominique Pierzo Conseil）设计，这与机场使用的系统类似。导视系统是基于数字运行的一种简单有效的方法，避免使用难以理解的医疗术语，以防更改部门名称而"
+    },
+    {
+      "id": "0132-0003",
+      "page": 132,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.345,
+        0.703,
+        0.643,
+        0.801
+      ],
+      "origin": "source_transcription",
+      "text": "导致的混淆。这栋新建筑特征可以用“现代”“美学”“功能”与“技术”这四个词进行描述；医院董事会一直将其称为“an outil”（乌蒂），这是重新定义未来医院前景重要一步的“工具”。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "门厅、走廊与病房室内组照，主要呈现色彩与酒店式氛围，正文已说明双层通高入口与单人病房策略，图纸信息增量有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

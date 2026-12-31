@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "signature": "1f9dfbb7a6a5031a1539945107a3fb2cc6f120a82376b5aee211018601137fc1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:16:18+00:00",
+  "id": "821f3359ce1a56bb527e-0162-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "2370471a12cb6593f01a845c",
+      "title": "口腔VIP 诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0162-0005",
+      "page": 162,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0162-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "6f95ff4060ce6ad8cb94ef8ca238026526bebfc7a82e2bf364b2a18889dc76ce"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0162.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c32cd46e4b77fe1fcee0bd1785ecb15b0291b02fe5bef3bca285cd70dfe02279"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0161-0005",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.205,
+        0.231,
+        0.796,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。"
+    },
+    {
+      "id": "0161-0003",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "68. 口腔 VIP 诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1c11e8f0a0e570940a546f92691290ab235c18f89c048b1d9f43d47760d73900",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/83883e65e1394af3b711e1e1fca06c50",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "口腔VIP诊室装备清单",
+    "table_number": null,
+    "table_purpose": "列出口腔VIP诊室所需家具与设备的名称、数量、规格尺寸及配置备注，用于房间装备配置与机电、土建条件预留的设计参考。",
+    "applicability": "适用于口腔专科针对特殊患者设置的VIP诊室（单元编号68. 口腔VIP诊室）；按一名医生与一名护士四手操作的使用模式配置。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "装备清单",
+            "colspan": 2,
+            "note": "该表头横跨类别列与品名列，下方分为类别（家具/设备）与具体名称两列"
+          },
+          {
+            "text": "数量",
+            "colspan": 1
+          },
+          {
+            "text": "规格",
+            "colspan": 1
+          },
+          {
+            "text": "备注",
+            "colspan": 1
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "cells": [
+          {
+            "text": "（类别列，无表头文字，纵向合并：家具、设备）",
+            "colspan": 1
+          },
+          {
+            "text": "（品名列，无表头文字）",
+            "colspan": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "category_rowspan": 10,
+        "item": "诊桌",
+        "quantity": "1",
+        "specification": "700×1200",
+        "remark": "L形桌，宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "2",
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "2",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "操作台",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "双人沙发",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "饮水机",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "茶几",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "牙椅",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "观片灯",
+        "quantity": "1",
+        "specification": null,
+        "remark": null,
+        "note": "规格与备注单元格为空白"
+      }
+    ],
+    "units": {
+      "stated_in_table": null,
+      "inferred": "规格尺寸推断为毫米（mm），数量单位为件/台/个（表中未标注）",
+      "note": "表内未出现单位标注，垃圾桶规格300经备注确认为直径"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "图中未见续表标签；表格末行“观片灯”下即为表格底线，是否存在下页续表无法确认"
+    },
+    "design_knowledge": [
+      "口腔VIP诊室装备分为家具与设备两大类，家具10项、设备3项。",
+      "诊桌采用L形桌，规格700×1200，宜做圆角处理。",
+      "洗手盆规格500×450×800，需配防水板、纸巾盒、洗手液，镜子为可选项。",
+      "座椅2把，规格526×526，要求带靠背、可升降、可移动，适配医护四手操作。",
+      "工作站规格600×500×950，含显示器、主机、打印机。",
+      "牙椅、操作台、圆凳、双人沙发、衣架、饮水机、茶几等尺寸根据产品型号确定，设计需按选定产品复核。",
+      "垃圾桶2个，直径300。",
+      "配置双人沙发、茶几、饮水机、衣架，体现VIP诊室的接待与陪伴功能。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中规格数值（如700×1200、500×450×800、600×500×950）按医疗家具设备惯例推断为毫米，三数值形式推断为长×宽×高。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "牙椅需预留电源、上下水、正压气体、负压气体及数据传输条件，故设备表中的牙椅位置应与相应机电点位对应。",
+        "evidence_ids": [
+          "0161-0005",
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "座椅2把与圆凳1把推断分别对应医生、护士及患者/陪同使用，符合四手操作的人员配置。",
+        "evidence_ids": [
+          "0161-0005",
+          "0162-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“观片灯”行的规格与备注单元格为空白，无法确认是原表留空还是印刷缺失。",
+        "evidence_ids": [
+          "0162-0005"
+        ],
+        "region": [
+          0.212,
+          0.55,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "表格未标注尺寸单位，mm为推断值。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "表格无编号与表题文字，表名依据所属单元“68. 口腔VIP诊室”推定。",
+        "evidence_ids": [
+          "0161-0003",
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "表格是否存在跨页续表无法确认。",
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，其中“装备清单”下方分为类别列（家具、设备，纵向合并）与品名列。",
+        "evidence_ids": [
+          "0162-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具类：诊桌，数量1，规格700×1200，备注“L形桌，宜圆角”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "家具类：垃圾桶，数量2，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "家具类：座椅，数量2，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "家具类：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "家具类：操作台1、圆凳1、双人沙发1、衣架2、饮水机1、茶几1，规格均为“—”，备注均为“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "设备类：工作站，数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "设备类：牙椅，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      },
+      {
+        "statement": "设备类：观片灯，数量1，规格与备注单元格空白。",
+        "evidence_ids": [
+          "0162-0005"
+        ],
+        "region": [
+          0.212,
+          0.55,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "表中未标注尺寸单位。",
+        "evidence_ids": [
+          "0162-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      },
+      {
+        "statement": "室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为“68. 口腔VIP诊室”的装备清单（第162页），采用“装备清单（类别+品名）｜数量｜规格｜备注”四列结构，类别列纵向合并为家具与设备两组。家具10项：诊桌1（700×1200，L形桌、宜圆角）、垃圾桶2（300，直径）、座椅2（526×526，带靠背、可升降、可移动）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、操作台1、圆凳1、双人沙发1、衣架2、饮水机1、茶几1（后六项规格为“—”，尺寸根据产品型号）。设备3项：工作站1（600×500×950，含显示器、主机、打印机）、牙椅1（尺寸根据产品型号）、观片灯1（规格与备注空白）。表内未标单位，尺寸推断为毫米。关联正文说明该房间为口腔专科面向特殊患者的治疗场所，按一名医生与一名护士四手操作考虑，牙椅需预留电源、上下水、正压气体、负压气体与数据传输条件。推断部分：单位mm、三数值为长×宽×高、座椅与圆凳对应医护及患者使用、沙发茶几等体现VIP接待陪伴功能，均为依据图文的专业推断而非表内明示。"
+  }
+}

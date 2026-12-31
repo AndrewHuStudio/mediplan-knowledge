@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "875d064aca7725f002c4c0735c218bce3380bc404dde6e9cd6b924c8c566504d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0073-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "ba2a2db0f4c90d5557bba760",
+      "title": "未来设计面临的挑战",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0073-0006",
+      "page": 73,
+      "bbox": [
+        0.364,
+        0.178,
+        0.963,
+        0.462
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0073-0006.png",
+        "dpi": 216,
+        "width": 1070,
+        "height": 718,
+        "sha256": "71eec92e59453449b4a730db4a7a153b6bde67472d61b36256349c68b6548177"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0073.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0c491f535208d6dc5e0dfd3c730c707a1eef42341f9eb76ddc74c0cf23a66b10"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0073-0005",
+      "page": 73,
+      "unit_id": "ba2a2db0f4c90d5557bba760",
+      "bbox": [
+        0.055,
+        0.392,
+        0.351,
+        0.464
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰锡塔德（Sittard）的奥比斯医疗中心（Orbis Medisch Centrum），邦内马建筑事务所（Bonnema Architecten）设计，2011年。这个中央等候区为几个门诊单位提供服务，让空间更加宽敞，通过相邻的中庭提供采光"
+    },
+    {
+      "id": "0073-0004",
+      "page": 73,
+      "unit_id": "ba2a2db0f4c90d5557bba760",
+      "bbox": [
+        0.055,
+        0.333,
+        0.35,
+        0.376
+      ],
+      "origin": "source_transcription",
+      "text": "美国洛杉矶马丁·路德·金门诊中心（Martin Luther King, Jr. Outpatient Center），HMC建筑事务所设计，2014年。接待与通用咨询室"
+    },
+    {
+      "id": "0073-0007",
+      "page": 73,
+      "unit_id": "ba2a2db0f4c90d5557bba760",
+      "bbox": [
+        0.362,
+        0.487,
+        0.966,
+        0.668
+      ],
+      "origin": "source_transcription",
+      "text": "在医院中，几乎没有几个部门在规模和重要性方面的增长速度快于门诊部。然而，在一些国家，特别是德国，他们也在医院外提供服务，从而导致昂贵的冗余。门诊部原来受限于低风险的医疗服务，现在已提供持续增长的干预措施，其中包括要求病人住院天数的措施。1980年，美国医院从门诊部提供的医疗服务中仅获得12%的收入；20世纪90年代，该比例增长到50%以上。 $^{108}$ 门诊部与医院其他部门的区别在于，即使部分患者在此治疗后返回家中，门诊部依旧是最繁忙的，因此交通也是密集型交通。部分原因是病人很少单独前往，通常有朋友或家人陪同直到医疗流程完成。他们会陪同患者从诊室面谈到外科手术室，经历简单的诊断程序甚至复杂但低风险的治疗措施。因此，一些程序可能仅需几分钟，一些却可能持续一整天。"
+    },
+    {
+      "id": "0073-0008",
+      "page": 73,
+      "unit_id": "51c922d0e3fced1526c586bd",
+      "bbox": [
+        0.364,
+        0.693,
+        0.404,
+        0.708
+      ],
+      "origin": "source_transcription",
+      "text": "空间"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "共享中央候诊厅与中庭采光策略正文已明确说明，照片主要传达氛围与家具造型，无可提取的尺寸或拓扑信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

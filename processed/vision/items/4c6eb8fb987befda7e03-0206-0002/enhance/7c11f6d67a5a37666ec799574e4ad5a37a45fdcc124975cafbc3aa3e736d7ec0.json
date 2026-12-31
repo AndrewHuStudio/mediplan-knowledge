@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "signature": "7c11f6d67a5a37666ec799574e4ad5a37a45fdcc124975cafbc3aa3e736d7ec0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:37:59+00:00",
+  "id": "4c6eb8fb987befda7e03-0206-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0002",
+      "page": 206,
+      "bbox": [
+        0.045,
+        0.394,
+        0.337,
+        0.605
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0206-0002.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 534,
+        "sha256": "942c9ad49c3e5d510e43c2e4cf5a39631cde1a525b7703407dfbe14401f5d6f9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0206.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "41876423a0de30286457a035b78f653e5b8df519bf83ff8faadb1973b23982ad"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0206-0004",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.043,
+        0.715,
+        0.305,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "约翰·沃尔夫冈·歌德大学医院重建"
+    },
+    {
+      "id": "0206-0005",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.043,
+        0.735,
+        0.337,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "Reconstruction of the Johann Wolfgang Goethe University Hospital  \n德国法兰克福"
+    },
+    {
+      "id": "0206-0007",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.795,
+        0.468,
+        0.809
+      ],
+      "origin": "source_transcription",
+      "text": "建成时间 2014年"
+    },
+    {
+      "id": "0206-0008",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.826,
+        0.512,
+        0.839
+      ],
+      "origin": "source_transcription",
+      "text": "建筑面积 197460平方米"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "fc53bc6efba55a091a39ddd8ede99d410f0078b29533eca2050750a1b4d78148",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7018270557034415beef728b4732b374",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "建筑实景照片（外观透视，非平面/剖面图纸）",
+    "title": "约翰·沃尔夫冈·歌德大学医院重建（德国法兰克福）——院区建筑外观照片",
+    "spatial_functions": [
+      {
+        "name": "大学医院院区（Universitätsklinikum）",
+        "function": "综合医疗、教学科研（大学附属医院）",
+        "basis": "远端建筑顶部标识“UNIVERSITÄTSKLINIKUM”及正文项目名称",
+        "evidence_ids": [
+          "0206-0002",
+          "0206-0004",
+          "0206-0005"
+        ]
+      },
+      {
+        "name": "两侧条形翼楼",
+        "function": "推断为病房/诊疗或办公教学用房，图面未标注具体房间名称",
+        "basis": "两翼为重复单元式水平条窗立面，面向同一内院轴线",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "name": "轴线端部玻璃体",
+        "function": "推断为连接两翼的交通/入口或中庭空间",
+        "basis": "位于两翼视线尽端，通体玻璃、内部可见多层楼板与楼梯状构件",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "dimensions": [
+      {
+        "item": "总建筑面积（项目整体）",
+        "value": 197460,
+        "unit": "平方米",
+        "scope": "整个重建项目，非单体或单房间面积",
+        "source": "正文项目信息栏",
+        "evidence_ids": [
+          "0206-0008"
+        ]
+      },
+      {
+        "item": "建成时间",
+        "value": 2014,
+        "unit": "年",
+        "source": "正文项目信息栏",
+        "evidence_ids": [
+          "0206-0007"
+        ]
+      }
+    ],
+    "equipment_and_furniture": [],
+    "spatial_layout": "照片自两栋平行条形建筑之间的狭长内院（或通道）向端部拍摄：左右两侧为多层水平带窗翼楼，层层出挑的水平檐口/遮阳板形成强烈水平线条；视线尽端正对一栋更高的板式主体建筑，顶部设“UNIVERSITÄTSKLINIKUM”标识；两翼尽端之间以通透玻璃体相连，内部暖色灯光下可见多层楼板及竖向交通构件；地面为规整铺装的院落通道。",
+    "spatial_relationships": [
+      {
+        "description": "两侧翼楼平行相对，围合出一条狭长的线性内院/通道空间",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "description": "远端板式主楼与两侧翼楼垂直相交或对景，构成轴线的对景面",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "description": "玻璃连接体位于两翼尽端之间，联系左右两翼与远端主楼方向",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "circulation": [
+      {
+        "type": "院区步行/联系流线（推断）",
+        "description": "两翼之间的地面通道构成明确的线性步行轴线，指向尽端玻璃体；玻璃体内可见竖向交通，推断为两翼之间的换乘/连接节点。图面未标示患者、医护、洁污分流。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "design_knowledge": [
+      {
+        "point": "以平行条形翼楼＋线性内院组织大型医院院区，形成清晰可辨的方位轴线与对景，有助于超大体量院区（约19.7万㎡）的可识别性与寻路。",
+        "type": "案例设计策略（推断，非规范要求）",
+        "evidence_ids": [
+          "0206-0002",
+          "0206-0008"
+        ]
+      },
+      {
+        "point": "两翼均采用连续水平带窗＋水平出挑板，兼顾大面积自然采光与遮阳，立面单元化重复便于分期重建与标准化建造。",
+        "type": "案例设计策略（推断）",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "point": "在条形翼楼尽端设置通透玻璃连接体，以采光良好的共享空间承接两翼交通，是医院“医疗街/连接体”组织方式的常见做法。",
+        "type": "案例设计策略（推断）",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "point": "主体建筑顶部设置机构名称标识，承担院区对外识别功能。",
+        "type": "图面直接表达",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "UNIVERSITÄTSKLINIKUM",
+        "region": "远端板式建筑顶部立面（图像上部）",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "远端建筑顶部立面设有大写标识文字“UNIVERSITÄTSKLINIKUM”，左侧另有一枚方形徽标（图形不可辨）。",
+        "region": "图像上部、远端主楼顶部",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "画面左右各有一栋多层条形建筑，立面为连续水平带窗与深色水平出挑板交替，二者平行相对，围合出狭长内院通道。",
+        "region": "图像左右两侧",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "两翼尽端之间为通体玻璃的连接体，内部暖光照明，可见多层楼板与竖向构件（疑似楼梯/自动扶梯）。",
+        "region": "图像中部、轴线尽端",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "远端主楼为板式体量，立面由重复水平条窗带组成，明显高于两侧翼楼。",
+        "region": "图像中上部",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "两翼之间地面为规则的深浅色带状铺装通道，未见车辆或医疗设备。",
+        "region": "图像下部中央",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "图中无任何尺寸标注、比例尺、房间名称、面积表或指北针。",
+        "region": "全图",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "案例项目名称为“约翰·沃尔夫冈·歌德大学医院重建”。",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "英文名“Reconstruction of the Johann Wolfgang Goethe University Hospital”，项目位于德国法兰克福。",
+        "evidence_ids": [
+          "0206-0005"
+        ]
+      },
+      {
+        "statement": "建成时间 2014年。",
+        "evidence_ids": [
+          "0206-0007"
+        ]
+      },
+      {
+        "statement": "建筑面积 197460平方米（项目信息栏所载整体建筑面积，非图中某一空间面积）。",
+        "evidence_ids": [
+          "0206-0008"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该图为建成实景照片而非设计图纸，仅能反映体量关系与立面策略，不能据此判定功能分区与房间面积。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "两侧翼楼之间的通道及尽端玻璃体推断承担院区级步行联系与竖向换乘功能，形成“条形翼楼＋医疗街式连接体”的组织模式；图面未绘制流线箭头，属专业推断。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "两翼重复的水平条窗单元推断对应标准化房间单元（如病房或诊室/办公），但具体用途无法从照片确认。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "约19.7万平方米的总建筑规模结合分期“重建”名称，推断该院区采用分栋、模块化、可分期实施的建设策略。",
+        "evidence_ids": [
+          "0206-0008",
+          "0206-0004",
+          "0206-0002"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "远端主楼与两侧翼楼的具体层数无法准确计数（照片透视遮挡、条带重复），不作数值记录。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "顶部标识左侧徽标图形不可辨认。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "两翼及玻璃连接体的实际功能（病房楼、门诊楼、教学楼或中庭/主入口）无标注，无法确认。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      },
+      {
+        "statement": "197460平方米是否为地上建筑面积、是否含保留既有建筑，正文未说明。",
+        "evidence_ids": [
+          "0206-0008"
+        ]
+      },
+      {
+        "statement": "拍摄位置在院区中的具体方位与朝向不明，无法判断内院的日照与朝向关系。",
+        "evidence_ids": [
+          "0206-0002"
+        ]
+      }
+    ],
+    "semantic_summary": "本条知识对应《医院建筑设计指南》第206页德国法兰克福“约翰·沃尔夫冈·歌德大学医院重建”案例（正文载建成时间2014年、建筑面积197460平方米，为项目整体规模）。所附图片为建成实景照片而非平面图：画面自两栋平行多层条形翼楼之间的狭长内院通道向尽端拍摄，两翼立面均为连续水平带窗与水平出挑板构成的重复单元；视线尽端为通体玻璃的连接体，内部可见多层楼板与竖向交通构件；更远处为更高的板式主楼，顶部设“UNIVERSITÄTSKLINIKUM”标识。图面无尺寸、房间名称与流线标注。基于图面的专业推断认为：该院区采用平行条形翼楼围合线性内院、并以采光玻璃连接体（类似医疗街节点）串联两翼的组织方式，形成清晰的方位轴线与对景，有利于近20万平方米超大院区的可识别性与寻路；水平带窗＋出挑板兼顾采光与遮阳，单元化立面便于标准化与分期重建。房间用途、层数、朝向及面积口径均无法确认，以上组织策略为案例分析性推断，不构成强制性规范要求。"
+  }
+}

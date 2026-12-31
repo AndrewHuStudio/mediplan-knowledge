@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "fdb01aa245e6ca82cc20014fe2091148ba61378fa26c1a46681ee1c2d4f52056",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "ea0aca099e69d33b70d4-0029-0002",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "852828f863b1983563c9fd85",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0029-0002",
+      "page": 29,
+      "bbox": [
+        0.08,
+        0.162,
+        0.919,
+        0.658
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0029-0002.png",
+        "dpi": 144,
+        "width": 1000,
+        "height": 836,
+        "sha256": "0a90659d8245d07192e0fc5e32e9885fe6861092669d3f46462cb80d98822b0a"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0029.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "5d055573cc1fd146ae1229e799b16529b8e88693e9783b922711a146f67d8214"
+      },
+      "captions": [
+        "表 G.1 常见传染病传染源、传播途径及隔离预（续）"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表G.1续表含鼠疫、SARS等隔离预防矩阵及注1、注2符号定义，跨页合并表头，须高清提取以保证符号与注释准确。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

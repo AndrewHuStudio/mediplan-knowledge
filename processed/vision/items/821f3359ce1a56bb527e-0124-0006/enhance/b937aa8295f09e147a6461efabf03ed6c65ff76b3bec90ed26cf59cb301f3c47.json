@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "signature": "b937aa8295f09e147a6461efabf03ed6c65ff76b3bec90ed26cf59cb301f3c47",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:09:03+00:00",
+  "id": "821f3359ce1a56bb527e-0124-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "title": "LEEP 刀治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0124-0006",
+      "page": 124,
+      "bbox": [
+        0.212,
+        0.593,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0124-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 622,
+        "sha256": "8c359cc9873571bd0337af8fc65e2c9fa0f2121bcc37a8dd2f000f8c9a496783"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0124.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8fc1cd47dbb6c70e1bce32365c021ee5d78137ea9662955a3059c7ad7a429f31"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0123-0005",
+      "page": 123,
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "bbox": [
+        0.205,
+        0.231,
+        0.781,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:LEEP刀治疗室是用于妇科宫颈治疗的房间。房间有时可兼作宫颈治疗室、妇科微波室、阴道镜室或同区域设置，用于治疗各种宫颈病变。采用高频无线电刀产生的3.8 MHz的超高频（微波）电波，使细胞内水分形成蒸汽波来完成各种切割、止血等手术。"
+    },
+    {
+      "id": "0123-0003",
+      "page": 123,
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "bbox": [
+        0.15,
+        0.123,
+        0.303,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "51.LEEP 刀治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a13a990c6b89057eebc355ca82f54dc0a982c1f15ec55712f3d775d584f9183d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/33237979b1554ba6b540ccd5af311d72",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以清单形式列出 LEEP 刀治疗室的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括各项数量、规格与备注，供功能房间机电设计与装备配置核对使用。",
+    "applicability": {
+      "room": "LEEP 刀治疗室",
+      "conditions": [
+        "据关联正文，该房间用于妇科宫颈治疗，有时可兼作宫颈治疗室、妇科微波室、阴道镜室或与之同区域设置",
+        "表内数值为该房间机电配置指标，未标注房间面积或规模前提"
+      ],
+      "source_scope": "books/医疗功能房间详图3.pdf 第124页表格，所属条目“51.LEEP 刀治疗室”（第123页）"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "机电要求",
+              "colspan": 2,
+              "note": "该表头下分为“专业类别”与“具体项目”两列，类别列为跨行合并单元格"
+            },
+            {
+              "text": "数量",
+              "colspan": 1
+            },
+            {
+              "text": "规格",
+              "colspan": 1
+            },
+            {
+              "text": "备注",
+              "colspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "text": "（专业类别：医疗气体 / 弱电 / 强电 / 给排水 / 暖通）",
+              "parent": "机电要求",
+              "merged_rows": true
+            },
+            {
+              "text": "（具体机电项目名称）",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "column_order": [
+        "专业类别",
+        "机电项目",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_note": "规格与备注两列合并为一格，文字通栏"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "12",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "cell_note": "数量与规格两列合并为一格，值 30～60；备注为空"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风",
+        "cell_note": "数量与规格两列合并为一格"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足规定要求",
+        "remark": "应采用一定的消毒方式",
+        "cell_note": "数量与规格两列合并为一格"
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": null,
+        "note": "表内仅给出数字，未标注计量单位（个/处/套）"
+      },
+      {
+        "field": "照度",
+        "unit": "lx"
+      },
+      {
+        "field": "色温",
+        "unit": "K"
+      },
+      {
+        "field": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "field": "电压/频率",
+        "unit": "V / Hz"
+      },
+      {
+        "field": "湿度",
+        "unit": "%"
+      },
+      {
+        "field": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "图面未见“续表”标签；表格下缘紧贴图像边界，是否在本页结束无法从本图确认"
+    },
+    "design_knowledge": [
+      "LEEP 刀治疗室医疗气体按氧气 1、负压 1 配置，正压(A)数量与规格均为“—”。",
+      "弱电以网络接口为主：网络接口 2 个、规格 RJ45；电话接口规格 RJ11，备注“或综合布线”，数量为“—”。",
+      "照明指标：照度 300 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "电插座 12 个，220 V、50 Hz，备注“五孔”；接地 1。",
+      "给排水设上下水 1 处，规格“安装混水器”，备注“洗手盆”；地漏为“—”。",
+      "暖通控制：相对湿度 30～60%；温度冬季 20～24 ℃、夏季 23～26 ℃，备注“机械排风”。",
+      "净化要求原文为“新风量满足规定要求”，备注保留约束性表述“应采用一定的消毒方式”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求 | 数量 | 规格 | 备注”，其中“机电要求”横跨左侧两列（专业类别列与项目列）。",
+        "region": [
+          0.212,
+          0.593,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体类别（合并三行）下：氧气(O) 数量 1、规格 —；负压(V) 数量 1、规格 —；正压(A) 数量 —、规格 —；三行备注列均为空白。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "弱电类别（合并四行）下：网络接口 数量 2、规格 RJ45；电话接口 数量 —、规格 RJ11、备注“或综合布线”；电视接口 数量 —、规格 —；呼叫接口 数量 —、规格 —。",
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.755
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量 —，规格与备注合并通栏文字“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.212,
+          0.752,
+          0.816,
+          0.775
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量 12，规格“220 V，50 Hz”，备注“五孔”；接地行：数量 1，规格 —。",
+        "region": [
+          0.212,
+          0.772,
+          0.816,
+          0.8
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "给排水类别（合并两行）：上下水 数量 1、规格“安装混水器”、备注“洗手盆”；地漏 数量 —、规格 —。",
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.822
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：数量与规格合并格内为“30～60”，备注列空白。",
+        "region": [
+          0.212,
+          0.818,
+          0.816,
+          0.83
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：合并格内为“冬季:20～24；夏季:23～26”，备注“机械排风”。",
+        "region": [
+          0.212,
+          0.828,
+          0.816,
+          0.84
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化行：合并格内为“新风量满足规定要求”，备注“应采用一定的消毒方式”。",
+        "region": [
+          0.212,
+          0.838,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "LEEP 刀治疗室是用于妇科宫颈治疗的房间；房间有时可兼作宫颈治疗室、妇科微波室、阴道镜室或同区域设置，用于治疗各种宫颈病变。",
+        "evidence_ids": [
+          "0123-0005"
+        ]
+      },
+      {
+        "statement": "采用高频无线电刀产生的 3.8 MHz 的超高频（微波）电波，使细胞内水分形成蒸汽波来完成各种切割、止血等手术。",
+        "evidence_ids": [
+          "0123-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“51.LEEP 刀治疗室”条目下的机电要求配置表，表题未在截取图面中出现，房间归属依据同一 unit 的正文标题与说明推定。",
+        "evidence_ids": [
+          "0123-0003",
+          "0123-0005",
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”推测表示该项不设置/不适用或无具体规格要求（如正压、电视接口、呼叫接口、地漏），原表未给出图例说明。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "电话接口备注“或综合布线”推测为可用综合布线系统替代独立电话线路，属设计可选做法而非强制要求。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "结合正文所述高频电波切割、止血手术，暖通备注“机械排风”与净化“应采用一定的消毒方式”可理解为对手术烟气与空气卫生的控制需求；此为解释性推断，表内未说明原因。",
+        "evidence_ids": [
+          "0123-0005",
+          "0124-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“数量”列未标注计量单位（个/处/套），如“电插座 12”“接地 1”的计数口径无法确认。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "“—”符号的确切含义（不设置 / 不适用 / 由工程设计确定）在图面无图例或表注说明。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "净化行“新风量满足规定要求”未指明所依据的规范名称、条文或具体风量数值。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "表格下边界与图像裁切边界重合，是否在本页完整结束、有无后续续表或表注无法确认。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      },
+      {
+        "statement": "表题与表编号在截取图面中不可见，无法确认原书是否另有标题行。",
+        "evidence_ids": [
+          "0124-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第124页“LEEP 刀治疗室”（第123页条目51）的机电要求配置清单，表头为“机电要求（专业类别＋项目）｜数量｜规格｜备注”，类别列为跨行合并单元格。医疗气体：氧气(O) 1、负压(V) 1，正压(A) 数量与规格均为“—”。弱电：网络接口 2（RJ45）；电话接口数量“—”、规格 RJ11、备注“或综合布线”；电视接口、呼叫接口数量与规格均为“—”。强电：照明照度 300 lx、色温 3300～5300 K、显色指数不低于 80（规格与备注合并通栏）；电插座 12 个，220 V、50 Hz，五孔；接地 1。给排水：上下水 1，安装混水器，用于洗手盆；地漏“—”。暖通：湿度 30～60%；温度冬季 20～24 ℃、夏季 23～26 ℃，备注机械排风；净化为“新风量满足规定要求”，备注保留原文“应采用一定的消毒方式”。关联正文说明该房间用于妇科宫颈治疗，可兼作宫颈治疗室、妇科微波室、阴道镜室或同区域设置，采用 3.8 MHz 超高频电波完成切割、止血。推断部分：房间归属由同 unit 正文标题推定；“—”推测为不设置或不适用；机械排风与消毒要求可理解为对高频电刀手术烟气的控制需求。表内数量单位、“—”的图例含义、新风量所依据规范及是否有续表均未在图面确认。"
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "signature": "96e6cc0b18d529b0a901a8d4c19b714b1f99cd02c5c7488288d015e1a13b43cf",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:55:17+00:00",
+  "id": "821f3359ce1a56bb527e-0048-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "title": "儿童智力筛查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0048-0005",
+      "page": 48,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0048-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "85cadb918a17f73732756f17f09ee16c96c316acef33e8e3e6be6fd30a07ff09"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0048.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b75cfcde351a50c1e19fc6c6ef6e0a0ce33fe860860947caa6b8219d3bb35977"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0047-0005",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童智力筛查，也称为智力残疾筛查，包含交流能力、运动能力、语言能力、精细动作能力等测试。使用标准化发育筛查量表，包括小儿智能发育筛查量表（DDST）或0～6岁儿童发育筛查量表（DST）、盖塞尔（Gesell）发展诊断量表等工具。房间内应设置测查桌子、椅子、测查床、小楼梯、测试设备等，环境需相对安静，四壁不进行过度装饰，避免分散儿童注意力。"
+    },
+    {
+      "id": "0047-0003",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "13. 儿童智力筛查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2ac8281040d95b4a6a5deffca89d70a586658f914cdfda1d410718bce58cc826",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a14460e13ff24e9e91daff67047f208c",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童智力筛查室装备清单（表头首列题为“装备清单”）",
+    "table_number": null,
+    "table_purpose": "列出儿童智力筛查室所需家具与设备的名称、数量、规格尺寸及配置备注，用于房间装备配置与详图设计对照",
+    "applicability": "适用于医疗建筑中儿童智力筛查室（智力残疾筛查，含交流、运动、语言、精细动作等测试）的家具与设备配置；规格尺寸随产品型号变化的项目以实际选型为准",
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "span_columns": 2,
+          "note": "首列大标题，下分“类别”合并单元格列与“名称”列"
+        },
+        {
+          "label": "数量",
+          "span_columns": 1
+        },
+        {
+          "label": "规格",
+          "span_columns": 1
+        },
+        {
+          "label": "备注",
+          "span_columns": 1
+        }
+      ],
+      "level_2": [
+        {
+          "label": "类别（图中无文字表头，为纵向合并单元格：家具、设备）",
+          "parent": "装备清单"
+        },
+        {
+          "label": "名称（图中无文字表头，为具体装备名称列）",
+          "parent": "装备清单"
+        }
+      ],
+      "merged_cells": [
+        {
+          "content": "家具",
+          "direction": "纵向合并",
+          "covers_rows": "诊桌、诊椅、儿童诊床、洗手盆、垃圾桶及其后5个空行"
+        },
+        {
+          "content": "设备",
+          "direction": "纵向合并",
+          "covers_rows": "工作站、显示屏、智力筛查仪"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "spec": "700×1400",
+        "remark": "宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "1",
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "儿童诊床",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "cell_state": "空行（预留行，共5行，各单元格均空白）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "spec": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "智力筛查仪",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      }
+    ],
+    "units": {
+      "stated_in_table": null,
+      "inferred": "规格尺寸疑为毫米（mm），表中未标注单位；垃圾桶“300”备注为“直径”",
+      "quantity_unit": "件/台（表中仅记数值1，未注单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "table_structure 标注 continuation=false；图像下边缘止于“智力筛查仪”行，未见续表标签"
+    },
+    "design_knowledge": [
+      "儿童智力筛查室家具基本配置为诊桌、诊椅、儿童诊床、洗手盆、垃圾桶各1件。",
+      "诊桌规格700×1400，备注“宜圆角”，体现儿童使用安全的推荐性要求。",
+      "诊椅规格526×526，要求带靠背、可升降、可移动，以适应不同年龄段儿童测查。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子为可选项。",
+      "垃圾桶规格300，备注明确为直径。",
+      "设备配置为工作站（600×500×950，含显示器、主机、打印机）、显示屏、智力筛查仪各1台。",
+      "儿童诊床、显示屏、智力筛查仪规格栏为“—”，尺寸根据产品型号确定，设计时需预留选型弹性。",
+      "家具类下留有多行空白预留行，便于补充项目。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列题为“装备清单”，其下为纵向合并的类别列“家具”“设备”与装备名称列；其余表头依次为“数量”“规格”“备注”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具类：诊桌，数量1，规格700×1400，备注“宜圆角”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.395,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "statement": "家具类：诊椅，数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.42,
+          0.816,
+          0.44
+        ]
+      },
+      {
+        "statement": "家具类：儿童诊床，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.44,
+          0.816,
+          0.465
+        ]
+      },
+      {
+        "statement": "家具类：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.465,
+          0.816,
+          0.49
+        ]
+      },
+      {
+        "statement": "家具类：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.49,
+          0.816,
+          0.51
+        ]
+      },
+      {
+        "statement": "“家具”合并单元格范围内，垃圾桶行之后有5个完全空白的预留行。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.51,
+          0.816,
+          0.555
+        ]
+      },
+      {
+        "statement": "设备类：工作站，数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.555,
+          0.816,
+          0.57
+        ]
+      },
+      {
+        "statement": "设备类：显示屏，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.57,
+          0.816,
+          0.578
+        ]
+      },
+      {
+        "statement": "设备类：智力筛查仪，数量1，规格“—”，备注“尺寸根据产品型号”；该行为图像可见的最后一行。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "region": [
+          0.212,
+          0.578,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "表中未出现尺寸单位标注，也未见表注文字。",
+        "evidence_ids": [
+          "0048-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：儿童智力筛查也称为智力残疾筛查，包含交流能力、运动能力、语言能力、精细动作能力等测试；使用标准化发育筛查量表，包括小儿智能发育筛查量表（DDST）或0～6岁儿童发育筛查量表（DST）、盖塞尔（Gesell）发展诊断量表等工具。",
+        "evidence_ids": [
+          "0047-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：房间内应设置测查桌子、椅子、测查床、小楼梯、测试设备等，环境需相对安静，四壁不进行过度装饰，避免分散儿童注意力。",
+        "evidence_ids": [
+          "0047-0005"
+        ]
+      },
+      {
+        "statement": "该房间条目编号为“13. 儿童智力筛查室”。",
+        "evidence_ids": [
+          "0047-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“儿童智力筛查室”的装备清单，依据所属单元标题与相邻页房间说明判定，表内本身未写房间名。",
+        "evidence_ids": [
+          "0048-0005",
+          "0047-0003",
+          "0047-0005"
+        ]
+      },
+      {
+        "statement": "规格数值（700×1400、526×526、500×450×800、300、600×500×950）推断单位为毫米mm，符合家具设备尺寸惯例；表中未标注单位。",
+        "evidence_ids": [
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800中的800推断为盆/台面安装高度，工作站600×500×950中的950推断为台面高度，属三维尺寸（宽×深×高）表达。",
+        "evidence_ids": [
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "正文要求设置“小楼梯”，但本表装备清单未列小楼梯，推断其作为测试工具随智力筛查仪/测试设备配套或另列，需设计时补充核对。",
+        "evidence_ids": [
+          "0047-0005",
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "表中“诊桌、诊椅、儿童诊床”与正文“测查桌子、椅子、测查床”推断为同一类功能家具的不同表述。",
+        "evidence_ids": [
+          "0048-0005",
+          "0047-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格单位未在表中标注，mm为推断，无法从图面直接确认。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "cell": "规格列全部数值"
+      },
+      {
+        "statement": "图像下边缘截于“智力筛查仪”行，无法确认该行是否为表格末行或下方是否仍有续行；结构标注 continuation=false 仅作参考。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "cell": "表格底部"
+      },
+      {
+        "statement": "家具类5个空行的用途（预留补充或排版留白）无法确认，按空白记录，不作补全。",
+        "evidence_ids": [
+          "0048-0005"
+        ],
+        "cell": "家具类垃圾桶行之后5行"
+      },
+      {
+        "statement": "正文提及的“小楼梯”未出现在装备清单中，属图文内容差异，位置与配置方式无法确认。",
+        "evidence_ids": [
+          "0047-0005",
+          "0048-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为儿童智力筛查室（条目13）的装备清单，表头为“装备清单（含类别与名称两列）／数量／规格／备注”。家具类含诊桌1（700×1400，宜圆角）、诊椅1（526×526，带靠背、可升降、可移动）、儿童诊床1（尺寸根据产品型号）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、垃圾桶1（300，直径），另有5个空白预留行；设备类含工作站1（600×500×950，包括显示器、主机、打印机）、显示屏1与智力筛查仪1（后两者尺寸根据产品型号）。正文说明该房间用于儿童智力（残疾）筛查，采用DDST、DST、Gesell等量表，房间内应设置测查桌椅、测查床、小楼梯及测试设备，环境需相对安静、四壁不过度装饰。推断内容：规格单位推断为毫米；三维规格中末位数值推断为高度；正文“小楼梯”未在表中列出，需另行核对；表格是否在图像下方延续无法确认。",
+    "review_flags": {
+      "merged_cells_present": true,
+      "empty_rows_present": true,
+      "unit_not_stated": true,
+      "possible_bottom_crop": true
+    }
+  }
+}

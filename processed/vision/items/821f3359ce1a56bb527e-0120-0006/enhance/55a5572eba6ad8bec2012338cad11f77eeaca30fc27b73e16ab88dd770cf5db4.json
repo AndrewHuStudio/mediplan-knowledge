@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "signature": "55a5572eba6ad8bec2012338cad11f77eeaca30fc27b73e16ab88dd770cf5db4",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:08:19+00:00",
+  "id": "821f3359ce1a56bb527e-0120-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "title": "眼科诊室及暗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0120-0006",
+      "page": 120,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0120-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "477118e927b49be3af76dde2a461e4f2c53873434e128401aa45399fae45504c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0120.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5b0021d90f81d8f3ff463eb75961f3ce94a4a287128e854717bc2045ae8311d9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0119-0005",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:眼科诊室用于对患者情况进行初步了解、检查，房间内设置裂隙灯等基本检查设备。暗室需采取一定的手段控制房间内照明，调整房间亮度，如在医生侧设置双控开关。诊室应避免强光照射，避免使用红色、橙色等刺激性色彩，要求光线稍暗而均匀、柔和。"
+    },
+    {
+      "id": "0119-0003",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.149,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "49. 眼科诊室及暗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "06fff8f3455d1c18b4b4a6b63e02a49e3f76c01267603a73e8ba5d1e483aad20",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/472995edaddf42eea19382eec01ab841",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "眼科诊室及暗室 机电要求表（表题未在图面直接显示，依所属功能房间单元命名）",
+    "table_number": null,
+    "table_purpose": "列出眼科诊室及暗室所需的医疗气体、弱电、强电、给排水、暖通等机电配置项目、数量、规格及备注，作为该功能房间的机电装备与点位设计依据。",
+    "applicability": "适用于医疗建筑中眼科诊室及暗室（单元编号 eab041fe08bfa145cf2af99f，条目“49. 眼科诊室及暗室”）的机电设计；表中“—”表示该项不作要求或未设置。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "colspan": 2,
+          "note": "跨第1、2列的合并表头，下设专业分类列与具体项目列"
+        },
+        {
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "level_2": [
+        {
+          "label": "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+          "parent": "机电要求",
+          "rowspan_group": true
+        },
+        {
+          "label": "具体机电项目",
+          "parent": "机电要求"
+        }
+      ],
+      "structure_note": "第1列为纵向合并的专业分类单元格；暖通专业的湿度、温度、净化三行中，数量与规格两列横向合并为一个数据单元格。"
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "5",
+        "spec": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300~5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "10",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "2",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "30~60",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "冬季:20~24；夏季:23~26",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": "机械排风",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "新风量满足规定要求",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": null,
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "数量列",
+        "unit": "个/处（表中未标注单位，按接口、插座、上下水点位计数）"
+      },
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本表为完整单页表格，未见续表标识。"
+    },
+    "design_knowledge": [
+      "眼科诊室及暗室不设医疗气体（氧气、负压、正压均为“—”），亦不设电视接口、呼叫接口、接地专项与地漏。",
+      "弱电配置：网络接口5个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）。",
+      "强电配置：照明照度300 lx、色温3300~5300 K、显色指数不低于80；电插座10个，220 V、50 Hz，五孔。",
+      "给排水：上下水2处，安装混水器，备注为洗手盆。",
+      "暖通：相对湿度30~60%；温度冬季20~24 ℃、夏季23~26 ℃，备注机械排风；净化要求为新风量满足规定要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“49. 眼科诊室及暗室”功能房间详图配套的机电要求表，表题虽未印于图面，但可由同单元条目标题与表内容对应确定。",
+        "evidence_ids": [
+          "0119-0005",
+          "0120-0006"
+        ],
+        "basis": "单元 unit_id 一致，页面119为该房间说明、页面120为其机电表。"
+      },
+      {
+        "statement": "表中照明300 lx为诊室一般照明指标；暗室的亮度调节需结合说明中“医生侧设置双控开关”等控制手段实现，表内未单列暗室调光参数。",
+        "evidence_ids": [
+          "0120-0006",
+          "0119-0005"
+        ],
+        "basis": "表内仅给出统一照明规格，说明另述暗室照明控制要求。"
+      },
+      {
+        "statement": "备注“或综合布线”表明电话接口可由综合布线系统统一实现，属可替代做法而非强制独立电话线路。",
+        "evidence_ids": [
+          "0120-0006"
+        ],
+        "basis": "备注列原始措辞。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格正式名称与编号未在图面出现，table_title 为依单元名称拟定，table_number 置空。",
+        "cell": "表题/表号",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "“净化”行仅写“新风量满足规定要求”，未给出具体新风量数值或所依据规范条文，无法量化。",
+        "cell": "暖通—净化—数量/规格合并单元格",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "说明要求“光线稍暗而均匀、柔和”，与表内照度300 lx的适用分区（诊室或暗室）未在图面明确区分，暗室照度取值无法确认。",
+        "cell": "强电—照明—规格",
+        "evidence_ids": [
+          "0120-0006",
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "“接地”行数量与规格均为“—”，是否表示不需接地或另有统一规定无法确认。",
+        "cell": "强电—接地",
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求（跨两列）｜数量｜规格｜备注”，第1列为纵向合并的专业分类列。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.62
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—氧气(O)：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.645
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—负压(V)：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.64,
+          0.816,
+          0.66
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—正压(A)：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.655,
+          0.816,
+          0.675
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量5，规格RJ45，备注空白。",
+        "region": [
+          0.212,
+          0.675,
+          0.816,
+          0.695
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.71
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.705,
+          0.816,
+          0.725
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "弱电—呼叫接口：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.72,
+          0.816,
+          0.74
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度:300 lx，色温:3300~5300 K，显色指数:不低于80”，备注空白。",
+        "region": [
+          0.212,
+          0.735,
+          0.816,
+          0.755
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量10，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.77
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.765,
+          0.816,
+          0.785
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量2，规格“安装混水器”，备注“洗手盆”。",
+        "region": [
+          0.212,
+          0.78,
+          0.816,
+          0.8
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.815
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量与规格两列合并，值为“30~60”，备注空白。",
+        "region": [
+          0.212,
+          0.81,
+          0.816,
+          0.825
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：数量与规格两列合并，值为“冬季:20~24；夏季:23~26”，备注“机械排风”。",
+        "region": [
+          0.212,
+          0.822,
+          0.816,
+          0.836
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化：数量与规格两列合并，值为“新风量满足规定要求”，备注空白。",
+        "region": [
+          0.212,
+          0.833,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0120-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：眼科诊室用于对患者情况进行初步了解、检查，房间内设置裂隙灯等基本检查设备。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "说明：暗室需采取一定的手段控制房间内照明，调整房间亮度，如在医生侧设置双控开关。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "说明：诊室应避免强光照射，避免使用红色、橙色等刺激性色彩，要求光线稍暗而均匀、柔和。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“49. 眼科诊室及暗室”单元的机电要求表（第120页），按医疗气体、弱电、强电、给排水、暖通五类专业列出配置。医疗气体的氧气、负压、正压均为“—”，即不设气体终端；弱电设网络接口5个（RJ45）、电话接口1个（RJ11，可或综合布线），电视与呼叫接口为“—”；强电照明照度300 lx、色温3300~5300 K、显色指数不低于80，电插座10个（220 V、50 Hz、五孔），接地为“—”；给排水上下水2处并安装混水器（用于洗手盆），地漏为“—”；暖通相对湿度30~60%，温度冬季20~24 ℃、夏季23~26 ℃并采用机械排风，净化要求新风量满足规定要求。配套说明指出诊室用于初步了解与检查患者、设裂隙灯等设备，暗室需控制照明亮度（如医生侧双控开关），诊室应避免强光与红橙等刺激性色彩、光线稍暗均匀柔和。推断：表内300 lx为诊室一般照明指标，暗室调光需另行控制；“净化”未给出具体新风量数值，暗室照度取值及接地“—”的含义无法从图面确认。"
+  }
+}

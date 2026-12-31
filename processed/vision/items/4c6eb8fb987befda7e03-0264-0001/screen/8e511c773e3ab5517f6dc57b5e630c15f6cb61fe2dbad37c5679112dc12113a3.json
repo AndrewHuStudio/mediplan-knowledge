@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "8e511c773e3ab5517f6dc57b5e630c15f6cb61fe2dbad37c5679112dc12113a3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0264-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5426b480fcc766daf94529af",
+      "title": "癌症治疗中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0264-0001",
+      "page": 264,
+      "bbox": [
+        0.036,
+        0.092,
+        0.504,
+        0.312
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0264-0001.png",
+        "dpi": 216,
+        "width": 837,
+        "height": 557,
+        "sha256": "68a1d3033c14e8b9598fdfd2e98f69a37ee044fdafaf4f90a8961a9544a7f3c0"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0264.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0cc16729a745d84bde22368ed8cd1ea42c73def0475d560e4a885e6594bf3061"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0264-0005",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.037,
+        0.715,
+        0.17,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "癌症患者保健中心"
+    },
+    {
+      "id": "0264-0008",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.344,
+        0.719,
+        0.516,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Nord Architects"
+    },
+    {
+      "id": "0264-0006",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.038,
+        0.735,
+        0.296,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Healthcare Center for Cancer Patients"
+    },
+    {
+      "id": "0264-0009",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.345,
+        0.75,
+        0.51,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 哥本哈根市政府"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面显示房间分隔、走道与内院拓扑及楼梯电梯位置，是功能组织的核心图纸，需高清识别房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

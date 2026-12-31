@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f3686ab1cee66b21fe13155bd49b65f4265445ae0711dd981fa125ac796fddd2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0234-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0234-0002",
+      "page": 234,
+      "bbox": [
+        0.03,
+        0.394,
+        0.938,
+        0.678
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0234-0002.png",
+        "dpi": 216,
+        "width": 1623,
+        "height": 718,
+        "sha256": "4ad420576ee7c525172d41ce4bbfea3877d5271c51ece2631713cecbd994994a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0234.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "4a7aef35162d2f1e060cd5819dc0c11081704c29ce1e9f5d5da93b5d4b08e167"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0234-0009",
+      "page": 234,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.643,
+        0.706,
+        0.939,
+        0.927
+      ],
+      "origin": "source_transcription",
+      "text": "癌症治疗中心集中了盖伊和圣托马斯医院（Guy's & St. Thomas' Hospital）里大部分的肿瘤科，这些科室以前分散在这两个地点的13栋大楼里。设计师和医疗保健专家斯坦特克（Stantec）为这些支离破碎的部门制定了总体规划，以促进多学科交流和工作方式的转化。设计场地位于一个三角形地块，建筑师们别无选择，只能在密集的城市内部环境中设计一座14层的塔楼。该研究中心位于300英尺高的碎片大厦（伦佐·皮亚诺设计）和南部较低的城市建筑"
+    },
+    {
+      "id": "0234-0003",
+      "page": 234,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.031,
+        0.716,
+        0.162,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "盖伊癌症研究中心"
+    },
+    {
+      "id": "0234-0005",
+      "page": 234,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.338,
+        0.719,
+        0.621,
+        0.777
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 罗杰斯·斯特克·哈伯+斯坦特克合伙人\n(Rogers Stirk Harbour+Partners with Stantec)"
+    },
+    {
+      "id": "0234-0004",
+      "page": 234,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.031,
+        0.735,
+        0.2,
+        0.765
+      ],
+      "origin": "source_transcription",
+      "text": "Cancer Centre at Guy's 英国伦敦"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "街景外观与室内窗景照片，未表达具体空间组织或构造做法。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

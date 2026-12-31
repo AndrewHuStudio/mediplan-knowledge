@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "f61a972e3deb7ba2fa2ef2d469277e0314453f285e8c211d1b6404d592823ea3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:54+00:00",
+  "id": "4de68d24a8376caebcfb-0169-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "4cc11ed15f10737b52f1e8ab",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0169-0001",
+      "page": 169,
+      "bbox": [
+        0.137,
+        0.139,
+        0.838,
+        0.877
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0169-0001.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 1243,
+        "sha256": "4ec92146d15a269f3c9a5d28b48272a37c9fac31fd1dfdcc65c6a0d076aef70f"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0169.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "85fff392be3e5b7605fb9ed124a18b84ba8f0eaf09ac90783be6fbc5fcaa1718"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "续表5跨页合并表，覆盖医生办公室、示教室、护理区无线覆盖及公共区域配置要求，含合并备注单元格，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

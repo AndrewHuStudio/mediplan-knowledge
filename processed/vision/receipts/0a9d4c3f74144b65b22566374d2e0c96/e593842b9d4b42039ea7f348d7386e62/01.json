@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.712360+00:00",
+    "elapsed_s": 29.834,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-8a45845c-ee5c-9ae6-9250-db07d8867ecd",
+    "usage": {
+      "prompt_tokens": 9603,
+      "total_tokens": 11058,
+      "completion_tokens": 1455,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3038,
+        "text_tokens": 6565
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 686
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463970312716096e93ae307RR77g9",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-8a45845c-ee5c-9ae6-9250-db07d8867ecd\",\"object\":\"chat.completion\",\"created\":1796557609,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Cover image, title graphic. C, skip.\\n\\nS02: Publication info table (CIP, publisher). C, skip.\\n\\nS03: Flow chain diagram \\\"资料整理→指标测算→功能单位→房型研究→面积清单\\\" — process flow for design methodology. This is a simple linear flow of design steps, not functional topology. B? It's a design strategy/process chain. Text is fully readable in thumbnail. Grade B, action skip (simple, fully legible). Actually policy: B级包括能说明设计策略的辅助图表. This is a成果链 for 工艺方案设计. Simple text chain, fully transcribed. B skip.\\n\\nS04: similar chain 概念方案评估→空间标准研究→一级流程规划→二级流程规划. B skip.\\n\\nS05: 空间行为研究→空间标准制定→平面家具设备→专业系统点位. B skip.\\n\\nS06: Complex merged table 分类编码表 with merged cells, professional content (medical space behavior classification). A, enhance.\\n\\nS07: continuation table, merged, A enhance.\\n\\nS08: equipment classification table merged, A enhance.\\n\\nS09: continuation small table merged, A enhance.\\n\\nS10: header table 空间类别/房间名称/房间编码 — simple header card. It's a room info card header with code R1010104. Merged true but simple. Value: provides room coding. B? It's basically a title header. The policy says 相同房间信息卡若已有完整文字可跳过. The associated text has room name. The code R1010104 is key. Grade B, skip (simple legible header). Hmm but merged=true triggers enhance per instructions: \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". These header tables have merged cells and complex header (空间类别 spanning). But content is trivial and fully legible. I think B skip is fine since fully readable. But the rule emphasizes merged → enhance. However these are simple two-row headers, fully legible in thumbnail. I'll grade B skip for S10, S11, S14, S15 (headers), noting complete transcription matches.\\n\\nActually the room code is design-relevant (coding system). B skip reasonable.\\n\\nS12: 建筑要求 table with 净尺寸 4050×5500, area 22㎡, height, finishes, doors/windows, privacy. Key dimensions/constraints → A. Merged cells, enhance.\\n\\nS13: 机电要求 table with quantities, specs (照明 300lx, 色温, 插座 etc). A enhance.\\n\\nS16: 建筑要求 3300×4500, 15㎡. A enhance.\\n\\nS17: 装备清单 furniture/equipment with dimensions. A enhance.\\n\\nS18: 机电要求. A enhance.\\n\\nFor S10/S11/S14/S15 headers: they contain room code which is part of coding system; but trivial. I'll set B skip.\\n\\nLet me finalize.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"封面标题装饰图，仅书名与图标，无功能房间或设计信息。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"版权页出版信息（CIP、出版社、ISBN、定价），属出版信息无设计价值。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"工艺方案设计成果链流程条，说明设计策略；文字简单且缩略图已完整可读，无需二次识别。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"工艺条件设计成果链流程条，属设计策略辅助图；线性文字完整清晰，可跳过。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"八步法成果链流程条，说明设计步骤；文字简单完整可读，跳过。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"医疗空间行为8+3分类编码表，含合并单元格与多级分类，承载功能拓扑与编码约束，需高清复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"分类编码续表，跨页且合并单元格，专业分类内容需高清提取核对。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"医疗设备部分分类编码表，合并单元格多级设备清单，承载装备配置约束，需enhance。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"坐站设备分类编码续表，跨页合并单元格，设备清单专业内容需复核。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"房间信息卡表头（空间类别/名称/编码R1010104），结构简单且缩略图文字完整可读，跳过。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头，仅类别与房间编码，文字完整清晰，无复杂识别需求。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含净尺寸4050×5500、面积22㎡、高度及门窗隐私约束，关键指标且合并单元格，需enhance。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含气体/弱电/强电/给排水/暖通数量与规格指标，合并单元格专业表格，需高清复核。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"急诊诊室信息卡表头（编码R1010125），结构简单文字完整，跳过。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头，仅类别名称编码，缩略图完整可读，跳过。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含净尺寸3300×4500、面积15㎡及装修隐私约束，关键设计指标合并表，需enhance。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含家具设备数量与尺寸规格（诊床1850×700等），承载设备布置约束，合并表需enhance。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含各系统数量规格与照度色温等指标，合并单元格专业表格，需高清复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9603,\"total_tokens\":11058,\"completion_tokens\":1455,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":3038,\"text_tokens\":6565},\"completion_tokens_details\":{\"reasoning_tokens\":686}}}",
+  "prompt_hash": "7ab61ceb00c89f272633e1d5292cfa03747a48a8e7fc59f3ca825ff62e9ece68",
+  "request_model": "qwen4-max"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "signature": "d47c0e6b9eb54caa9267aa161f654a61e55931eb85ff9a798599d17424057fa1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:15:19+00:00",
+  "id": "821f3359ce1a56bb527e-0156-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "041b684076db13c6ef71cce6",
+      "title": "CT 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0156-0005",
+      "page": 156,
+      "bbox": [
+        0.212,
+        0.398,
+        0.816,
+        0.502
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0156-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 259,
+        "sha256": "166ff6736cfba772109ddddacae1b5975632fc49ff0416aca7cf9e9d28a65713"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0156.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "380d88a70754ace181dff4db7473ad4c3aff0020934eaf04baa0818ed807df55"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8d412ebf886b6fc39ad7762fede6f2102357e0308ec83a9006f931ff3cf8e2f1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/65c3a13afa9b459491738f9a6793aadc",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

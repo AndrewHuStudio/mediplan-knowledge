@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "c7356d72f0e400ce48ec0de5ca3489a84573372504928d9b89d65708d9c49e45",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0232-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0232-0001",
+      "page": 232,
+      "bbox": [
+        0.037,
+        0.065,
+        0.944,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0232-0001.png",
+        "dpi": 216,
+        "width": 1620,
+        "height": 1544,
+        "sha256": "c58c90df05944d7710390dedc87de636a23f533b85be3cdbd8fa8cb36005ce64"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0232.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "4f9717cd2303f89f0a5561f482708280d0d1c8f29d6817bef0711446503b41fd"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0232-0002",
+      "page": 232,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.035,
+        0.703,
+        0.331,
+        0.78
+      ],
+      "origin": "source_transcription",
+      "text": "这种非正式会议被认为是特别有用的。因此研究部门已经整合到针对特定医疗条件的护理集群中，防止他们在远离患者的部门中进行单独划分。"
+    },
+    {
+      "id": "0232-0003",
+      "page": 232,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.035,
+        0.786,
+        0.332,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "基因成像中心致力于医学成像，其功能表现在外立面的图形处理中:在玻璃面板上应用了重复的特征DNA样本。因其完美地象征着它的功能，该中心有望成为建筑师口中所谓的“高精度轻型建筑”（High-Precision Light Architecture）。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "带图注的室内组图（天窗采光、等候区、中庭、露台餐厅、实验室），直接说明采光与社交空间策略，值得高清加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

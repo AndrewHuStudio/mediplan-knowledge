@@ -1,0 +1,22 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T12:40:54.673428+00:00",
+    "elapsed_s": 72.483,
+    "status": 500,
+    "ok": false,
+    "failure": "http_or_missing_content",
+    "response_model": null,
+    "response_id": null,
+    "usage": null,
+    "finish_reason": null,
+    "provider_cost": null,
+    "request_id": "2026120612410079001866196e93ae3Z6upkoUs",
+    "request": "receipts/f40bf54305f146e78eb903805e34a33c/e8dc2f445f0241ee8eed9c4def277fac",
+    "stage": "enhance",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"error\":{\"message\":\"Receive batching backend response failed! (request id: 2026120612410079001866196e93ae3Z6upkoUs)\",\"localized_message\":\"Unknown error\",\"type\":\"shell_api_error\",\"param\":\"\",\"code\":\"internal_server_error\"}}",
+  "prompt_hash": "8cf3352763b96b54263b2a9f3dc536c557fe5504d33987171fb958f679ae739c",
+  "request_model": "qwen4-max"
+}

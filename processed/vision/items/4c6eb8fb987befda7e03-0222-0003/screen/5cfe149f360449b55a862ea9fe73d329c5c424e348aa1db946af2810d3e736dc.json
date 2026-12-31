@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "5cfe149f360449b55a862ea9fe73d329c5c424e348aa1db946af2810d3e736dc",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0222-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0003",
+      "page": 222,
+      "bbox": [
+        0.04,
+        0.393,
+        0.331,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0222-0003.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 708,
+        "sha256": "d7c7aa99fddb3b9aca809ac5589b9f40716104c5369e481209ac7ef8e57ddcde"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0222.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ff8f61b329c9145f5dbe0ff58bc9f5fd83d96e32f89b89cb7d22519d8c71c815"
+      },
+      "captions": [
+        "纽约长老会医院米尔斯坦家庭心脏中心  \nMilstein Family Heart Center New York-Presbyterian Hospital  \n美国纽约"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "远景城市天际线照片，建筑主体极小，仅为环境形象展示。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4c0f543a86744c198ed10b0e3f6763cf",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

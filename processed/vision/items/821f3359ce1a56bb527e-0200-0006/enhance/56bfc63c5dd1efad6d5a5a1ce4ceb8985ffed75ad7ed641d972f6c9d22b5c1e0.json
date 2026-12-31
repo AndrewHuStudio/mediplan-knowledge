@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "signature": "56bfc63c5dd1efad6d5a5a1ce4ceb8985ffed75ad7ed641d972f6c9d22b5c1e0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:52+00:00",
+  "id": "821f3359ce1a56bb527e-0200-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "title": "医生休息室（沙发）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0200-0006",
+      "page": 200,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0200-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "90b21a87abc84650c4ab14bba3b66c4f17702cb7151d29e64ea6f6bcaa70c22c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0200.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "36de01063499ad42ad7fddcd90fba7b8124e0f35e65e473eb6cb654c3dd674bc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0199-0005",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.785,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:手术室的医生休息室，专供医生在每台手术间隙休息。可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量，并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。"
+    },
+    {
+      "id": "0199-0003",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "86. 医生休息室（沙发）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c8f6128dec2945f29bfe0fdc8855910ec69af2aca80061589dc2dea3d67b0644",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7d6379c133b940dab86b77d8cc06d805",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "医生休息室（沙发）机电要求表（图面未印表题，表头首列为“机电要求”）",
+    "table_number": null,
+    "table_purpose": "规定医生休息室（沙发）房间内医疗气体、弱电、强电、给排水、暖通五大类机电系统的配置数量、规格参数与备注要求，供医疗功能房间机电设计与装备配置选用。",
+    "applicability": "适用于手术部（手术区）内供医生在每台手术间隙休息使用的医生休息室（沙发型）；据关联正文，该类房间可设在手术区，需严格控制污染并对房间消毒。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "系统分类（合并单元格：医疗气体／弱电／强电／给排水／暖通）"
+          },
+          {
+            "level": 2,
+            "label": "具体机电项目（氧气、负压、正压、网络接口等）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span_columns": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(0)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_note": "“规格”与“备注”两列合并为一格，照明参数横跨两列"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "4",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "cell_note": "“数量”与“规格”两列合并为一格，数值30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cell_note": "“数量”与“规格”两列合并为一格，数值18～26"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "cell_note": "“数量”与“规格”两列合并为一格，内容为“—”"
+      }
+    ],
+    "units": [
+      {
+        "item": "数量",
+        "unit": "个／处（表中未标注单位，为计数）"
+      },
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "图面未见“续表”标签，表格结构标记 continuation=false"
+    },
+    "design_knowledge": [
+      "医生休息室（沙发）不配置医疗气体终端：氧气、负压、正压的数量与规格均为“—”。",
+      "弱电按1个RJ45网络接口配置；电话接口数量记为“—”但给出RJ11规格，备注“或综合布线”，可用综合布线替代独立电话线路。",
+      "电视接口、呼叫接口在本房间均不设置（数量与规格为“—”）。",
+      "照明质量要求：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电配置4个五孔电插座，220 V、50 Hz；接地项为“—”。",
+      "给排水设1处上下水，安装混水器，用途为洗手盆；不设地漏。",
+      "暖通环境参数：相对湿度30%～60%，温度18～26 ℃；备注“宜优先采用自然通风”；净化要求为“—”。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“86. 医生休息室（沙发）”房间的机电要求配套表，表格所属房间由同单元标题与说明确定，图面本身未印房间名。",
+        "evidence_ids": [
+          "0200-0006",
+          "0199-0003",
+          "0199-0005"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "表中“—”应理解为该房间不设置或无相应要求（如医疗气体、电视/呼叫接口、地漏、净化），而非数据缺失。",
+        "evidence_ids": [
+          "0200-0006"
+        ]
+      },
+      {
+        "statement": "电话接口给出RJ11规格但数量为“—”，结合备注“或综合布线”，推断电话功能可由RJ45综合布线端口兼作，故不单列数量。",
+        "evidence_ids": [
+          "0200-0006"
+        ]
+      },
+      {
+        "statement": "“净化—”与“宜优先采用自然通风”并列，推断该休息室虽可位于手术区，但按非净化用房设计，其污染控制依靠管理措施与房间消毒而非净化空调系统。",
+        "evidence_ids": [
+          "0200-0006",
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "设置洗手盆混水器与4个五孔插座，可与正文所述咖啡机、饮水机等能量补给设备用电用水需求相对应。",
+        "evidence_ids": [
+          "0200-0006",
+          "0199-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "医疗气体首行括注字形为“氧气(0)”，疑为字母O（Oxygen）的排版字形，原样保留为“0”，未作改写。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "cell": "医疗气体／氧气(0)"
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个／处／套），单位说明为推断。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "cell": "表头“数量”"
+      },
+      {
+        "statement": "照明行“备注”列、以及医疗气体、弱电（除电话接口）、强电接地、给排水地漏等行的备注单元格为空白，未填写内容。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "cell": "多行“备注”列"
+      },
+      {
+        "statement": "表格无表号与表题，名称依据所属房间标题拟定，非原文标注。",
+        "evidence_ids": [
+          "0200-0006",
+          "0199-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”（占两列，含系统分类列与项目列）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(0)、负压(V)、正压(A)，数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.68
+        ]
+      },
+      {
+        "statement": "弱电分类：网络接口 数量1、规格RJ45；电话接口 数量“—”、规格RJ11、备注“或综合布线”；电视接口与呼叫接口 数量、规格均为“—”。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.675,
+          0.816,
+          0.735
+        ]
+      },
+      {
+        "statement": "强电分类：照明 数量“—”，规格与备注合并单元格内为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；电插座 数量4、规格“220 V，50 Hz”、备注“五孔”；接地 数量与规格“—”。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.73,
+          0.816,
+          0.785
+        ]
+      },
+      {
+        "statement": "给排水分类：上下水 数量1、规格“安装混水器”、备注“洗手盆”；地漏 数量与规格“—”。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.78,
+          0.816,
+          0.815
+        ]
+      },
+      {
+        "statement": "暖通分类：湿度/% 在数量与规格合并格内为“30～60”；温度/℃ 合并格内为“18～26”，备注“宜优先采用自然通风”；净化 合并格内为“—”。",
+        "evidence_ids": [
+          "0200-0006"
+        ],
+        "region": [
+          0.212,
+          0.81,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "第一列“医疗气体”“弱电”“强电”“给排水”“暖通”均为跨多行的纵向合并单元格。",
+        "evidence_ids": [
+          "0200-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:手术室的医生休息室，专供医生在每台手术间隙休息。可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量，并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“86. 医生休息室（沙发）”房间的机电要求表（图面无表号与表题，名称据所属房间标题拟定，属推断）。表头为“机电要求（系统分类＋项目）／数量／规格／备注”，第一列按医疗气体、弱电、强电、给排水、暖通纵向合并。医疗气体的氧气(0)、负压(V)、正压(A)数量与规格均为“—”；弱电设网络接口1个（RJ45），电话接口数量“—”、规格RJ11、备注“或综合布线”，电视接口与呼叫接口均为“—”；强电照明数量“—”，规格备注合并格记“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，电插座4个、220 V／50 Hz、备注“五孔”，接地“—”；给排水上下水1处、规格“安装混水器”、备注“洗手盆”，地漏“—”；暖通湿度30～60%、温度18～26 ℃（数量与规格合并格），温度行备注“宜优先采用自然通风”，净化“—”。关联正文说明该休息室专供医生在每台手术间隙休息，可设在手术区，需严格控制污染、房间需经过消毒，医生只需脱掉最外层外科消毒衣，室内设咖啡机、饮水机、饮料点心及柔软沙发。推断部分：表中“—”表示不设置或无要求；电话功能可由综合布线兼作；该房间按非净化用房考虑，污染控制依靠管理与消毒措施；洗手盆与插座配置对应饮水、咖啡机等设备需求。以上推断非图面或正文直接标注。",
+    "table_title_evidence": [
+      "0199-0003"
+    ]
+  }
+}

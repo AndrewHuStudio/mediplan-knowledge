@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "ed03c23ece5d5cacda215c0c79abeec0c55741958a1521aae5d6d97ea52b9af4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0095-0008",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6a19eb05201995506376f476",
+      "title": "手术区",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0095-0008",
+      "page": 95,
+      "bbox": [
+        0.362,
+        0.438,
+        0.96,
+        0.916
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0095-0008.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 1208,
+        "sha256": "cfe5e901321abc2fe8fd5718be3c4d422fbce2936764b6e56f2b258b81a47421"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0095.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b5bddf31e5503e9d6b96dd34ac66bb06cd3c41c556541afd056ee89fd9db733d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0095-0006",
+      "page": 95,
+      "unit_id": "6a19eb05201995506376f476",
+      "bbox": [
+        0.392,
+        0.35,
+        0.951,
+        0.365
+      ],
+      "origin": "source_transcription",
+      "text": "清洁走廊模式在交通方面非常有效，因为它在集中式仪器准备区域周围安排了手术室。"
+    },
+    {
+      "id": "0095-0005",
+      "page": 95,
+      "unit_id": "6a19eb05201995506376f476",
+      "bbox": [
+        0.393,
+        0.33,
+        0.642,
+        0.345
+      ],
+      "origin": "source_transcription",
+      "text": "中间清洁走廊（图例，第86页，D）"
+    },
+    {
+      "id": "0095-0003",
+      "page": 95,
+      "unit_id": "6a19eb05201995506376f476",
+      "bbox": [
+        0.361,
+        0.2,
+        0.96,
+        0.236
+      ],
+      "origin": "source_transcription",
+      "text": "双廊布局有一个简单的做法，将存储设施与手术室分开，沿着走廊布置，使得空间更紧凑，交通效率更高。"
+    },
+    {
+      "id": "0095-0001",
+      "page": 95,
+      "unit_id": "6a19eb05201995506376f476",
+      "bbox": [
+        0.052,
+        0.18,
+        0.346,
+        0.237
+      ],
+      "origin": "source_transcription",
+      "text": "手术室综合体中的工艺流程聚集在三个功能区域:手术室区、准备和恢复区以及污洗区。这些过程来自多个方面:患者、医疗机构、设施服务和信息流"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部工艺流线矩阵（手术区/准备恢复区/访客区 × 人流物流信息流），文字量大且分区合并，需高清提取复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

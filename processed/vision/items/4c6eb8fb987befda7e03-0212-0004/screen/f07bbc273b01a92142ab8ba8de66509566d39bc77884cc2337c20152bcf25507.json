@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f07bbc273b01a92142ab8ba8de66509566d39bc77884cc2337c20152bcf25507",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0212-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "title": "伊拉斯谟医学中心医院和教育中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0212-0004",
+      "page": 212,
+      "bbox": [
+        0.345,
+        0.394,
+        0.946,
+        0.677
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0212-0004.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 715,
+        "sha256": "89408a38549e3ed2955f9f9b7b5182539e0426ac31f219febe8ff011e08a353b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0212.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "51c6e3982e6840fdfe1be662f684544a562a6a3f70f2b8ddfb8aa07fa08cfce4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0212-0007",
+      "page": 212,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.344,
+        0.704,
+        0.64,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "书馆以及容纳学生群体的隔间。教育中心占据停车场顶部的旧庭院，停车场被重新利用并新建了屋顶。中心3层通高的中庭采用拼花地板和设有35米高的书架；隔间用木材进行分隔，与明亮的白色家具、墙壁和桁架形成对比。独特的形式、材料、结构设计使建筑独具特色，屋顶采用方形网格，每一方形网格被白色横梁平均四等分。结构之下整体布置三角形采光洞口，使光线以柔和的方式射入室内。"
+    },
+    {
+      "id": "0212-0008",
+      "page": 212,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.651,
+        0.704,
+        0.948,
+        0.865
+      ],
+      "origin": "source_transcription",
+      "text": "新的伊拉斯谟医学中心坚持以患者为中心的护理理念，例如集群的细分、病房为单人间以及增强患者的积极体验。除此之外，还有室内外丰富的绿色植物、可享受两个公园的景观（以及一个可以看到临床病房的屋顶花园）、交通干线上精心设计的家具、教学与医疗清晰的分区结构以及提供空间与视觉联系以促进医学协作。"
+    },
+    {
+      "id": "0212-0005",
+      "page": 212,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.037,
+        0.704,
+        0.334,
+        0.844
+      ],
+      "origin": "source_transcription",
+      "text": "与教育大楼被众多塔楼紧密环绕，部分塔楼仍处于升级改造状态。EGM建筑事务所决定在现有的塔楼附近再建一座120米高、31层的塔楼，目标是设计一栋通用的办公大楼。新建医院侧面垂直于研究与教学大楼，被划分为多个视觉单元，看起来如同街道上一排独立的建筑。"
+    },
+    {
+      "id": "0212-0006",
+      "page": 212,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.038,
+        0.849,
+        0.334,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "KAAN建筑师事务所设计的教育中心与新医院相邻，位于塔楼的西侧，是医院教育设施的中心枢纽，整合教室、医学图"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "透过玻璃天窗仰视塔楼的构图照片，属装饰性视角，未提供构造或空间组织实质信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

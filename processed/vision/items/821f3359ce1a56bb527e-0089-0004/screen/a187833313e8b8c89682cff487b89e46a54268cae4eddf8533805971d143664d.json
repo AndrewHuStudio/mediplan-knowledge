@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "a187833313e8b8c89682cff487b89e46a54268cae4eddf8533805971d143664d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:06+00:00",
+  "id": "821f3359ce1a56bb527e-0089-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "title": "接婴室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0089-0004",
+      "page": 89,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0089-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "ac9640fd1d3f4af3c11aa5ac4ffd83dc29e07dd4f1b8ff9c7a68198008c36ecf"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0089.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "d92494232103bded0ab1b93ea35fc6897d67bbc25dd4b8549b37f3c0e216e2c1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0089-0005",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.204,
+        0.231,
+        0.799,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。房间内需设置患儿保温设备、监控及拾音设备。"
+    },
+    {
+      "id": "0089-0003",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.151,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "34. 接婴室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为接婴室信息卡表头（空间类别、房间名称、编码R2030805），无尺寸、布局或装备等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c126f40bf17e40c4af489a38563dfd63",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

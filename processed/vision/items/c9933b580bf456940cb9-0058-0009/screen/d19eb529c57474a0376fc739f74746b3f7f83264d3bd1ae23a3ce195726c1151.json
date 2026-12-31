@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "signature": "d19eb529c57474a0376fc739f74746b3f7f83264d3bd1ae23a3ce195726c1151",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "c9933b580bf456940cb9-0058-0009",
+  "source": {
+    "path": "guidelines/建筑防火通用规范.pdf",
+    "document_id": "c9933b580bf456940cb9",
+    "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+    "foundation_build": "814f72e16429-e8ca8b00389c",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "ba2efeb577326a93821edbe5",
+      "title": "10.1.4",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0058-0009",
+      "page": 58,
+      "bbox": [
+        0.12,
+        0.458,
+        0.862,
+        0.814
+      ],
+      "crop": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/0058-0009.png",
+        "dpi": 144,
+        "width": 2454,
+        "height": 1708,
+        "sha256": "2ee9dbe61bffb750d2456ed2ef16baff5e61a5283cc2490ce66c8728a3660381"
+      },
+      "page_image": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/page-0058.png",
+        "dpi": 144,
+        "width": 3306,
+        "height": 4794,
+        "sha256": "b143bf7cbb2721363755b0c2b8c0427c7b5c3247381eba7d1762c68250cd5917"
+      },
+      "captions": [
+        "表 10.1.4 建筑内消防应急照明和灯光疏散指示标志的",
+        "备用电源的连续供电时间"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0058-0008",
+      "page": 58,
+      "unit_id": "ba2efeb577326a93821edbe5",
+      "bbox": [
+        0.116,
+        0.327,
+        0.865,
+        0.402
+      ],
+      "origin": "source_transcription",
+      "text": "10.1.4 建筑内消防应急照明和灯光疏散指示标志的备用电源的连续供电时间应满足人员安全疏散的要求,且不应小于表 10.1.4 的规定值。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表10.1.4直接规定医疗建筑等应急照明备用电源连续供电时间，含合并单元格与多类建筑分档，无转录，需高清提取以确保1.0h/1.5h等指标与适用条件准确。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

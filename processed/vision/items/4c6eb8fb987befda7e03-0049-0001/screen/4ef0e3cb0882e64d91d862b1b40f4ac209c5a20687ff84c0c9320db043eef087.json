@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "4ef0e3cb0882e64d91d862b1b40f4ac209c5a20687ff84c0c9320db043eef087",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0049-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "title": "作为医疗机器的医院——疗愈机器",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0049-0001",
+      "page": 49,
+      "bbox": [
+        0.05,
+        0.18,
+        0.335,
+        0.384
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0049-0001.png",
+        "dpi": 216,
+        "width": 510,
+        "height": 516,
+        "sha256": "7f47a2a678e1aa176588177fbdeb8c10160326ec26017e9221c156970725bb5f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0049.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f3c30e458f50321a04b14a078d6ab68a3bd7f756995cf498cb6f28cce2c7dd3e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0049-0002",
+      "page": 49,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.046,
+        0.393,
+        0.342,
+        0.482
+      ],
+      "origin": "source_transcription",
+      "text": "为法国巴黎的主宫医院而设计，安东尼·佩蒂特设计，1774年。医院部分被烧毁后，开明的医生和建筑师齐心协力，设计了许多革命性的医院。这些人确定了患者康复是医疗机构的主旨任务。提供新鲜空气是大多数医院类型的目标，其中包括这种放射型医院"
+    },
+    {
+      "id": "0049-0005",
+      "page": 49,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.352,
+        0.177,
+        0.953,
+        0.254
+      ],
+      "origin": "source_transcription",
+      "text": "联系的医院。由于旧楼患者的病情很糟，死亡率高达1/4.5，因此，人们普遍支持采用新方法。在1772年到1788年之间产生了200多个提案。大家一致认为，基于自然科学的最新进展的建筑最有可能促进患者康复。设计出来后它们很快被贴上“医疗机器”的标签，最重要的是，医院内部能够提供充足的新鲜空气。"
+    },
+    {
+      "id": "0049-0006",
+      "page": 49,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.352,
+        0.259,
+        0.955,
+        0.398
+      ],
+      "origin": "source_transcription",
+      "text": "1774年，安托万·佩蒂特（Antoine Petit）提出了一个径向方案，其中六个辐条中的每一个都充当一个风道。佩蒂特在中心设计了一个圆形建筑。其顶部是锥形通风口，这种通风口是他从出版在百科全书上的玻璃制窑炉得到启发。 $^{80}$ 伯纳德·波耶（Bernard Poyet）是政府聘用建筑师，他和克劳德-菲利伯特·科夸（Claude-Philibert Coquéau）提出在西格尼斯岛（the Île des Cygnes）上建一家大型医院的激进计划，并将其发表在《关于巴黎主宫医院的搬迁与重建》(Mémoire sur la nécessité de transférer et reconstruire l'Hôtel-Dieu de Paris)(1785)杂志上。 $^{81}$ 该平面的布局像一个大风扇，有16个侧翼，其总容纳量超过5000张床位。"
+    },
+    {
+      "id": "0049-0007",
+      "page": 49,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.352,
+        0.402,
+        0.956,
+        0.707
+      ],
+      "origin": "source_transcription",
+      "text": "这些圆形通风设备原本打算建立在城市外的自然环境中，但遭到了其他建筑师的反对，他们赞成矩形平面图，因为后者可以更容易地并入城市环境中，以便医院在这里找到其客户，即城市贫困人口。让-巴蒂斯特·勒·罗伊（Jean-Baptiste Le Roy）自1773年以来就一直致力于自己的计划，他要求建筑师查尔斯-弗朗索瓦·维尔（Charles-François Viel）将他的独立医院概念设计出来。维尔设计了一个对称的医院，在庭院的两侧并行布置了11个病区，在它们之间设有较小的院落。该设计于1789年在勒罗伊（Leroy）的巴黎城市历史公园（Précis d'un ouvrage sur les hôpitaux）中发布，其中包含最早提及建筑物作为机器的内容。根据勒罗伊的说法，医院应该是治疗病人的特制机器。$^{82}$在他的报告中，他提到了军营中的帐篷以及由朱尔斯·哈多因·曼萨（Jules Hardouin Mansart）设计的马利城堡（Chateau Marly）（1679年）花园中的阁楼。为了确保新鲜空气不断流动，这些阁楼的屋顶采用了矿井的形式。$^{83}$阁楼的类型是由科学学院委员会推荐的，并很快被公认为医院布局的理想选择。但是，建造出第一家阁式类型的医院花费了40多年的时间。那就是马丁-皮埃尔·高泰尔（Martin-Pierre Gauthier）设计的拉布阿谢尔综合医院（Hôpital Lariboisière，1839—1854年）。他是根据科学学院委员会的建议进行设计的。$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "佩蒂特1774年放射式医院平面，六翼病房与中心核心、环形通风廊道关系明确，是通风导向功能拓扑的关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

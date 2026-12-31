@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "7c8c838f4c2791926f8e76afe77f674bb93e300319449ae5a137deb982ab8681",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0108-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "a029278e686a0393f3c12a42",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0108-0001",
+      "page": 108,
+      "bbox": [
+        0.165,
+        0.151,
+        0.853,
+        0.394
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0108-0001.png",
+        "dpi": 144,
+        "width": 820,
+        "height": 410,
+        "sha256": "bf30a1eb3c3336cf2d5ac8bddc9a02e8c8b6f7c398c9be3a2f3c08d6655e2501"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0108.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "f2531084a69f30e2e38179ee137984138c3354470217969e69fc102ca010a7b7"
+      },
+      "captions": [
+        "图1A 工艺设计与建筑设计协同关系"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0108-0002",
+      "page": 108,
+      "unit_id": "a029278e686a0393f3c12a42",
+      "bbox": [
+        0.16,
+        0.458,
+        0.865,
+        0.642
+      ],
+      "origin": "source_transcription",
+      "text": "等限定条件,进而本着形式服从功能的基本原则进行功能规划和空间规划。功能规划主要围绕学科设置、诊疗科目、诊疗方式等功能内容,系统建立医院专业构架,各功能单位诊疗功能和功能组合及相互间关系;空间规划则利用诊疗工作量和诊疗活动所需行为空间测算面积,预估分配各功能单元面积;工艺方案和工艺条件设计阶段在面积有控制的条件下加以细化测算。因此,统计及预测医院和各功能单元诊疗量工作十分重要。"
+    },
+    {
+      "id": "0108-0003",
+      "page": 108,
+      "unit_id": "a029278e686a0393f3c12a42",
+      "bbox": [
+        0.161,
+        0.646,
+        0.865,
+        0.694
+      ],
+      "origin": "source_transcription",
+      "text": "工艺规划不仅要合理规划功能内容,更要对各专业设计工作内容和协同作业机制提出建议或意见,可以包括如下内容:"
+    },
+    {
+      "id": "0108-0004",
+      "page": 108,
+      "unit_id": "a029278e686a0393f3c12a42",
+      "bbox": [
+        0.161,
+        0.699,
+        0.865,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "(1)对所采集的医院使用管理需求进行整合,形成需求调研报告。"
+    },
+    {
+      "id": "0108-0005",
+      "page": 108,
+      "unit_id": "a029278e686a0393f3c12a42",
+      "bbox": [
+        0.161,
+        0.753,
+        0.866,
+        0.802
+      ],
+      "origin": "source_transcription",
+      "text": "(2)系统建立医院专业构架,明确各科诊疗科目、诊疗方式以及科室之间的功能关系,确定建筑功能,形成功能规划方案。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "图1A展示医疗工艺规划与建筑方案、初步、施工图设计的协同流程及各阶段成果（流程、房间清单、三级流程条件），对设计组织有策略价值，框内小字需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

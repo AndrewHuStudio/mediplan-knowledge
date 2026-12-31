@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "4afb130a5da0081fe9bc3dde1d02e8e6468038d1c282d100766ca259dd807318",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:58+00:00",
+  "id": "821f3359ce1a56bb527e-0208-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "title": "亲子卫生间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0208-0005",
+      "page": 208,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0208-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "bc7e735c81238f0effd867518fb79b0d9275f2f6bed60f4f2a6562fe685b763e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0208.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1a7c4b2e54c4c4afd1a1ba14c20c1a02fee76b72d90e75ce6ee84d47708f282b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0207-0005",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:亲子卫生间是供儿童及家长共同使用的卫生间，内设成人和儿童用洁具，供家长协助儿童如厕。可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作，为儿童及家长提供方便。此房型主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助。"
+    },
+    {
+      "id": "0207-0003",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "90. 亲子卫生间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单列洗手盆2、儿童坐便器、蹲便器、婴儿护理台2及烘手器等数量配置，是亲子卫生间洁具配置依据，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dbd8c826ddac4f31b8c5ab13a97ce623",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "signature": "a533265beb59be790aca30e521828ec7f911d74448c139ffdb08e80a94959c6a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:57:20+00:00",
+  "id": "821f3359ce1a56bb527e-0060-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "title": "儿童营养诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0060-0005",
+      "page": 60,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0060-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "13b44f90ca8569a6aa608d4cf328b168a6ec6c83b778499c6617a78c663c6dfa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0060.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c8adda52b9d42e00c9e02582bc91228c3f624da2b82f6ec14b6229de8fcebdfb"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0059-0005",
+      "page": 59,
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "bbox": [
+        0.204,
+        0.23,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童营养诊室供医生对患儿进行检查并结合相关检查结果做出诊断，给营养不良的患儿提供相关治疗指导意见，一般是药物治疗和饮食调养。"
+    },
+    {
+      "id": "0059-0003",
+      "page": 59,
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "bbox": [
+        0.151,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "19. 儿童营养诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "748157b3d66169e339bc40bd910a9fb3545de3181464b037caeff6036eb1b526",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/5fe318b9a99c46268bb24e67e4dad034",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童营养诊室装备清单",
+    "table_number": null,
+    "table_purpose": "列出儿童营养诊室内应配置的家具与设备名称、数量、规格尺寸及选型备注，作为该功能房间详图的配套装备配置依据。",
+    "applicability": {
+      "scope": "医疗建筑儿童营养诊室（房间详图配套装备清单）",
+      "conditions": "规格栏数值为家具设备本体尺寸；标注“—”者表示无固定规格，尺寸根据产品型号确定；洗手盆备注中镜子为“可选”。",
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "unit_title": "儿童营养诊室"
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "name": "装备清单",
+          "span_note": "该表头下设两个子列：左侧为分类列（家具／设备，纵向合并单元格），右侧为具体装备名称列；原表未对子列单独命名列头。",
+          "sub_columns": [
+            "分类（合并单元格）",
+            "装备名称"
+          ]
+        },
+        {
+          "name": "数量",
+          "span_note": null
+        },
+        {
+          "name": "规格",
+          "span_note": null
+        },
+        {
+          "name": "备注",
+          "span_note": null
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "装备清单-分类",
+          "value": "家具",
+          "row_span": 10,
+          "note": "含7行有内容行与3行空白行"
+        },
+        {
+          "column": "装备清单-分类",
+          "value": "设备",
+          "row_span": 3,
+          "note": "含2行有内容行与1行空白行"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": 1,
+        "spec": "700×1400",
+        "spec_status": "原值",
+        "remark": "L形桌，宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": 1,
+        "spec": "300",
+        "spec_status": "原值",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": 2,
+        "spec": "526×526",
+        "spec_status": "原值",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": 1,
+        "spec": "500×450×800",
+        "spec_status": "原值",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": 1,
+        "spec": "380",
+        "spec_status": "原值",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "标本展示柜",
+        "quantity": 1,
+        "spec": "—",
+        "spec_status": "原表以“—”表示无规格数值",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": 1,
+        "spec": "—",
+        "spec_status": "原表以“—”表示无规格数值",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "spec_status": "空白行",
+        "remark": null
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "spec_status": "空白行",
+        "remark": null
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "spec_status": "空白行",
+        "remark": null
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": 1,
+        "spec": "—",
+        "spec_status": "原表以“—”表示无规格数值",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": 1,
+        "spec": "—",
+        "spec_status": "原表以“—”表示无规格数值",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "spec_status": "空白行",
+        "remark": null
+      }
+    ],
+    "units": {
+      "quantity": "件／个（原表“数量”栏未标注单位，按计数理解）",
+      "spec": "原表规格栏未标注单位；家具尺寸按毫米（mm）理解（推断）",
+      "note": "“直径”类规格（垃圾桶300、圆凳380）为单一直径值；洗手盆500×450×800为三维尺寸。"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "表结构标记 continuation=false；表内空白行为预留行，非跨页续表。"
+    },
+    "design_knowledge": [
+      "儿童营养诊室家具基本配置为：诊桌1、诊椅2、圆凳1、垃圾桶1、洗手盆1、标本展示柜1、衣架1。",
+      "诊桌规格700×1400，备注要求为L形桌且“宜圆角”，体现儿童就诊空间的防碰撞安全考虑。",
+      "诊椅数量为2，规格526×526，要求带靠背、可升降、可移动，便于医生与患儿／家长交流及体位调整。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子为可选项，反映诊室手卫生设施配置要求。",
+      "垃圾桶直径300、圆凳直径380，为圆形单直径控制的家具。",
+      "设备配置为工作站1（含显示器、主机、打印机）与显示屏1，规格随产品型号确定。",
+      "标本展示柜、衣架、显示屏等规格栏为“—”，尺寸根据产品型号确定，属选型待定项。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格栏数值单位应为毫米（mm），如诊桌700×1400、洗手盆500×450×800，符合家具详图常规毫米标注习惯；原表未显式标注单位。",
+        "evidence_ids": [
+          "0060-0005"
+        ],
+        "basis": "数值量级与医疗家具常规尺寸一致，属专业推断而非表内明示。"
+      },
+      {
+        "statement": "诊椅2把＋圆凳1把的配置，可推断为医生1座、家长1座、患儿1座的就诊组合，与儿童营养诊室需家长陪同的功能特点相符。",
+        "evidence_ids": [
+          "0060-0005",
+          "0059-0005"
+        ],
+        "basis": "由数量配置与正文所述“对患儿进行检查…提供治疗指导意见”功能推断，表内未注明座位归属。"
+      },
+      {
+        "statement": "诊桌“宜圆角”与儿童使用人群相关，属儿童安全防护性设计倾向。",
+        "evidence_ids": [
+          "0060-0005",
+          "0059-0003"
+        ],
+        "basis": "备注原文为“宜圆角”，结合房间名称为儿童营养诊室推断其安全意图。"
+      },
+      {
+        "statement": "工作站备注已含显示器，另设“显示屏”1项，可推断该显示屏为面向患儿／家长的营养宣教或标本展示用独立屏幕，而非工作站主机显示器。",
+        "evidence_ids": [
+          "0060-0005"
+        ],
+        "basis": "两项分列且工作站已含显示器，属功能推断，表内未说明用途。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格栏未标注计量单位，毫米（mm）为推断值。",
+        "cell": "规格列全部数值单元格",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800的三维顺序（长×宽×高或宽×深×高）原表未说明。",
+        "cell": "家具-洗手盆-规格",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下分类子列与名称子列无独立列名，分类名称仅以合并单元格“家具”“设备”体现。",
+        "cell": "表头第1列",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下3行、设备分类下1行为空白预留行，是否为待补充装备无法确认。",
+        "cell": "家具第8—10行、设备第3行",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共4列，依次为“装备清单”“数量”“规格”“备注”；“装备清单”列下分为分类列与装备名称列。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ],
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "分类合并单元格“家具”下辖诊桌、垃圾桶、诊椅、洗手盆、圆凳、标本展示柜、衣架共7项有内容行。",
+        "region": [
+          0.212,
+          0.42,
+          0.816,
+          0.53
+        ],
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "诊桌：数量1，规格700×1400，备注“L形桌，宜圆角”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "垃圾桶：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "诊椅：数量2，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "圆凳：数量1，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "标本展示柜：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "衣架：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "分类合并单元格“设备”下辖工作站、显示屏2项有内容行。",
+        "region": [
+          0.212,
+          0.53,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "工作站：数量1，规格“—”，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "显示屏：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      },
+      {
+        "statement": "家具分类末尾有3行空白行、设备分类末尾有1行空白行，各单元格均无内容。",
+        "evidence_ids": [
+          "0060-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "儿童营养诊室供医生对患儿进行检查并结合相关检查结果做出诊断，给营养不良的患儿提供相关治疗指导意见，一般是药物治疗和饮食调养。",
+        "evidence_ids": [
+          "0059-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第60页“儿童营养诊室”的装备清单表，采用“装备清单（分类＋名称）／数量／规格／备注”四列结构，分类列以合并单元格区分“家具”和“设备”。家具共7项：诊桌1（700×1400，L形桌，宜圆角）、垃圾桶1（300，直径）、诊椅2（526×526，带靠背、可升降、可移动）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、圆凳1（380，直径）、标本展示柜1与衣架1（规格“—”，尺寸根据产品型号）；设备共2项：工作站1（含显示器、主机、打印机）、显示屏1（尺寸根据产品型号），规格均为“—”。表内家具与设备分类下另有空白预留行。结合正文，该房间用于对患儿检查诊断并对营养不良患儿给出药物治疗与饮食调养指导。推断部分：规格单位按毫米理解；诊桌“宜圆角”体现儿童防碰撞安全考虑；诊椅2＋圆凳1可推断为医生、家长、患儿座位组合；独立“显示屏”可推断用于面向患儿／家长的健康宣教展示。以上推断非表内明示，规格单位、洗手盆三维尺寸顺序及空白行用途均属待确认项。"
+  }
+}

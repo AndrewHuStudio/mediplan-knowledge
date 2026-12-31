@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "dbcf3ca5802a3e4147927c410710ab7f01d08761b7c070e6652db411205f7f50",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0256-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3333fce80bf989b53951de2",
+      "title": "西伦敦麦琪中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0256-0004",
+      "page": 256,
+      "bbox": [
+        0.345,
+        0.393,
+        0.945,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0256-0004.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 716,
+        "sha256": "5d71828f7b20f2ea82bae86b87d4e3f72cbd98f075e100240b60805ae643ee98"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0256.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9f4ab900de669f33e1293fd833242148671840b9b98e94bdee5e984d882a7192"
+      },
+      "captions": [
+        "面向庭院的景观 | 厨房 | 小咨询处"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0256-0010",
+      "page": 256,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.65,
+        0.705,
+        0.947,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "麦琪Gartnavel是麦琪在英国的第八个中心。它服务于苏格兰西部人口，一个癌症高发的地区。该中心靠近Gartnavel综合医院和苏格兰领先的肿瘤科医院——苏西部的比特森癌症中心（Beatson）。当大都会建筑事务所（OMA）的创始合伙人查尔斯·詹克斯的朋友兼曾经的学生雷姆·库哈斯（Rem Koolhaas）和负责该项目的合伙人艾伦·范·卢恩（Ellen van Loon）接到设计麦琪中心的任务时，他们决定不创"
+    },
+    {
+      "id": "0256-0006",
+      "page": 256,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.344,
+        0.719,
+        0.448,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 OMA"
+    },
+    {
+      "id": "0256-0005",
+      "page": 256,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.037,
+        0.715,
+        0.33,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "麦琪Gartnavel癌症康复中心格拉斯哥分院Maggie's Centre Gartnavel英国格拉斯哥"
+    },
+    {
+      "id": "0256-0007",
+      "page": 256,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.345,
+        0.75,
+        0.469,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 麦琪中心"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "实景照片显示玻璃界面与庭院座席的内外关系，可补充空间氛围但无尺寸或组织信息，缩略图已足够判读。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

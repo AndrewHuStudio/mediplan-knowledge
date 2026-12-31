@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "27e13608e41efc8f46942929621192b617aab99ab693fb93e8b55b8df1904ea7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:57+00:00",
+  "id": "821f3359ce1a56bb527e-0224-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "title": "维修间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0224-0005",
+      "page": 224,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0224-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "8092cd44053234e00f34f5b014a2b34f6a04c2fa9d57ad374966771b4b7c33f4"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0224.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7251852a3b2986617386f4b2c9562445863efebb50e403d87a3160bb42b05bb7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0223-0005",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:维修间用于医院内设备设施的维修，需注意换气排风，控制粉尘及设备污染。根据维修内容，可灵活调整维修工具、设施。如:钻孔操作需配备台钻，用于呼吸机维护调试需增设氧气、正压。需控制维修产生的噪声。房间应设置消毒设施。"
+    },
+    {
+      "id": "0223-0003",
+      "page": 223,
+      "unit_id": "1bb12555debbfa5b2f1a68e3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.24,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "98. 维修间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "家具设备清单给出办公桌、资料柜、维修台、洗手盆等数量与规格尺寸，属装备配置关键数据，合并表头需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c052dcded1c3490fb8c5d3c5e90de35f",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "signature": "ba6aec4dae48d33bb3499f1bed92af8687766eba067c6c76b511f4c507a963e4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "f2dfdcb76cacf8cd58e9-0015-0008",
+  "source": {
+    "path": "guidelines/民用建筑通用规范.pdf",
+    "document_id": "f2dfdcb76cacf8cd58e9",
+    "sha256": "048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557",
+    "foundation_build": "814f72e16429-f5eeb9760f4b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "1bba4da9c61e200d5edeae30",
+      "title": "5.3.9",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0015-0008",
+      "page": 15,
+      "bbox": [
+        0.128,
+        0.579,
+        0.872,
+        0.748
+      ],
+      "crop": {
+        "path": "figures/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/0015-0008.png",
+        "dpi": 144,
+        "width": 592,
+        "height": 196,
+        "sha256": "10da69439522fd9cfdbbe94d1693b8ee999f7e5e5644d7516a7f2ee421c5ec0b"
+      },
+      "page_image": {
+        "path": "figures/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/page-0015.png",
+        "dpi": 144,
+        "width": 794,
+        "height": 1150,
+        "sha256": "c26f485cd4e3064e2069317b0ce323b4f63b69a835152e7a0ad7eda323643be0"
+      },
+      "captions": [
+        "表 5.3.9 楼梯踏步最小宽度和最大高度 (m)"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0015-0009",
+      "page": 15,
+      "unit_id": "1bba4da9c61e200d5edeae30",
+      "bbox": [
+        0.146,
+        0.756,
+        0.874,
+        0.799
+      ],
+      "origin": "source_transcription",
+      "text": "注:表中公共建筑及非住宅类居住建筑不包括托儿所、幼儿园、中小学及老年人照料设施。"
+    },
+    {
+      "id": "0015-0007",
+      "page": 15,
+      "unit_id": "1bba4da9c61e200d5edeae30",
+      "bbox": [
+        0.124,
+        0.462,
+        0.876,
+        0.54
+      ],
+      "origin": "source_transcription",
+      "text": "5.3.9 公共楼梯踏步的最小宽度和最大高度应符合表 5.3.9 的规定。螺旋楼梯和扇形踏步离内侧扶手中心 0.25m 处的踏步宽度不应小于 0.22m。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 楼梯类别 | 最小宽度 | 最大高度 |\n| --- | --- | --- |\n| 以楼梯作为主要垂直交通的公共建筑、非住宅类居住建筑的楼梯 | 0.26 | 0.165 |\n| 住宅建筑公共楼梯、以电梯作为主要垂直交通的多层公共建筑和高层建筑裙房的楼梯 | 0.26 | 0.175 |\n| 以电梯作为主要垂直交通的高层和超高层建筑楼梯 | 0.25 | 0.180 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "表5.3.9为公共楼梯踏步最小宽度与最大高度的尺寸约束，简单三列表格，转录与缩略图完全对应（0.26/0.165等），可跳过二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

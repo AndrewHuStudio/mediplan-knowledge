@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "signature": "48e595acd2300edcbc6ee4a93a460df0d6b06b8c5d17cccbe6ccb8203487d995",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:58:17+00:00",
+  "id": "821f3359ce1a56bb527e-0062-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "title": "普通病房（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0062-0006",
+      "page": 62,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0062-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "a408c669e1d16b9b17cee578c922e999aab90bf399c8903a0946bb8762dfe5fc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0062.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8c0e5f36812b87d335f5c98bc4173cd5161d8f8d628b303148f128b818a79c41"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0061-0005",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人间病房内分为护理区和陪护区。病房内均设置独立的卫浴和基本的配套家具，应包括壁橱（储物和悬挂衣物）、床头柜、陪床沙发。"
+    },
+    {
+      "id": "0061-0003",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.15,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "20. 普通病房（单人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a51e2880ab055c5b45e8a32626c6609815b0c92a13dd8e1de7acef091755e076",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/3dbd28a3fccb4d2e9f1221c835438385",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "普通病房（单人）机电要求表",
+    "table_number": null,
+    "table_purpose": "以清单形式列出单人普通病房各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格与备注，作为功能房间详图的装备与机电配置依据。",
+    "applicability": {
+      "room": "普通病房（单人）",
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "scope": "catalog",
+      "conditions": [
+        "单人间病房，内分护理区与陪护区",
+        "病房内设独立卫浴（洗手盆、坐便、淋浴）",
+        "有外窗，过渡季可采用自然通风"
+      ],
+      "note": "表格本身未标注适用条件，适用范围由同单元正文说明与表内备注（有外窗）确定。"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "机电要求",
+              "colspan": 2,
+              "rowspan": 1
+            },
+            {
+              "text": "数量",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "text": "规格",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "text": "备注",
+              "colspan": 1,
+              "rowspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "text": "（专业分类，纵向合并：医疗气体／弱电／强电／给排水／暖通）",
+              "parent": "机电要求",
+              "type": "row_group"
+            },
+            {
+              "text": "（具体机电项目名称）",
+              "parent": "机电要求",
+              "type": "row_item"
+            }
+          ]
+        }
+      ],
+      "column_order": [
+        "机电要求-专业分类",
+        "机电要求-项目",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "医疗气体",
+        "category_rowspan": 3,
+        "item": "氧气(O)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "医疗气体 | 氧气(O) | 2 | — | （空）"
+      },
+      {
+        "row_index": 2,
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "医疗气体 | 负压(V) | 2 | — | （空）"
+      },
+      {
+        "row_index": 3,
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "医疗气体 | 正压(A) | — | — | （空）"
+      },
+      {
+        "row_index": 4,
+        "category": "弱电",
+        "category_rowspan": 4,
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "弱电 | 网络接口 | 3 | RJ45 | （空）"
+      },
+      {
+        "row_index": 5,
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线",
+        "merged_cells": [],
+        "raw": "弱电 | 电话接口 | — | RJ11 | 或综合布线"
+      },
+      {
+        "row_index": 6,
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "弱电 | 电视接口 | 1 | — | （空）"
+      },
+      {
+        "row_index": 7,
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "3",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "弱电 | 呼叫接口 | 3 | — | （空）"
+      },
+      {
+        "row_index": 8,
+        "category": "强电",
+        "category_rowspan": 3,
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:100 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "强电 | 照明 | — | 照度:100 lx，色温:3300～5300 K，显色指数:不低于80 | （空）"
+      },
+      {
+        "row_index": 9,
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "11",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "merged_cells": [],
+        "raw": "强电 | 电插座 | 11 | 220 V，50 Hz | 五孔"
+      },
+      {
+        "row_index": 10,
+        "category": "强电",
+        "item": "接地",
+        "quantity": "2",
+        "spec": "小于1 Ω",
+        "remark": "设在卫生间、治疗带",
+        "merged_cells": [],
+        "raw": "强电 | 接地 | 2 | 小于1Ω | 设在卫生间、治疗带"
+      },
+      {
+        "row_index": 11,
+        "category": "给排水",
+        "category_rowspan": 2,
+        "item": "上下水",
+        "quantity": "3",
+        "spec": "安装混水器",
+        "remark": "洗手盆、坐便、淋浴",
+        "merged_cells": [],
+        "raw": "给排水 | 上下水 | 3 | 安装混水器 | 洗手盆、坐便、淋浴"
+      },
+      {
+        "row_index": 12,
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "",
+        "merged_cells": [],
+        "raw": "给排水 | 地漏 | 2 | — | （空）"
+      },
+      {
+        "row_index": 13,
+        "category": "暖通",
+        "category_rowspan": 3,
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": "",
+        "merged_cells": [
+          {
+            "value": "30～60",
+            "spans_columns": [
+              "数量",
+              "规格"
+            ],
+            "note": "数值居中跨越数量与规格两列，未单列数量"
+          }
+        ],
+        "raw": "暖通 | 湿度/% | 30～60（跨数量、规格列） | （空）"
+      },
+      {
+        "row_index": 14,
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风",
+        "merged_cells": [
+          {
+            "value": "冬季:20～24；夏季:23～26",
+            "spans_columns": [
+              "数量",
+              "规格"
+            ],
+            "note": "数值起始于数量列并延续至规格列，未单列数量"
+          }
+        ],
+        "raw": "暖通 | 温度/℃ | 冬季:20～24；夏季:23～26 | 机械排风"
+      },
+      {
+        "row_index": 15,
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足要求（有外窗，过渡季可采用自然通风）",
+        "remark": null,
+        "merged_cells": [
+          {
+            "value": "新风量满足要求（有外窗，过渡季可采用自然通风）",
+            "spans_columns": [
+              "数量",
+              "规格",
+              "备注"
+            ],
+            "note": "整行右侧三列合并为一格"
+          }
+        ],
+        "raw": "暖通 | 净化 | 新风量满足要求（有外窗，过渡季可采用自然通风）（跨数量、规格、备注列）"
+      }
+    ],
+    "units": [
+      {
+        "column": "数量",
+        "unit": "未标注（按接口／点位／处计）",
+        "note": "表头仅写“数量”，未给出计量单位"
+      },
+      {
+        "item": "照明照度",
+        "unit": "lx"
+      },
+      {
+        "item": "照明色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（Ra）"
+      },
+      {
+        "item": "电插座电压／频率",
+        "unit": "V／Hz"
+      },
+      {
+        "item": "接地电阻",
+        "unit": "Ω"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [
+      {
+        "source": "表内备注列",
+        "text": "电话接口：或综合布线"
+      },
+      {
+        "source": "表内备注列",
+        "text": "电插座：五孔"
+      },
+      {
+        "source": "表内备注列",
+        "text": "接地：设在卫生间、治疗带"
+      },
+      {
+        "source": "表内备注列",
+        "text": "上下水：洗手盆、坐便、淋浴"
+      },
+      {
+        "source": "表内备注列",
+        "text": "温度：机械排风"
+      },
+      {
+        "source": "表内合并单元格",
+        "text": "净化：新风量满足要求（有外窗，过渡季可采用自然通风）"
+      },
+      {
+        "source": "表内符号",
+        "text": "“—”表示该项无数量或无规格要求（如正压(A)、电话接口、照明数量等）"
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本页表格完整，含医疗气体至暖通全部五类专业，无续表标签。"
+    },
+    "design_knowledge": [
+      "单人普通病房医疗气体按氧气2处、负压2处配置，正压(A)不配置（数量为“—”）。",
+      "弱电配置：网络接口3个（RJ45）、电视接口1个、呼叫接口3个；电话接口规格RJ11，数量未定，备注“或综合布线”。",
+      "照明质量指标：照度100 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座11个，220 V、50 Hz，五孔形式。",
+      "接地2处，接地电阻小于1 Ω，位置为卫生间与治疗带。",
+      "给排水：上下水3处并安装混水器，对应洗手盆、坐便、淋浴；地漏2个。",
+      "室内环境：相对湿度30%～60%；温度冬季20～24 ℃、夏季23～26 ℃；设机械排风。",
+      "净化要求为新风量满足要求，有外窗时过渡季可采用自然通风。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“普通病房（单人）”功能房间详图中的机电（装备）要求清单，表题未在图面单独标注，由所属单元标题与表头“机电要求”推定。",
+        "evidence_ids": [
+          "0062-0006",
+          "0061-0003"
+        ],
+        "basis": "表头首列为“机电要求”，同单元标题为“20. 普通病房（单人）”。",
+        "confidence": "high"
+      },
+      {
+        "statement": "上下水3处与备注“洗手盆、坐便、淋浴”一一对应，印证病房内设独立卫浴的正文说明。",
+        "evidence_ids": [
+          "0062-0006",
+          "0061-0005"
+        ],
+        "basis": "表内数量3与三项洁具名称对应；正文说明病房内均设置独立卫浴。",
+        "confidence": "high"
+      },
+      {
+        "statement": "接地2处“小于1 Ω”且设于卫生间、治疗带，推断为卫生间局部等电位联结及床头治疗带的接地端子设置要求。",
+        "evidence_ids": [
+          "0062-0006"
+        ],
+        "basis": "接地电阻限值与设置位置的组合表述，符合医疗场所局部等电位／治疗带接地做法；表内未出现“等电位”字样。",
+        "confidence": "medium"
+      },
+      {
+        "statement": "呼叫接口3处推断分布于床头护理位与卫生间（含紧急呼叫），以覆盖护理区与陪护区；具体点位图面未标注。",
+        "evidence_ids": [
+          "0062-0006",
+          "0061-0005"
+        ],
+        "basis": "数量为3，正文提出病房分护理区与陪护区并设独立卫浴；无点位图证据。",
+        "confidence": "low"
+      },
+      {
+        "statement": "氧气2、负压2的终端数量推断为床头治疗带主用终端加备用／另一使用位，具体位置需以平面图或治疗带详图确认。",
+        "evidence_ids": [
+          "0062-0006"
+        ],
+        "basis": "仅有数量数据，表内无位置说明。",
+        "confidence": "low"
+      },
+      {
+        "statement": "“—”在本表中表示不设置或不做规定（如正压不设置、照明与电话接口数量不限定），而非数据缺失。",
+        "evidence_ids": [
+          "0062-0006"
+        ],
+        "basis": "同一符号在数量与规格列规律性出现，且正压项在普通病房通常不设。",
+        "confidence": "medium"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“数量”列未标注计量单位（个／处／套），无法确认各项计量口径。",
+        "cell": "表头“数量”",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "湿度、温度、净化三行的“数量”列被数值或说明合并占用，是否存在独立数量值无法确认。",
+        "cell": "暖通-湿度/温度/净化 行的数量列",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "照度100 lx未注明参考平面（如地面／0.75 m工作面）及是否为一般照明或床头局部照明，表内无说明。",
+        "cell": "强电-照明-规格",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "“新风量满足要求”未给出具体换气次数或新风量数值，无法量化。",
+        "cell": "暖通-净化（合并单元格）",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "表格无编号与独立表题，正式名称需依赖单元标题推定。",
+        "cell": "表格上方（图面无表题）",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共四列：“机电要求”（下分专业分类与项目两子列）、“数量”、“规格”、“备注”。",
+        "region": "表格首行（表头）",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "第一列纵向合并为五个专业分类：医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行）。",
+        "region": "表格最左列",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O) 数量2、规格“—”；负压(V) 数量2、规格“—”；正压(A) 数量“—”、规格“—”；备注列均为空。",
+        "region": "第1—3数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口 数量3、规格RJ45；电话接口 数量“—”、规格RJ11、备注“或综合布线”；电视接口 数量1、规格“—”；呼叫接口 数量3、规格“—”。",
+        "region": "第4—7数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "强电-照明：数量“—”，规格“照度:100 lx，色温:3300～5300 K，显色指数:不低于80”，备注为空。",
+        "region": "第8数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "强电-电插座：数量11，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": "第9数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "强电-接地：数量2，规格“小于1 Ω”，备注“设在卫生间、治疗带”。",
+        "region": "第10数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "给排水-上下水：数量3，规格“安装混水器”，备注“洗手盆、坐便、淋浴”；地漏：数量2，规格“—”。",
+        "region": "第11—12数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "暖通-湿度/%：数值“30～60”跨越数量与规格两列，备注为空。",
+        "region": "第13数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "暖通-温度/℃：规格“冬季:20～24；夏季:23～26”（起于数量列区域），备注“机械排风”。",
+        "region": "第14数据行",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      },
+      {
+        "statement": "暖通-净化：右侧数量、规格、备注三列合并为一格，内容为“新风量满足要求（有外窗，过渡季可采用自然通风）”。",
+        "region": "第15数据行（末行）",
+        "evidence_ids": [
+          "0062-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：单人间病房内分为护理区和陪护区；病房内均设置独立的卫浴和基本的配套家具，应包括壁橱（储物和悬挂衣物）、床头柜、陪床沙发。",
+        "evidence_ids": [
+          "0061-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“普通病房（单人）”单元的机电要求清单（图面无独立表题与编号，表名依单元标题推定）。表头为“机电要求（专业分类＋项目）／数量／规格／备注”，第一列按医疗气体、弱电、强电、给排水、暖通五类专业纵向合并。原始数据为：医疗气体——氧气(O) 2、负压(V) 2、正压(A)“—”，规格均为“—”；弱电——网络接口3（RJ45）、电话接口“—”（RJ11，备注“或综合布线”）、电视接口1、呼叫接口3；强电——照明数量“—”，照度100 lx、色温3300～5300 K、显色指数不低于80；电插座11个（220 V、50 Hz，五孔）；接地2处（小于1 Ω，设在卫生间、治疗带）；给排水——上下水3处（安装混水器，对应洗手盆、坐便、淋浴）、地漏2个；暖通——湿度30%～60%，温度冬季20～24 ℃、夏季23～26 ℃（备注机械排风），净化为“新风量满足要求（有外窗，过渡季可采用自然通风）”，其中湿度、温度、净化行的数量列被合并单元格占用。正文说明单人间病房分护理区与陪护区，均设独立卫浴及壁橱、床头柜、陪床沙发。推断内容：上下水3处与三项洁具及独立卫浴说明对应；接地2处小于1 Ω推断为卫生间局部等电位与治疗带接地端子；呼叫接口3处推断覆盖床头与卫生间，点位无图面证据；“—”推断表示不设置或不做规定。不确定项：数量列计量单位、照度参考平面、新风量具体数值均未给出。"
+  }
+}

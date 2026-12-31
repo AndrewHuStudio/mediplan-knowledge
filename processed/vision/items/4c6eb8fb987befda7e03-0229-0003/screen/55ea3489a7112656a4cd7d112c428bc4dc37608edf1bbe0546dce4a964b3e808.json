@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "55ea3489a7112656a4cd7d112c428bc4dc37608edf1bbe0546dce4a964b3e808",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0229-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0229-0003",
+      "page": 229,
+      "bbox": [
+        0.095,
+        0.468,
+        0.613,
+        0.89
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0229-0003.png",
+        "dpi": 216,
+        "width": 926,
+        "height": 1066,
+        "sha256": "881b1bca8fb4c5de7412e39d839b6b59500eb0804a7837f76d93e190e134e024"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0229.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "428b274d6eb3303b367a12dd463d984d1365faab4ff0416d35550598a46e50c4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面带比例尺与场地环境，表达门诊单元、中庭与入口流线，需高清核对房间与尺度。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

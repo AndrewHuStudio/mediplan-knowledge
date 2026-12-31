@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "343e3c6a63e86a908cc7a0e5ebe75c293205b33c74224aba16fd70decff9b47d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:21+00:00",
+  "id": "4de68d24a8376caebcfb-0068-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "da135252c98917718e0cb8bc",
+      "title": "7.2.2",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0068-0001",
+      "page": 68,
+      "bbox": [
+        0.138,
+        0.143,
+        0.84,
+        0.345
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0068-0001.png",
+        "dpi": 144,
+        "width": 837,
+        "height": 341,
+        "sha256": "c40a3936fd57d039fde755692d70df73e1d22cc9819327b166a70be2c89fc25d"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0068.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "20fd098c899e35e439ef35c94874ad7d73a2db758049c5a487d7259599f66ade"
+      },
+      "captions": [
+        "表 7.2.2 净化用房的分级标准 (空态或静态)"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0067-0012",
+      "page": 67,
+      "unit_id": "da135252c98917718e0cb8bc",
+      "bbox": [
+        0.164,
+        0.785,
+        0.872,
+        0.86
+      ],
+      "origin": "source_transcription",
+      "text": "7.2.2 净化用房(不含洁净手术部用房)应按表 7.2.2 空态或静态条件下以平板暴露法测得的室内空气菌落总数分级。在满足热湿负荷的条件下,换气次数不应超过表 7.2.2 规定上限的 1.2 倍。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 用房等级 | 沉降法室内空气菌落总数[个/(30min·$\\phi$90III)] | 换气次数(次/h) |\n| --- | --- | --- |\n| I | $\\leqslant$0.2 | 截面风速根据房间功能确定,在具体条文中给出 |\n| II | $\\leqslant$1.5 | 17~20 |\n| III | $\\leqslant$4 | 10~13 |\n| IV | $\\leqslant$6 | 8~10 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表7.2.2规定净化用房菌落总数限值与换气次数上限，是约束性关键指标；转录中单位符号存在疑点（φ90皿被识别为III），需高清复核单位与数值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/83540ad5b85e4fd4a8fd125bbac5a191",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

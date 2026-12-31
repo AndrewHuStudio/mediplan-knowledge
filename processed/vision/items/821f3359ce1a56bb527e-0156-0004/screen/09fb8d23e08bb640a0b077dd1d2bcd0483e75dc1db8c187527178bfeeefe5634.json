@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "signature": "09fb8d23e08bb640a0b077dd1d2bcd0483e75dc1db8c187527178bfeeefe5634",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:25+00:00",
+  "id": "821f3359ce1a56bb527e-0156-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "041b684076db13c6ef71cce6",
+      "title": "CT 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0156-0004",
+      "page": 156,
+      "bbox": [
+        0.212,
+        0.232,
+        0.816,
+        0.379
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0156-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 364,
+        "sha256": "6ca2fd2cfacfdc4bae6c33ebb8b10e5c58dcb69aa4363e4a57df35d02f2d37b3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0156.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "380d88a70754ace181dff4db7473ad4c3aff0020934eaf04baa0818ed807df55"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "场地要求表给出地面平整度≤2mm、检查区降板-200mm、电缆沟300×200、最大运输设备3190×931×1987及通道1500×2100等结构与运输约束；多层合并需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/1cb0bb3ae38f406a859f5a22d3d5a742",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

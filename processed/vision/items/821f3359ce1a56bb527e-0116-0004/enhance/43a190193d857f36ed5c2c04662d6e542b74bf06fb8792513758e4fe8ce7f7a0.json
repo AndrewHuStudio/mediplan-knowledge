@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "signature": "43a190193d857f36ed5c2c04662d6e542b74bf06fb8792513758e4fe8ce7f7a0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:07:17+00:00",
+  "id": "821f3359ce1a56bb527e-0116-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "title": "语言治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0116-0004",
+      "page": 116,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0116-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "0f8030a10ba1c8db6e30085be1e3af16089f60c85873d55dc983e716730a7697"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0116.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e475438455faecd53e84cd4b702f67fb3c7fd0e575eb0b537bd3979d56d2c9b2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0115-0005",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.205,
+        0.231,
+        0.785,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所。其内容包括对各种言语障碍进行评定、诊断、治疗和研究，对象是存在各类言语障碍的成人和儿童。"
+    },
+    {
+      "id": "0115-0003",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.15,
+        0.123,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "47. 语言治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b18e0a8222399fc923f1d7ba11106595ed410cff4aadc86a787fef8e77330dab",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4353d75be2f64b87b55476aaaa4b73ae",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "语言治疗室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定语言治疗室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "适用于医疗（康复）建筑中的语言治疗室，即言语治疗专业人员对各类言语障碍者进行评定、诊断、治疗或矫治的房间，服务对象为存在各类言语障碍的成人和儿童。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "row_label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深：2700×4100",
+            "raw": "开间×进深:2700×4100",
+            "unit": "mm（图上未标注单位）"
+          },
+          {
+            "column": "规格",
+            "value": "面积：11 m²，高度：不小于2.6 m",
+            "raw": "面积:11 m²，高度:不小于2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "row_label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null
+          },
+          {
+            "column": "规格",
+            "value": "顶棚应采用吸声材料",
+            "raw": "顶棚应采用吸声材料",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "row_label_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "raw": "—",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "row_label_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "raw": "—",
+            "unit": null
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（推断，图中未标注）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整的“建筑要求—规格”表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "语言治疗室净开间×进深为2700×4100，净面积约11 m²，净高不小于2.6 m。",
+      "墙、地面材料应便于清扫、擦洗，且不污染环境。",
+      "顶棚应采用吸声材料，以满足言语治疗对室内声环境的要求。",
+      "表中门窗、安全私密两项标注为“—”，未提出专门规格要求。",
+      "语言治疗室的功能内容为对各类言语障碍进行评定、诊断、治疗和研究，对象为成人和儿童。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深2700×4100的乘积约为11.07 m²，与表中“面积：11 m²”基本吻合，可判断面积值为取整后的净面积指标。",
+        "evidence_ids": [
+          "0116-0004"
+        ]
+      },
+      {
+        "statement": "2700×4100未标注单位，按建筑净尺寸惯例推断为毫米（mm）。",
+        "evidence_ids": [
+          "0116-0004"
+        ]
+      },
+      {
+        "statement": "“顶棚应采用吸声材料”与语言治疗室需进行言语评定、治疗和矫治的功能相对应，推断其目的为控制混响与噪声干扰、保证言语清晰度。",
+        "evidence_ids": [
+          "0116-0004",
+          "0115-0005"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密栏填“—”，推断为该表未对这两项提出特殊要求，而非无门窗。",
+        "evidence_ids": [
+          "0116-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图片中未出现表格编号与表题文字，表名依据所属房间单元“47. 语言治疗室”归纳，非图上原文。",
+        "evidence_ids": [
+          "0116-0004",
+          "0115-0003"
+        ]
+      },
+      {
+        "statement": "“开间×进深：2700×4100”单元格未标注长度单位，mm为推断值。",
+        "evidence_ids": [
+          "0116-0004"
+        ]
+      },
+      {
+        "statement": "“—”的确切含义（无要求／不适用）图中未说明。",
+        "evidence_ids": [
+          "0116-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为语言治疗室的“建筑要求—规格”对照表，采用两列表头（建筑要求、规格），其中“净尺寸”“装修”为跨两行的合并行标签。净尺寸：开间×进深2700×4100（单位推断为mm），面积11 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗，不污染环境，顶棚应采用吸声材料；门窗与安全私密两栏均标注“—”。关联正文说明语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所，内容包括言语障碍的评定、诊断、治疗和研究，对象为成人和儿童。推断部分：2700×4100约合11.07 m²，故11 m²为取整净面积；尺寸单位按惯例推断为毫米；顶棚吸声要求推断用于保证言语清晰度；“—”推断为未提出专门要求。图表未显示表号与表题，亦无表注和续表。",
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标签纵向合并两行，对应规格“开间×进深:2700×4100”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二子行规格为“面积:11 m²，高度:不小于2.6 m”，面积单位m²，高度单位m。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行标签纵向合并两行，第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”第二子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.333,
+          0.816,
+          0.343
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏为“—”。",
+        "evidence_ids": [
+          "0116-0004"
+        ],
+        "region": [
+          0.212,
+          0.342,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所，其内容包括对各种言语障碍进行评定、诊断、治疗和研究，对象是存在各类言语障碍的成人和儿童。",
+        "evidence_ids": [
+          "0115-0005"
+        ]
+      }
+    ]
+  }
+}

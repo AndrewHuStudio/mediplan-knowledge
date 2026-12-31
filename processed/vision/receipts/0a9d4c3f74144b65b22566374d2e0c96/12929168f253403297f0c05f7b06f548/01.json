@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:49:17.362240+00:00",
+    "elapsed_s": 21.371,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-dd19156e-d891-9184-92b4-44a5c5c6e26d",
+    "usage": {
+      "prompt_tokens": 8345,
+      "total_tokens": 9476,
+      "completion_tokens": 1131,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 3707,
+        "text_tokens": 4638
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 251
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611491663317524696e93ae3gffcM3K1",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-dd19156e-d891-9184-92b4-44a5c5c6e26d\",\"object\":\"chat.completion\",\"created\":1796557759,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"All items are drawings/diagrams of hospital surgical department layouts, flows, OR plans with dimensions. All high value A. Actions enhance for detailed plans/diagrams with small text needing OCR. Let me assign.\\n\\nS01-S03: functional topology diagrams with color-coded flows (B, C, D variants) — A, enhance (text labels minimal but flows; actually these are abstract bubble diagrams with arrows, no text. Still functional topology/flow → A). Enhance to confirm flow routing? They have no text; could skip? Policy: A grade drawings use enhance or review. So enhance.\\n\\nS04, S06, S08, S10: small schematic of OR with people/material flows, text labels small — A enhance.\\n\\nS05, S07, S09, S11: process step flowcharts with numbered text, low res — A enhance.\\n\\nS12, S13: OR plan with dimensions and equipment numbers — A enhance.\\n\\nS14: department zone/function/flow diagram — A enhance.\\n\\nS15-S18: layout configuration options with sterile/waste flows — A enhance.\\n\\nAll A enhance. Fine.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"手术部功能拓扑图（B方案），色块房间与彩色箭头表达洁污/人员流线关系，属核心功能关系图，需高清核对各流线走向与连接。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"C方案功能拓扑与流线图，双排手术室与中央支持区的连接关系清晰，需增强确认各色流线路径与端点。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"D方案集中式走廊拓扑图，环形流线与上下功能带关系明确，属功能组织与工艺流线图，需高清复核箭头方向。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"A方案手术室人流/物流进出示意，标注患者、医护、无菌材料与废弃物路径，直接关联感染控制策略，文字细小需增强识别。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"手术工艺流程步骤图（1-11步及下一台准备），文字分辨率低且为关键工艺时序信息，需高清提取复核。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"B方案手术室进出流线示意，废弃物单独下行路径与A方案形成对比，属工艺流线关键图，小字需增强。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"专用废弃物处理路径的流程步骤图，含分支步骤11，文字模糊需高清转录以核对工艺时序差异。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"C方案无菌与清洁材料侧向进入手术室的流线示意，体现洁污分区策略，标注文字小需增强识别。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"单独无菌器械路径流程图，含并行准备分支，关键工艺信息且文字分辨率不足，需高清提取。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"D方案人流、无菌材料进入与废弃物排出三向流线示意，属感染控制工艺图，小字需增强复核。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"分开的无菌器械与一次性用品路径流程图，双列并行步骤，文字模糊需高清转录核对。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"手术室平面详图，含7m×7.5m等尺寸、风压系统范围、手术台与编号设备布置，属核心房间详图，需高清提取尺寸与编号注释。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"混合手术室平面，含尺寸、设备编号及相邻技师控制间（11-14），功能与设备布置关键，需增强识别编号与标注。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"手术部门典型区域、功能与流程图，分手术区/准备区/污洗区并连接各类人物流线，是核心功能拓扑图，密集小字需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"器具准备区配置A方案：专用废弃物走廊与中央供应无菌流线的平面拓扑，含器械洗消循环，需高清核对文字与箭头。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"配置B方案平面拓扑，手术室成对布置与中央准备间、洁污流线关系明确，属功能组织图，需增强复核标注。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"配置C方案，每间手术室附独立准备/洗消小间的平面拓扑与无菌供应循环，需高清提取文字与流线。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"配置D方案，中央专用无菌走廊兼集中仪器准备室，患者与废弃物路线外侧分流，关键洁污分区策略图，需增强识别。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":8345,\"total_tokens\":9476,\"completion_tokens\":1131,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":3707,\"text_tokens\":4638},\"completion_tokens_details\":{\"reasoning_tokens\":251}}}",
+  "prompt_hash": "9fb0a13bb8d76f2ba49c70f8d72b407c5fae5dd188445030783020e6c23eb5a7",
+  "request_model": "qwen4-max"
+}

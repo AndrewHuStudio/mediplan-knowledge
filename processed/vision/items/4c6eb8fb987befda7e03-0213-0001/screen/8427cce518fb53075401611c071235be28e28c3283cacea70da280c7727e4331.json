@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "8427cce518fb53075401611c071235be28e28c3283cacea70da280c7727e4331",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0213-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "title": "伊拉斯谟医学中心医院和教育中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0213-0001",
+      "page": 213,
+      "bbox": [
+        0.053,
+        0.075,
+        0.71,
+        0.392
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0213-0001.png",
+        "dpi": 216,
+        "width": 1174,
+        "height": 802,
+        "sha256": "a0e8d19b422358eb7001373466a581c9261b72581acdbe7e0a67c2781d306338"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0213.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6a8964cc07fa7bcc4fa4c0039f44ed6d6ff84cf788c43bc1a4ede0c38d70a81b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "三层平面（教育中心）含隔间、桌椅与楼梯布置，可复核学习空间组织与家具模数，需高清识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

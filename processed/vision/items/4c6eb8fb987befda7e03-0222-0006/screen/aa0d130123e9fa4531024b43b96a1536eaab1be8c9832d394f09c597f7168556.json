@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "aa0d130123e9fa4531024b43b96a1536eaab1be8c9832d394f09c597f7168556",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0222-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0006",
+      "page": 222,
+      "bbox": [
+        0.654,
+        0.393,
+        0.946,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0222-0006.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 713,
+        "sha256": "fdabefd9b6a51b59bf5956016b1fb7ad24177303c633cf02ef1383a8d47318c5"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0222.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ff8f61b329c9145f5dbe0ff58bc9f5fd83d96e32f89b89cb7d22519d8c71c815"
+      },
+      "captions": [
+        "纽约长老会医院是最著名的高层医院之一，其标志着20世纪20年代医疗建筑的新思维方式。它位于哈得孙河（Hudson）边，开创了摩天大楼医院的黄金年代。在随后的几年中，这里增加了大量的建筑物，长老会医院也成为现代医疗保健的宏伟象征。然而，随着时间的推移，如果医院想达到最先进机构的标准，则部分现存建筑需要进行整修。而对于1989年投入使用 的米尔斯坦医院来说，由于诊所每天需"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "夜景外观照片，仅表现入口体量与幕墙效果，图注为历史背景叙述，无平面、流线或尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

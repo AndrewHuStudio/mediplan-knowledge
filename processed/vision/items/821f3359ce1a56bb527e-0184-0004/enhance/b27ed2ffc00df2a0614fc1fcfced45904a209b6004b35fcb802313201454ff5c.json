@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "signature": "b27ed2ffc00df2a0614fc1fcfced45904a209b6004b35fcb802313201454ff5c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:20:37+00:00",
+  "id": "821f3359ce1a56bb527e-0184-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "title": "放射免疫分析室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0184-0004",
+      "page": 184,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0184-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "156e50c7c3932b770a12a13e2284ac4dc177337d346a2b498c9e14dce942891c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0184.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "18edb3c3f5221b8b2c73f8a63cc23d119bc1e8514d42aa35db7f816108188da2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0183-0005",
+      "page": 183,
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:放射免疫分析室是进行放射性药品检验分析的房间。实验操作中医护人员应采取一定的防辐射措施。检验标本为静脉采血，若远离采血区，需规划标本运输流程。"
+    },
+    {
+      "id": "0183-0003",
+      "page": 183,
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "78. 放射免疫分析室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "09642db16111a2bff7ebf60f215b417c8d0df49e2c797a21533df9259ecca3aa",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/31da4603b71b444783f4a3f4330c3d4e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "放射免疫分析室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式，规定放射免疫分析室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计与校核使用。",
+    "applicability": {
+      "room": "放射免疫分析室",
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "scope": "catalog",
+      "conditions": "适用于进行放射性药品检验分析的放射免疫分析室；表中数值为该图册给出的房间规格与建筑要求，属图册示例性指标，非强制性国家标准条文。",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 184
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_id": "c1",
+          "label": "建筑要求",
+          "level": 1,
+          "parent": null,
+          "role": "row_header"
+        },
+        {
+          "col_id": "c2",
+          "label": "规格",
+          "level": 1,
+          "parent": null,
+          "role": "value"
+        }
+      ],
+      "merged_header_cells": [],
+      "notes": "表头为单行两列；左列为要求类别，右列为对应规格内容。左列“净尺寸”“装修”为纵向合并单元格，各对应右列两条规格。"
+    },
+    "rows": [
+      {
+        "row_id": "r1",
+        "row_header": "净尺寸",
+        "row_header_merged": true,
+        "row_span": 2,
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "开间×进深:3850×6100",
+            "parameter": "开间×进深",
+            "value": "3850×6100",
+            "unit": null,
+            "unit_inferred": "mm",
+            "constraint": null
+          }
+        ]
+      },
+      {
+        "row_id": "r2",
+        "row_header": "净尺寸",
+        "row_header_merged": true,
+        "merged_from": "r1",
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "面积:23 m²，高度:不小于2.6 m",
+            "parameters": [
+              {
+                "parameter": "面积",
+                "value": "23",
+                "unit": "m²",
+                "constraint": null
+              },
+              {
+                "parameter": "高度",
+                "value": "2.6",
+                "unit": "m",
+                "constraint": "不小于"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "r3",
+        "row_header": "装修",
+        "row_header_merged": true,
+        "row_span": 2,
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "parameter": "墙地面材料",
+            "value": "应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "r4",
+        "row_header": "装修",
+        "row_header_merged": true,
+        "merged_from": "r3",
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "顶棚应采用吸声材料",
+            "parameter": "顶棚",
+            "value": "应采用吸声材料",
+            "unit": null,
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "r5",
+        "row_header": "门窗",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "门应设置非透视窗，可以自然采光和通风",
+            "parameter": "门",
+            "value": "应设置非透视窗，可以自然采光和通风",
+            "unit": null,
+            "constraint": "应（非透视窗）；可以（自然采光和通风）"
+          }
+        ]
+      },
+      {
+        "row_id": "r6",
+        "row_header": "安全私密",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "col_id": "c2",
+            "raw_text": "—",
+            "parameter": "安全私密",
+            "value": "—",
+            "unit": null,
+            "constraint": null,
+            "cell_state": "以破折号占位，表示该项无具体规格内容"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "parameter": "开间×进深",
+        "unit": null,
+        "unit_inferred": "mm",
+        "basis": "表内未标注单位，按建筑图册净尺寸惯例推断为毫米"
+      },
+      {
+        "parameter": "面积",
+        "unit": "m²",
+        "unit_inferred": null,
+        "basis": "表内明确标注 m²"
+      },
+      {
+        "parameter": "高度",
+        "unit": "m",
+        "unit_inferred": null,
+        "basis": "表内明确标注 m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "notes": "本页表格为完整单表，未见“续表”标签或跨页断行。"
+    },
+    "design_knowledge": [
+      "放射免疫分析室推荐净开间×进深为 3850×6100，净面积约 23 m²，净高不小于 2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，符合放射性检验房间的清洁与去污要求。",
+      "顶棚应采用吸声材料，控制室内噪声。",
+      "门应设置非透视窗（避免外部视线直视室内），房间可以自然采光和通风。",
+      "“安全私密”一栏以“—”表示，本表未对该项提出具体规格。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.258
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左列纵向合并两行）对应规格“开间×进深:3850×6100”，表内未标注该数值单位。",
+        "region": [
+          0.212,
+          0.258,
+          0.816,
+          0.278
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二条规格为“面积:23 m²，高度:不小于2.6 m”，面积单位 m²、高度单位 m，高度带“不小于”限定。",
+        "region": [
+          0.212,
+          0.278,
+          0.816,
+          0.294
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（左列纵向合并两行）第一条规格为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.294,
+          0.816,
+          0.312
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“装修”第二条规格为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.312,
+          0.816,
+          0.327
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非透视窗，可以自然采光和通风”。",
+        "region": [
+          0.212,
+          0.327,
+          0.816,
+          0.341
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格单元格内容为破折号“—”，无文字或数值。",
+        "region": [
+          0.212,
+          0.341,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "本页图像范围内未出现表格编号、表题文字或表注。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：放射免疫分析室是进行放射性药品检验分析的房间。",
+        "evidence_ids": [
+          "0183-0005"
+        ]
+      },
+      {
+        "statement": "实验操作中医护人员应采取一定的防辐射措施。",
+        "evidence_ids": [
+          "0183-0005"
+        ]
+      },
+      {
+        "statement": "检验标本为静脉采血，若远离采血区，需规划标本运输流程。",
+        "evidence_ids": [
+          "0183-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "“3850×6100”未标单位，按建筑净尺寸表达惯例推断为毫米（即 3.85 m×6.10 m）。",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "3.85 m×6.10 m≈23.49 m²，与表列面积 23 m² 基本吻合，推断 23 m² 为取整后的净面积指标，而非独立计算值。",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "该表所属功能房间为“78. 放射免疫分析室”，表格为其配套的建筑要求表；表题由房间标题与表头内容归纳而来，图面未直接给出表题。",
+        "evidence_ids": [
+          "0183-0003",
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "“门应设置非透视窗”与正文防辐射、检验操作要求相呼应，推断其意在避免外部视线干扰并保证操作区相对封闭，但表内未说明防辐射屏蔽构造要求。",
+        "evidence_ids": [
+          "0184-0004",
+          "0183-0005"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏为“—”，推断本图册对该房间未单列安全私密专项要求，而非“无要求”的规范性结论。",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:3850×6100”单元格未标注计量单位，mm 为推断值，无法从图面直接确认。",
+        "cell": "净尺寸 / 规格（第一行）",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "面积 23 m² 与按 3850×6100 计算所得 23.485 m² 存在约 0.5 m² 差值，图面未说明是否为取整或含扣除，取值口径无法确认。",
+        "cell": "净尺寸 / 规格（第二行）",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "表格无编号与表题，输出中的 table_title 为归纳命名，非原文标题。",
+        "cell": "表格整体",
+        "evidence_ids": [
+          "0184-0004",
+          "0183-0003"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未注明为净高或层高，按“净尺寸”归类推断为净高，但图面未明确。",
+        "cell": "净尺寸 / 规格（第二行）",
+        "evidence_ids": [
+          "0184-0004"
+        ]
+      },
+      {
+        "statement": "本页未提供家具设备清单、防护屏蔽厚度、通风换气次数等参数，无法从现有证据确认。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第184页“78. 放射免疫分析室”配套的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为纵向合并单元格。净尺寸：开间×进深 3850×6100（表内未标单位，推断为 mm），面积 23 m²，高度不小于 2.6 m（“净尺寸”项下，推断为净高）。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗：门应设置非透视窗，可以自然采光和通风。安全私密：以“—”占位，未列具体规格。关联正文说明该房间用于放射性药品检验分析，实验操作中医护人员应采取一定的防辐射措施；检验标本为静脉采血，若远离采血区，需规划标本运输流程。表内无表注、无续表。以上关于尺寸单位、面积取整、净高口径及表题命名的内容均为推断，非图面直接标注。"
+  }
+}

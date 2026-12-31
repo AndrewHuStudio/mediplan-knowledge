@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "signature": "9de94eb6772f5dabca5bab8e535d1619a7fd3446b2fdd47711e8880c84fe4efa",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "4de68d24a8376caebcfb-0055-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "b6a7da3a20d45e570767318e",
+      "title": "6.2.2",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0055-0001",
+      "page": 55,
+      "bbox": [
+        0.163,
+        0.141,
+        0.863,
+        0.457
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0055-0001.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 533,
+        "sha256": "d3b3cdb252aafcb1ad4f0c79060c89ff50a30bc87a775024872982db3ba547bb"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0055.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "00cb59e126f0c2c37a0ead68867f21cc6b9c88bec8be6cb5bf4d88047904ee4b"
+      },
+      "captions": [
+        "表 6.2.2 医院生活用水量定额"
+      ],
+      "footnotes": [
+        "注:1 医务人员的用水量包括手术室、中心供应等医院常规医疗用水；",
+        "2 道路和绿化用水应根据当地气候条件确定。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0054-0013",
+      "page": 54,
+      "unit_id": "b6a7da3a20d45e570767318e",
+      "bbox": [
+        0.137,
+        0.834,
+        0.844,
+        0.882
+      ],
+      "origin": "source_transcription",
+      "text": "6.2.2 医院生活用水量应根据当地用水统计数据,经分析研究确定当地用水量定额,当无数据时,用水量定额宜符合表 6.2.2 的规定。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表6.2.2生活用水量定额与小时变化系数为给排水设计关键指标，含'每病床'合并行及脚注，需高清提取复核单位与数值范围。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

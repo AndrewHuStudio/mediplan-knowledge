@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "83fea65f8dce5da07d28b377810dc44dfdceff0ab351e414b553bc7bf79343a9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0158-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0158-0003",
+      "page": 158,
+      "bbox": [
+        0.346,
+        0.392,
+        0.946,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0158-0003.png",
+        "dpi": 216,
+        "width": 1073,
+        "height": 710,
+        "sha256": "72103dd0c169732621c6e100bd0e05c2f0940d2196120533d7c475e79ef4b61f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0158.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6eb1883bff02a55804aa152ea2164f2ada80fcc3f1b4734920a626323e2eb455"
+      },
+      "captions": [
+        "医院田园般的环境 | 主入口夜间外观 | 与桥廊相连接的外观"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0158-0008",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.652,
+        0.703,
+        0.949,
+        0.862
+      ],
+      "origin": "source_transcription",
+      "text": "这所了不起的医院以截然不同的文化取代之前的两所医院——一所由天主教信徒建造，另一所由新教徒建造。新医院其中一个目标是在工作人员中培养社区精神。考虑合并这两家医院之前，荷兰的医疗建筑仍然由少数几家公司主导，它们按照国家规划局的规定建造了一些没有特色的建筑。"
+    },
+    {
+      "id": "0158-0005",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.041,
+        0.733,
+        0.237,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "Meander Medisch Centrum"
+    },
+    {
+      "id": "0158-0009",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.653,
+        0.868,
+        0.949,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "病房将中心脊柱（central spine）与医技部分开，这导致医技部与门诊之间有相"
+    },
+    {
+      "id": "0158-0004",
+      "page": 158,
+      "unit_id": "0d7a03038b49f4fb5382101e",
+      "bbox": [
+        0.04,
+        0.714,
+        0.156,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "米安德医疗中心"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "夜间外观照片，仅呈现照明与立面形象，缺乏实质设计内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

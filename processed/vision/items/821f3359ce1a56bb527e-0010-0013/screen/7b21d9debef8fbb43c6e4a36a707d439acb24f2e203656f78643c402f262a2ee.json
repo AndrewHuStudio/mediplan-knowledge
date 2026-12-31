@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "7b21d9debef8fbb43c6e4a36a707d439acb24f2e203656f78643c402f262a2ee",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0010-0013",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9482b4ea0ca01b476c2b44c8",
+      "title": "",
+      "kind": "page_context",
+      "scope": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0010-0013",
+      "page": 10,
+      "bbox": [
+        0.149,
+        0.789,
+        0.818,
+        0.814
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0010-0013.png",
+        "dpi": 216,
+        "width": 1190,
+        "height": 63,
+        "sha256": "a30cf49c60ea84e0517acd94a26225bd2231e47db6a8e702a793233aeea0fd11"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0010.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3bbe756256e3c5f279b64e17d3c64a659c987543d09546af8480c509bb8f1085"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0010-0012",
+      "page": 10,
+      "unit_id": "9482b4ea0ca01b476c2b44c8",
+      "bbox": [
+        0.15,
+        0.767,
+        0.213,
+        0.781
+      ],
+      "origin": "source_transcription",
+      "text": "成果链:"
+    },
+    {
+      "id": "0010-0014",
+      "page": 10,
+      "unit_id": "9482b4ea0ca01b476c2b44c8",
+      "bbox": [
+        0.149,
+        0.84,
+        0.33,
+        0.856
+      ],
+      "origin": "source_transcription",
+      "text": "2.\t 医院工艺方案设计"
+    },
+    {
+      "id": "0010-0011",
+      "page": 10,
+      "unit_id": "9482b4ea0ca01b476c2b44c8",
+      "bbox": [
+        0.114,
+        0.719,
+        0.888,
+        0.759
+      ],
+      "origin": "source_transcription",
+      "text": "关于医院工艺规划设计，国内外均进行了大量实践，总结起来主要有医疗工作量测算、医疗功能单位搭建、建筑资源平衡和设计任务书编制等工作内容。"
+    },
+    {
+      "id": "0010-0015",
+      "page": 10,
+      "unit_id": "9482b4ea0ca01b476c2b44c8",
+      "bbox": [
+        0.114,
+        0.864,
+        0.886,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "工艺方案设计阶段的主要目标是确定符合医院标准的合理有效的功能空间关系，工艺方案主要用于指导医院建筑方案设计。需要根据医疗指标和医疗流程，为各个医疗功能单位提供医疗功能房间组合方"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "工艺方案设计成果链流程条，说明设计策略；文字简单且缩略图已完整可读，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

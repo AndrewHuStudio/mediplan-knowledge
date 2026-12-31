@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "3d55ec709f0c4cff24adfcaf0707be2bb905a0fc25cb89985851f3403a720126",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0034-0022",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "01f52a0c3262397b5b7f2cdf",
+      "title": "医院建筑规划",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0034-0022",
+      "page": 34,
+      "bbox": [
+        0.075,
+        0.891,
+        0.208,
+        0.904
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0034-0022.png",
+        "dpi": 216,
+        "width": 239,
+        "height": 34,
+        "sha256": "de94d22614e87dbc6d39340932d1f2934ea62ea333a8b3c21ad0d7e00d132702"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0034.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "33883034c9f04b445d0cc05d76a80a8fb4af6bc44787e28c8174ce37abfbb8ae"
+      },
+      "captions": [
+        "医院床头板"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "床头板仅为一个空白矩形轮廓，缺少构造、尺寸或设备接口等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

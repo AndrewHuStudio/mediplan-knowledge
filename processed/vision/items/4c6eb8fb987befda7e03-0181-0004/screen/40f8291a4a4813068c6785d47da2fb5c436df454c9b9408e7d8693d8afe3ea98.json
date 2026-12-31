@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "40f8291a4a4813068c6785d47da2fb5c436df454c9b9408e7d8693d8afe3ea98",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0181-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0181-0004",
+      "page": 181,
+      "bbox": [
+        0.681,
+        0.887,
+        0.88,
+        0.901
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0181-0004.png",
+        "dpi": 216,
+        "width": 356,
+        "height": 36,
+        "sha256": "eb976eac7717f9815cdbac100b18c7b1be6fe785e92ddd438bbf22b4f5f1fe95"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0181.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c41b1ee7dd79abdaaa0c8050c549755195bd526d2ef9ce683de16293ce5bebcc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为0–30m比例尺条，无房间、尺寸标注等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

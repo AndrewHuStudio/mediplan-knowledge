@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "signature": "32124a82ee69ad3e62866e3631d570d82d9c8b7d83da809fdfc1e231866e10c7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0201-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0201-0003",
+      "page": 201,
+      "bbox": [
+        0.554,
+        0.456,
+        0.964,
+        0.892
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0201-0003.png",
+        "dpi": 216,
+        "width": 733,
+        "height": 1102,
+        "sha256": "e9ba9245d9989ca21b5fcbeb8655bfac0c9844e225f08019431cbecd0f5bed79"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0201.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c220566f272de7d06324fcf5c07c1cac8c7284a2016daf4855998e86c8c21862"
+      },
+      "captions": [
+        "STRANDGATEN",
+        "实验室大厅"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "实验室大厅中庭照片显示保留砖墙与多层回廊的内部街道氛围，但空间关系已由总平面与剖面覆盖，照片本身无可提取的尺寸或配置细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

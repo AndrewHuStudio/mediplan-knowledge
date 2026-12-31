@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "signature": "f25644333edfc457946e610be91fd008f02aa4324aec4fb508b795edcbb23375",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:07+00:00",
+  "id": "821f3359ce1a56bb527e-0143-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "title": "DR 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0143-0005",
+      "page": 143,
+      "bbox": [
+        0.197,
+        0.326,
+        0.8,
+        0.504
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0143-0005.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 442,
+        "sha256": "d0395f8b43b6f5fc664f72e5bd7b28810869bfeab1ce00179f3be3ff8e89d336"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0143.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cf8b82adf707a99a55dc2c1f7835bfbcfebf1338893b4bc8e208bc27732d9b5"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "强电380V/125kVA、曝光65kW与80kW管电压电流及电缆槽、回路分离等补充说明构成关键机电设计约束，复杂合并表需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/6f2b1cc983044b728da239495923f7e5",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

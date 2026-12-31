@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "signature": "1e5d2b3c8a538f3974a2f58a3a40cf86f8e66c43bf5d78eaf35b6450df1583f8",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:27:22+00:00",
+  "id": "821f3359ce1a56bb527e-0220-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "68030095c6721098303d43c6",
+      "title": "自动发药窗口",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0220-0006",
+      "page": 220,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0220-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "bab59e8734a67c89c86cf99e34ca8df232078fd36503ca0cf0beba0ca0eaa8ce"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0220.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "176c657d3e9ad8027c57d4324f86c5896fb9aa2045da6b335434e1803023d495"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0219-0005",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.205,
+        0.231,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:药房自动发药是应用自动化设备替代人工摆药，对盒装药品进行自动化储存、出药和发送。自动发药机采用计算机管理和自动控制系统，可以减少药房取药的工作量、降低错发误发概率。医院应根据发药量、设备型号确定房间面积和预留条件。"
+    },
+    {
+      "id": "0219-0003",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "96. 自动发药窗口"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "3dc97ada3df2361b9a2db53dfef4f334f9fbed911f33326081e21b51b75b5dc3",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b49c14c52c9446c9b5380f75e88a6485",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "自动发药窗口 机电要求表",
+    "table_number": null,
+    "table_purpose": "列出自动发药窗口房间的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括接口数量、规格参数及备注条件，供房间设计与设备预留条件参考。",
+    "applicability": "适用于医院药房自动发药窗口（自动化盒装药品储存、出药、发送）功能房间的机电设计；房间面积与预留条件需医院根据发药量、设备型号确定（见关联正文）。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "colspan": 2,
+          "note": "表头跨两列，下设专业大类列与具体项目列"
+        },
+        {
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "level_2": [
+        {
+          "label": "（专业大类，无表头文字）",
+          "parent": "机电要求",
+          "values": [
+            "医疗气体",
+            "弱电",
+            "强电",
+            "给排水",
+            "暖通"
+          ]
+        },
+        {
+          "label": "（具体机电项目，无表头文字）",
+          "parent": "机电要求"
+        }
+      ],
+      "structure_notes": [
+        "第一列为专业大类，采用纵向合并单元格：医疗气体合并3行、弱电合并4行、强电合并3行、给排水合并2行、暖通合并3行。",
+        "暖通三行的“数量”与“规格”两列横向合并为一个数值单元格。",
+        "强电“照明”行的“规格”与“备注”两列横向合并为一个参数说明单元格。"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "6",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "merged_note": "规格与备注列合并，参数整体填写"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "10",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "45～60",
+        "remark": "为保护药品，需适当防潮",
+        "merged_note": "数量与规格列合并，数值45～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24;夏季:23～26",
+        "remark": "宜优先采用自然通风",
+        "merged_note": "数量与规格列合并"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足规定要求",
+        "remark": null,
+        "merged_note": "数量与规格列合并"
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "接口/插座数量": "个（表中仅列数字，未标单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "table_structure.continuation 为 false，本页表格未见续表标签。"
+    },
+    "design_knowledge": [
+      "自动发药窗口房间不设医疗气体（氧气O、负压V、正压A均为“—”）。",
+      "弱电需网络接口6个（RJ45）、电话接口1个（RJ11，或采用综合布线）；电视接口、呼叫接口不设。",
+      "照明照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座10个，220 V、50 Hz，五孔；接地项为“—”。",
+      "给排水设上下水并安装混水器，用途为洗手盆；地漏为“—”。",
+      "室内相对湿度控制在45%～60%，为保护药品需适当防潮。",
+      "室内温度冬季20～24 ℃、夏季23～26 ℃；宜优先采用自然通风。",
+      "净化要求为新风量满足规定要求，未给出具体数值或净化等级。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“96. 自动发药窗口”房间的机电配置清单，与前一页说明文字属同一功能房间条目。",
+        "evidence_ids": [
+          "0219-0003",
+          "0219-0005",
+          "0220-0006"
+        ],
+        "basis": "关联正文标题与说明均属同一 unit（自动发药窗口），本页表格内容为机电要求。"
+      },
+      {
+        "statement": "表中“—”表示该房间不需要或不设该项机电配置，而非数据缺失。",
+        "evidence_ids": [
+          "0220-0006"
+        ],
+        "basis": "医疗气体、电视/呼叫接口、接地、地漏等项在数量与规格列统一填“—”，符合图册中“不设置”的表示惯例。"
+      },
+      {
+        "statement": "6个网络接口与10个五孔插座的配置量，反映自动发药机及计算机管理、自动控制系统的用电与联网需求。",
+        "evidence_ids": [
+          "0220-0006",
+          "0219-0005"
+        ],
+        "basis": "正文说明自动发药机采用计算机管理和自动控制系统，表中弱电、强电数量相应较多。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "本页图面未见表格标题与表号，表名依据关联正文房间名推定。",
+        "cell": "表标题区域",
+        "evidence_ids": [
+          "0220-0006",
+          "0219-0003"
+        ]
+      },
+      {
+        "statement": "“照度:300 lx”中的单位在扫描件中字形近似“1x”，按专业惯例判读为 lx。",
+        "cell": "强电—照明—规格",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "多行“备注”列为空白单元格，原表未填写内容，非漏读。",
+        "cell": "医疗气体各行、网络接口、电视接口、呼叫接口、接地、地漏、净化—备注",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "“新风量满足规定要求”未指明具体规范或数值，无法确认引用依据。",
+        "cell": "暖通—净化—规格",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "table_structure.reviewed_against_page 为 false，表格结构未与原页复核。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”（跨两列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "第一列专业大类纵向合并：医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行）。",
+        "region": [
+          0.212,
+          0.63,
+          0.32,
+          0.844
+        ],
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—氧气(O)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—负压(V)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—正压(A)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量6，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "弱电—呼叫接口：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”；规格与备注列合并填写“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量10，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量“—”，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量与规格列合并，值“45～60”，备注“为保护药品，需适当防潮”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：数量与规格列合并，值“冬季:20～24;夏季:23～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化：数量与规格列合并，值“新风量满足规定要求”，备注空白。",
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      },
+      {
+        "statement": "表内未出现表号、表题文字及表下附注。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0220-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "药房自动发药是应用自动化设备替代人工摆药，对盒装药品进行自动化储存、出药和发送。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "自动发药机采用计算机管理和自动控制系统，可以减少药房取药的工作量、降低错发误发概率。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      },
+      {
+        "statement": "医院应根据发药量、设备型号确定房间面积和预留条件。",
+        "evidence_ids": [
+          "0219-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“96. 自动发药窗口”房间的机电要求清单（表题、表号未在图面出现，表名据关联正文房间名推定）。表头为“机电要求（跨两列：专业大类＋具体项目）／数量／规格／备注”，第一列按医疗气体、弱电、强电、给排水、暖通纵向合并。医疗气体的氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电设网络接口6个（RJ45）、电话接口1个（RJ11，备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明数量“—”，规格与备注合并填写“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，电插座10个、220 V／50 Hz、备注“五孔”，接地为“—”；给排水上下水数量“—”、规格“安装混水器”、备注“洗手盆”，地漏为“—”；暖通三行的数量与规格列合并，湿度45～60%（备注“为保护药品，需适当防潮”）、温度冬季20～24 ℃／夏季23～26 ℃（备注“宜优先采用自然通风”）、净化“新风量满足规定要求”。关联正文说明自动发药以自动化设备替代人工摆药，对盒装药品自动储存、出药和发送，采用计算机管理和自动控制系统，医院应根据发药量、设备型号确定房间面积和预留条件。推断部分：表中“—”理解为该房间不设该项配置；较多网络接口与插座数量对应自动发药设备的联网与用电需求；净化新风量所指具体规范未明确，属待确认项。"
+  }
+}

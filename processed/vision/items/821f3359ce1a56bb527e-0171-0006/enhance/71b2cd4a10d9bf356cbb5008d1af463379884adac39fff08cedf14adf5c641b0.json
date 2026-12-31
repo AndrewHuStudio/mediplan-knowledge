@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "signature": "71b2cd4a10d9bf356cbb5008d1af463379884adac39fff08cedf14adf5c641b0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:18:43+00:00",
+  "id": "821f3359ce1a56bb527e-0171-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "title": "分装室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0171-0006",
+      "page": 171,
+      "bbox": [
+        0.189,
+        0.594,
+        0.801,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0171-0006.png",
+        "dpi": 216,
+        "width": 1089,
+        "height": 620,
+        "sha256": "54b7610663fa552662e0cf5174d565051dea35e33f620131ef33cbb75fc1e4b0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0171.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "124b161b07949278419c42f55c00e034cb2a32918adf2cf9a6f5f71fd3c982af"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0170-0005",
+      "page": 170,
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "bbox": [
+        0.228,
+        0.23,
+        0.818,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核医学分装室是进行放射性药品分装操作的场所。采用分装热室设备，需要在满足药品辐射防护的同时，满足分装操作的洁净度要求（配剂I级，原100级，GMP标准中的ClassA级）。房间内有净化要求。"
+    },
+    {
+      "id": "0170-0003",
+      "page": 170,
+      "unit_id": "9d08320821e8e9c89b31f636",
+      "bbox": [
+        0.174,
+        0.122,
+        0.265,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "72. 分装室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "532181a7b39ca16acc426fefffe325564c68ab84c4cf5b8280d4efc63d29a94e",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/56083b73a70445a8bed2f1a994df7fa8",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "列出核医学分装室的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括数量、规格参数与备注说明，供房间机电设计与装备配置核对使用。",
+    "applicability": "适用于核医学科分装室（采用分装热室设备、有净化要求的放射性药品分装操作场所）。表中洁净度、温湿度、新风等指标针对该房间及其热室操作柜。",
+    "headers": {
+      "levels": 2,
+      "columns": [
+        {
+          "level1": "机电要求",
+          "span_columns": 2,
+          "level2": [
+            {
+              "name": null,
+              "note": "第一子列填写专业分类（医疗气体、弱电、强电、给排水、暖通），无独立子表头文字"
+            },
+            {
+              "name": null,
+              "note": "第二子列填写具体机电项目（氧气、网络接口、照明等），无独立子表头文字"
+            }
+          ]
+        },
+        {
+          "level1": "数量",
+          "span_columns": 1,
+          "level2": []
+        },
+        {
+          "level1": "规格",
+          "span_columns": 1,
+          "level2": []
+        },
+        {
+          "level1": "备注",
+          "span_columns": 1,
+          "level2": []
+        }
+      ],
+      "merged_header_cells": [
+        "“机电要求”表头横向跨越分类列与项目列"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "remark_status": "规格与备注之间无分隔线，参数文字横跨两列（合并单元格）",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "5",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "quantity_status": "数量列与规格列合并，无独立数量值",
+        "spec": "30～60",
+        "remark": null,
+        "remark_status": "空白",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "quantity_status": "数量列与规格列合并，无独立数量值",
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "新风量满足规定需求",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "quantity_status": "数量、规格、备注三列合并为一格",
+        "spec": "室内洁净度宜为Ⅲ级，热室操作柜内洁净度为Ⅰ级(GMP标准中的ClassA)",
+        "remark": null,
+        "remark_status": "并入合并单元格文字",
+        "evidence_ids": [
+          "0171-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "接口/插座数量",
+        "unit": "个（表中仅列数字，未标单位）"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "请求标注 continuation=false；图面未见“续表”标签，表格末行（净化）位于图像下边缘，是否仍有后续行无法从本图确认。"
+    },
+    "design_knowledge": [
+      "分装室医疗气体（氧气O、负压V、正压A）均标“—”，即不配置医用气体终端。",
+      "弱电配置：网络接口3个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）；电视接口、呼叫接口为“—”。",
+      "强电配置：电插座5个，220 V、50 Hz，备注“五孔”；照明照度300 lx、色温3300～5300 K、显色指数不低于80；接地项为“—”。",
+      "给排水：上下水备注“洗手盆”，规格“安装混水器”；地漏为“—”。",
+      "暖通环境参数：相对湿度30～60%；温度冬季20～24℃、夏季23～26℃；备注“新风量满足规定需求”。",
+      "净化要求保留原始约束措辞：室内洁净度“宜”为Ⅲ级，热室操作柜内洁净度“为”Ⅰ级（GMP标准中的ClassA）。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“72. 分装室”的机电要求表，服务于核医学分装室设计。",
+        "evidence_ids": [
+          "0170-0003",
+          "0170-0005",
+          "0171-0006"
+        ],
+        "basis": "关联正文标题“72. 分装室”及说明文字与表中净化、热室操作柜内容对应；图面本身无表题。"
+      },
+      {
+        "statement": "表中“—”表示该机电项目在本房间不设置或无配置要求，而非数据缺失。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "basis": "医疗气体、电视/呼叫接口、地漏、接地等行数量与规格统一标“—”，与有值行形成对照，符合此类装备清单惯例。"
+      },
+      {
+        "statement": "正文所述“配剂I级（原100级，GMP ClassA）”对应表中热室操作柜内的局部Ⅰ级洁净度，房间整体按Ⅲ级控制，二者并不矛盾。",
+        "evidence_ids": [
+          "0170-0005",
+          "0171-0006"
+        ],
+        "basis": "表明确区分“室内洁净度宜为Ⅲ级”与“热室操作柜内洁净度为Ⅰ级(ClassA)”。"
+      },
+      {
+        "statement": "湿度、温度、净化行的数量列与规格列合并，说明这些为环境控制参数而非设备数量指标。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "basis": "图面上述行在数量/规格之间无竖向分隔线，数值横跨两列。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面无表题与表编号，table_title、table_number 无法从图像确认。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "cell": "表头上方区域"
+      },
+      {
+        "statement": "净化行末尾“(GMP标准中的ClassA)”右括号贴近图像右边缘，括号内文字是否完整（如是否还有级别后缀）无法完全确认。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "cell": "暖通—净化 合并单元格"
+      },
+      {
+        "statement": "照明行“规格/备注”间分隔线缺失，按合并单元格处理；若原表另有备注内容则无法辨认。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "cell": "强电—照明 规格/备注"
+      },
+      {
+        "statement": "表格是否为跨页续表的下半部分、以及净化行之后是否还有行，本图无法确认（请求标注 continuation=false）。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "cell": "表格上下边缘"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”横跨分类与项目两个子列。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.594,
+          0.801,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体—氧气(O)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.63,
+          0.801,
+          0.66
+        ]
+      },
+      {
+        "statement": "医疗气体—负压(V)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.655,
+          0.801,
+          0.685
+        ]
+      },
+      {
+        "statement": "医疗气体—正压(A)：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.68,
+          0.801,
+          0.71
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量3，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.705,
+          0.801,
+          0.735
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.73,
+          0.801,
+          0.76
+        ]
+      },
+      {
+        "statement": "弱电—电视接口：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.755,
+          0.801,
+          0.78
+        ]
+      },
+      {
+        "statement": "弱电—呼叫接口：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.775,
+          0.801,
+          0.8
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格列文字“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”横跨规格与备注两列。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.795,
+          0.801,
+          0.825
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量5，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.82,
+          0.801,
+          0.845
+        ]
+      },
+      {
+        "statement": "强电—接地：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.84,
+          0.801,
+          0.865
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量“—”，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.86,
+          0.801,
+          0.89
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量“—”，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.885,
+          0.801,
+          0.91
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数值“30～60”横跨数量与规格列，备注空白。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.905,
+          0.801,
+          0.935
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：规格“冬季:20～24；夏季:23～26”横跨数量与规格列，备注“新风量满足规定需求”。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.93,
+          0.801,
+          0.965
+        ]
+      },
+      {
+        "statement": "暖通—净化：合并单元格文字“室内洁净度宜为Ⅲ级，热室操作柜内洁净度为Ⅰ级(GMP标准中的ClassA)”。",
+        "evidence_ids": [
+          "0171-0006"
+        ],
+        "region": [
+          0.189,
+          0.96,
+          0.801,
+          1.0
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "核医学分装室是进行放射性药品分装操作的场所；采用分装热室设备，需要在满足药品辐射防护的同时满足分装操作的洁净度要求（配剂I级，原100级，GMP标准中的ClassA级）；房间内有净化要求。",
+        "evidence_ids": [
+          "0170-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号名称为“72. 分装室”。",
+        "evidence_ids": [
+          "0170-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为核医学“72. 分装室”的机电要求清单（表题与编号为推断，图面未标注），按医疗气体、弱电、强电、给排水、暖通五类列出数量、规格与备注。医疗气体（氧气O、负压V、正压A）、电视接口、呼叫接口、接地、地漏均标“—”（推断为不设置）。弱电设网络接口3个（RJ45）、电话接口1个（RJ11，或综合布线）；强电设五孔电插座5个（220 V、50 Hz），照明照度300 lx、色温3300～5300 K、显色指数不低于80；给排水上下水配洗手盆并安装混水器。暖通要求相对湿度30～60%，温度冬季20～24℃、夏季23～26℃，新风量满足规定需求；净化要求原文为“室内洁净度宜为Ⅲ级，热室操作柜内洁净度为Ⅰ级(GMP标准中的ClassA)”。结合正文说明（分装操作需配剂I级/原100级/GMP ClassA、房间有净化要求），推断Ⅰ级洁净度指热室操作柜内局部环境，房间整体按Ⅲ级控制。净化行末尾括号文字及表格是否续表存在不确定性。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "a13a990c6b89057eebc355ca82f54dc0a982c1f15ec55712f3d775d584f9183d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:55+00:00",
+  "id": "821f3359ce1a56bb527e-0124-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "title": "LEEP 刀治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0124-0006",
+      "page": 124,
+      "bbox": [
+        0.212,
+        0.593,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0124-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 622,
+        "sha256": "8c359cc9873571bd0337af8fc65e2c9fa0f2121bcc37a8dd2f000f8c9a496783"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0124.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8fc1cd47dbb6c70e1bce32365c021ee5d78137ea9662955a3059c7ad7a429f31"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0123-0005",
+      "page": 123,
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "bbox": [
+        0.205,
+        0.231,
+        0.781,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:LEEP刀治疗室是用于妇科宫颈治疗的房间。房间有时可兼作宫颈治疗室、妇科微波室、阴道镜室或同区域设置，用于治疗各种宫颈病变。采用高频无线电刀产生的3.8 MHz的超高频（微波）电波，使细胞内水分形成蒸汽波来完成各种切割、止血等手术。"
+    },
+    {
+      "id": "0123-0003",
+      "page": 123,
+      "unit_id": "f2417fd772a1ceef1ce52b45",
+      "bbox": [
+        0.15,
+        0.123,
+        0.303,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "51.LEEP 刀治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表列医疗气体、弱电接口、照度300lx/色温/显色指数、插座数量与温湿度等关键指标；合并单元格且未核对，需enhance。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cf44dcbbaea740d5959386898ea31eab",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

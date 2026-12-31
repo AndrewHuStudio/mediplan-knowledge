@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "signature": "7fe59690ad33494e7099d7203847a86a2516106951460760a9832232baab34cd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0085-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "82359f13078191fd88c99f9f",
+      "title": "单人病室对集中和分散护士站的影响（取决于护理强度，每个护理单元的配置可以从2\\~8个病人不等；以下描述针对每个护理单元的8个病人）",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0085-0009",
+      "page": 85,
+      "bbox": [
+        0.443,
+        0.344,
+        0.621,
+        0.466
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0085-0009.png",
+        "dpi": 216,
+        "width": 318,
+        "height": 309,
+        "sha256": "3a2071089183a59ef9ee3a9e8d0f60b08c344fe3a17e9d752b5c8767db123584"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0085.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d29c2a84c78f92567c48743157c7492a51255168a2f51033c4b66653a6e571e7"
+      },
+      "captions": [
+        "A"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0085-0005",
+      "page": 85,
+      "unit_id": "82359f13078191fd88c99f9f",
+      "bbox": [
+        0.055,
+        0.422,
+        0.35,
+        0.477
+      ],
+      "origin": "source_transcription",
+      "text": "单人病室对集中和分散护士站的影响（取决于护理强度，每个护理单元的配置可以从2\\~8个病人不等；以下描述针对每个护理单元的8个病人）"
+    },
+    {
+      "id": "0085-0003",
+      "page": 85,
+      "unit_id": "8affc912688544a2ae367c38",
+      "bbox": [
+        0.055,
+        0.315,
+        0.35,
+        0.329
+      ],
+      "origin": "source_transcription",
+      "text": "套房浴室位置对步行距离的影响（护理单元层面）"
+    },
+    {
+      "id": "0085-0001",
+      "page": 85,
+      "unit_id": "596fa97d481b541ad5132dcd",
+      "bbox": [
+        0.055,
+        0.179,
+        0.35,
+        0.193
+      ],
+      "origin": "source_transcription",
+      "text": "套房浴室位置对于步行距离的影响（病房层面）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "护理单元层面集中护士站方案71m步行距离拓扑平面，含8床配置关系，属关键指标图需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

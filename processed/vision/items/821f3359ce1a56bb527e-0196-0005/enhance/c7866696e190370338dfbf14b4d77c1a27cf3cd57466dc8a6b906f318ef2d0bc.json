@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "signature": "c7866696e190370338dfbf14b4d77c1a27cf3cd57466dc8a6b906f318ef2d0bc",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:22:52+00:00",
+  "id": "821f3359ce1a56bb527e-0196-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "title": "推车清洗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0196-0005",
+      "page": 196,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0196-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "3284534577aaeba76c74f70157fd1a5bab6256cb0c189e4425e8569d27a06e54"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0196.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "289d8d66b48644f4b65c72b55315154c49bc2624ca99bc385892e0a7e8929f20"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0195-0005",
+      "page": 195,
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "bbox": [
+        0.204,
+        0.231,
+        0.79,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中心供应室推车清洗室是进行污车清洗、消毒处理的场所。室内分为清洗区和干燥区。地面要做好防水防滑，应便于清扫、冲洗，不污染环境。"
+    },
+    {
+      "id": "0195-0003",
+      "page": 195,
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "84. 推车清洗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e56d66776493fd3cceea7ef86d0306a2a5e67693f99fee589339c02ea6b51bc2",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/981757d2c3594b46b6ce885840990f8c",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "推车清洗室装备清单",
+    "table_number": null,
+    "table_purpose": "列出中心供应室推车清洗室所需的家具与设备装备，包括名称、数量、规格尺寸及备注，供房间装备配置与设计参考。",
+    "applicability": "适用于医疗建筑中心供应室内的推车清洗室（污车清洗、消毒处理场所），房间编号84。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "spans_columns": [
+            "分类",
+            "装备名称"
+          ],
+          "note": "表头“装备清单”横跨分类列与名称列，分类列（家具/设备）为纵向合并单元格"
+        },
+        {
+          "label": "数量",
+          "spans_columns": [
+            "数量"
+          ]
+        },
+        {
+          "label": "规格",
+          "spans_columns": [
+            "规格"
+          ]
+        },
+        {
+          "label": "备注",
+          "spans_columns": [
+            "备注"
+          ]
+        }
+      ],
+      "level_2": [
+        "分类（家具/设备，纵向合并）",
+        "装备名称",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "污物回收车",
+        "quantity": "4",
+        "spec": "1000×640×950",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "冲洗喷枪",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "家具分类下另有多行空白行（预留行，无内容）",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "设备分类下所有行均为空白（约3行），未填写任何装备",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "件/台（表中未标注单位，按数量计数）",
+      "spec": "表中未标注单位，推断为毫米（mm）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "未见跨页续表标记"
+    },
+    "design_knowledge": [
+      "推车清洗室基本装备为污物回收车4辆（规格1000×640×950）与冲洗喷枪1把，两者均归入“家具”分类。",
+      "装备规格尺寸并非固定值，备注明确“尺寸根据产品型号”，设计时应按选定产品核实尺寸并预留空间。",
+      "冲洗喷枪规格栏为“—”，表示无固定规格，随产品型号确定。",
+      "结合正文说明：推车清洗室用于污车清洗、消毒处理，室内分清洗区和干燥区；地面要做好防水防滑，应便于清扫、冲洗，不污染环境。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：装备清单（含分类与名称两个子列）、数量、规格、备注；分类列“家具”“设备”为纵向合并单元格。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第一行：污物回收车，数量4，规格1000×640×950，备注“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.395,
+          0.816,
+          0.425
+        ],
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "家具分类第二行：冲洗喷枪，数量1，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.212,
+          0.425,
+          0.816,
+          0.455
+        ],
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下污物回收车与冲洗喷枪之后的各行为空白；设备分类下所有行（约3行）均为空白，未填写装备。",
+        "region": [
+          0.212,
+          0.455,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：中心供应室推车清洗室是进行污车清洗、消毒处理的场所；室内分为清洗区和干燥区。",
+        "evidence_ids": [
+          "0195-0005"
+        ]
+      },
+      {
+        "statement": "地面要做好防水防滑，应便于清扫、冲洗，不污染环境。",
+        "evidence_ids": [
+          "0195-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格“1000×640×950”推断为长×宽×高，单位毫米（mm），符合医疗建筑装备清单惯例；表中未直接标注单位。",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "表格标题“推车清洗室装备清单”系依据房间名称（正文“84. 推车清洗室”）与表头“装备清单”组合而成，图面表格本身未显示独立表题。",
+        "evidence_ids": [
+          "0196-0005",
+          "0195-0003"
+        ]
+      },
+      {
+        "statement": "冲洗喷枪归入“家具”分类而设备分类为空，推断该房间主要装备以冲洗设施与回收车为主，清洗消毒设备可能另行配置或由喷枪承担冲洗功能；此为推断，非表格明示。",
+        "evidence_ids": [
+          "0196-0005",
+          "0195-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "家具分类下空白预留行的确切行数（约7—8行）及设备分类空白行数（约3行）依图像行线估计，未逐行精确核对。",
+        "cell": "家具/设备分类下的空白行",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "规格数值单位未在表中标注，mm为惯例推断，无法从图面直接确认。",
+        "cell": "规格列（污物回收车行）",
+        "evidence_ids": [
+          "0196-0005"
+        ]
+      },
+      {
+        "statement": "表格无独立编号，“84”为房间序号而非表号，table_number记为空。",
+        "evidence_ids": [
+          "0195-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为中心供应室推车清洗室（房间编号84）的装备清单，表头分装备清单（分类+名称）、数量、规格、备注四列，分类列含纵向合并的“家具”“设备”两类。家具类配置污物回收车4辆（规格1000×640×950，单位推断为mm）和冲洗喷枪1把（规格“—”），两项备注均为“尺寸根据产品型号”，即尺寸随选定产品确定；其余家具行及设备分类各行均为空白预留行。正文说明该房间用于污车清洗、消毒处理，分清洗区和干燥区，地面要做好防水防滑，应便于清扫、冲洗，不污染环境。设计参考：按4辆约1000×640×950mm污物回收车的停放与周转、1把冲洗喷枪的冲洗作业布置清洗区与干燥区，并落实地面防水防滑与排水冲洗条件；装备尺寸须按实际产品型号复核（单位mm及标题组合为推断）。"
+  }
+}

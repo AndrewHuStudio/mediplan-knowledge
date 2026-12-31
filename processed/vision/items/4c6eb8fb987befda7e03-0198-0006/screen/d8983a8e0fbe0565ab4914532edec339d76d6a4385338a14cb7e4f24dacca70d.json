@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "d8983a8e0fbe0565ab4914532edec339d76d6a4385338a14cb7e4f24dacca70d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0198-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0198-0006",
+      "page": 198,
+      "bbox": [
+        0.351,
+        0.707,
+        0.645,
+        0.909
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0198-0006.png",
+        "dpi": 216,
+        "width": 526,
+        "height": 511,
+        "sha256": "b2588c7fe6f78caa86e644aa18e1371a4276b4b5d6ee6e2eaecab5558db5c4a6"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0198.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a9c503007ba9aab60afeecc1324d54f69f4ae434edb0b3d854091ea5c0907904"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0198-0007",
+      "page": 198,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.658,
+        0.704,
+        0.954,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "圣奥拉夫医院为挪威医疗建筑引入了新的设计理念，它是挪威第一家集治疗、研究以及教学于一体的综合医院。项目分三期建设，分别于2005年（一期）、2010年（二期）和2013年（三期）投入使用。新医院大楼取代了施工期间保持运营的原有设施，原建筑85%已被拆除，但1902年原有医院的部分被保留。首期工程包括实验室中心、妇幼中心、神经治疗中心、供应中心的部分、技术基础设施以及“病"
+    },
+    {
+      "id": "0198-0004",
+      "page": 198,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.046,
+        0.734,
+        0.183,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "St. Olav's Hospital"
+    },
+    {
+      "id": "0198-0003",
+      "page": 198,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.046,
+        0.714,
+        0.146,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "圣奥拉夫医院"
+    },
+    {
+      "id": "0198-0005",
+      "page": 198,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.046,
+        0.751,
+        0.139,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "挪威特隆德海姆"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑设计 | Nordic-Office of Architecture;Ratio Arkitekter |\n| --- | --- |\n| 业主 | Helsebygg Midt-Norge |\n| 建成时间 | 2013年 |\n| 建筑面积 | 223000平方米(妇女和儿童中28000平方米;AHL 40000平方米;知识中心18000平方米) |\n| 床位数 | 834张 |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "项目信息表给出建筑面积223000㎡（分中心拆分）与834床等关键规模指标，为简单两列网格且完整转录与缩略图逐行一致，无合并单元格或跨页，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

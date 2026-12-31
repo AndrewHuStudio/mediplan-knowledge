@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "3662fc20c27bcea0232c3652f8e32a71163471e2e87de92661a1d26bfcb5ad18",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0144-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0144-0003",
+      "page": 144,
+      "bbox": [
+        0.499,
+        0.395,
+        0.943,
+        0.863
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0144-0003.png",
+        "dpi": 216,
+        "width": 794,
+        "height": 1183,
+        "sha256": "e50839312993e3ca41f1d56dd3ab34551114d6b89f86503384b01617112f32f9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0144.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "387eedf28db57aa2407af7c31b179e78b59c58f15289eedf55c5688ca904ffba"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "下图雕塑式螺旋楼梯与天窗洞口清楚表达跨层垂直交通与采光组织，可补充平面之外的空间连接策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

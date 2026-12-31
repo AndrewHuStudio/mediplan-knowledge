@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "5e9243ba4703a57096dabf2122baab708e554ed6af71e356802473b09402e0c1",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0017-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e772459ea2bf88285a7b4b0e",
+      "title": "",
+      "kind": "page_context",
+      "scope": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0003",
+      "page": 17,
+      "bbox": [
+        0.117,
+        0.178,
+        0.886,
+        0.387
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0017-0003.png",
+        "dpi": 216,
+        "width": 1368,
+        "height": 518,
+        "sha256": "7cb981161b9e108bad3851d7bc0a3da1050bd4f749c510d16a7e83661c8095dc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0017.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b9f0a7702a8afce2fd762d3bdd22bef757db0326942394f43080ad4c58d7e533"
+      },
+      "captions": [
+        "续表"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0004",
+      "page": 17,
+      "unit_id": "e772459ea2bf88285a7b4b0e",
+      "bbox": [
+        0.149,
+        0.428,
+        0.56,
+        0.449
+      ],
+      "origin": "source_transcription",
+      "text": "四、医疗工艺信息管理系统（FDS）"
+    },
+    {
+      "id": "0017-0005",
+      "page": 17,
+      "unit_id": "e772459ea2bf88285a7b4b0e",
+      "bbox": [
+        0.115,
+        0.476,
+        0.889,
+        0.541
+      ],
+      "origin": "source_transcription",
+      "text": "医疗工艺信息管理系统（Healthcare Facility Functional Design System）简称 FDS，是通过标准数据与信息化的数据库相结合，根据医院规划要求，对医院内的科室、房间、家具、设备、机电网络等信息进行整合，为达成项目预期的目标提供逻辑化的决策依据、设计数据参考。"
+    },
+    {
+      "id": "0017-0006",
+      "page": 17,
+      "unit_id": "e772459ea2bf88285a7b4b0e",
+      "bbox": [
+        0.15,
+        0.574,
+        0.351,
+        0.59
+      ],
+      "origin": "source_transcription",
+      "text": "1.\t FDS 的编码体系简介"
+    },
+    {
+      "id": "0017-0007",
+      "page": 17,
+      "unit_id": "e772459ea2bf88285a7b4b0e",
+      "bbox": [
+        0.115,
+        0.598,
+        0.876,
+        0.638
+      ],
+      "origin": "source_transcription",
+      "text": "数据库的搭建需要成体系的编码系统，FDS 中涵盖多种编码体系，并可以按照类别进行统计分析、数据对比。其主要的编码体系如下:"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "坐站设备分类编码续表，跨页合并单元格，设备清单专业内容需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

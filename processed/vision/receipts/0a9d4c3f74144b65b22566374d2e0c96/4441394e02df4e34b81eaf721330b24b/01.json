@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:49:18.510609+00:00",
+    "elapsed_s": 15.772,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-0057b3ec-d4b8-9d68-a958-f0a6646c3cf9",
+    "usage": {
+      "prompt_tokens": 5365,
+      "total_tokens": 6383,
+      "completion_tokens": 1018,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 1492,
+        "text_tokens": 3873
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 379
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611491643180362096e93ae3uVw5RhHl",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4441394e02df4e34b81eaf721330b24b",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-0057b3ec-d4b8-9d68-a958-f0a6646c3cf9\",\"object\":\"chat.completion\",\"created\":1796557758,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to grade 9 items. Policy: room profile, prioritize room detail drawings and equipment lists. Tables with merged cells, not simple grid, not reviewed → enhance if professional content. Header tables (S04, S06) are just classification headers with room code — low value? They contain room code R5110101 and category, but minimal design info. These are simple header strips; could be C skip? They carry room coding info but little design substance. Grade B? Hmm. The header tables are essentially publication/label info; C级 includes 出版信息 and lacking substantive design info. Room code is minor. I'd say C skip for S04 and S06 — they're just title/header rows duplicating room name and code, no design constraints. But room code could be useful taxonomy... The policy says same room info card if complete text can skip. These headers only give category and code; associated text gives room name. I'll grade C skip with reason: 仅为房间名称/编码表头，无尺寸、装备或建筑要求等实质设计信息。\\n\\nS01: building requirements table with net dimensions 3500×3500, area 12㎡, height ≥2.6m, finishes — A, enhance (merged, not reviewed).\\nS02: furniture equipment list with dimensions — A enhance.\\nS03: MEP requirements table with illuminance, temp etc — A enhance.\\nS05: plan layout drawing with dimensions — A enhance.\\nS07: building requirements 4100×4100, 17㎡, privacy curtain — A enhance.\\nS08: equipment list — A enhance.\\nS09: MEP — A enhance.\\n\\nAll merged tables not reviewed → enhance.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"医护休息室建筑要求表，含净尺寸3500×3500、面积12㎡、净高≥2.6m及装修吸声等设计约束；存在合并单元格且未与页面核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"家具与设备装备清单，逐项给出数量与规格尺寸（边台、水槽、储物柜、餐桌椅、冰箱、微波炉），属核心装备数据；合并表头未核对，需enhance提取。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表含照度200lx、色温、显色指数、插座数量、温湿度及给排水点位等关键指标；合并单元格复杂表头未核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别/房间名称与编码的表头行，内容与正文房间标题重复，无尺寸、装备或建筑要求等实质设计信息。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"联合会诊室平面布局详图，标注4100×4100、17㎡、门宽800、距地300及投影、洗手盆、多媒体柜等设备布置与预留要求，需高清提取尺寸与注记。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"续页表头行，仅重复空间类别、房间名称与编码R5110101，无新增设计数据。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"联合会诊室建筑要求表，给出4100×4100净尺寸、17㎡、净高≥2.6m、吸声顶棚及隔帘保护隐私等约束；合并单元格未核对，需enhance。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"家具设备清单含6人会议桌2200×1200、医用诊椅、洗手盆柜、投影与液晶电视规格功率等关键配置数据；合并表头未核对，需高清提取。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表载明网络/电话接口数量、照度300lx、色温显色指数、插座6个、温湿度18~26℃等指标；复杂合并表头未核对，需enhance复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":5365,\"total_tokens\":6383,\"completion_tokens\":1018,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":1492,\"text_tokens\":3873},\"completion_tokens_details\":{\"reasoning_tokens\":379}}}",
+  "prompt_hash": "a2a02ac9607522ff69e7b6d637cc25e696ea9c1bf30f77cdc4f6a9bcdce5bf61",
+  "request_model": "qwen4-max"
+}

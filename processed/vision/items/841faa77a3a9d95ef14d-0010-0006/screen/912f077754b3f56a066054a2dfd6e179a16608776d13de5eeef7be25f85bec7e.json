@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "912f077754b3f56a066054a2dfd6e179a16608776d13de5eeef7be25f85bec7e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "841faa77a3a9d95ef14d-0010-0006",
+  "source": {
+    "path": "standards/医疗机构门急诊医院感染管理标准.pdf",
+    "document_id": "841faa77a3a9d95ef14d",
+    "sha256": "c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da",
+    "foundation_build": "814f72e16429-d6f2977be748",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "c4e4fce3c86c5dd977db1988",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0010-0006",
+      "page": 10,
+      "bbox": [
+        0.108,
+        0.288,
+        0.915,
+        0.667
+      ],
+      "crop": {
+        "path": "figures/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/0010-0006.png",
+        "dpi": 144,
+        "width": 962,
+        "height": 640,
+        "sha256": "81c33a8ed54a6cd298f00d7ef7be2f321dc3fa38a9ef84906b5e7f325d566ff1"
+      },
+      "page_image": {
+        "path": "figures/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/page-0010.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "b0c8b96f6304554a0ef940cabbdda840d41e006ae67b8a7e692e27e45f348793"
+      },
+      "captions": [
+        "表B.1 接触不同传播途径疾病时医务人员个人防护用品的选择要求"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0010-0005",
+      "page": 10,
+      "unit_id": "c4e4fce3c86c5dd977db1988",
+      "bbox": [
+        0.114,
+        0.226,
+        0.651,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "接触不同传播途径疾病时医务人员个人防护用品的选择要求见表B.1。"
+    },
+    {
+      "id": "0010-0004",
+      "page": 10,
+      "unit_id": "c4e4fce3c86c5dd977db1988",
+      "bbox": [
+        0.295,
+        0.191,
+        0.727,
+        0.208
+      ],
+      "origin": "source_transcription",
+      "text": "接触不同传播途径疾病时医务人员个人防护用品的选择"
+    },
+    {
+      "id": "0010-0003",
+      "page": 10,
+      "unit_id": "c4e4fce3c86c5dd977db1988",
+      "bbox": [
+        0.473,
+        0.173,
+        0.55,
+        0.189
+      ],
+      "origin": "source_transcription",
+      "text": "（规范性）"
+    },
+    {
+      "id": "0010-0002",
+      "page": 10,
+      "unit_id": "c4e4fce3c86c5dd977db1988",
+      "bbox": [
+        0.468,
+        0.154,
+        0.556,
+        0.17
+      ],
+      "origin": "source_transcription",
+      "text": "附 录 B"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "表B.1按传播途径列出防护用品配置，可支撑隔离与防护相关空间设施配置判断；表头合并、含±上标及多条脚注且无转录，需高清图提取脚注条件。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

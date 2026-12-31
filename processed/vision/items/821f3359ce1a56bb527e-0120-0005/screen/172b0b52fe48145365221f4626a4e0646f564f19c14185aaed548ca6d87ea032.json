@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "172b0b52fe48145365221f4626a4e0646f564f19c14185aaed548ca6d87ea032",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:58+00:00",
+  "id": "821f3359ce1a56bb527e-0120-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "title": "眼科诊室及暗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0120-0005",
+      "page": 120,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0120-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 546,
+        "sha256": "9716a97b8ecae9f370545a2a196d7c4d1ed19824196a792bb1160f60018412bd"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0120.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5b0021d90f81d8f3ff463eb75961f3ce94a4a287128e854717bc2045ae8311d9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0119-0005",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:眼科诊室用于对患者情况进行初步了解、检查，房间内设置裂隙灯等基本检查设备。暗室需采取一定的手段控制房间内照明，调整房间亮度，如在医生侧设置双控开关。诊室应避免强光照射，避免使用红色、橙色等刺激性色彩，要求光线稍暗而均匀、柔和。"
+    },
+    {
+      "id": "0119-0003",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.149,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "49. 眼科诊室及暗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单列出诊桌、洗手盆、诊椅数量尺寸及裂隙灯560×350/30W、眼底照相机等专用设备参数，是装备配置关键证据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/6fae69292fa347899d3725dfb41b7d50",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "signature": "989a078f56d272d8ed090685e303942c82d6b5a1006f36a9f19ae0fe7fcc13e6",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:06:52+00:00",
+  "id": "821f3359ce1a56bb527e-0114-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "title": "睡眠脑电图室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0114-0004",
+      "page": 114,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0114-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "ba3fce4a2c83b85b46f0c025714bbc73d9f7b53649ee38c55bf53109051faed3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0114.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "05f696a29338aea3281f2eee46befd48f7614fd7d28826819df2c76b5a6fde44"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0113-0005",
+      "page": 113,
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "bbox": [
+        0.198,
+        0.23,
+        0.777,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:睡眠脑电图一般指多导睡眠图，主要用于睡眠和梦境研究以及抑郁症和睡眠呼吸暂停综合征的诊断。多导睡眠图是通过不同部位的生物电或通过不同传感器获得生物讯号，经前置放大，输出为不同的电讯号，记录出不同的图形以供分析。"
+    },
+    {
+      "id": "0113-0003",
+      "page": 113,
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "46. 睡眠脑电图室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "41f8b5c4491dd42434edcf33ac36d36d6b717cbf6ced98697aaf9e0eedee2221",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/fc22147d847a4f52ab7dfde9dae913dc",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "睡眠脑电图室建筑要求表（表题未在图面标注，依据所属功能房间名称确定）",
+    "table_number": null,
+    "table_purpose": "规定睡眠脑电图室在净尺寸、装修、门窗、安全私密等方面的建筑要求与规格指标，供医疗建筑功能房间设计参照。",
+    "applicability": "适用于医院睡眠脑电图（多导睡眠图）检查用房；据关联正文，多导睡眠图主要用于睡眠和梦境研究以及抑郁症和睡眠呼吸暂停综合征的诊断。表格本身未标注其他适用条件或限定范围。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "左侧首列，纵向贯通全表"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "右侧列，表头行居中"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged": true,
+        "merge_note": "“净尺寸”单元格纵向合并，对应右侧两行内容",
+        "cells": [
+          {
+            "sub_row": 1,
+            "value": "开间×进深：3000×5000",
+            "unit": "未标注（按建筑制图惯例推断为 mm）"
+          },
+          {
+            "sub_row": 2,
+            "value": "面积：15 m²，高度：不小于2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged": true,
+        "merge_note": "“装修”单元格纵向合并，对应右侧两行内容",
+        "cells": [
+          {
+            "sub_row": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null
+          },
+          {
+            "sub_row": 2,
+            "value": "顶棚应采用吸声材料",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "value": "宜采用遮光窗帘，并控制噪声干扰",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "value": "—",
+            "unit": null,
+            "note": "原表以破折号表示无内容/未提出要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深 3000×5000",
+        "unit": "图中未标注单位",
+        "note": "推断为毫米（mm）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "请求元数据 continuation=false，图面未见“续表”标签"
+    },
+    "design_knowledge": [
+      "睡眠脑电图室净开间×进深为 3000×5000，面积 15 m²，净高度不小于 2.6 m。",
+      "墙面与地面材料“应”便于清扫、擦洗且不污染环境。",
+      "顶棚“应”采用吸声材料。",
+      "门窗“宜”采用遮光窗帘，并控制噪声干扰。",
+      "“安全私密”一栏为“—”，表中未提出具体要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 3000×5000 的单位为毫米（mm），与同行面积 15 m² 相互吻合（3.0 m×5.0 m=15 m²）。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "该表属于第46项功能房间“睡眠脑电图室”的建筑要求部分，表题由所属房间名称推得。",
+        "evidence_ids": [
+          "0113-0003",
+          "0114-0004"
+        ]
+      },
+      {
+        "statement": "顶棚吸声、遮光窗帘与噪声控制要求，与多导睡眠图需在睡眠状态下记录生物电讯号的检查性质相适应，属对条文意图的解释性推断。",
+        "evidence_ids": [
+          "0114-0004",
+          "0113-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未见独立表题与表号，名称依据所属房间标题推定。",
+        "evidence_ids": [
+          "0114-0004",
+          "0113-0003"
+        ],
+        "cell": "表题/表号"
+      },
+      {
+        "statement": "“开间×进深：3000×5000”未标注单位，mm 为推断值。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "cell": "净尺寸 / 规格 第1子行"
+      },
+      {
+        "statement": "“安全私密”对应值为“—”，无法确认是无要求还是内容留待他处说明。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "cell": "安全私密 / 规格"
+      },
+      {
+        "statement": "图中未出现家具设备清单、平面详图或流线标注，无法提取设备配置与内部布局数据。",
+        "evidence_ids": [
+          "0114-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第1子行内容为“开间×进深：3000×5000”，图中未标注单位。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行内容为“面积：15 m²，高度：不小于2.6 m”，面积单位 m²、高度单位 m。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“装修”行第1子行为“墙地面材料应便于清扫、擦洗，不污染环境”，使用约束词“应”。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行为“顶棚应采用吸声材料”，使用约束词“应”。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为“宜采用遮光窗帘，并控制噪声干扰”，使用推荐词“宜”。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列内容为“—”。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.343,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”两个左侧标题单元格各纵向合并，分别对应右侧两条规格记录；表格为两列多行的合并结构，非简单网格。",
+        "evidence_ids": [
+          "0114-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文列出功能房间条目“46. 睡眠脑电图室”。",
+        "evidence_ids": [
+          "0113-0003"
+        ]
+      },
+      {
+        "statement": "说明指出：睡眠脑电图一般指多导睡眠图，主要用于睡眠和梦境研究以及抑郁症和睡眠呼吸暂停综合征的诊断。",
+        "evidence_ids": [
+          "0113-0005"
+        ]
+      },
+      {
+        "statement": "说明指出：多导睡眠图通过不同部位的生物电或不同传感器获得生物讯号，经前置放大输出为不同电讯号，记录出不同图形以供分析。",
+        "evidence_ids": [
+          "0113-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中第46项“睡眠脑电图室”的建筑要求表（表题、表号未在图面出现，名称由所属房间标题推定），采用“建筑要求—规格”两列结构，左侧“净尺寸”“装修”为纵向合并单元格。净尺寸规定开间×进深 3000×5000（图中未注单位，推断为 mm），面积 15 m²，高度不小于 2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗宜采用遮光窗帘并控制噪声干扰；安全私密一栏为“—”，未提出要求。关联正文说明睡眠脑电图一般指多导睡眠图，用于睡眠和梦境研究及抑郁症、睡眠呼吸暂停综合征的诊断，通过多部位生物电或传感器采集讯号并放大记录成图形分析。推断部分：尺寸单位 mm 由 3.0 m×5.0 m=15 m² 校核得出；吸声顶棚、遮光与噪声控制要求与睡眠状态下记录生物电讯号的检查性质相适应。图中无家具设备清单、平面布局或流线信息，亦无表注与续表。"
+  }
+}

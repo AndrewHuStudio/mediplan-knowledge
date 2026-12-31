@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "signature": "91846529e2a0483c88db3da273fce41b25e36a6da71d3d6f1f930958a868caa6",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:38+00:00",
+  "id": "821f3359ce1a56bb527e-0084-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7bea775641448374cd3e41f3",
+      "title": "处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0084-0005",
+      "page": 84,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0084-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "049202de6f5895f76dc5e3df41009719074a46092689e092ba3a49b2448d0906"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0084.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ab35c48197322c7357b8a23968521db6a0ae258e409a459ed71bc9e6c810545e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0083-0005",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.204,
+        0.23,
+        0.785,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "说明:处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。"
+    },
+    {
+      "id": "0083-0003",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "31. 处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "0f062ec7e3550648e64cd9a03c5364d15b70c4ff39b4757731905e4e8fbc4325",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/2203558de2824a0a8e5e411d680d17d3",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "处置室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出医疗建筑“处置室”功能房间所需配置的家具与设备及其数量、规格和备注要求，作为房间装备配置与详图设计的依据。",
+    "applicability": "适用于医疗建筑中的处置室（编号31），即进行垃圾处理、治疗车消毒及污染治疗操作的房间；表内配置为该房间的标准装备清单，备注中的“宜”“可选”为推荐性而非强制要求。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col": 1,
+          "title": "装备清单",
+          "subcolumns": [
+            "分类（家具／设备，纵向合并单元格）",
+            "装备名称"
+          ],
+          "note": "“装备清单”表头下实际分为左侧分类列与右侧名称列两列"
+        },
+        {
+          "col": 2,
+          "title": "数量"
+        },
+        {
+          "col": 3,
+          "title": "规格"
+        },
+        {
+          "col": 4,
+          "title": "备注"
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "装备清单-分类",
+          "value": "家具",
+          "span_rows": "操作台、诊床、垃圾桶、洗手盆、帘轨及其后5个空行"
+        },
+        {
+          "column": "装备清单-分类",
+          "value": "设备",
+          "span_rows": "感应垃圾桶及其后2个空行"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "操作台",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "诊床",
+        "quantity": "1",
+        "specification": "1850×700",
+        "remark": "宜安装一次性床垫卷筒纸",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "300",
+        "remark": "直径",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "L形",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空行（预留行，共5行）",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "感应垃圾桶",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "state": "空行（预留行，共2行）",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "件／个（表中未标注单位，按数量计）",
+      "specification": "表内未标注单位；按建筑装备清单惯例推断为毫米（mm）",
+      "note": "垃圾桶规格“300”备注为“直径”；诊床“1850×700”为长×宽；洗手盆“500×450×800”为长×宽×高（推断）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标注 continuation=false，未见“续表”标签"
+    },
+    "design_knowledge": [
+      "处置室基本家具配置为：操作台1、诊床1、垃圾桶1、洗手盆1、帘轨1，各配置数量均为1。",
+      "诊床规格1850×700，备注“宜安装一次性床垫卷筒纸”，属推荐性卫生措施。",
+      "垃圾桶规格300为直径尺寸。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子为可选项。",
+      "帘轨备注为“L形”，提示诊床区需以L形隔帘围合形成遮挡。",
+      "设备类配置感应垃圾桶1，采用感应式开盖以减少接触污染。",
+      "家具与设备表中均留有空白行，为项目实际增补装备预留。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值单位应为毫米（mm），符合医疗建筑家具装备尺寸的常规表达。",
+        "basis": "诊床1850×700、洗手盆500×450×800、垃圾桶直径300的数值量级与人体尺度家具相符；表内未直接标注单位。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "“L形”帘轨与诊床配合，用于在处置室内形成可遮挡的操作区，兼顾污染治疗操作的私密性与洁污分隔。",
+        "basis": "表中帘轨备注“L形”、诊床配置及正文“也用于污染治疗操作”。",
+        "evidence_ids": [
+          "0084-0005",
+          "0083-0005"
+        ]
+      },
+      {
+        "statement": "感应垃圾桶与普通垃圾桶分列设备与家具，反映污染垃圾需免手接触投放的感染控制考虑。",
+        "basis": "设备栏“感应垃圾桶”与家具栏“垃圾桶”并存；正文指出该房间用于垃圾处理及污染治疗操作。",
+        "evidence_ids": [
+          "0084-0005",
+          "0083-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800中的800推断为台面／盆体高度。",
+        "basis": "三向尺寸中800与常规洗手盆安装高度相符，表内未注明各数值含义。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无独立表题与表号，表名“处置室 装备清单”系依据正文标题“31. 处置室”与首列表头“装备清单”组合而成。",
+        "cell": "表题／表号",
+        "evidence_ids": [
+          "0084-0005",
+          "0083-0003"
+        ]
+      },
+      {
+        "statement": "规格列单位未在表中标注，mm为推断值。",
+        "cell": "规格列全部数值",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "操作台、帘轨、感应垃圾桶的规格栏为“—”，表示未给出规格，不能视为无尺寸要求。",
+        "cell": "操作台/帘轨/感应垃圾桶 规格",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具类5个、设备类2个空白行的用途（预留或排版留白）无法确认，未填入任何数据。",
+        "cell": "家具与设备分类下的空行",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "本次仅提供装备清单表格图像，未提供房间平面详图，故房间面积、开间进深、门窗及流线均无法核实。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，其中“装备清单”下方分为分类列（家具／设备）与装备名称列。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具行：操作台，数量1，规格“—”，备注空。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具行：诊床，数量1，规格1850×700，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具行：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "家具行：帘轨，数量1，规格“—”，备注“L形”。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "设备行：感应垃圾桶，数量1，规格“—”，备注空。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "“家具”为纵向合并单元格，覆盖操作台至帘轨5项及其后5个空行；“设备”为纵向合并单元格，覆盖感应垃圾桶及其后2个空行。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      },
+      {
+        "statement": "表内规格列未标注单位；数量列亦无单位标注。",
+        "evidence_ids": [
+          "0084-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。",
+        "evidence_ids": [
+          "0083-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目为“31. 处置室”。",
+        "evidence_ids": [
+          "0083-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“31. 处置室”的装备清单（第84页，无表号）。表头为装备清单（含家具／设备分类列与名称列）、数量、规格、备注。家具类5项：操作台1（规格—）、诊床1（1850×700，宜安装一次性床垫卷筒纸）、垃圾桶1（300，备注直径）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、帘轨1（规格—，L形）；设备类1项：感应垃圾桶1（规格—）。家具类另有5个空行、设备类另有2个空行，均未填数据。规格列未标单位，按尺度推断为毫米（推断）。正文说明处置室用于垃圾处理、治疗车消毒，也用于污染治疗操作，房间内应采取一定的消毒措施。据L形帘轨与诊床配置推断需形成隔帘遮挡的操作区，感应垃圾桶推断用于减少手部接触污染（均为推断）。本次无平面图证据，房间面积、尺寸与流线无法确认。"
+  }
+}

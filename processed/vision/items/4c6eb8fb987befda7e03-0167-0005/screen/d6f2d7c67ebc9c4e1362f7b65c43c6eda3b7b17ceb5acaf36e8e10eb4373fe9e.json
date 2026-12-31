@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "d6f2d7c67ebc9c4e1362f7b65c43c6eda3b7b17ceb5acaf36e8e10eb4373fe9e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0167-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0167-0005",
+      "page": 167,
+      "bbox": [
+        0.672,
+        0.404,
+        0.964,
+        0.63
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0167-0005.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 572,
+        "sha256": "f2a10961de567aab82dd41911002f06d546c0aaafcbb34bfeb29514174ecf4aa"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0167.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0569027e4a8dd09dcdea6c5ab5940508f262e9e89ffce68dc13a55a805babc5b"
+      },
+      "captions": [],
+      "footnotes": [
+        "外观细节与阴影 | 周围的建筑物 | 屋顶花园 | 孩子们在屋顶花园中玩耍"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0167-0010",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.67,
+        0.714,
+        0.965,
+        0.832
+      ],
+      "origin": "source_transcription",
+      "text": "穆尔儿童医院拥有两个屋顶花园。一个探索性花园侧重于感官体验，芳香的植物刺激嗅觉，愉悦的声音锻炼听力，这个花园为相邻部门接受治疗的儿童设计。另一个屋顶花园向所有人开放，为儿童及其同伴提供路障与健行道等康复设施。"
+    },
+    {
+      "id": "0167-0008",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.363,
+        0.714,
+        0.658,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "所在地。正如其名，它是一个被众多小湖泊环绕的高密度城市综合体。"
+    },
+    {
+      "id": "0167-0009",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.363,
+        0.755,
+        0.66,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "该机构充当医学技术与环境支持之间的媒介，整合了两者的优点。根据罗杰·乌尔里希（Roger Ulrich）在20世纪80年代的初步研究，医院设计的指导原则是发挥阳光的积极作用，重视建筑周边环境，即重点关注自然光与景观。建筑师与包括AECOM景观设计师在内的广泛专家团队合作，希望将医院建造在花园中。内"
+    },
+    {
+      "id": "0167-0002",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.825,
+        0.23,
+        0.882,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "二层平面"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "实景直接对应正文所述探索性/康复屋顶花园，弧形种植池、草坪与活动场地布置可补充疗愈花园的空间组织与设施配置知识。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

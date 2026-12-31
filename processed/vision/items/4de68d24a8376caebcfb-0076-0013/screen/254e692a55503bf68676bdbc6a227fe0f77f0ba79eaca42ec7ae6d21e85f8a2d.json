@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "signature": "254e692a55503bf68676bdbc6a227fe0f77f0ba79eaca42ec7ae6d21e85f8a2d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0076-0013",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "9b376deb8b596b16a28b2bec",
+      "title": "8.1.2",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0076-0013",
+      "page": 76,
+      "bbox": [
+        0.144,
+        0.73,
+        0.846,
+        0.885
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0076-0013.png",
+        "dpi": 144,
+        "width": 837,
+        "height": 262,
+        "sha256": "26040e629ac724f7dfd89f5a63947e4673363539903d10e1df8d464907ebb0a0"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0076.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "3aeb443e51e8f8db29f1bf3eff765f30a9ec011bd9d3eedcb7624f824962feb3"
+      },
+      "captions": [
+        "表 8.1.2 医疗场所分类及安全设施供电系统分级、负荷分级"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0077-0001",
+      "page": 77,
+      "bbox": [
+        0.158,
+        0.143,
+        0.86,
+        0.883
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0077-0001.png",
+        "dpi": 144,
+        "width": 836,
+        "height": 1247,
+        "sha256": "f116605f6c6c71423f2ea607dbc658c27e92214c708666bbfdafab4d6bb3b866"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0077.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "0187262a50118d7ac0e5adb01647b361ff1ed16bff25584b6a7e8ddef8722b84"
+      },
+      "captions": [
+        "续表8.1.2"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0078-0001",
+      "page": 78,
+      "bbox": [
+        0.141,
+        0.144,
+        0.846,
+        0.882
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0078-0001.png",
+        "dpi": 144,
+        "width": 841,
+        "height": 1244,
+        "sha256": "db75aa8abace473546deab417e6e8302aa5b286c94f604f73accbe36b49c1a0a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0078.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "fa97e16050026839639e554f0d8c392a294605970a52e1ba585725864b7af7d6"
+      },
+      "captions": [
+        "续表8.1.2"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0079-0001",
+      "page": 79,
+      "bbox": [
+        0.162,
+        0.143,
+        0.866,
+        0.78
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0079-0001.png",
+        "dpi": 144,
+        "width": 840,
+        "height": 1074,
+        "sha256": "c184307f00e13e51a47296d4b4764af12be332a0bd23c2f2b99e7da668139ce2"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0079.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "b644159285c2c5aa4345527f7cfbfe134d86d1e0bb00c95436a9610976e07ca6"
+      },
+      "captions": [
+        "续表8.1.2"
+      ],
+      "footnotes": [
+        "8.1.3 医疗用房内严禁采用 TN-C 接地系统。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0076-0012",
+      "page": 76,
+      "unit_id": "9b376deb8b596b16a28b2bec",
+      "bbox": [
+        0.142,
+        0.655,
+        0.848,
+        0.702
+      ],
+      "origin": "source_transcription",
+      "text": "8.1.2 医疗场所分类及安全设施供电系统分级和负荷分级宜符合表 8.1.2 规定。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null,
+    "linked_pages": 4
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表8.1.2跨4页、含合并表头与X/Xa/Xb等标记，规定医疗场所类别、安全设施供电系统分级与负荷分级，属核心机电设计约束，必须高清复核并拼接跨页内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

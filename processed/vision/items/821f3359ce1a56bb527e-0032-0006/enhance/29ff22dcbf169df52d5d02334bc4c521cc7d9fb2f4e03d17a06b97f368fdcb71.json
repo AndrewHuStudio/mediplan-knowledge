@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "signature": "29ff22dcbf169df52d5d02334bc4c521cc7d9fb2f4e03d17a06b97f368fdcb71",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:57:25+00:00",
+  "id": "821f3359ce1a56bb527e-0032-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "12e06efcd63a6121121865b2",
+      "title": "肛肠科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0032-0006",
+      "page": 32,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0032-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "2e8b84ef4d772027574e0096c97421a6d4fa1af26d5009fa9d8c47cc3295416c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0032.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "45bcae47da0fd5d252a9921274e2e716d9e04aba585ba573443e0e4aeb95f159"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0031-0005",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:肛肠科诊室是肛肠科专用的医疗功能用房，兼顾诊查、治疗功能。肛肠科疾病主要指消化道末端所发生的疾病，包含便秘、肛裂、肛瘘、混合痔、内痔、外痔等。在房间内，患者需脱裤检查，对房间隐私、排风除异味有要求。"
+    },
+    {
+      "id": "0031-0003",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.15,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "5. 肛肠科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "cc44a07bda0faac1a5bb9f2c559fcc053d345c28cfa38e14d9548368f97e478d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/e4704336cf44438898d9c0c8f23ab695",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "肛肠科诊室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出肛肠科诊室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间机电设计的配置依据。",
+    "applicability": {
+      "scope": "肛肠科诊室（兼顾诊查、治疗功能的肛肠科专用医疗功能用房）",
+      "conditions": "患者需在房间内脱裤检查，对房间隐私、排风除异味有要求；表中未注明医院等级或规模限定条件。",
+      "evidence_ids": [
+        "0031-0005",
+        "0032-0006"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "专业分类（合并单元格，纵向跨行：医疗气体／弱电／强电／给排水／暖通）"
+          },
+          {
+            "level": 2,
+            "label": "具体机电项目"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "7",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60（数量与规格列合并为一个单元格）",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26（数量与规格列合并为一个单元格）",
+        "remark": "宜优先采用自然通风",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—（数量与规格列合并为一个单元格）",
+        "remark": null,
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      }
+    ],
+    "units": {
+      "数量": "个／处（表中未标单位，按接口、插座、上下水点位计）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标记 continuation=false，为单页完整表格。"
+    },
+    "design_knowledge": [
+      "肛肠科诊室不设医疗气体（氧气、负压、正压均为“—”），亦不设电视接口、呼叫接口、接地专项及地漏。",
+      "弱电配置：网络接口2个（RJ45）、电话接口1个（RJ11，或采用综合布线）。",
+      "强电配置：照明照度300 lx，色温3300～5300 K，显色指数不低于80；电插座7个，220 V／50 Hz，五孔形式。",
+      "给排水配置：上下水1处，用于洗手盆并安装混水器。",
+      "暖通环境指标：相对湿度30～60%，温度18～26℃，无净化要求；备注“宜优先采用自然通风”。",
+      "房间兼顾诊查与治疗功能，患者需脱裤检查，设计需满足隐私保护与排风除异味要求（来自正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求／数量／规格／备注”四列，其中“机电要求”下分为专业分类列与具体项目列，专业分类为纵向合并单元格。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体三行（氧气(O)、负压(V)、正压(A)）数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "弱电“网络接口”行：数量2，规格RJ45；“电话接口”行：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "强电“照明”行规格为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；“电插座”行数量7，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "给排水“上下水”行数量1，规格“安装混水器”，备注“洗手盆”；“地漏”行数量与规格为“—”。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "暖通“湿度/%”行数值30～60、“温度/℃”行数值18～26，其数量与规格两列合并；温度行备注“宜优先采用自然通风”；“净化”行为“—”。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:肛肠科诊室是肛肠科专用的医疗功能用房，兼顾诊查、治疗功能。肛肠科疾病主要指消化道末端所发生的疾病，包含便秘、肛裂、肛瘘、混合痔、内痔、外痔等。在房间内，患者需脱裤检查，对房间隐私、排风除异味有要求。",
+        "evidence_ids": [
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中列为“5. 肛肠科诊室”。",
+        "evidence_ids": [
+          "0031-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "表中“—”表示该机电项目在本房间不作配置要求，而非数据缺失（依据：全表对不需设置的项目统一以“—”填写）。",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "正文提出排风除异味要求，而表中暖通仅注明“宜优先采用自然通风”且无净化要求，推断异味控制主要依靠自然通风，必要时另行设置排风措施；此为依据图文关系的推断，表内未列机械排风参数。",
+        "evidence_ids": [
+          "0032-0006",
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "7个五孔插座与1处洗手盆上下水的配置，推断对应诊查、治疗兼用房间的多种小型诊疗设备用电及医患洗手需求；表内未标注插座具体位置。",
+        "evidence_ids": [
+          "0032-0006",
+          "0031-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”中的符号疑为O₂下标在转录中丢失，原图字符无法进一步确认。",
+        "cell": "医疗气体—氧气 项目名",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行的“数量”与“规格”列合并，无法区分数量与规格各自的原始取值，按合并单元格记录。",
+        "cell": "暖通—湿度/温度/净化 数量与规格列",
+        "evidence_ids": [
+          "0032-0006"
+        ]
+      },
+      {
+        "statement": "表格未见表号与表题，名称依据所属房间单元“肛肠科诊室”确定。",
+        "cell": null,
+        "evidence_ids": [
+          "0031-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第32页肛肠科诊室的机电要求配置表，按医疗气体、弱电、强电、给排水、暖通五个专业列出项目、数量、规格与备注。医疗气体（氧气、负压、正压）、电视接口、呼叫接口、接地、地漏、净化均为“—”（推断为不配置）。弱电设网络接口2个（RJ45）、电话接口1个（RJ11，或综合布线）；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座7个（220 V、50 Hz、五孔）；给排水设上下水1处，洗手盆安装混水器；暖通要求湿度30～60%、温度18～26℃，备注“宜优先采用自然通风”。正文说明该房间为肛肠科专用、兼顾诊查与治疗，患者需脱裤检查，对隐私和排风除异味有要求；推断异味控制以自然通风为主，必要时另设排风。该表可作为肛肠科诊室机电点位数量与环境参数的设计检索依据。"
+  }
+}

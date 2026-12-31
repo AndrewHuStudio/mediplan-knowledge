@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "3a18a7ce78286907bc3a405874a5e263922eed9c5bdc7e60eb178adff7934814",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0100-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1a13ec30886fd9dc2f2d96f9",
+      "title": "混合手术室中医疗技师的房间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0100-0001",
+      "page": 100,
+      "bbox": [
+        0.176,
+        0.166,
+        0.84,
+        0.378
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0100-0001.png",
+        "dpi": 216,
+        "width": 1187,
+        "height": 536,
+        "sha256": "c6a496c56843b935268f30198b623bdba6508760d767602a7a12c163fb74677b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0100.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "171c2a9840352f994047751fbec1008c3261f4d339deb66c2721d610c9f4b835"
+      },
+      "captions": [],
+      "footnotes": [
+        "手术部门的典型区域、功能和流程"
+      ]
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部门典型区域、功能与流程图，分手术区/准备区/污洗区并连接各类人物流线，是核心功能拓扑图，密集小字需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

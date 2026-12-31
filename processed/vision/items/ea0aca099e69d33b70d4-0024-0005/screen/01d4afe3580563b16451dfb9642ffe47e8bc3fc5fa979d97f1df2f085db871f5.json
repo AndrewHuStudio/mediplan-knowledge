@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "01d4afe3580563b16451dfb9642ffe47e8bc3fc5fa979d97f1df2f085db871f5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "ea0aca099e69d33b70d4-0024-0005",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "db0a22a1e48607c75c4c7f1f",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0024-0005",
+      "page": 24,
+      "bbox": [
+        0.536,
+        0.144,
+        0.651,
+        0.265
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0024-0005.png",
+        "dpi": 144,
+        "width": 138,
+        "height": 205,
+        "sha256": "68bdf7648133d982f7410868ce8bc2b4034c2dff62901f5b168dfa191078e480"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0024.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "bc1e7b1247ca68af5c040814e62a27c2f30e9d468eb8c9b8bcf1f1a3032ba880"
+      },
+      "captions": [
+        "图 D.20"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0024-0007",
+      "page": 24,
+      "unit_id": "db0a22a1e48607c75c4c7f1f",
+      "bbox": [
+        0.146,
+        0.287,
+        0.852,
+        0.342
+      ],
+      "origin": "source_transcription",
+      "text": "D.2.2.2 脱连体医用一次性防护服时，先将拉链拉到底（图 D.22）。向上提拉帽子，使帽子脱离头部，脱袖子（图 D.23、图 D.24）；由上向下边脱边卷（图 D.25）,污染面向里直至全部脱下后放入医疗废物袋内（图 D.26）。"
+    },
+    {
+      "id": "0024-0014",
+      "page": 24,
+      "unit_id": "db0a22a1e48607c75c4c7f1f",
+      "bbox": [
+        0.146,
+        0.551,
+        0.603,
+        0.567
+      ],
+      "origin": "source_transcription",
+      "text": "D.3.1 隔离衣和医用一次性防护服只限在规定区域内穿脱。"
+    },
+    {
+      "id": "0024-0015",
+      "page": 24,
+      "unit_id": "db0a22a1e48607c75c4c7f1f",
+      "bbox": [
+        0.146,
+        0.572,
+        0.852,
+        0.608
+      ],
+      "origin": "source_transcription",
+      "text": "D.3.2 穿前应检查隔离衣和医用一次性防护服有无破损；穿时勿使衣袖触及面部及衣领。发现有渗漏或破损应及时更换；脱时应避免污染。"
+    },
+    {
+      "id": "0024-0016",
+      "page": 24,
+      "unit_id": "db0a22a1e48607c75c4c7f1f",
+      "bbox": [
+        0.146,
+        0.614,
+        0.496,
+        0.629
+      ],
+      "origin": "source_transcription",
+      "text": "D.3.3 隔离衣使用一次后即更换的穿脱方法。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "图D.20为向下卷脱防护服动作示意，仅操作演示，无设计约束或空间信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:39.162693+00:00",
+    "elapsed_s": 22.28,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-10a158ec-884e-9b4c-9823-f52c9554e758",
+    "usage": {
+      "prompt_tokens": 9868,
+      "total_tokens": 11245,
+      "completion_tokens": 1377,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 3033,
+        "text_tokens": 6835
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 357
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611473835536872196e93ae3ecwkkPFg",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/2a89065559f744e0b958e648da4ba626",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-10a158ec-884e-9b4c-9823-f52c9554e758\",\"object\":\"chat.completion\",\"created\":1796557660,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to classify 18 items. Tables with merged cells and professional content → enhance (A grade). Header tables (空间类别/房间名称/房间编码) are simple identification info, low design value — but they carry room code... These are just room name + code, minimal design info; could be C skip or B. Policy: 优先覆盖功能房间详图和装备清单. Header tables give room coding classification — marginal. I'd grade them B? They contain room code R3261006 which is classification info, but simple. Common approach: grade C skip since no substantive design info, or B skip. Let's decide: header tables = C, skip (仅房间名称与编码，无设计实质信息). Actually room code could be useful for topology coding but it's trivial. I'll grade C skip.\\n\\n建筑要求表 (净尺寸、装修、门窗、安全私密) → A, enhance (merged, key constraints).\\n装备清单 → A enhance.\\n机电要求 → A enhance.\\n平面布局图 → A enhance.\\n\\nAll tables merged=true, not reviewed → enhance.\\n\\nS01 建筑要求 A enhance\\nS02 装备清单 A enhance\\nS03 机电 A enhance\\nS04 header C skip\\nS05 plan A enhance\\nS06 header C skip\\nS07 A enhance\\nS08 A enhance\\nS09 A enhance\\nS10 header C skip\\nS11 plan A enhance\\nS12 header C skip\\nS13 A enhance\\nS14 A enhance\\nS15 A enhance\\nS16 header C skip\\nS17 DR plan A enhance\\nS18 header C skip\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"中药熏洗室建筑要求表给出净尺寸3500×5000、面积18㎡、净高及防水防潮吸声等关键约束；含合并单元格且未核对，需高清复核。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含家具设备数量与规格（床头柜450×400×700、座椅526×526、U形帘轨、熏蒸仓），是设备布置依据；合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表载明照度300lx、色温、插座数量、给排水点位与独立机械排风等设计指标，合并单元格复杂表须复核。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间名称与编码表头（结肠水疗室 R3261006），无尺寸、布局或工艺等实质设计信息。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"结肠水疗室平面布局图标注3000×5000轴线、卫生间4.5㎡与治疗区10㎡分区及治疗机、坐便器、助力扶手定位，属核心功能房间详图。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"跨页续表的房间名称/编码表头，仅重复标识信息，不含装备或环境参数。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3000×5000、15㎡、净高不小于2.6m及便于清扫擦洗面层、隔帘私密要求；合并结构需高清核对。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单列出结肠治疗机、坐便器、淋浴花洒、浴帘、垃圾桶直径300等配置与规格，为设备布置直接依据，需高清提取。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求含照明300lx、4个五孔插座、混水器与2个地漏、独立机械排风及湿度30~65%等指标，复杂合并表应复核。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅房间名称与编码表头（沙盘治疗室 R3261430），无实质设计内容。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"沙盘治疗室平面详图标明3000×4100、12㎡、干湿沙盘与患儿/治疗师位置、开放玩具层架及隐蔽视频监控点位，功能拓扑价值高。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"续页房间名称/编码表头，重复标识信息，无设计参数。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3000×4100、12㎡、净高宜不小于2.6m及自然采光通风的门窗要求，属关键设计约束，合并表需复核。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含开放玩具架5件850×400×1800、可升降移动座椅、干湿沙盘及移动工作站、隐蔽摄像头等配置规格，需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求列网络接口2个RJ45、插座4个、照度300lx、湿度30~60%、温度20~26℃及优先自然通风，复杂合并表应复核。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅DR室名称与编码R3300202表头，无尺寸、防护或设备布置信息。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"DR室平面详图给出6000×(3000+5000)控制区18㎡与检查区30㎡、扫描床/球管吊架滑动轨道、防护观察窗、电缆沟150×150及防辐射墙面门窗要求，为核心工艺详图。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"续页房间名称与编码表头，仅为标识信息，无实质设计内容。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9868,\"total_tokens\":11245,\"completion_tokens\":1377,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":3033,\"text_tokens\":6835},\"completion_tokens_details\":{\"reasoning_tokens\":357}}}",
+  "prompt_hash": "1beba7e94a0fd0935c7791decc4badf8ffa9e5507a6da347e4c07977ba127415",
+  "request_model": "qwen4-max"
+}

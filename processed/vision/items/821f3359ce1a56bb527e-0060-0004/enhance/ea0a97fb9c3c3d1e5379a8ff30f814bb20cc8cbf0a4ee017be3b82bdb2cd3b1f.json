@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "signature": "ea0a97fb9c3c3d1e5379a8ff30f814bb20cc8cbf0a4ee017be3b82bdb2cd3b1f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:57:13+00:00",
+  "id": "821f3359ce1a56bb527e-0060-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "title": "儿童营养诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0060-0004",
+      "page": 60,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0060-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "d74bf469b6837406e4f1b5595f255ae3629c5627d00ed35cff956cb4fe256cea"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0060.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c8adda52b9d42e00c9e02582bc91228c3f624da2b82f6ec14b6229de8fcebdfb"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0059-0005",
+      "page": 59,
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "bbox": [
+        0.204,
+        0.23,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童营养诊室供医生对患儿进行检查并结合相关检查结果做出诊断，给营养不良的患儿提供相关治疗指导意见，一般是药物治疗和饮食调养。"
+    },
+    {
+      "id": "0059-0003",
+      "page": 59,
+      "unit_id": "76ffe3cc8f9ad1d72986122d",
+      "bbox": [
+        0.151,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "19. 儿童营养诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "71acb462d06e7d781a0c5471027240d58118bd62c0df0e974c0f74383b4409e6",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/6031b17eb97f49149b58964599906cfe",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式列出儿童营养诊室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间设计与核查使用。",
+    "applicability": {
+      "scope": "儿童营养诊室（儿科营养门诊诊查房间）",
+      "conditions": "表中数值为房间净尺寸要求；面积以 m² 计，高度以 m 计并采用“不小于”下限控制；装修、门窗条文使用“应”表示强制要求。",
+      "evidence_ids": [
+        "0060-0004",
+        "0059-0003",
+        "0059-0005"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "column_index": 1,
+        "text": "建筑要求",
+        "row_span": 1,
+        "col_span": 1,
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "level": 1,
+        "column_index": 2,
+        "text": "规格",
+        "row_span": 1,
+        "col_span": 1,
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "row_label": "净尺寸",
+        "label_row_span": 2,
+        "merged": true,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "value": "开间×进深:2700×4100",
+            "raw_text": "开间×进深:2700×4100",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          },
+          {
+            "sub_index": 2,
+            "value": "面积:11 m²，高度:不小于2.6 m",
+            "raw_text": "面积:11 m²， 高度:不小于2.6 m",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "row_label": "装修",
+        "label_row_span": 2,
+        "merged": true,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          },
+          {
+            "sub_index": 2,
+            "value": "顶棚应采用吸声材料",
+            "raw_text": "顶棚应采用吸声材料",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "row_label": "门窗",
+        "label_row_span": 1,
+        "merged": false,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "value": "门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+            "raw_text": "门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "row_label": "安全私密",
+        "label_row_span": 1,
+        "merged": false,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "value": "—",
+            "raw_text": "—",
+            "note": "单元格为破折号，表示无内容/未提出要求",
+            "evidence_ids": [
+              "0060-0004"
+            ]
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "图中未标注单位（数值 2700×4100，按建筑制图惯例推断为 mm）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面未见“续表”标签，表格四行内容完整。"
+    },
+    "design_knowledge": [
+      "儿童营养诊室净开间×进深为 2700×4100，净面积 11 m²，净高度不小于 2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。",
+      "门应设置非通视窗和 U 形门把手；窗户设置应保证自然采光和通风的需要。",
+      "“安全私密”一栏为“—”，本表未对该项提出具体要求。",
+      "房间用途为医生对患儿检查、结合检查结果诊断，并对营养不良患儿给出药物治疗与饮食调养指导。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”与“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格纵向合并两行）对应规格第一子行“开间×进深:2700×4100”，图中未标注单位。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行为“面积:11 m²，高度:不小于2.6 m”，面积单位 m²，高度单位 m，采用“不小于”下限表述。",
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格纵向合并两行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.33
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行为“门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列内容为破折号“—”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：儿童营养诊室供医生对患儿进行检查并结合相关检查结果做出诊断，给营养不良的患儿提供相关治疗指导意见，一般是药物治疗和饮食调养。",
+        "evidence_ids": [
+          "0059-0005"
+        ]
+      },
+      {
+        "statement": "正文条目标题为“19. 儿童营养诊室”，表明该房间在功能房间目录中的序号为 19。",
+        "evidence_ids": [
+          "0059-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“儿童营养诊室”的建筑要求表：图面表格本身无表题，依据同一房间单元的正文标题与说明判定其归属。",
+        "evidence_ids": [
+          "0060-0004",
+          "0059-0003",
+          "0059-0005"
+        ]
+      },
+      {
+        "statement": "开间×进深 2700×4100 的单位推断为 mm（即 2.7 m×4.1 m），因其乘积约 11.07 m²，与表中“面积:11 m²”取整一致。",
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "顶棚吸声、门设非通视窗与 U 形门把手等要求，可理解为控制诊室噪声干扰、保护患儿就诊隐私并便于儿童及陪同人员使用的常规做法（解释性推断，表中未给出理由）。",
+        "evidence_ids": [
+          "0060-0004",
+          "0059-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2700×4100”单元格未标注长度单位，mm 为推断值而非图面标注。",
+        "cell": "净尺寸 / 规格 第一子行",
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "图面未见表格名称与表编号，无法确认原书表号。",
+        "cell": "表题/表号（图外）",
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行为“—”，无法确认是“无要求”还是“同通用要求/未填写”。",
+        "cell": "安全私密 / 规格",
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      },
+      {
+        "statement": "提供的图像区域仅覆盖建筑要求表，未见家具设备清单或平面详图，相关装备信息无法从本次证据确认。",
+        "cell": null,
+        "evidence_ids": [
+          "0060-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间图册中“儿童营养诊室”（目录序号 19）的建筑要求表，采用“建筑要求—规格”两列结构，其中“净尺寸”“装修”两项左侧单元格纵向合并、各对应两条规格。净尺寸要求：开间×进深 2700×4100（图上未注单位，推断为 mm），面积 11 m²，高度不小于 2.6 m；装修要求：墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗要求：门应设置非通视窗、U 形门把手，窗户设置应保证自然采光和通风的需要；“安全私密”一栏为“—”，未提出具体要求。正文说明该房间供医生检查患儿、结合检查结果作出诊断，并对营养不良患儿给出药物治疗与饮食调养指导。表内“应”“不小于”等约束性措辞均按原文保留；尺寸单位与表格归属为推断，房间装备与平面布局信息不在本次证据范围内。"
+  }
+}

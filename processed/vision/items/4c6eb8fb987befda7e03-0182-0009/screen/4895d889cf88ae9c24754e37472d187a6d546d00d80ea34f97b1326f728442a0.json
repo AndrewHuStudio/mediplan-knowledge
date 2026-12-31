@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "4895d889cf88ae9c24754e37472d187a6d546d00d80ea34f97b1326f728442a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0182-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1259a288a1fe61ced9572352",
+      "title": "安与罗伯特·H. 卢里儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0182-0009",
+      "page": 182,
+      "bbox": [
+        0.342,
+        0.717,
+        0.634,
+        0.894
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0182-0009.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 448,
+        "sha256": "c78ebdb80b1127ba4c8ec2d2ca2822f13a74b22b905a767995a405dacc1de0c6"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0182.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f6730fc208c33e3f320b2a4e3279c639db20e4254f2237135a5c8ff7afa38b0f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0182-0010",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.648,
+        0.704,
+        0.945,
+        0.884
+      ],
+      "origin": "source_transcription",
+      "text": "安与罗伯特·H. 卢里儿童医院的前身是儿童纪念医院（Children's Memorial Hospital），曾为芝加哥的家庭服务了一个多世纪，广受赞誉。由于邻近其他医疗机构，例如普伦蒂斯妇女医院（Prentice Women's Hospital），很大程度上弥补了地块面积不大的劣势。新建筑要求的空间几乎是之前的两倍，地块面积狭小意味着建筑师必须设计一栋高层建筑。"
+    },
+    {
+      "id": "0182-0006",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.036,
+        0.733,
+        0.318,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Ann & Robert H. Lurie Children's Hospital"
+    },
+    {
+      "id": "0182-0011",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.681,
+        0.89,
+        0.944,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "这一目标的实现依赖三家公司的共"
+    },
+    {
+      "id": "0182-0005",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.036,
+        0.714,
+        0.252,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "安与罗伯特·H. 卢里儿童医院"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑设计 | ZGF Architects with Solomon Cordwell Buenz(SCB)和Anderson Mikos Architects |\n| --- | --- |\n| 业主 | 安与罗伯特·H.卢里儿童医院 |\n| 完成时间 | 2012年 |\n| 建筑面积 | 116590平方米 |\n| 床位数 | 288张 |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "简单项目信息表，建筑面积116590㎡、288床等指标已完整转录且与缩略图逐行对应，无合并单元格或跨页疑点。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

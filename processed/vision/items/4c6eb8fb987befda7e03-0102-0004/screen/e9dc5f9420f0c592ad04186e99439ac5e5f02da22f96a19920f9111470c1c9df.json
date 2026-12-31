@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "e9dc5f9420f0c592ad04186e99439ac5e5f02da22f96a19920f9111470c1c9df",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0102-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8a08c7395325f652bd68389a",
+      "title": "器具准备区域的配置选项",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0102-0004",
+      "page": 102,
+      "bbox": [
+        0.451,
+        0.541,
+        0.902,
+        0.907
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0102-0004.png",
+        "dpi": 216,
+        "width": 806,
+        "height": 925,
+        "sha256": "36fe0aad83b53210edbcfeb1a12d5987e7d7967b87aa575d9d70deaacae53889"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0102.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "7659ae35afa79e7b4c5bd1855329ccbaec554e58a4acd7e2471a20522ce73a95"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0102-0002",
+      "page": 102,
+      "unit_id": "8a08c7395325f652bd68389a",
+      "bbox": [
+        0.063,
+        0.54,
+        0.225,
+        0.553
+      ],
+      "origin": "source_transcription",
+      "text": "器具准备区域的配置选项"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "配置D方案，中央专用无菌走廊兼集中仪器准备室，患者与废弃物路线外侧分流，关键洁污分区策略图，需增强识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

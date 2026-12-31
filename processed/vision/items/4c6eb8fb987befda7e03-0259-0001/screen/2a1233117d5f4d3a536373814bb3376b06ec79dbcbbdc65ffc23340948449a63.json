@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "2a1233117d5f4d3a536373814bb3376b06ec79dbcbbdc65ffc23340948449a63",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0259-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "72549e6abf9907c237bbb1c6",
+      "title": "Gheskio霍乱治疗中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0259-0001",
+      "page": 259,
+      "bbox": [
+        0.047,
+        0.075,
+        0.526,
+        0.386
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0259-0001.png",
+        "dpi": 216,
+        "width": 857,
+        "height": 786,
+        "sha256": "6b9d9623e802982a920c46d5d64e069539e98dea33785ce4fac7fee9041db225"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0259.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "69b484dc2b05cedaed4be8aa31cbdc096b22d13c3cef32194483a826c2a68db6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0259-0002",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.547,
+        0.076,
+        0.608,
+        0.089
+      ],
+      "origin": "source_transcription",
+      "text": "一层平面"
+    },
+    {
+      "id": "0259-0009",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.357,
+        0.714,
+        0.655,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "常简洁的建筑里，包括了35个治疗轻症的地方和65个治疗重症的地方，并由专业的医疗人员照顾。该诊所最显著的特点是设计师决定将其设计成一个小型地标建筑，专门用于净化水，因为被污染的水是霍乱传播的主要原因。整栋楼高出地面1米，下面有一个水池。带雕刻的屋顶不仅是诊所的一项美丽资产，它还将水引导到一个中央采集器，然后将其过滤干净；其中一部分用于诊所本身，同时相邻的社区也受"
+    },
+    {
+      "id": "0259-0006",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.052,
+        0.715,
+        0.159,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "市留下了痕迹。"
+    },
+    {
+      "id": "0259-0007",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.05,
+        0.735,
+        0.346,
+        0.894
+      ],
+      "origin": "source_transcription",
+      "text": "霍乱治疗中心同时在两个层面上与霍乱做斗争:它为那些患者提供医疗援助（在大多数情况下，霍乱是可以治愈的），同时采取预防措施，解决导致霍乱流行的一些环境问题，例如，它包含了一个现场废水处理设施，以防止地下水的再污染而导致疾病蔓延，其每年处理废水多达950立方米。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面含编号房间、病床排列、庭院与剖切符号及比例尺，是床位配置与功能分区的核心图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "signature": "8c442faeb3721a6aaf3eea93bc926dab78a3e4d70cf9c89b672134d8ec2ca1ff",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:18:31+00:00",
+  "id": "821f3359ce1a56bb527e-0173-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "title": "储源室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0173-0005",
+      "page": 173,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0173-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "816b9f8fe74db65d4e2f4d1e1d8e09e09993bdead13c561e64c9381e8582761a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0173.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cc7742b3351c5c7124dfb76d115583e1b385ba6cc0ef6ea06f7b6d37903344b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0172-0005",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:储源室是核医学检查或治疗中存储核素药品的房间。医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。"
+    },
+    {
+      "id": "0172-0003",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.175,
+        0.122,
+        0.267,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "73. 储源室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "cb1589353f6a58dd3bc83d847f3d886001598fe50e9aa5b6846a57c724271397",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/748e964d756e475dae746fdd2cf558ce",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "储源室 装备清单",
+    "table_number": "73",
+    "table_purpose": "列出核医学储源室所需家具与设备的名称、数量、规格尺寸及配置备注，供功能房间详图设计与装备配置参考",
+    "applicability": "适用于核医学检查或治疗中存储核素药品的储源室（第73项功能房间）；表中尺寸为参考规格，实际尺寸根据产品型号确定",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "text": "（类别列，无表头文字）",
+            "values": [
+              "家具",
+              "设备"
+            ]
+          },
+          {
+            "level": 2,
+            "text": "（名称列，无表头文字）",
+            "values": [
+              "操作台",
+              "水槽",
+              "推车",
+              "铅罐铅筒"
+            ]
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量"
+      },
+      {
+        "level": 1,
+        "text": "规格"
+      },
+      {
+        "level": 1,
+        "text": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "操作台",
+        "quantity": "1",
+        "specification": "1800×700×760",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "水槽",
+        "quantity": "1",
+        "specification": "520×450×260",
+        "remark": "（选配）上下水管进入需放射防护处理",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "推车",
+        "quantity": "1",
+        "specification": "620×420×750",
+        "remark": "单层推车",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "note": "家具类别下另有若干空白预留行（未填写内容）",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "铅罐铅筒",
+        "quantity": "若干",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "note": "设备类别下另有空白预留行（未填写内容）",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "field": "规格",
+        "unit": "表中未标注单位",
+        "inferred_unit": "mm（毫米）",
+        "note": "单位未在原表出现，mm 为按家具设备常规尺寸标注习惯的推断"
+      },
+      {
+        "field": "数量",
+        "unit": "件/台（表中以数字或“若干”表示）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_other_page": false,
+      "note": "本页表格为完整装备清单，未见续表标识"
+    },
+    "design_knowledge": [
+      "储源室基本家具配置为操作台1台、水槽1个（选配）、单层推车1台。",
+      "操作台参考规格1800×700×760，水槽520×450×260，推车620×420×750，实际尺寸根据产品型号确定。",
+      "水槽为选配项；若设置水槽，其上下水管进入房间需做放射防护处理。",
+      "储源室主要设备为铅罐铅筒，数量若干，规格未给出（—），尺寸根据产品型号确定。",
+      "储源室用于核医学检查或治疗中核素药品的存储，核素药品存储、出库应严格登记，人员进入必须登记并佩戴剂量计和报警仪（见关联正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头第一列“装备清单”合并覆盖类别列与名称列，其余表头依次为“数量”“规格”“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "“家具”类别单元格纵向合并，包含操作台、水槽、推车三行及若干空白行。",
+        "region": [
+          0.212,
+          0.42,
+          0.35,
+          0.55
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "操作台行：数量1，规格1800×700×760，备注“尺寸根据产品型号”。",
+        "region": [
+          0.3,
+          0.42,
+          0.816,
+          0.45
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "水槽行：数量1，规格520×450×260，备注“（选配）上下水管进入需放射防护处理”。",
+        "region": [
+          0.3,
+          0.45,
+          0.816,
+          0.48
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "推车行：数量1，规格620×420×750，备注“单层推车”。",
+        "region": [
+          0.3,
+          0.48,
+          0.816,
+          0.51
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "“设备”类别单元格纵向合并，含铅罐铅筒行：数量“若干”，规格“—”，备注“尺寸根据产品型号”，其下为空白行。",
+        "region": [
+          0.212,
+          0.545,
+          0.816,
+          0.583
+        ],
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：储源室是核医学检查或治疗中存储核素药品的房间。医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。",
+        "evidence_ids": [
+          "0172-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格列数值（如1800×700×760）推断为长×宽×高，单位毫米；原表未标注单位与尺寸顺序。",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "本表为第73项功能房间“储源室”的配套装备清单，依据相邻页标题“73. 储源室”及说明文字与该表所属单元一致推断。",
+        "evidence_ids": [
+          "0172-0003",
+          "0172-0005",
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "铅罐铅筒用于核素药品的屏蔽储存，与储源室核素存储用途及放射防护要求相呼应；表内未直接说明其用途。",
+        "evidence_ids": [
+          "0173-0005",
+          "0172-0005"
+        ]
+      },
+      {
+        "statement": "水槽上下水管需放射防护处理，推断因管道穿越屏蔽墙体可能形成辐射泄漏路径，须做防护补偿；表内仅给出要求未述原因。",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中标注，mm 为推断值，无法从图面直接确认。",
+        "cell": "规格列全部数值",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "家具与设备类别下空白预留行的确切数量无法精确确认（家具约6~7行、设备约2行空白），仅确认存在未填写的空白行。",
+        "cell": "家具、设备类别下的空白行",
+        "evidence_ids": [
+          "0173-0005"
+        ]
+      },
+      {
+        "statement": "本页图面未见表题与表编号，“储源室装备清单/73”依据关联正文标题推断归属。",
+        "cell": null,
+        "evidence_ids": [
+          "0172-0003",
+          "0173-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为核医学功能房间“储源室”（第73项）的装备清单，表头为装备清单（含类别与名称两列）、数量、规格、备注。家具类配置：操作台1台（1800×700×760，尺寸根据产品型号）、水槽1个（520×450×260，选配，上下水管进入需放射防护处理）、单层推车1台（620×420×750）；设备类配置：铅罐铅筒若干（规格“—”，尺寸根据产品型号）。家具与设备类别下均留有空白预留行。规格单位表内未标注，毫米为推断。关联说明指出储源室用于核医学检查或治疗中核素药品的存储，药品存储、出库应严格登记，人员进入必须登记并佩戴剂量计和报警仪。该表可作为储源室家具设备选型、放射防护管道处理及屏蔽容器配置的设计参考；铅罐铅筒用于核素屏蔽储存及管道防护原因均为推断。"
+  }
+}

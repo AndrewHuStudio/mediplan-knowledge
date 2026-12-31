@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "bbea346f971139f6fa4029e9877829714a0b72f5661660171e01a0228b31a8f1",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0177-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0177-0001",
+      "page": 177,
+      "bbox": [
+        0.272,
+        0.078,
+        0.952,
+        0.352
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0177-0001.png",
+        "dpi": 216,
+        "width": 1216,
+        "height": 693,
+        "sha256": "5787b15715dbca08f400beaa6d3741680b9c314cb83b9e335aaa5c0640148848"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0177.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f0cd59f1b78c03b67e9fded042982a147e5e84213b738746cb200afe1ff6b9fe"
+      },
+      "captions": [
+        "四层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "四层平面图显示屋面/设备层与周边房间、屋顶花园边界关系，是楼层功能配置的关键图纸，需高清复核标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "44f5e771805b9ab2759dbb2abd510c2e7f563fa1f5ef39dd342f072d0c0748da",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0209-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0209-0001",
+      "page": 209,
+      "bbox": [
+        0.182,
+        0.075,
+        0.761,
+        0.92
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0209-0001.png",
+        "dpi": 216,
+        "width": 1035,
+        "height": 2135,
+        "sha256": "4427ce51c81441f581e12a8b08f6d3ffc02dba72eb2d98086f961c34830611b5"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0209.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "970851df219347e299245917f808d655c57184a20393f3bc641070ac61e79e40"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "五层、四层、三层平面组合图，含周边场地与内部功能布局，是功能拓扑与空间组织的核心图纸，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

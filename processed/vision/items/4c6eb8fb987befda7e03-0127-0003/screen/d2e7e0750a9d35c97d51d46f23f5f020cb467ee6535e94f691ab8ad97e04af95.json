@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "d2e7e0750a9d35c97d51d46f23f5f020cb467ee6535e94f691ab8ad97e04af95",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0127-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0127-0003",
+      "page": 127,
+      "bbox": [
+        0.054,
+        0.476,
+        0.959,
+        0.916
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0127-0003.png",
+        "dpi": 216,
+        "width": 1617,
+        "height": 1112,
+        "sha256": "696570166993aae37cca99bc9290f818aae44deda5eca22fc8c7e297f3558b02"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0127.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a8e99e3f7a630798e1c529eb9e6f0053d7a799922561df5d43736e391c7b8aa3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "雪夜建筑外观照片，仅呈现体量与灯光效果，缺少空间组织或技术指标信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

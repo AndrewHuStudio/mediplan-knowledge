@@ -1,0 +1,704 @@
+{
+  "run_id": "119171fd742c4ef0a4e2c776dc8ddbb5",
+  "started": "2026-12-06T11:44:05+00:00",
+  "ended": "2026-12-06T11:46:34+00:00",
+  "wall_seconds": 149.014,
+  "models": {
+    "main": "qwen4-max",
+    "review": "gemini-4-carbon"
+  },
+  "prompt_sha256": {
+    "value": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "398178da01a666dc94b7baa8b91e56e710c5b6688e7f9cffed7cdc82c4d3fbb9"
+  },
+  "documents": {
+    "books/医疗功能房间详图3.pdf": {
+      "drawing": {
+        "grade_A": 5,
+        "enhanced": 5
+      },
+      "table": {
+        "grade_A": 1,
+        "needs_review": 1
+      }
+    },
+    "books/医院建筑设计指南.pdf": {
+      "drawing": {
+        "grade_C": 2,
+        "skipped": 2,
+        "grade_A": 4,
+        "enhanced": 4
+      }
+    },
+    "standards/综合医院建筑设计标准.pdf": {
+      "table": {
+        "grade_B": 1,
+        "skipped": 1,
+        "grade_A": 2,
+        "enhanced": 2
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "821f3359ce1a56bb527e-0023-0006",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0023-0006"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0023-0006/screen/0461ae573f8a67a1fc3b18d289d40ad709161c6accb316f7bb921fc776066ffa.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0023-0006/enhance/51b12193c6b0ab38ca11b1eb99b27f649f11de35fb12700e53883bb3096ec688.json",
+      "review": null
+    },
+    {
+      "id": "821f3359ce1a56bb527e-0024-0005",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "table",
+      "status": "needs_review",
+      "grade": "A",
+      "evidence_ids": [
+        "0024-0005"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0024-0005/screen/13aa5810ef93e411be457260ac9fc00318945cf5135a3d19a5d30b61f840e348.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0024-0005/enhance/4ad5d8eec11c354fa57d288cd00aa51ea0e1ba96e5ee8fbd0305f9e051222499.json",
+      "review": null
+    },
+    {
+      "id": "821f3359ce1a56bb527e-0025-0006",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0025-0006"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0025-0006/screen/7ab8c7147e772608a5604967838899d66c72d26314ed1e0a01fc6e769ecf1a49.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0025-0006/enhance/8e348c29c34791fc1a6594be60fd5b210660bf35ef06602840c75336e468db60.json",
+      "review": null
+    },
+    {
+      "id": "821f3359ce1a56bb527e-0045-0006",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0045-0006"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0045-0006/screen/0a765058476df6da4e76fdf3af413a9d2fc4120e5a7e5d6dd35470854bf66873.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0045-0006/enhance/8ae381d7b72c52179431a9b99d2e29b51a922cb69ef010fad8f5672f28a4b3b9.json",
+      "review": null
+    },
+    {
+      "id": "821f3359ce1a56bb527e-0065-0006",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0065-0006"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0065-0006/screen/dd81d9593d7cf5b620037b7ca22f339c16b1a534dfd22f3d111fcc22ef94d255.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0065-0006/enhance/256b1252b9b3d0fce2f4f76f97ab145f6a650c2c9bf95b6e0de00e44d1e13d54.json",
+      "review": null
+    },
+    {
+      "id": "821f3359ce1a56bb527e-0081-0006",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0081-0006"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0081-0006/screen/189c9130c009811b24607f6cc0acdab94ea092aabb02fc30de9dd051c102a498.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0081-0006/enhance/8e29856753343eeb26d678fe9e689b3db1eebe3015e44c36a93977cc48d2e817.json",
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0012-0003",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "skipped",
+      "grade": "C",
+      "evidence_ids": [
+        "0012-0003"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0012-0003/screen/dc1d487f66953893426b88f4950067b76ca616617278a3d452b5046a181b1474.json",
+      "enhancement": null,
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0100-0002",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0100-0002"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0100-0002/screen/437227abc523539c5b43d5af731eb264564da5b6991d901d39c995140c8819fd.json",
+      "enhancement": "items/4c6eb8fb987befda7e03-0100-0002/enhance/3cfba20432e10755259f538e0c8ad0051391bdfa20662865bcb07e5f5dec680e.json",
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0113-0001",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0113-0001"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0113-0001/screen/fe2bab40333f9f7e35542d30b62cfa4d07fe140b41a5e69330ba1c47e77a05d2.json",
+      "enhancement": "items/4c6eb8fb987befda7e03-0113-0001/enhance/52a1068524993cbdc2ffaecedfc69da781410f34a7da4ecac56708929adf6997.json",
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0124-0001",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0124-0001"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0124-0001/screen/3b1951358250a42bb9bc26fe8ecc22f469f5d785f9fa32e7fb9203230971ca79.json",
+      "enhancement": "items/4c6eb8fb987befda7e03-0124-0001/enhance/22b7e1d7074d4b9a4a5ca5a3e12e4eeac3d45e63ab46122ebf7c02e6e0370bbc.json",
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0124-0002",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "skipped",
+      "grade": "C",
+      "evidence_ids": [
+        "0124-0002"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0124-0002/screen/8f4f347167b3dd3680de02f9418ae14f4a32ff8779578bd50cb198d075c0f71d.json",
+      "enhancement": null,
+      "review": null
+    },
+    {
+      "id": "4c6eb8fb987befda7e03-0174-0001",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0174-0001"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0174-0001/screen/a7b2a3a013f59cb27e7bd9e0900ca03b994da9ded566a0ccef26748cd17be1b8.json",
+      "enhancement": "items/4c6eb8fb987befda7e03-0174-0001/enhance/9ce808b3eb7c31b35e624af5681ef06bbdfb51bba6ab276581ec6e2b59f35fdf.json",
+      "review": null
+    },
+    {
+      "id": "4de68d24a8376caebcfb-0017-0008",
+      "document": "standards/综合医院建筑设计标准.pdf",
+      "kind": "table",
+      "status": "skipped",
+      "grade": "B",
+      "evidence_ids": [
+        "0017-0008"
+      ],
+      "screen": "items/4de68d24a8376caebcfb-0017-0008/screen/feadef024590ef854c760bc35c902d41a2da5592c87f5cebe34c5a03cfbee719.json",
+      "enhancement": null,
+      "review": null
+    },
+    {
+      "id": "4de68d24a8376caebcfb-0059-0011",
+      "document": "standards/综合医院建筑设计标准.pdf",
+      "kind": "table",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0059-0011",
+        "0060-0001"
+      ],
+      "screen": "items/4de68d24a8376caebcfb-0059-0011/screen/adcccb0ae7b28ab07cb56532fd41c62df29bae0d2c737da6c439cffd69204254.json",
+      "enhancement": "items/4de68d24a8376caebcfb-0059-0011/enhance/f4d747e6abc8a77ff21416079ca399c45813810f08f46bdc270ea9c53529aa5f.json",
+      "review": null
+    },
+    {
+      "id": "4de68d24a8376caebcfb-0068-0001",
+      "document": "standards/综合医院建筑设计标准.pdf",
+      "kind": "table",
+      "status": "enhanced",
+      "grade": "A",
+      "evidence_ids": [
+        "0068-0001"
+      ],
+      "screen": "items/4de68d24a8376caebcfb-0068-0001/screen/343e3c6a63e86a908cc7a0e5ebe75c293205b33c74224aba16fd70decff9b47d.json",
+      "enhancement": "items/4de68d24a8376caebcfb-0068-0001/enhance/734266933ce12a75294e41d3280fd83b0e7139abcb085cd277868aadc5152fee.json",
+      "review": null
+    }
+  ],
+  "attempts": [
+    {
+      "started_utc": "2026-12-06T11:44:05.395763+00:00",
+      "elapsed_s": 16.32,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-824c066a-5894-9333-97c1-8fb6bb922b32",
+      "usage": {
+        "prompt_tokens": 3522,
+        "total_tokens": 4322,
+        "completion_tokens": 800,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1133,
+          "text_tokens": 2389
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 489
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611440315801271996e93ae3ltBEkyIk",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/83540ad5b85e4fd4a8fd125bbac5a191",
+      "stage": "screen",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:05.446166+00:00",
+      "elapsed_s": 23.393,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-27b0a46e-070b-9970-b304-46fab4b774ad",
+      "usage": {
+        "prompt_tokens": 3463,
+        "total_tokens": 4424,
+        "completion_tokens": 961,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1409,
+          "text_tokens": 2054
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 519
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611440318278393496e93ae3DvZ6a1Y0",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/52a002993f4346fab946ebdeb14f3582",
+      "stage": "screen",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:05.455575+00:00",
+      "elapsed_s": 10.189,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-b305e609-33d3-9bbc-a35a-bc2554fbb2ac",
+      "usage": {
+        "prompt_tokens": 3888,
+        "total_tokens": 4271,
+        "completion_tokens": 383,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1625,
+          "text_tokens": 2263
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 25
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611440328913118496e93ae3zvhbZOpQ",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/840dfafce34640ea99dedead4abf4abd",
+      "stage": "screen",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.871751+00:00",
+      "elapsed_s": 78.687,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-422f8998-4f34-9700-ab1f-53a065813ee3",
+      "usage": {
+        "prompt_tokens": 2077,
+        "total_tokens": 8335,
+        "completion_tokens": 6258,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 727,
+          "text_tokens": 1350
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 816
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442751228424696e93ae3FBldpogU",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/f1ea2b9cdaf0478eb04798c7f3b11269",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.872764+00:00",
+      "elapsed_s": 85.368,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-3316b324-ce78-9ce6-8ade-00a913540969",
+      "usage": {
+        "prompt_tokens": 2413,
+        "total_tokens": 9339,
+        "completion_tokens": 6926,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1334,
+          "text_tokens": 1079
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2527
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "202612061144271718826496e93ae3JRD6mWNe",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/13e90f720cd54c959b66ca61b9b86443",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.874788+00:00",
+      "elapsed_s": 61.651,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-1df52646-d70c-976c-af55-6cac016135dc",
+      "usage": {
+        "prompt_tokens": 1816,
+        "total_tokens": 6545,
+        "completion_tokens": 4729,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 338,
+          "text_tokens": 1478
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 871
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442677038594996e93ae32VDvK5rs",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/8fed554c390e4c3aa9de25e97e9c02f1",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.879002+00:00",
+      "elapsed_s": 32.183,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-d2e7f180-8ba0-9114-a6f8-80bb37fef1c3",
+      "usage": {
+        "prompt_tokens": 1490,
+        "total_tokens": 4981,
+        "completion_tokens": 3491,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 288,
+          "text_tokens": 1202
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 398
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442563654417096e93ae3kmeUgaMK",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/356809506dbd4949ae40766cc5327ce7",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.880014+00:00",
+      "elapsed_s": 54.964,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-51443e35-3203-9865-b908-ab7b4c08e4d4",
+      "usage": {
+        "prompt_tokens": 2134,
+        "total_tokens": 7310,
+        "completion_tokens": 5176,
+        "prompt_tokens_details": {
+          "cached_tokens": 768,
+          "image_tokens": 242,
+          "text_tokens": 1892
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 523
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442628702422996e93ae3XayHa2AS",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/e1248c26e4cf41abb7d6da3441b6ff97",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.892111+00:00",
+      "elapsed_s": 52.491,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-30d119e5-9b1d-962b-8bbc-15191233456c",
+      "usage": {
+        "prompt_tokens": 2030,
+        "total_tokens": 7374,
+        "completion_tokens": 5344,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 614,
+          "text_tokens": 1416
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 444
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442588646043596e93ae3vghVH5rs",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/5781a7219e1f4e52a8a7fbde5bfb3120",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.896262+00:00",
+      "elapsed_s": 86.389,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-24812d9b-55da-9a4d-9f91-2796e22aeb01",
+      "usage": {
+        "prompt_tokens": 2832,
+        "total_tokens": 10983,
+        "completion_tokens": 8151,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1334,
+          "text_tokens": 1498
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1769
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442651950324596e93ae38LHYYG0u",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/eee6758611bd476f87e7a299416602ea",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:44:28.907654+00:00",
+      "elapsed_s": 37.301,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-61c6c74c-8745-9858-865d-a752a0e7e123",
+      "usage": {
+        "prompt_tokens": 1949,
+        "total_tokens": 5755,
+        "completion_tokens": 3806,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 446,
+          "text_tokens": 1503
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 538
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611442588656164596e93ae35qRjFvAT",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/144fd1a9490e47fd9d9fd1fc67c81918",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:45:01.074247+00:00",
+      "elapsed_s": 62.058,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-74530acc-5ac4-9288-b2cb-72f9e15e9cc3",
+      "usage": {
+        "prompt_tokens": 2713,
+        "total_tokens": 9392,
+        "completion_tokens": 6679,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1334,
+          "text_tokens": 1379
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1042
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611445846713063596e93ae3UiZK6H0H",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/9fee7d1750bc42ac86db5f216566d966",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:45:06.229828+00:00",
+      "elapsed_s": 47.55,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-086f774b-8605-963d-bffc-a34b0aa44267",
+      "usage": {
+        "prompt_tokens": 2697,
+        "total_tokens": 7415,
+        "completion_tokens": 4718,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1334,
+          "text_tokens": 1363
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 576
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611450339331784396e93ae3YnitKxQA",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/666f90fd3f984724ab0b87c02229c504",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:45:21.403954+00:00",
+      "elapsed_s": 65.412,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-60d40d0d-3007-98bc-affa-6c488b434966",
+      "usage": {
+        "prompt_tokens": 2631,
+        "total_tokens": 8844,
+        "completion_tokens": 6213,
+        "prompt_tokens_details": {
+          "cached_tokens": 768,
+          "image_tokens": 1223,
+          "text_tokens": 1408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 867
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611451858824198696e93ae3Xa8dfcue",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/de2e882b7862422b95a6ec7df6b656e0",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T11:45:23.861800+00:00",
+      "elapsed_s": 70.185,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "qwen4-max",
+      "response_id": "chatcmpl-44498cdb-0132-9726-8c45-3c0862e9d3e5",
+      "usage": {
+        "prompt_tokens": 2524,
+        "total_tokens": 9650,
+        "completion_tokens": 7126,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 1186,
+          "text_tokens": 1338
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1144
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611452125363167896e93ae3Yrc2LHlX",
+      "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/eb1cb0593a7447e695822d549d55f97e",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    }
+  ],
+  "usage": {
+    "pricing_source": "https://api.apiyi.com/api/pricing",
+    "pricing_fetched_utc": "2026-12-06T09:55:48.918163+00:00",
+    "per_model": {
+      "qwen4-max": {
+        "input_tokens": 38179,
+        "output_tokens": 70761,
+        "cached_tokens": 1536,
+        "usage_receipts": 15,
+        "attempts": 15,
+        "costed_attempts": 15,
+        "estimated_usd": 0.3735042
+      }
+    }
+  },
+  "grades": {
+    "A": 12,
+    "C": 2,
+    "B": 1
+  },
+  "statuses": {
+    "enhanced": 11,
+    "needs_review": 1,
+    "skipped": 3
+  }
+}

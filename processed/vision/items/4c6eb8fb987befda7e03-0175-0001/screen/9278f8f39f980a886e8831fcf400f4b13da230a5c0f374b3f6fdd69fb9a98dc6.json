@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "9278f8f39f980a886e8831fcf400f4b13da230a5c0f374b3f6fdd69fb9a98dc6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0175-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0175-0001",
+      "page": 175,
+      "bbox": [
+        0.058,
+        0.078,
+        0.681,
+        0.329
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0175-0001.png",
+        "dpi": 216,
+        "width": 1114,
+        "height": 634,
+        "sha256": "78cea7de46fec08e819d490763ff9e831a9ea1667741cf5f047dd39c93d5a09e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0175.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "284d028a8f4feed4579db23b716312fbddcac17b1f408788ffeae6af21c4c707"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0175-0004",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.054,
+        0.715,
+        0.351,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "德马斯（Aan de Maas）完成，还有一部分是水平裙房的延伸。新园区占地34500平方米，包括麻醉科、肿瘤科、血液科、日间病人监护病房、手术室以及儿童医院与母婴中心。原有建筑硬朗的工业化特征与儿童医院柔软的圆角形成鲜明的对比。新的侧翼唤起了装饰艺术建筑的宁静。朱莉安娜儿童医院的设计目标是把儿童放在中心位置。Planetree的概念是其主要灵感来源，所有护理与治疗过程都根据Planetree"
+    },
+    {
+      "id": "0175-0005",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.362,
+        0.715,
+        0.454,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "的原则组织。"
+    },
+    {
+      "id": "0175-0008",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.668,
+        0.715,
+        0.964,
+        0.895
+      ],
+      "origin": "source_transcription",
+      "text": "通过与用户群体（包括儿童）进行沟通，得到关于他们如何体验医院空间的宝贵信息。MVSA邀请体验设计机构为儿童医院创建一条“动感”故事线，使用数字屏幕与儿童进行互动。五个可爱的角色——Hugg、Happy、Fold、C-bot和Fizzle——以独特的动画形式投影在墙壁上，出现在孩子们身边，陪他们“冒险”和开怀大笑。"
+    },
+    {
+      "id": "0175-0006",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.361,
+        0.736,
+        0.659,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "儿童医院与周围花园紧密联系，可直接进入。花园由Karres+Brands建筑事务所设计，大部分是盆栽植物，在视觉上与室内丰富的绿色植物相连。研究表明，孩子们的父母喜爱公园的景色，而孩子们更喜欢看大街与广场上的行人。还有研究表明，儿童友好的环境可以分散孩子的注意力，减少焦虑与疼痛感，有助于创造更积极的就医体验。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面图完整呈现病房单元、中庭与手术/门诊区的房间划分与走廊流线，缩略图房间标注不可辨，需高清图提取功能拓扑。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

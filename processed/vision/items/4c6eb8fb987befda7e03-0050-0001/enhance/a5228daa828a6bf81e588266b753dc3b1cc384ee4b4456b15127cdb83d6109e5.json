@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "signature": "a5228daa828a6bf81e588266b753dc3b1cc384ee4b4456b15127cdb83d6109e5",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:23:21+00:00",
+  "id": "4c6eb8fb987befda7e03-0050-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "title": "作为医疗机器的医院——疗愈机器",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0050-0001",
+      "page": 50,
+      "bbox": [
+        0.042,
+        0.168,
+        0.328,
+        0.474
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0050-0001.png",
+        "dpi": 216,
+        "width": 511,
+        "height": 774,
+        "sha256": "eb209f2989e0cb0789db7f8d17321875cfd9e52267d07c16eb405781e443f021"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0050.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "280ee37570cc306b6f83af1c53319624f8345c3a9aa6a3fbccacb06c688e8550"
+      },
+      "captions": [
+        "PLAN GENERAL D'UN PROJECT HÔTÉL-DIEU, DE LA LEURE DES PROJEITS, MOGÊNCIA, PARMA, 100-100 (2017). A PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA, PARMA"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0050-0004",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.343,
+        0.443,
+        0.64,
+        0.501
+      ],
+      "origin": "source_transcription",
+      "text": "法国巴黎的Lariboisière医院，马丁-皮埃尔·高泰尔设计，1839—1854年。在阁式医院的概念产生很多年之后，这家医院代表了第一个实际建造的重要例子"
+    },
+    {
+      "id": "0050-0002",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.037,
+        0.503,
+        0.333,
+        0.59
+      ],
+      "origin": "source_transcription",
+      "text": "为法国巴黎的主宫医院而设计，让-巴蒂斯特·勒·罗伊（Jean-Baptiste Le Roy）和查尔斯-弗朗索瓦·维尔（Charles-François Viel）设计，1773年。选择阁式医院代替圆形医院。该类型已经在英格兰进行了试验并成为主导形式"
+    },
+    {
+      "id": "0050-0006",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.65,
+        0.335,
+        0.946,
+        0.393
+      ],
+      "origin": "source_transcription",
+      "text": "英国伍尔维奇的皇家赫伯特军事医院，道格拉斯·加尔顿设计，1859—1864年。类似于走廊的阁式医院布局，各个翼楼用花园进行隔开，通过中央走廊相连"
+    },
+    {
+      "id": "0050-0008",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.039,
+        0.801,
+        0.334,
+        0.844
+      ],
+      "origin": "source_transcription",
+      "text": "英国伦敦圣托马斯医院，亨利·柯里（Henry Currey）设计，1866—1871年。梳状布局结构，结合了多个相对较大的多层阁状建筑"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "fc0e6146260a6c7d3da1d9dd29f4186674a8d7c8ba1ce37a6250b4dc9fd4fb36",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ace1bbbd23bc479dbef0f3ffcac8926d",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "历史医院建筑总体平面图（方案总平面/群体布局平面，黑白铜版画式表现）",
+    "title": "巴黎主宫医院（Hôtel-Dieu de Paris）设计方案总平面，让-巴蒂斯特·勒·罗伊与查尔斯-弗朗索瓦·维尔设计，1773年（图名依关联正文 0050-0002 判定；原图注 OCR 严重失真）",
+    "spatial_functions": [
+      {
+        "name": "Grande Cour（大庭院）",
+        "function": "全院中央纵向主庭院，组织两侧病房组群的核心开放空间",
+        "source": "image"
+      },
+      {
+        "name": "Cour de l'Eglise（教堂庭院）",
+        "function": "半圆形前庭，衔接中央教堂建筑与大院",
+        "source": "image"
+      },
+      {
+        "name": "教堂（图面上端正中的独立建筑）",
+        "function": "宗教/礼拜空间，位于全院中轴线端部",
+        "source": "image+inference"
+      },
+      {
+        "name": "Jardin（花园，左右各一）",
+        "function": "教堂庭院两侧的方形庭园，兼作采光通风与景观隔离用地",
+        "source": "image+inference"
+      },
+      {
+        "name": "平行条形病房楼（左右两组）",
+        "function": "病房单元（pavilion/阁式病房楼），成排平行布置",
+        "source": "image+text"
+      },
+      {
+        "name": "纵向长廊 / 底部横向连廊",
+        "function": "串联各病房翼楼的交通廊道",
+        "source": "image+inference"
+      },
+      {
+        "name": "端部小院（多处标注 Cour）及附属小房间",
+        "function": "病房组下端的辅助院落与附属服务房间（具体用途文字不清）",
+        "source": "image"
+      },
+      {
+        "name": "两侧边缘条形建筑（标注 Salles pour…）",
+        "function": "疑为特定人群/病类的厅堂或病房（原文不可辨）",
+        "source": "image"
+      },
+      {
+        "name": "河滨及对岸小型建筑组",
+        "function": "临河辅助设施（可能为浴洗/洗涤类，未标注确认）",
+        "source": "image+inference"
+      },
+      {
+        "name": "ENTRÉE（主入口）",
+        "function": "临河一侧的全院主入口",
+        "source": "image"
+      }
+    ],
+    "dimensions": {
+      "numeric_values": [],
+      "units": null,
+      "note": "图面未见可辨认的尺寸标注、开间/净宽数值或面积指标；底部边缘有极小字号文字（疑为比例尺或制图/刻版说明），无法辨认。"
+    },
+    "equipment_and_furniture": [
+      {
+        "item": "病床行列（病房条形楼内密集平行短线）",
+        "description": "各条形病房楼内部以密集平行短线表示成排床位/床列，沿长边双侧排列",
+        "certainty": "图面表现推断（分辨率下无法逐床确认）"
+      },
+      {
+        "item": "方形庭园中心圆形构筑物",
+        "description": "左右 Jardin 中心各有一圆形图斑，疑为水池或喷泉",
+        "certainty": "不确定"
+      }
+    ],
+    "spatial_layout": "整体为严格中轴对称的群体式总平面。图面下部为塞纳河（RIVIERE DE SEINE），河岸线之上为医院主体用地：中央为纵向长矩形大庭院（Grande Cour），其左右各布置一组由约十余栋平行长条病房楼构成的翼楼群，条形楼垂直于紧邻大院两侧的纵向长廊，呈梳齿（梳状）排列；病房群下端由一条横向连廊收头，连廊外侧连接若干小方院（Cour）与附属小房间。大庭院上端为半圆形教堂庭院（Cour de l'Eglise），其正中上方为独立教堂建筑，构成全院轴线终点；教堂庭院左右各一方形花园（Jardin）。用地左右最外侧另有若干标注“Salles pour…”的条形建筑及庭园。用地上部为大片园林式前庭，含树列大道、斜向/放射林荫路与右侧圆形广场。临河底部中央标 ENTRÉE，其左标 GALERIE、右有一不可辨标注；河对岸另有一组对称小型建筑（含两个矩形庭院）。",
+    "spatial_relationships": [
+      {
+        "type": "邻接",
+        "description": "Grande Cour 两侧直接邻接纵向长廊，长廊再垂直连接各病房条形楼的一端（单端连接，另一端自由外伸）"
+      },
+      {
+        "type": "隔离/间隔",
+        "description": "相邻病房条形楼之间以狭长空隙（院落/绿化空间）分隔，形成条形楼—空隙交替的重复节奏"
+      },
+      {
+        "type": "轴线序列",
+        "description": "ENTRÉE（临河）—Grande Cour—Cour de l'Eglise—教堂，构成贯穿用地的南北向主轴线"
+      },
+      {
+        "type": "对称",
+        "description": "教堂庭院两侧 Jardin 对称；大院两侧病房组群对称；两侧边缘辅助建筑与端部小院亦基本对称"
+      },
+      {
+        "type": "临水",
+        "description": "医院主体一面紧邻塞纳河，河对岸另设小型建筑组，二者以河分隔"
+      },
+      {
+        "type": "端部服务",
+        "description": "病房组下端横廊外侧的小院与附属房间位于病房群与河岸之间，形成服务/辅助带"
+      }
+    ],
+    "circulation": {
+      "drawn_arrows": false,
+      "inferred_routes": [
+        "主入口流线（推断）：临河 ENTRÉE → 中央 Grande Cour → 两侧纵向长廊 → 各病房条形楼端部入口",
+        "后勤/辅助流线（推断）：病房群下端横向连廊连接端部小院与附属房间，并贴近河岸，便于供应与污物运送",
+        "礼仪/宗教流线（推断）：大院北端经半圆 Cour de l'Eglise 到达中轴教堂",
+        "室外流线（推断）：上部园林前庭的林荫道与圆形广场组织外部到达与散步路径"
+      ],
+      "note": "图面未绘制流线箭头，洁污分流与医患分流无法从本图确认；上述均为基于廊道连接关系的推断。"
+    },
+    "design_knowledge": [
+      {
+        "topic": "阁式（亭式/pavilion）医院类型的确立",
+        "content": "关联正文记载：该主宫医院方案“选择阁式医院代替圆形医院”，且“该类型已经在英格兰进行了试验并成为主导形式”，说明18世纪后期法国大型医院方案在集中式（圆形）与分散条形翼楼式之间的类型抉择。属史料与设计案例参考，非规范强制要求。",
+        "source": "text 0050-0002"
+      },
+      {
+        "topic": "梳状/条形翼楼重复布局",
+        "content": "以中央大院为脊，两侧成排平行条形病房楼单端接廊，翼楼之间留出间隔空间，使多数病房获得双侧采光通风与外向视野；此策略与同页所述皇家赫伯特军事医院“各翼楼用花园隔开、通过中央走廊相连”的组织逻辑同源（后者为另一案例）。",
+        "source": "image + text 0050-0006（旁证）"
+      },
+      {
+        "topic": "中轴对称与宗教空间的核心地位",
+        "content": "18世纪医院总平面以教堂为轴线端点、半圆前庭过渡，体现纪念性构图与宗教照护功能在空间序列中的核心位置，可作为历史医院平面原型知识。",
+        "source": "image"
+      },
+      {
+        "topic": "庭院/花园作为分隔与卫生手段",
+        "content": "方形花园与条形楼间空隙同时承担景观、隔离与通风采光作用，是前抗生素时代以空间间距控制院内感染的形态策略（推断性解释）。",
+        "source": "image + inference"
+      },
+      {
+        "topic": "临河选址与辅助设施分离",
+        "content": "主体临塞纳河布置，河对岸另设独立小型建筑组，体现给排水/洗涤类辅助功能与病房主体分离的可能策略（用途未标注，属推断）。",
+        "source": "image + inference"
+      }
+    ],
+    "visible_text": [
+      "Grande Cour",
+      "Cour de l'Eglise",
+      "Jardin（左右各一）",
+      "ENTRÉE",
+      "GALERIE（底部左侧，临河）",
+      "RIVIERE DE SEINE",
+      "Cour（端部多处小院标注）",
+      "Salles pour …（左右边缘条形建筑标注，后段文字不可辨）",
+      "Rue … la …（左上角街道名，不可辨）",
+      "底部左右边缘极小字号刻版/比例说明文字（不可辨）"
+    ],
+    "image_facts": [
+      {
+        "statement": "图面下部水体标注为“RIVIERE DE SEINE”，医院主体紧邻该河一侧布置。",
+        "region": "图面下部约 y=0.78–0.86",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "中央纵向长矩形庭院内标注“Grande Cour”，为全院中央开放空间。",
+        "region": "图面中部 x≈0.44–0.56, y≈0.42–0.66",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "中央庭院上端为半圆形庭院，标注“Cour de l'Eglise”；其正上方中轴处为一独立建筑（平面呈带穹顶/十字特征的教堂形态）。",
+        "region": "x≈0.36–0.62, y≈0.30–0.42",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "“Cour de l'Eglise”左右各一方形庭园，均标注“Jardin”，各庭园中心有一圆形图斑。",
+        "region": "x≈0.20–0.34 与 x≈0.63–0.78, y≈0.30–0.40",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "Grande Cour 左右各有一组平行长条形建筑，长轴水平、垂直于紧邻大院的纵向廊道，呈梳齿状成排排列，目测每侧约十余栋（数量为图面估读）。",
+        "region": "x≈0.14–0.40 与 x≈0.58–0.84, y≈0.41–0.66",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "各条形建筑内部绘有密集平行短线，沿长向成列布满室内。",
+        "region": "两侧条形建筑内部",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "两组条形建筑下端由一条横向连廊连通，连廊外侧连接多个小方院（标注“Cour”）及若干小房间。",
+        "region": "x≈0.13–0.85, y≈0.66–0.72",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "临河底部中央标注“ENTRÉE”，位于中轴线上；其左侧标注“GALERIE”。",
+        "region": "x≈0.30–0.50, y≈0.73–0.77",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "用地左右最外侧另有数栋条形建筑，旁有“Salles pour …”类标注（后段文字不可辨），右侧下方另有一处类似“Amphi…”的标注。",
+        "region": "x≈0.03–0.13 与 x≈0.85–0.96, y≈0.31–0.40",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "用地上部为园林式前庭，绘有成行树木的林荫大道、斜向交叉路径，右上有一圆形广场/环岛。",
+        "region": "y≈0.02–0.28",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "河对岸（图面最下部）另有一组对称小型建筑，含两个矩形庭院及若干附属体量。",
+        "region": "x≈0.36–0.63, y≈0.85–0.95",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "图面未见任何可辨认的数字尺寸、面积标注或流线箭头。",
+        "region": "全图",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "本方案为法国巴黎主宫医院而设计，由让-巴蒂斯特·勒·罗伊（Jean-Baptiste Le Roy）与查尔斯-弗朗索瓦·维尔（Charles-François Viel）设计，1773年；正文表述为“选择阁式医院代替圆形医院”，并称“该类型已经在英格兰进行了试验并成为主导形式”。",
+        "evidence_ids": [
+          "0050-0002"
+        ]
+      },
+      {
+        "statement": "同页正文另述法国巴黎 Lariboisière 医院（马丁-皮埃尔·高泰尔设计，1839—1854年），称其在阁式医院概念产生多年后“代表了第一个实际建造的重要例子”；该段对应同页其他图例，非本图。",
+        "evidence_ids": [
+          "0050-0004"
+        ]
+      },
+      {
+        "statement": "同页正文另述英国伍尔维奇皇家赫伯特军事医院（道格拉斯·加尔顿设计，1859—1864年）为“类似于走廊的阁式医院布局，各个翼楼用花园进行隔开，通过中央走廊相连”；该段对应同页其他图例，非本图。",
+        "evidence_ids": [
+          "0050-0006"
+        ]
+      },
+      {
+        "statement": "同页正文另述英国伦敦圣托马斯医院（亨利·柯里设计，1866—1871年）为“梳状布局结构，结合了多个相对较大的多层阁状建筑”；该段对应同页其他图例，非本图。",
+        "evidence_ids": [
+          "0050-0008"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本图应为正文 0050-0002 所述1773年巴黎主宫医院方案的总平面：图面“RIVIERE DE SEINE”“Cour de l'Eglise”等法文标注与临河对称总体布局与该正文一致。",
+        "evidence_ids": [
+          "0050-0001",
+          "0050-0002"
+        ]
+      },
+      {
+        "statement": "两侧成排条形建筑为病房楼（阁式/亭式病房翼楼），其内部密集平行短线为成排病床，符合18世纪大病房（open ward）沿长边双侧排床的做法。",
+        "evidence_ids": [
+          "0050-0001",
+          "0050-0002"
+        ]
+      },
+      {
+        "statement": "条形楼之间留出的空隙与 Jardin 花园承担采光、通风与病床组群间的卫生隔离作用，是“阁式代替圆形”类型选择的形态动因（推断）。",
+        "evidence_ids": [
+          "0050-0001",
+          "0050-0002"
+        ]
+      },
+      {
+        "statement": "患者/供应流线推断为：临河 ENTRÉE 进入中央 Grande Cour，经两侧纵向长廊分配到各病房翼楼端部；图面无箭头，属连接关系推断。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "病房群下端横廊外侧小院与附属房间构成辅助服务带，贴近河岸便于水运与洗涤排污；河对岸独立建筑组可能为浴洗/洗涤类设施（用途未标注，推断）。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "中轴教堂与半圆前庭表明宗教照护在空间序列中的核心地位，属纪念性总平面构图策略（推断）。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "原始图注（captions）OCR 严重失真（重复“PARMA”、出现“HÔTÉL-DIEU… MOGÊNCIA, PARMA, 100-100 (2017)”等无意义串），无法作为图名与年代依据；图名与作者仅依正文 0050-0002 判定。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "左右边缘“Salles pour …”后段文字、右侧疑似“Amphi…”标注、底部右侧“MAN…”标注、左上街道名及底部刻版/比例小字均不可辨认，相关房间用途无法确认。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "端部小房间内文字（疑含 Cuisine/Bains/Buanderie 等服务功能）分辨率不足，无法确认具体功能名称。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "每侧病房条形楼的确切栋数、层数（本图为总平面，无法判断多层）与床位数无法准确读取，正文亦未给出。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "河对岸建筑组的具体功能及是否与本院同一权属，图面无标注可证。",
+        "evidence_ids": [
+          "0050-0001"
+        ]
+      },
+      {
+        "statement": "正文 0050-0004、0050-0006、0050-0008 分别描述 Lariboisière、皇家赫伯特、圣托马斯医院，疑对应同页其他图例；其与本图的对应关系不能确认，故未用于本图空间描述。",
+        "evidence_ids": [
+          "0050-0004",
+          "0050-0006",
+          "0050-0008"
+        ]
+      },
+      {
+        "statement": "正文“阁式医院”一词疑为 pavilion-type（亭式/翼楼式）医院的译写，术语对应关系存在歧义。",
+        "evidence_ids": [
+          "0050-0002"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为1773年法国巴黎主宫医院（Hôtel-Dieu）设计方案总平面，作者让-巴蒂斯特·勒·罗伊与查尔斯-弗朗索瓦·维尔（图名依正文判定，原图注OCR失真）。图面显示：主体紧邻塞纳河（RIVIERE DE SEINE），临河一侧中轴设主入口 ENTRÉE；中央为纵向长矩形大庭院 Grande Cour，其左右各一组约十余栋平行长条病房翼楼，垂直于紧邻大院的纵向长廊、单端接廊呈梳齿状排列，楼间留空隙分隔，室内以密集平行短线表示成排病床（床位表现为推断）；病房群下端以横向连廊收头，外接多个小院（Cour）与附属小房间。大院上端为半圆形教堂庭院 Cour de l'Eglise，中轴端部为独立教堂，两侧对称布置方形花园 Jardin（中心圆形图斑疑为水池）。用地左右最外侧另有条形建筑，标注“Salles pour…”等不可辨文字；上部为林荫大道、斜向路径与圆形广场组成的园林前庭；河对岸另有对称小型建筑组。图面无可辨尺寸、面积与流线箭头。设计知识要点：正文明确该方案“选择阁式医院代替圆形医院”，并称此类型已在英格兰试验并成为主导形式，属医院类型史与形态策略参考（非强制规范）；条形翼楼重复布局＋庭院/花园间隔，可推断为采光通风与卫生隔离策略；教堂中轴体现宗教照护的核心地位。流线（入口—大院—纵廊—病房端部；端部横廊—河岸辅助带）均为基于连接关系的推断，洁污与医患分流无法确认。同页另有 Lariboisière、皇家赫伯特军事医院、圣托马斯医院三段正文，疑对应其他图例，未用于本图描述。"
+  }
+}

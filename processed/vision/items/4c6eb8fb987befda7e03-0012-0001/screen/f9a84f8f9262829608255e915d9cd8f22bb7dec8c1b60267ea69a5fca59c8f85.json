@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f9a84f8f9262829608255e915d9cd8f22bb7dec8c1b60267ea69a5fca59c8f85",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0012-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d79731728dfad021bdc05b6a",
+      "title": "导言",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0012-0001",
+      "page": 12,
+      "bbox": [
+        0.038,
+        0.169,
+        0.329,
+        0.266
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0012-0001.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 246,
+        "sha256": "dfe0288e72d670813de6cbaddf848af57489fc57c32c5789f1da08f209c32e97"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0012.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "8443f31d9d4080a2864595fdec950dc1197062b25c21f696272d7abb2a263aa3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0012-0002",
+      "page": 12,
+      "unit_id": "d79731728dfad021bdc05b6a",
+      "bbox": [
+        0.036,
+        0.276,
+        0.331,
+        0.364
+      ],
+      "origin": "source_transcription",
+      "text": "新北西兰医院（New North Zealand Hospital），丹麦哥本哈根附近的Hillerød，赫尔佐格（Herzog）和德梅隆（de Meuron）设计，2014年。蜿蜒的2层楼环绕着一个位于2层之上的大型中央花园。中央花园所在的屋顶采光中庭，为门诊部与人流集中区提供充足的阳光。"
+    },
+    {
+      "id": "0012-0004",
+      "page": 12,
+      "unit_id": "d79731728dfad021bdc05b6a",
+      "bbox": [
+        0.343,
+        0.394,
+        0.945,
+        0.451
+      ],
+      "origin": "source_transcription",
+      "text": "供信息、服务、监测以及预防的场所。诊断与治疗不再是他们的主要活动；相反，他们正专注于治愈与疾病预防”。 $^{5}$ 在这里出现了引领性的服务领域，是为备孕生育的家庭准备的，甚至包括放松课程。"
+    },
+    {
+      "id": "0012-0005",
+      "page": 12,
+      "unit_id": "d79731728dfad021bdc05b6a",
+      "bbox": [
+        0.343,
+        0.456,
+        0.945,
+        0.534
+      ],
+      "origin": "source_transcription",
+      "text": "一些国家，特别是在英国，社区医疗中心已经提供类似服务。 $^{6}$ 为实现这一目标，必须消除专业医学与疾病预防、健康促进之间的障碍。 $^{7}$ 医疗机构需要保持自己的社会责任，重新协调在医疗体系中的责任分配，而不是将彼此设定为建筑孤岛。建筑可以通过促进医院的“再城市化”来推动其发展方向的改变。"
+    },
+    {
+      "id": "0012-0006",
+      "page": 12,
+      "unit_id": "d79731728dfad021bdc05b6a",
+      "bbox": [
+        0.343,
+        0.538,
+        0.946,
+        0.616
+      ],
+      "origin": "source_transcription",
+      "text": "公共医疗大都关注统计数据。但我们认为，医院主要关注患者视角，即旨在改善人们的个人感受。健康问题使我们意识到对死亡的恐惧与健康的脆弱性。面对疾病总是一件高度个人化和充满压力的事情，而医院的介入会让我们感到不舒服。因此，医院设计应该要缓解患者的压力，让其放松并以人性化的方式接受医疗护理。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "新北西兰医院中央花园庭院效果图，环绕式体量与屋顶花园策略已由关联正文完整说明，图像本身无新增尺寸或布局数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

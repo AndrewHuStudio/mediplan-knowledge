@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "signature": "6225665922511c9a05aa970e90dc13f68d51452f67a10bb8ad001d39016304a7",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:17:59+00:00",
+  "id": "821f3359ce1a56bb527e-0169-0008",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "title": "回旋加速器室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0169-0008",
+      "page": 169,
+      "bbox": [
+        0.197,
+        0.719,
+        0.8,
+        0.822
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0169-0008.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 256,
+        "sha256": "e6773c5f4c352fd512928b2bbcda75ead33abdb218964fd8718bc34e1a2738a3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0169.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e7ee42e2f133f46c63bd99c3885c817322519adcd7bd844170d4847538dcd818"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "94e8a2f8c933d630588405be8091d4c471597c9f15134a3092ba4d4aa35649a2",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/22ea359a52ec479cb1d86f2293e304dd",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "回旋加速器室 运输要求与技术指标表",
+    "table_number": null,
+    "table_purpose": "规定回旋加速器室设备运输通道的尺寸要求、墙面预留开口尺寸以及可运输设备的最大单件尺寸与质量，为设备进场运输路径与土建预留提供技术指标。",
+    "applicability": "适用于医用回旋加速器室（依据资料单元标题“回旋加速器室”）的设备运输与进场设计；补充说明指明技术指标参考医用回旋加速器设备技术参数。",
+    "headers": {
+      "level_1": [
+        {
+          "text": "运输要求",
+          "col_span": 1,
+          "row_span": 1
+        },
+        {
+          "text": "技术指标",
+          "col_span": 2,
+          "row_span": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "技术指标",
+          "text": null,
+          "note": "“技术指标”列在数据行中拆分为左侧指标名称列与右侧数值列，表头未给出二级标题文字"
+        }
+      ],
+      "structure_note": "左侧“运输要求”列中“通道尺寸”“最大运输设备”各纵向合并两行；“补充说明”行的右侧单元格横向贯通指标名称列与数值列。"
+    },
+    "rows": [
+      {
+        "category": "通道尺寸",
+        "category_row_span": 2,
+        "items": [
+          {
+            "indicator": "通道宽度",
+            "value": "2000×2300",
+            "unit": null,
+            "condition": null
+          },
+          {
+            "indicator": "预留墙面开口",
+            "value": "2600×2600",
+            "unit": null,
+            "condition": "供设备进入"
+          }
+        ]
+      },
+      {
+        "category": "最大运输设备",
+        "category_row_span": 2,
+        "items": [
+          {
+            "indicator": "单件最大尺寸",
+            "value": "1900×1700×1200",
+            "unit": null,
+            "condition": null
+          },
+          {
+            "indicator": "单件最大质量",
+            "value": "20000",
+            "unit": "kg",
+            "condition": null
+          }
+        ]
+      },
+      {
+        "category": "补充说明",
+        "category_row_span": 1,
+        "items": [
+          {
+            "indicator": null,
+            "value": "参考医用回旋加速器设备技术参数",
+            "unit": null,
+            "condition": "该行右侧单元格横向合并，无独立指标名称"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "explicit": [
+        "kg（单件最大质量）"
+      ],
+      "implicit_or_unstated": [
+        "通道宽度、预留墙面开口、单件最大尺寸均未在表中标注长度单位"
+      ]
+    },
+    "footnotes": [
+      {
+        "text": "预留墙面开口 2600×2600，供设备进入",
+        "location": "“通道尺寸—预留墙面开口”行数值单元格内的随行说明"
+      },
+      {
+        "text": "补充说明：参考医用回旋加速器设备技术参数",
+        "location": "表格最后一行"
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "图像仅显示该运输要求表格片段，未见续表标签或表号"
+    },
+    "design_knowledge": [
+      "回旋加速器室需设置设备运输通道，通道尺寸指标为 2000×2300。",
+      "需在墙面预留 2600×2600 的开口，专供设备进入，说明设备进场可能采用预留洞口后期封堵的方式。",
+      "运输设备单件最大尺寸限值为 1900×1700×1200，单件最大质量限值为 20000 kg，可用于运输路径净空、楼板与吊装承载校核。",
+      "上述指标以医用回旋加速器设备技术参数为依据，实际工程应按选定设备厂家参数复核。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两栏：“运输要求”与“技术指标”，其中“技术指标”栏在数据行中分为指标名称与数值两列。",
+        "region": [
+          0.197,
+          0.719,
+          0.8,
+          0.755
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“通道尺寸”类别下“通道宽度”对应数值为“2000×2300”，表中未标注单位。",
+        "region": [
+          0.197,
+          0.755,
+          0.8,
+          0.775
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“通道尺寸”类别下“预留墙面开口”对应数值为“2600×2600，供设备进入”。",
+        "region": [
+          0.197,
+          0.775,
+          0.8,
+          0.792
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“最大运输设备”类别下“单件最大尺寸”对应数值为“1900×1700×1200”，未标注单位。",
+        "region": [
+          0.197,
+          0.792,
+          0.8,
+          0.808
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“最大运输设备”类别下“单件最大质量”对应数值为“20000 kg”。",
+        "region": [
+          0.197,
+          0.808,
+          0.8,
+          0.822
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "最后一行“补充说明”右侧为横向合并单元格，内容为“参考医用回旋加速器设备技术参数”。",
+        "region": [
+          0.197,
+          0.815,
+          0.8,
+          0.822
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "左列“通道尺寸”与“最大运输设备”各纵向合并覆盖两行指标。",
+        "region": [
+          0.197,
+          0.755,
+          0.35,
+          0.815
+        ],
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "inferences": [
+      {
+        "statement": "表中未注单位的长度数值（2000×2300、2600×2600、1900×1700×1200）按建筑设备运输惯例应为毫米（mm）。",
+        "basis": "数值量级与“单件最大质量 20000 kg”的设备运输语境相符；表中未直接标注单位，属推断。",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“通道宽度 2000×2300”推测为通道净宽×净高（宽2000、高2300），“预留墙面开口 2600×2600”为宽×高，“单件最大尺寸 1900×1700×1200”为长×宽×高。",
+        "basis": "两值表述及三值表述的常见工程书写顺序；表内未给出维度定义，属推断。",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "预留墙面开口尺寸（2600×2600）大于通道尺寸（2000×2300）与单件最大尺寸，推断该开口为设备一次性吊运进场的临时洞口，设备就位后可封堵。",
+        "basis": "开口数值大于通道数值且注明“供设备进入”。",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "本表服务对象为回旋加速器室（医用回旋加速器机房）。",
+        "basis": "资料单元标题“回旋加速器室”与表内“参考医用回旋加速器设备技术参数”。",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“通道宽度”“预留墙面开口”“单件最大尺寸”三项数值未标注长度单位，无法从图面确认为 mm。",
+        "cell": "通道尺寸/最大运输设备 各行数值列",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "表格无表号与表题，图像仅为页面下部片段，无法确认其是否属于某张更大的房间技术指标表的一部分。",
+        "cell": "表头以上区域（未包含在图像内）",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      },
+      {
+        "statement": "“2000×2300”“2600×2600”“1900×1700×1200”各数值对应的宽/高/长维度顺序未在表中定义。",
+        "cell": "数值列",
+        "evidence_ids": [
+          "0169-0008"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑“回旋加速器室”房间资料中的设备运输要求表，表头分“运输要求”和“技术指标”两栏，技术指标栏在数据行拆为指标名称与数值。通道尺寸类包含：通道宽度 2000×2300；预留墙面开口 2600×2600，供设备进入。最大运输设备类包含：单件最大尺寸 1900×1700×1200；单件最大质量 20000 kg。末行“补充说明”为横向合并单元格，内容为“参考医用回旋加速器设备技术参数”。除质量明确标注 kg 外，其余长度数值均未标注单位；推断（非图面标注）这些长度单位为毫米，且 2000×2300 与 2600×2600 表示宽×高、1900×1700×1200 表示长×宽×高，预留墙面开口推断为设备进场的临时洞口。表格无表号、表题，未见续表标记，亦无关联正文证据。该表可用于回旋加速器设备运输路径净空、墙面预留洞口及单件吊装重量与楼板承载的设计校核，实际工程应按选定设备厂家技术参数复核。"
+  }
+}

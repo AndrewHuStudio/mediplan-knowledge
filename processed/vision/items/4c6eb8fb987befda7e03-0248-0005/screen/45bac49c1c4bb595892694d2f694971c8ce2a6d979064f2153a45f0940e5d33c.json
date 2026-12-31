@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "45bac49c1c4bb595892694d2f694971c8ce2a6d979064f2153a45f0940e5d33c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0248-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4162515bc2c12085591c110",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0248-0005",
+      "page": 248,
+      "bbox": [
+        0.342,
+        0.394,
+        0.941,
+        0.677
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0248-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 715,
+        "sha256": "76fe4d25c4e207e982eebc0b4d1f06846a241307ace60eedd9bf306a0184f684"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0248.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "88defb9873156b81346891ed402048936ca6704c1e7626462f3adf410d3b165a"
+      },
+      "captions": [
+        "历史建筑风貌 | 新旧建筑间的对比"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0248-0013",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.646,
+        0.706,
+        0.945,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "在巴塞罗那，卢斯·多梅内克·蒙塔内尔（Lluis Domenech i Montaner）和安东尼·高迪（Antoni Gaudi）等新艺术派建筑师定义了加泰罗尼亚现代主义（Catalan Modernism）。作为该运动的一部分，Josep Maria Miroi Guibernau于1910年设计了格拉诺勒斯综合医院（Hospital General de Granollers），位于巴塞罗那以北约25公里处。它虽然不及多梅内克的圣保罗医院宏伟，也不似高迪的作品"
+    },
+    {
+      "id": "0248-0009",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.342,
+        0.719,
+        0.463,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Pinearq"
+    },
+    {
+      "id": "0248-0007",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.034,
+        0.735,
+        0.329,
+        0.767
+      ],
+      "origin": "source_transcription",
+      "text": "Outpatient Clinic Hospital-Asilo of Granollers"
+    },
+    {
+      "id": "0248-0010",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.342,
+        0.75,
+        0.582,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Fundació Fransesc Ribas"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "鸟瞰照片展示新旧建筑体量并置关系，可辅助理解扩建策略，但该关系已在彩色平面与正文中明确，无需增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

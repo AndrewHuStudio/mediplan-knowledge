@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "0318d48908342bb3c43d1520b5edef3c31d77430ec7037e714d2f8ee906ef4ec",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0154-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0154-0003",
+      "page": 154,
+      "bbox": [
+        0.041,
+        0.392,
+        0.332,
+        0.523
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0154-0003.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 331,
+        "sha256": "56816ae2a21b136ac69a38373e9a2b959d58c32ed1996933cf8be88b0c77fb82"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0154.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "cf1df01d4d54705ea09ee5493ed41f6491fb89a0c0cc8f7aeabad89178099edd"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0154-0005",
+      "page": 154,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.04,
+        0.713,
+        0.252,
+        0.761
+      ],
+      "origin": "source_transcription",
+      "text": "雷伊·胡安·卡洛斯国王医院\nRey Juan Carlos Hospital\n西班牙马德里"
+    },
+    {
+      "id": "0154-0007",
+      "page": 154,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.652,
+        0.703,
+        0.95,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "雷伊·胡安·卡洛斯国王医院为莫斯托莱斯（Móstoles）的马德里郊区增添了一处亮眼的景观:它看起来不像一个医疗机构，甚至对某些人来说，它看起来根本不像一个建筑——至少不是传统意义上的建筑。几乎所有建筑中常见的结构，如矩形的门窗，都没有在这栋建筑上体现。相反，拉斐尔·德拉·霍斯建筑事务所设计了一个矩形盒子的抽象组合，它被黑色窄水平带状的面板覆盖，避免"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "医院整体外观远景照片，仅表现体量与表皮形象，无平面、流线或空间组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

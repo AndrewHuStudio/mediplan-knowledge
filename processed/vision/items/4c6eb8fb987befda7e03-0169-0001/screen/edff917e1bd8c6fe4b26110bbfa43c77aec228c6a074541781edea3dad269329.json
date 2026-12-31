@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "edff917e1bd8c6fe4b26110bbfa43c77aec228c6a074541781edea3dad269329",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0169-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0169-0001",
+      "page": 169,
+      "bbox": [
+        0.508,
+        0.076,
+        0.965,
+        0.393
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0169-0001.png",
+        "dpi": 216,
+        "width": 817,
+        "height": 802,
+        "sha256": "6ac9ebaac6fcb851715bc5b99944e7522f3e4b52ce51a4fe8d2e94b71c0f5109"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0169.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3e2282e0ee63a4551ca02e745929b6a65e61b64bb03e37b1ff886403efe52ec5"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "夜间大堂氛围照片，主要表现吊灯与灯光装饰效果，无功能分区、尺寸或流线信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

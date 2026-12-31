@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:00.467605+00:00",
+    "elapsed_s": 19.451,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-69c43155-b607-9ba6-9a5c-ef893dc4ddfc",
+    "usage": {
+      "prompt_tokens": 9271,
+      "total_tokens": 10453,
+      "completion_tokens": 1182,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2741,
+        "text_tokens": 6530
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 370
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611475939010942996e93ae3gCo8Av4o",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4d2003aa69904905a868929761b3eb19",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-69c43155-b607-9ba6-9a5c-ef893dc4ddfc\",\"object\":\"chat.completion\",\"created\":1796557681,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item. These are room detail tables/drawings from a medical functional room detail book. Policy: prioritize room details and equipment lists. Header cards (空间类别/房间编码) are low value — C skip. Building requirements, equipment lists, MEP requirements tables with merged cells and key specs — A enhance. Drawings — A enhance.\\n\\nS01: 装备清单 内镜洗消室, merged, key dimensions/power — A enhance.\\nS02: 机电要求 — A enhance.\\nS03: header card 储镜室 — C skip.\\nS04: 平面布局图 — A enhance.\\nS05: header card — C skip.\\nS06: 建筑要求 净尺寸 etc — A enhance (merged, key constraints).\\nS07: 装备清单 储镜室 mostly empty rows but has 双门储镜柜 specs — A enhance.\\nS08: 机电要求 — A enhance.\\nS09: header card — C skip.\\nS10: drawing 回旋加速器室 — A enhance.\\nS11: header — C skip.\\nS12: 建筑要求 — A enhance.\\nS13: 装备清单 with weights — A enhance.\\nS14: 机电要求 — A enhance.\\nS15: header continuation — C skip.\\nS16: 电源要求 with complex merged 补充说明 — A enhance.\\nS17: 温湿度要求 small table with heat loads — A enhance (key指标). Could be B but carries key指标; A.\\nS18: 气体要求 压缩空气 pressure/flow — A enhance.\\n\\nAll A tables have merged=true, not reviewed, so enhance.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"内镜洗消室装备清单含洗手盆、储物柜、清洗机等尺寸与功率等关键设备参数，合并单元格表头需高清复核。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表给出照度、色温、插座数量、温湿度及纯水/排风等设计约束，合并表头复杂需复核。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为空间类别与房间编码信息卡表头，无实质设计指标。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"储镜室平面布局图含2000×3000尺寸、储镜柜布置、消毒与电源预留及存镜数量等关键信息。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头信息卡，仅房间名称编码，无设计数据。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含净尺寸、面积高度、装修吸声与清洁要求等设计约束，合并单元格需复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含双门储镜柜尺寸1120×550×2060及100W紫外线消毒功率，为关键设备参数。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"储镜室机电要求表含照度、色温、插座、温湿度与消毒措施等指标，合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"空间类别与房间编码表头卡，无实质设计信息。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"回旋加速器室平面含防护墙厚1900、迷路、设备吊装口2600×2600、管道铅当量屏蔽等关键工艺与防护尺寸。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头信息卡，仅名称编码。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含加速器室与设备间净尺寸、防辐射门窗尺寸及辐射安全约束，合并单元格需复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含回旋加速器及各柜尺寸与重量（20000kg等），为荷载与布置关键参数。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含独立电源380V、曝光功率135kW、接地小于1Ω、水冷供水等关键指标，合并表头复杂。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"续表表头信息卡，仅空间类别与房间编码，无设计数据。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"电源要求表含105kVA、专用变压器150A及桥架管径、紧急开关等补充说明，合并复杂需高清复核。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"温湿度表给出各房间室内散热量1.85/3.05kW等暖通关键指标，合并表头需复核。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"气体要求表含压缩空气压力0.5~0.7MPa、流量150L/min及洁净干燥无油要求，为关键工艺参数。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9271,\"total_tokens\":10453,\"completion_tokens\":1182,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2741,\"text_tokens\":6530},\"completion_tokens_details\":{\"reasoning_tokens\":370}}}",
+  "prompt_hash": "2616cf2593f30b37f531bb0e5dc4c0d1e6d3f6390c762ffea82cd28b933ad693",
+  "request_model": "qwen4-max"
+}

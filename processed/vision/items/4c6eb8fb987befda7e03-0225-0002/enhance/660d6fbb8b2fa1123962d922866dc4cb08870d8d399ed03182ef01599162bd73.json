@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "signature": "660d6fbb8b2fa1123962d922866dc4cb08870d8d399ed03182ef01599162bd73",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:44:51+00:00",
+  "id": "4c6eb8fb987befda7e03-0225-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0225-0002",
+      "page": 225,
+      "bbox": [
+        0.05,
+        0.54,
+        0.695,
+        0.919
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0225-0002.png",
+        "dpi": 216,
+        "width": 1153,
+        "height": 959,
+        "sha256": "17d3c84dade5266644a737aa30d6dea78f5f7f0f81f516cbc8388d4d994c9ea2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0225.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "87a572ad3c3bc488e54992a1017a96d84086ddf3af720e26d75e779e5b61aa66"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "27c42c874250ef162af10acf65d90d1cde13a5502ff6659e9bcfe8be992e7b98",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/8bfcc94978b04c2c987eae7074a330c6",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

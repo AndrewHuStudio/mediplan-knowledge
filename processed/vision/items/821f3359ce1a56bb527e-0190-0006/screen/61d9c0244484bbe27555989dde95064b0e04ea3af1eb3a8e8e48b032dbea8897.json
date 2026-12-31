@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "61d9c0244484bbe27555989dde95064b0e04ea3af1eb3a8e8e48b032dbea8897",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:50+00:00",
+  "id": "821f3359ce1a56bb527e-0190-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b7b960ba55b5511419853d07",
+      "title": "细胞培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0190-0006",
+      "page": 190,
+      "bbox": [
+        0.214,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0190-0006.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 620,
+        "sha256": "4209ec66d0c339c7978ccc8a8adb82dcf09e15f0756fca5bb99693a07e9e653a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0190.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4a459639950639f5fcac382279bb937ab2330796989fa712d76c7e836db0b4fe"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0189-0005",
+      "page": 189,
+      "unit_id": "b7b960ba55b5511419853d07",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:细胞培养室是进行组织细胞或血细胞体外培养的实验室。细胞培养为后续的实验提供实验样品，如染色体核型分析、基因检测等实验。室内有洁净度要求，需要净化处理。房间内设置超净层流台、培养箱等设备。"
+    },
+    {
+      "id": "0189-0003",
+      "page": 189,
+      "unit_id": "b7b960ba55b5511419853d07",
+      "bbox": [
+        0.151,
+        0.122,
+        0.279,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "81. 细胞培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求含照度500lx、插座19个、湿度30~65%、机械排风高空排放与补风量>80%排风量等设计约束，需高清逐项核对。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c251d8ba6430459cb55cab68dd39be5e",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

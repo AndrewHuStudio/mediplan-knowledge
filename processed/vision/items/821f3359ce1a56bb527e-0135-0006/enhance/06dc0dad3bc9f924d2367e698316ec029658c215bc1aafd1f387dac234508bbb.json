@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "signature": "06dc0dad3bc9f924d2367e698316ec029658c215bc1aafd1f387dac234508bbb",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:35+00:00",
+  "id": "821f3359ce1a56bb527e-0135-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "title": "中药熏洗室（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0135-0006",
+      "page": 135,
+      "bbox": [
+        0.156,
+        0.316,
+        0.752,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0135-0006.png",
+        "dpi": 216,
+        "width": 1060,
+        "height": 1182,
+        "sha256": "de6bab719107b8110bbe5a87b381280d656b209052251bfa9e2fe20814be4e46"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0135.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b2f3ddff0f2977d511472cd5a838bb1f71829abbe871a82f87650f99079bfbda"
+      },
+      "captions": [
+        "中药熏洗室（单人）平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0135-0005",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中药熏洗室是进行局部或全身中药熏蒸治疗的场所。房间需设置机械排风设备，就近设置药品、物品及医疗垃圾的存放空间。房间内需设置隔帘保护患者隐私。"
+    },
+    {
+      "id": "0135-0003",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "57. 中药熏洗室（单人）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "08bd9345af0ea54fa262bd83d00f3abe572a80a3b3a5926ec65928d503f2aa15",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a9225417f558479d9121ec93f21ff284",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_image_facts_evidence",
+  "knowledge": null
+}

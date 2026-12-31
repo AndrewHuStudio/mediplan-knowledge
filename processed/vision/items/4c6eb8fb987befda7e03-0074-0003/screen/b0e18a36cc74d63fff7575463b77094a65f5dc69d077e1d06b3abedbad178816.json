@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "b0e18a36cc74d63fff7575463b77094a65f5dc69d077e1d06b3abedbad178816",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0074-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "51c922d0e3fced1526c586bd",
+      "title": "空间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0074-0003",
+      "page": 74,
+      "bbox": [
+        0.036,
+        0.45,
+        0.326,
+        0.577
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0074-0003.png",
+        "dpi": 216,
+        "width": 519,
+        "height": 322,
+        "sha256": "6922c0fc3583df5d8d345bf5bd0ffc9976851dc0aacfd69b7dcb7c7c56cc055f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0074.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "949ca07bd2ff56a21ac201e0bbbeffc17b8fce94c6e630dc8699195ac467784f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0074-0004",
+      "page": 74,
+      "unit_id": "51c922d0e3fced1526c586bd",
+      "bbox": [
+        0.033,
+        0.588,
+        0.329,
+        0.646
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰霍夫多普（Hoofddorp）的斯帕恩医院（Spaarne Ziekenhuis），维格林克建筑事务所（Wiegerinck Architecten）设计，2013年。这个日间等候区模仿了酒店大堂"
+    },
+    {
+      "id": "0074-0008",
+      "page": 74,
+      "unit_id": "a22aa0ea0b30e42dea2a3461",
+      "bbox": [
+        0.342,
+        0.412,
+        0.942,
+        0.51
+      ],
+      "origin": "source_transcription",
+      "text": "检查台是门诊部的心脏。它可以是通用的，也可以是一种非常特殊的设备，这取决于相关医疗专业的要求。例如，儿科需要一个专门为婴幼儿设计的咨询台，会将其表面积减小，高度增加。其他部门如妇科，需要专门的检查台，会包括腿的支撑和后背位置的可调节等功能。检查台的位置应便于医务人员对患者进行彻底的检查；可以将其放置在一个边角，两侧与墙壁相邻，剩余一侧与墙壁相邻或独立，从而允许医务人员围绕患者移动。"
+    },
+    {
+      "id": "0074-0010",
+      "page": 74,
+      "unit_id": "6b4133618cd7248bc9c08de0",
+      "bbox": [
+        0.342,
+        0.556,
+        0.942,
+        0.675
+      ],
+      "origin": "source_transcription",
+      "text": "会诊检查区可以在任何形式的综合专科或普通会诊室中共同使用，也可以单独使用。会诊检查室之间通过门或走廊相连。每个变量对应一个交通流模式——将医务人员的路线与患者的路线分离或整合。在会诊区，医务人员在工作台与患者进行大部分对话以获取患者信息。检查区需要检查台、仪器和一次性用品等设备，并必须配备洗手设施。对于特殊患者群体，可能需在检查区配备诊断和具体规格的治疗设备。通用会诊室的设计可以支持更多的功能。会诊窗口不应损害患者的隐私。"
+    },
+    {
+      "id": "0074-0009",
+      "page": 74,
+      "unit_id": "6b4133618cd7248bc9c08de0",
+      "bbox": [
+        0.343,
+        0.536,
+        0.433,
+        0.551
+      ],
+      "origin": "source_transcription",
+      "text": "会诊检查区"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "酒店大堂式日间候诊区为氛围性实景，家具与装饰为主，缺少可量化的空间组织或设备布置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

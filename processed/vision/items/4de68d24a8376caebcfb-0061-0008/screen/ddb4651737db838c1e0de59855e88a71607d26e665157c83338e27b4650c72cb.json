@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "ddb4651737db838c1e0de59855e88a71607d26e665157c83338e27b4650c72cb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "4de68d24a8376caebcfb-0061-0008",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "696c4b5e3fb46692554b8a24",
+      "title": "6.5.3",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0061-0008",
+      "page": 61,
+      "bbox": [
+        0.252,
+        0.433,
+        0.785,
+        0.511
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0061-0008.png",
+        "dpi": 144,
+        "width": 635,
+        "height": 132,
+        "sha256": "3db86ad958d7bcf89b06d71c935e4a23afb0bdf376125607bf6bf0db0cc00a07"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0061.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "c68bbc8fa4cce2c8f9da862cb626fea4e9621a0317f160209fd861f35a7cd4db"
+      },
+      "captions": [
+        "图 6.5.3 直接饮用水水处理工艺流程"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0061-0007",
+      "page": 61,
+      "unit_id": "696c4b5e3fb46692554b8a24",
+      "bbox": [
+        0.164,
+        0.332,
+        0.869,
+        0.407
+      ],
+      "origin": "source_transcription",
+      "text": "2 直接饮用水宜采用保安砂滤、活性炭过滤、膜过滤和消毒的水处理工艺流程，其工艺流程见图 6.5.3，最后一级膜过滤应采用孔径为  $0.20 \\mu m \\sim 0.45 \\mu m$  的膜。"
+    },
+    {
+      "id": "0061-0009",
+      "page": 61,
+      "unit_id": "696c4b5e3fb46692554b8a24",
+      "bbox": [
+        0.166,
+        0.571,
+        0.871,
+        0.645
+      ],
+      "origin": "source_transcription",
+      "text": "3 直接饮用水宜采用循环供水系统,回水管流速宜为  $1.50 \\, m/s \\sim 3.00 \\, m/s$ , 回水经膜滤和消毒后再用。管网末端盲管的最大长度不宜超过  $0.50 \\, m$ 。"
+    },
+    {
+      "id": "0061-0006",
+      "page": 61,
+      "unit_id": "696c4b5e3fb46692554b8a24",
+      "bbox": [
+        0.163,
+        0.279,
+        0.868,
+        0.326
+      ],
+      "origin": "source_transcription",
+      "text": "1 直接饮用水的水源应符合国家现行标准《生活饮用水卫生标准》GB 5749 和《饮用净水水质标准》CJ/T 94 的要求。"
+    },
+    {
+      "id": "0061-0010",
+      "page": 61,
+      "unit_id": "696c4b5e3fb46692554b8a24",
+      "bbox": [
+        0.167,
+        0.651,
+        0.871,
+        0.698
+      ],
+      "origin": "source_transcription",
+      "text": "4 直接饮用水蓄水箱的有效容积不宜小于最大日用水量的1.2倍。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "图6.5.3为直接饮用水处理工艺流程，承载砂滤—活性炭—膜滤—消毒的工艺顺序与设备配置，需高清提取框内文字以保证流程准确。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

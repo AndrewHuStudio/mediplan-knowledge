@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "signature": "73967f7447e474129fcd601df052f65117047d4488586546f443a6a5c6a92360",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:02+00:00",
+  "id": "821f3359ce1a56bb527e-0088-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "title": "注射室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0088-0005",
+      "page": 88,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0088-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "9ef4f598354de5f30fa797a279677c0b35ef6825cdfa700dbc22ff83995c4139"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0088.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a0906e6636e3f1088e3cb32072a039aeb65b5b3db39968de9803e5b9d11e3b61"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0087-0005",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.204,
+        0.231,
+        0.783,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:注射室用于门急诊注射针剂药品。患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。"
+    },
+    {
+      "id": "0087-0003",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "33. 注射室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a72e6486bf792bc2c1d79a19c8c0fbdaa8d88c063bedbd1e57a8d4eb93a0d971",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4dd05075f0c44006b683f6e52955bab8",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "注射室装备清单",
+    "table_number": null,
+    "table_purpose": "列出注射室所需家具与设备的名称、数量、规格及备注要求，作为该功能房间装备配置的依据。",
+    "applicability": "适用于医疗建筑门急诊注射室（第33项功能房间）的家具与设备配置；表中仅列出家具类装备，设备类栏目为空。",
+    "headers": {
+      "levels": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "装备清单",
+              "colspan": 2,
+              "note": "表头首列跨两列，表体中拆分为左侧分类列（家具/设备，纵向合并）与右侧装备名称列"
+            },
+            {
+              "text": "数量",
+              "colspan": 1
+            },
+            {
+              "text": "规格",
+              "colspan": 1
+            },
+            {
+              "text": "备注",
+              "colspan": 1
+            }
+          ]
+        }
+      ],
+      "body_columns": [
+        "分类（纵向合并单元格）",
+        "装备名称",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "category_rowspan": 10,
+        "item": "操作台",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "1",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "1",
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（共5行空白，预留填写）"
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "设备分类下全部为空白行（共3行），无填写内容"
+      }
+    ],
+    "units": {
+      "quantity": "件/个（表中未标注单位，按数量计）",
+      "specification": "表中未标注单位；按建筑详图惯例推测为毫米（mm），属推断"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "无跨页续表标识"
+    },
+    "design_knowledge": [
+      "注射室基本家具配置为：操作台1、垃圾桶1、洗手盆1、座椅1、圆凳1，各1件。",
+      "操作台、垃圾桶、洗手盆规格栏为“—”，尺寸根据产品型号确定，不预设固定尺寸。",
+      "座椅规格526×526，要求带靠背、可升降、可移动。",
+      "圆凳规格380，备注为直径。",
+      "表中设备分类为空，说明该房间装备清单以家具为主，未列专用设备。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值526×526与380的单位应为毫米（mm），符合家具尺寸惯例。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "座椅（带靠背、可升降、可移动）与圆凳可能分别供患者与护士使用，但表中未明确使用对象。",
+        "evidence_ids": [
+          "0088-0005",
+          "0087-0005"
+        ]
+      },
+      {
+        "statement": "本表为第33项“注射室”功能房间的配套装备清单，与前一页房间说明属同一房间信息卡。",
+        "evidence_ids": [
+          "0088-0005",
+          "0087-0003",
+          "0087-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格栏未在表内标注单位，526×526与380的单位为推断值。",
+        "evidence_ids": [
+          "0088-0005"
+        ],
+        "region": [
+          0.45,
+          0.36,
+          0.65,
+          0.58
+        ]
+      },
+      {
+        "statement": "家具分类下5行及设备分类下3行为空白，无法确认是预留栏还是内容缺失。",
+        "evidence_ids": [
+          "0088-0005"
+        ],
+        "region": [
+          0.212,
+          0.47,
+          0.816,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "注射室用于门急诊注射针剂药品；患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。",
+        "evidence_ids": [
+          "0087-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单（跨两列）｜数量｜规格｜备注”，表体首列为纵向合并的分类列，含“家具”“设备”两类。",
+        "evidence_ids": [
+          "0088-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "家具行：操作台，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "家具行：垃圾桶，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "家具行：座椅，数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "家具行：圆凳，数量1，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0088-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下另有5行空白行；设备分类下3行全部空白，未填写任何装备。",
+        "evidence_ids": [
+          "0088-0005"
+        ],
+        "region": [
+          0.212,
+          0.47,
+          0.816,
+          0.583
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“33. 注射室”的装备清单（第88页），采用四列表头“装备清单｜数量｜规格｜备注”，表体首列以合并单元格分为“家具”和“设备”两类。家具类配置操作台、垃圾桶、洗手盆、座椅、圆凳各1件：前三项规格为“—”，尺寸根据产品型号确定；座椅规格526×526，要求带靠背、可升降、可移动；圆凳规格380，为直径。设备类栏目全部空白，家具类另留有空白行。规格单位表中未标注，推断为毫米。据前页说明，注射室用于门急诊针剂药品注射，患者自行或在他人帮助下进入，护士按医嘱及规范实施注射治疗。该清单可作为注射室家具选型与配置的设计参考。"
+  }
+}

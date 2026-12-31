@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "d708c29c5393760e1003bd2c4ab4768c388389c4e56cbdc8eb4f0eb49089bb65",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0098-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "title": "早期发展治疗室（含培训）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0098-0004",
+      "page": 98,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.336
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0098-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 256,
+        "sha256": "83c28b9968a48ea2da6f07e36555653be27dc426b5da3dc78f91d509cc0bbfe8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0098.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4e727a473767d24706d2f4cdab6eaddc7db1654455f476347655f6e765aee5e7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0097-0005",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:早期综合发展治疗室包含喂养、感知、言语、运动、依恋等治疗项目，同时需要预留培训教育条件。将心理治疗原理同时应用于多人组中进行团体心理治疗（Group Psychotherapy），通过他们之间的互动和相互影响达到心理治疗目的。通常情况下由一位或两位团体治疗师主持一个小组的治疗。座位不分主次，随意入座，以创造放松的氛围。"
+    },
+    {
+      "id": "0097-0003",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.15,
+        0.122,
+        0.396,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "38. 早期发展治疗室（含培训）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表给出4600×7000、32㎡、净高宜不小于2.8m及地面装修、采光通风要求，是关键尺寸约束；合并表格需增强复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fe1ad02c09de4db98df098bee3b61bc3",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

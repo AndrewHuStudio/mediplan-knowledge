@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "11fa2afa405a1b38f13a564fbeabc889f0447662644dfb4523bf36e45cec51cc",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0055-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1775739653cf81debe1deb74",
+      "title": "新型配置——T型、H型、K型",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0055-0001",
+      "page": 55,
+      "bbox": [
+        0.062,
+        0.18,
+        0.344,
+        0.341
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0055-0001.png",
+        "dpi": 216,
+        "width": 505,
+        "height": 408,
+        "sha256": "8945a0e7e729e93c77a2859856d8d9e2580545be5afee70da7716c411d40e661"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0055.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "7b011b2e729319b91036ea849e98849bf91c8d72dc22133460dc40a7f83a0b99"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0055-0002",
+      "page": 55,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.057,
+        0.352,
+        0.351,
+        0.44
+      ],
+      "origin": "source_transcription",
+      "text": "英国温斯顿的玛格丽特公主医院（Princess Margaret Hospital），鲍威尔和莫亚与卢埃林-戴维斯合作，1953—1966年。在20世纪50年代，英格兰的纽埃德信托基金会（Nuffield Trust）倡导采用科学的医院架构方法，促进了像该医院项目的产生"
+    },
+    {
+      "id": "0055-0005",
+      "page": 55,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.362,
+        0.177,
+        0.965,
+        0.295
+      ],
+      "origin": "source_transcription",
+      "text": "克林汉密尔顿堡医院（Fort Hamilton Veterans Hospital）优点的人。在欧洲，保罗·尼尔森（Paul Nelson）设计的法美纪念医院（Franco-American Memorial hospital）是最早属于这种“宽脚”类型的医院，它位于圣洛（Saint-Lô）（1945—1954年）。1953年，受到纽埃德信托基金关于医院功能和设计研究（Nuffield Provincial Trust's Studies in the Function and Designs of Hospitals）的启发，由鲍威尔（Powell）和莫亚（Moya）以及卢埃林-戴维斯（Llewelyn-Davies Weeks）所设计的玛格丽特公主医院作为英国的实例，在温斯顿运营。 $^{90}$"
+    },
+    {
+      "id": "0055-0006",
+      "page": 55,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.362,
+        0.3,
+        0.965,
+        0.44
+      ],
+      "origin": "source_transcription",
+      "text": "关于门诊部扩张导致病房需求减少的预测使得新的医院类型出现。这种医院类型既能适应变化的环境，又不扩大占地面积。现在大多数人们认为包括患者病房在内的建筑所有部分都不可避免地需要进行重建，这导致他们不得不回归低层医院。位于丹麦的赫维多夫医院（Hvidovre Hospital）是第一个探索低层医院类型结构的实例。低层建筑类型的复现与20世纪60年代的反文化批评（指责高层医院代表的医疗专制方法，并呼吁以患者为中心）的出现以及建筑的结构主义有关。理想情况下，医院结构的规模应该与所处地区的城市结构相协调，但是大多数新医院的建造完全不考虑当地城市背景。"
+    },
+    {
+      "id": "0055-0007",
+      "page": 55,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.362,
+        0.444,
+        0.966,
+        0.563
+      ],
+      "origin": "source_transcription",
+      "text": "阿姆斯特丹的学术医学中心（AMC）是将低层建筑群中经常利用的结构主义方法转化为更大规模建筑的实例。该建筑于1981—1985年间完成，由杜恩杰建筑事务所（Architectengroep Duintjer）与建筑师迪克·范·穆里克（Dick van Mourik）合作设计。建筑师在永久性部分（混凝土结构）、半永久性部分和可能定期更改的元素之间进行了清晰的区分，从而预测建筑在城市历史中的转型与发展。这座建筑与历史名城共有的另一种特点是区分私人和公共部分。后者形成了街道和广场的宽敞组合，可提供购物等城市功能。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "玛格丽特公主医院开幕纪念册封面，属出版宣传性图像，无设计实质内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

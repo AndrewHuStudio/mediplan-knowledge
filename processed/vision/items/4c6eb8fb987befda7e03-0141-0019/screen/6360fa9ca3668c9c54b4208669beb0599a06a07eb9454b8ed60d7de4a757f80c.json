@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "6360fa9ca3668c9c54b4208669beb0599a06a07eb9454b8ed60d7de4a757f80c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0141-0019",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0141-0019",
+      "page": 141,
+      "bbox": [
+        0.456,
+        0.404,
+        0.96,
+        0.686
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0141-0019.png",
+        "dpi": 216,
+        "width": 901,
+        "height": 713,
+        "sha256": "f8d9fee4a3c90ffd08a5400e6b216aa5c81e317b562658c0d34445d54ac25ffe"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0141.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9ef503c92a3c97e0b1862c78e182758b9d8640a9aca935a33699f65bdde0933e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0022",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.36,
+        0.715,
+        0.656,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "的补充。而这些主题组又产生指定区域，如疼痛研究中心、运动中心、设施肿瘤学（与Hoorn的Westfriesgasthuis和Purmerend的Waterlandziekenhuis合作）和心血管中心。医院诊所位于五、六层，阳台则提供患者与外界接触的条件。"
+    },
+    {
+      "id": "0141-0024",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.667,
+        0.715,
+        0.963,
+        0.875
+      ],
+      "origin": "source_transcription",
+      "text": "垂直，且连接两个体量。天窗的设计保证建筑内部采光充足。街道的两端各有一个绿色中庭。而建筑底部则参照附近建筑使用红砖材质。四层悬臂略微向外；诊所用浅灰色的垂直面板装饰。代表Zaans地区历史的木制曲线（标志着二层天窗与室内阳台）结构以及艺术品，有助于创造一个友好、睦邻的形象。"
+    },
+    {
+      "id": "0141-0020",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.053,
+        0.715,
+        0.348,
+        0.751
+      ],
+      "origin": "source_transcription",
+      "text": "科室的真人尺寸模型对精益设计如何结合疗愈环境原理进行了测试实验。"
+    },
+    {
+      "id": "0141-0023",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.36,
+        0.839,
+        0.656,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "梅卡诺（Mecanoo）将方形建筑与矩形体量（以45°角放置）组合；入口大厅将建筑首层与二层分隔，通过林荫大道连接面向城市的广场。两层高的内街与大厅"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "大厅实景清楚呈现天窗采光、二层曲线阳台与开敞楼梯的护理街道空间组织，可补充正文所述采光与连接策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

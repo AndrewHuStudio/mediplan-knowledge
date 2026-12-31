@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "147cc9c21b0febbd2b30f01f8aea786892ed1dd16c6c33322334086332e5bc0d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0129-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "title": "Butaro District Hospital",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0129-0003",
+      "page": 129,
+      "bbox": [
+        0.662,
+        0.404,
+        0.955,
+        0.533
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0129-0003.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 327,
+        "sha256": "13307a6ba8b2ed8658619ae4be0157a01d630de34fce7a27ecd6228ea0cc63ad"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0129.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ecb9dca3f47c80d956d4d780b59127c4c061d4e9aa609a814b4e6c307ba1062e"
+      },
+      "captions": [
+        "从露台上看 | 病房"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0129-0007",
+      "page": 129,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.66,
+        0.714,
+        0.957,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "施充分利用独立体量之间的开放空间，将其中几个体量与人行通道、等候空间进行连接。该医院主要的建筑特色——深色火山石（一种当地的材料）被率先应用在Butaro地方医院的建筑立面上，从而产生精美的纹理感。这种看似无结构、粗糙的石头纹理，是用最少的砂浆堆砌而成。这与整齐的矩形门窗开口、抹灰墙、天花板以及地板形成鲜明的对比。色彩上，火山石材料则是为该建筑营造了明亮的基调。"
+    },
+    {
+      "id": "0129-0006",
+      "page": 129,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.353,
+        0.714,
+        0.651,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "计标准。针对传染病传播媒介的问题，该医院利用大型工业级风扇将先进的自然通风系统与百叶窗集成，增加空气流速，同时增设杀菌紫外线灯。空气质量是院内疾病产生与否的主要因素，因此它必须不断地与室外新鲜空气进行交换。该系统每小时换气12次，达到世界卫生组织的最低标准。此外，整栋建筑在停电时也能正常工作。过分拥挤的走廊会增加感染的风险，因此走廊空间被最小化利用。主要的交通基础设"
+    },
+    {
+      "id": "0129-0004",
+      "page": 129,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.046,
+        0.714,
+        0.342,
+        0.791
+      ],
+      "origin": "source_transcription",
+      "text": "其宗旨是为世界上最贫穷的人提供医疗服务。在Butaro地方医院，卢旺达卫生部于2007年与卫生合作伙伴（PIH）以及克林顿基金会（Clinton Foundation）合作。"
+    },
+    {
+      "id": "0129-0005",
+      "page": 129,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.046,
+        0.797,
+        0.343,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "该医院位于一座曾是军营的高山上，现已被重新设计成医学院的建筑群。医院配有140张病床、一间门诊癌症输液中心、一个为医生与护士提供的居住空间和一个为工作人员、患者及其家属提供的景观空间。医疗卫生与传染预防两方面是该建筑的主要设"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "病房内景显示高侧窗、吊扇与床位排列及护士隔断，直接体现自然通风与采光在病房中的落地方式。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

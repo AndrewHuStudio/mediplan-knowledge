@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.630527+00:00",
+    "elapsed_s": 28.697,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-2213187d-6131-9c64-9b7b-cc2ab864a1ba",
+    "usage": {
+      "prompt_tokens": 10148,
+      "total_tokens": 11955,
+      "completion_tokens": 1807,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3033,
+        "text_tokens": 7115
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 689
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463967083623396e93ae38WknKWHS",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/3c338369daa64c3192be08305f660917",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-2213187d-6131-9c64-9b7b-cc2ab864a1ba\",\"object\":\"chat.completion\",\"created\":1796557602,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item. 18 items S01-S18.\\n\\nS01: drawing, room plan with dimensions, equipment layout. A grade, enhance.\\nS02: table header, merged, simple grid false — header table with 空间类别/房间编码. This is a simple identification card header. Contains room code R1110108. Merged cells but content minimal. Policy: simple table transcription matches thumbnail can skip. But table_structure merged true, reviewed_against_page false. The header is small; content is just category and code. Could grade B skip? Guidance: complex tables with merged cells and professional content -> enhance. Header card is trivial identification info; B with skip? Hmm. The header includes room code which is useful identifier but low design value. I'd say B, skip since fully legible in thumbnail (一般诊疗/装备及环境/房间名称/编码). Actually merged true but content simple and readable. I'll grade B skip with reason readable.\\n\\nActually consider consistency: these header tables (S02, S06, S07, S11, S13, S17) all same structure. They contain room code and classification — minimal design info. Could be C? They carry identification code, not design info. I'd say B skip (legible, identification only). Hmm but C requires clear low-value basis; header card is publication-like metadata. I think B skip is fine: provides room coding/classification, fully legible so skip.\\n\\nS03: 建筑要求 table with net dimensions 3650×6800, area 28, height ≥2.8, finishes, doors/windows. A grade (key indicators/constraints), merged cells -> enhance.\\nS04: 装备清单 furniture/equipment list with quantities and sizes. A, enhance (merged, complex).\\nS05: 机电要求 table with medical gases,弱电, 强电照度, 给排水, 暖通. A, enhance.\\nS06: header card 骨髓移植层流病房, B skip.\\nS07: header card same room 装备及环境, B skip.\\nS08: 建筑要求 4500×7700 area 27, A enhance.\\nS09: 装备清单, A enhance.\\nS10: 机电要求, A enhance.\\nS11: header 核素病房, B skip.\\nS12: drawing plan 核素病房双人 with radiation protection notes, A enhance.\\nS13: header, B skip.\\nS14: 建筑要求 8500×4300 area36, A enhance.\\nS15: 装备清单, A enhance.\\nS16: 机电要求, A enhance.\\nS17: header 单人隔离病房, B skip.\\nS18: drawing plan isolation room with 过渡区 negative pressure, A enhance.\\n\\nNote S08 net size 4500×7700 but area 27 m²? 4.5*7.7=34.65, inconsistent — mention recognition doubt, enhance anyway.\\n\\nWrite JSON.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"监护岛型单床病房平面详图，标注3650×6800开间进深、护理/休息/卫浴分区及床头医疗带、设备位与安装高度，属功能房间详图核心证据，需高清提取尺寸与标注。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别、房间名称、编码R1110108），缩略图文字已完整可读，无额外尺寸或布置信息，无需二次识别。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出净尺寸3650×6800、面积28㎡、净高≥2.8m及装修、门窗等设计约束，含合并单元格表头，需高清复核指标。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备装备清单含数量与规格（病床900×2100、床头柜450×600、U形帘轨输液轨等），为装备配置关键数据，合并单元格需高清提取。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表列医疗气体、弱电接口数量、照度100lx/色温3300~5300K、插座与给排水暖通参数，属关键机电指标，合并表头需复核。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"骨髓移植层流病房信息卡表头，仅空间类别与编码R1120404，缩略图已可完整核对，无实质设计数据。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"同房间装备及环境页表头，内容与S06重复且文字清晰可读，仅编码识别信息，无需再加工。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"层流病房建筑要求表载净尺寸4500×7700、面积27㎡、净高≥2.8m及门窗装修要求，尺寸与面积存在疑点，需高清复核。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"层流病房装备清单含病床900×2100、床头柜500×500×700（宜圆角）、输液吊轨及卫浴配置，属装备配置核心表，合并单元格需提取。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"层流病房机电要求表给出气体终端、弱电接口数量、照度与色温、插座11个、温湿度及机械排风净化要求，为关键设计约束，需高清复核。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"核素病房（双人）信息卡表头，仅类别与编码R1120603，缩略图文字完整可核对，无尺寸或布置信息。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"核素病房双人平面详图，标注4300×8500、双护理区与卫浴分区、下水管路防护及防护门、电视安装高度等防辐射布置要点，需高清提取。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"核素病房装备及环境页表头，与S11内容重复且清晰可读，仅识别性信息，可跳过。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"核素病房建筑要求表载净尺寸8500×4300、面积36㎡、净高≥2.6m及装修隐私要求，属关键尺寸约束，合并表头需高清复核。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"核素病房装备清单列双床、L形帘轨、治疗带600×500×950及洗手盆配件等数量规格，为装备配置依据，需高清提取合并单元格内容。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"核素病房机电要求表含气体终端各2、照度300lx、插座11、温湿度18~26℃及优先自然通风等指标，属关键机电约束，需复核。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"单人隔离病房信息卡表头，仅空间类别与编码R1120705，缩略图文字已完整可读，无设计数据。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"单人隔离病房平面详图，标4350×8100总尺寸及护理区23.5㎡、过渡区6.5㎡、卫浴4㎡，含室内负压、气密隔断与医护洗手盆等隔离流线要点，需高清提取。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10148,\"total_tokens\":11955,\"completion_tokens\":1807,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":3033,\"text_tokens\":7115},\"completion_tokens_details\":{\"reasoning_tokens\":689}}}",
+  "prompt_hash": "1c9de2d9ec17785a14f29969d8f618c685669ad03931b6d31e23940056701ee2",
+  "request_model": "qwen4-max"
+}

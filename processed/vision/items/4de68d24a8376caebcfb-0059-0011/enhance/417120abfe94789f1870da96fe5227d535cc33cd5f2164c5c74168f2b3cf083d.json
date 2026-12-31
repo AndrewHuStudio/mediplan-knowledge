@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "signature": "417120abfe94789f1870da96fe5227d535cc33cd5f2164c5c74168f2b3cf083d",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:41:43+00:00",
+  "id": "4de68d24a8376caebcfb-0059-0011",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "5bbbc34cd06fdd999a35a24d",
+      "title": "6.4.1",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0059-0011",
+      "page": 59,
+      "bbox": [
+        0.166,
+        0.709,
+        0.866,
+        0.884
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0059-0011.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 296,
+        "sha256": "91245e0828fd2e306c2d592ebebe8a3ffe0246cc3c907d71d09a60b62385052e"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0059.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "188307b8f4db80ab02d11f6e8c0040f094c6388b023c2edc61044cee2b1fbae8"
+      },
+      "captions": [
+        "表 6.4.1 医院生活热水(60℃)用水量定额"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0060-0001",
+      "page": 60,
+      "bbox": [
+        0.139,
+        0.141,
+        0.842,
+        0.287
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0060-0001.png",
+        "dpi": 144,
+        "width": 838,
+        "height": 247,
+        "sha256": "1eee5915cb4f43d73ceadf870463b5311ae23681806eb284267a02a34a3c1b68"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0060.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "f8b11b9bb817875b204254bbc349ce9eeadb7072e9863ab5f501f78de0606846"
+      },
+      "captions": [
+        "续表6.4.1"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0059-0008",
+      "page": 59,
+      "bbox": [
+        0.161,
+        0.498,
+        0.868,
+        0.572
+      ],
+      "origin": "source_transcription",
+      "text": "6.4.1 医院生活热水设计用水量定额应根据当地冷水用水量和用水构成等经计算确定,当无用水构成时,用水量定额及其计算温度,应符合下列要求:"
+    },
+    {
+      "id": "0059-0009",
+      "page": 59,
+      "bbox": [
+        0.163,
+        0.578,
+        0.867,
+        0.625
+      ],
+      "origin": "source_transcription",
+      "text": "1 医院生活热水用水量定额宜符合表 6.4.1 的规定,医疗用水应根据工艺确定;"
+    },
+    {
+      "id": "0059-0010",
+      "page": 59,
+      "bbox": [
+        0.161,
+        0.631,
+        0.868,
+        0.679
+      ],
+      "origin": "source_transcription",
+      "text": "2 医疗用热水温度应根据工艺确定,其他用途的热水水温宜按  $60^{\\circ}$ C 设计。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null,
+    "linked_pages": 2
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8d9177e7cd856d387654de617d76c6f49c8469e07ae4f35184022c0432323f4c",
+  "model": "qwen4-max",
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "398178da01a666dc94b7baa8b91e56e710c5b6688e7f9cffed7cdc82c4d3fbb9"
+  },
+  "receipt": "receipts/fcbba5015e3b4a28a76f83d031ff0f28/328d15a690054f1d8ce6e5bfa3b7e171",
+  "format_repaired": false,
+  "status": "needs_review",
+  "reason": "invalid_text_facts_evidence",
+  "knowledge": null
+}

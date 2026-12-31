@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T13:16:22.446059+00:00",
+    "elapsed_s": 19.244,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-d41815af-95a5-917c-ba7b-8f7edebbe4ae",
+    "usage": {
+      "prompt_tokens": 1605,
+      "total_tokens": 3516,
+      "completion_tokens": 1911,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "image_tokens": 308,
+        "text_tokens": 1297
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 168
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120613162378542895996e93ae3TXc4QpdD",
+    "request": "receipts/f40bf54305f146e78eb903805e34a33c/93b4f5f47521422f96db5581549ed106",
+    "stage": "enhance",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-d41815af-95a5-917c-ba7b-8f7edebbe4ae\",\"object\":\"chat.completion\",\"created\":1796562985,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me parse the table image. Columns: 建筑要求 | 规格. Rows: 净尺寸 (merged, two sub-rows): 开间×进深:2000×3000; 面积:6 m²，高度:不小于2.6 m. 装修 (merged two rows): 墙地面材料应便于清扫、擦洗，不污染环境; 顶棚应采用吸声材料. 门窗: —. 安全私密: 房间内有清洁要求.\\n\\nNote the last row label appears \\\"安全私密\\\" (likely 安全私密). Units mm implied for 2000×3000.\\n\\nAssociated text: 说明 for 储镜室, title 70. 储镜室.\\n\\nBuild JSON with required fields plus evidence arrays.\",\"content\":\"{\\n  \\\"table_title\\\": \\\"储镜室建筑要求表\\\",\\n  \\\"table_number\\\": null,\\n  \\\"table_purpose\\\": \\\"规定内镜储镜室的净尺寸、装修、门窗及安全私密等建筑要求与规格指标\\\",\\n  \\\"applicability\\\": \\\"医疗建筑内镜中心储镜室（内镜存放房间），房间编号70；应邻近内镜洗消室设置\\\",\\n  \\\"headers\\\": [\\n    {\\n      \\\"level\\\": 1,\\n      \\\"cells\\\": [\\n        {\\\"text\\\": \\\"建筑要求\\\", \\\"col_span\\\": 1, \\\"row_span\\\": 1},\\n        {\\\"text\\\": \\\"规格\\\", \\\"col_span\\\": 1, \\\"row_span\\\": 1}\\n      ]\\n    }\\n  ],\\n  \\\"rows\\\": [\\n    {\\n      \\\"row_label\\\": \\\"净尺寸\\\",\\n      \\\"row_label_row_span\\\": 2,\\n      \\\"cells\\\": [\\n        {\\\"text\\\": \\\"开间×进深：2000×3000\\\", \\\"unit\\\": \\\"mm（图中未标注单位，按惯例推断）\\\"},\\n        {\\\"text\\\": \\\"面积：6 m²，高度：不小于2.6 m\\\", \\\"unit\\\": \\\"m²；m\\\"}\\n      ]\\n    },\\n    {\\n      \\\"row_label\\\": \\\"装修\\\",\\n      \\\"row_label_row_span\\\": 2,\\n      \\\"cells\\\": [\\n        {\\\"text\\\": \\\"墙地面材料应便于清扫、擦洗，不污染环境\\\", \\\"unit\\\": null},\\n        {\\\"text\\\": \\\"顶棚应采用吸声材料\\\", \\\"unit\\\": null}\\n      ]\\n    },\\n    {\\n      \\\"row_label\\\": \\\"门窗\\\",\\n      \\\"row_label_row_span\\\": 1,\\n      \\\"cells\\\": [\\n        {\\\"text\\\": \\\"—\\\", \\\"unit\\\": null}\\n      ]\\n    },\\n    {\\n      \\\"row_label\\\": \\\"安全私密\\\",\\n      \\\"row_label_row_span\\\": 1,\\n      \\\"cells\\\": [\\n        {\\\"text\\\": \\\"房间内有清洁要求\\\", \\\"unit\\\": null}\\n      ]\\n    }\\n  ],\\n  \\\"units\\\": {\\n    \\\"开间×进深\\\": \\\"mm（推断，原表未标注）\\\",\\n    \\\"面积\\\": \\\"m²\\\",\\n    \\\"高度\\\": \\\"m\\\"\\n  },\\n  \\\"footnotes\\\": [],\\n  \\\"continuation\\\": {\\n    \\\"is_continuation\\\": false,\\n    \\\"note\\\": null\\n  },\\n  \\\"design_knowledge\\\": [\\n    \\\"储镜室净尺寸推荐开间×进深2000×3000，面积6 m²，净高不小于2.6 m。\\\",\\n    \\\"墙面、地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。\\\",\\n    \\\"门窗栏为“—”，未提出专门要求。\\\",\\n    \\\"安全私密要求为房间内有清洁要求。\\\",\\n    \\\"储镜室用于存放内镜，内设清洁储镜柜，应邻近内镜洗消室设置。\\\"\\n  ],\\n  \\\"inferences\\\": [\\n    {\\n      \\\"statement\\\": \\\"开间×进深“2000×3000”未标单位，结合面积6 m²可推断单位为mm（2.0 m×3.0 m=6 m²），与表面积指标自洽。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"]\\n    },\\n    {\\n      \\\"statement\\\": \\\"本表为“70. 储镜室”房间信息卡的建筑要求部分，位于该房间说明页（165页）之后的166页。\\\",\\n      \\\"evidence_ids\\\": [\\\"0165-0003\\\", \\\"0165-0005\\\", \\\"0166-0004\\\"]\\n    }\\n  ],\\n  \\\"uncertain_items\\\": [\\n    {\\n      \\\"statement\\\": \\\"末行行首文字识别为“安全私密”，原图字形略模糊，可能为“安全私密”类栏目名称，需以原书为准。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.32, 0.32, 0.35]\\n    },\\n    {\\n      \\\"statement\\\": \\\"开间×进深数值未在图中标注单位，mm为推断值。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.32, 0.255, 0.816, 0.285]\\n    }\\n  ],\\n  \\\"image_facts\\\": [\\n    {\\n      \\\"statement\\\": \\\"表头两列：左列“建筑要求”，右列“规格”。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.233, 0.816, 0.26]\\n    },\\n    {\\n      \\\"statement\\\": \\\"“净尺寸”行（合并两子行）：开间×进深：2000×3000；面积：6 m²，高度：不小于2.6 m。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.255, 0.816, 0.30]\\n    },\\n    {\\n      \\\"statement\\\": \\\"“装修”行（合并两子行）：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.285, 0.816, 0.325]\\n    },\\n    {\\n      \\\"statement\\\": \\\"“门窗”行规格栏为“—”。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.315, 0.816, 0.335]\\n    },\\n    {\\n      \\\"statement\\\": \\\"“安全私密”行规格栏为“房间内有清洁要求”。\\\",\\n      \\\"evidence_ids\\\": [\\\"0166-0004\\\"],\\n      \\\"region\\\": [0.212, 0.33, 0.816, 0.35]\\n    }\\n  ],\\n  \\\"text_facts\\\": [\\n    {\\n      \\\"statement\\\": \\\"说明：内镜储镜室用于存放内镜。内部设置清洁储镜柜，应邻近内镜洗消室设置。\\\",\\n      \\\"evidence_ids\\\": [\\\"0165-0005\\\"]\\n    },\\n    {\\n      \\\"statement\\\": \\\"房间条目编号与名称为“70. 储镜室”。\\\",\\n      \\\"evidence_ids\\\": [\\\"0165-0003\\\"]\\n    }\\n  ],\\n  \\\"semantic_summary\\\": \\\"本表为《医疗功能房间详图3》中“70. 储镜室”的建筑要求表（166页），两列结构为“建筑要求—规格”。净尺寸：开间×进深2000×3000（单位未标注，推断为mm），面积6 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗栏为“—”；安全私密栏要求房间内有清洁要求。据165页说明，内镜储镜室用于存放内镜，内部设置清洁储镜柜，应邻近内镜洗消室设置。该表可作为内镜中心储镜室面积、净高与装修做法的设计参考。\\\"\\n}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":1605,\"total_tokens\":3516,\"completion_tokens\":1911,\"prompt_tokens_details\":{\"cached_tokens\":768,\"image_tokens\":308,\"text_tokens\":1297},\"completion_tokens_details\":{\"reasoning_tokens\":168}}}",
+  "prompt_hash": "dae029082576c6a996457003f8de943dae962091cdae996e2e7b0abed89ba4ce",
+  "request_model": "qwen4-max"
+}

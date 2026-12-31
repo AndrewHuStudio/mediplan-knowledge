@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:08.361916+00:00",
+    "elapsed_s": 32.024,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-00a16c8d-c44d-921b-950c-8c3d361e2255",
+    "usage": {
+      "prompt_tokens": 9242,
+      "total_tokens": 11131,
+      "completion_tokens": 1889,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2897,
+        "text_tokens": 6345
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 794
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611480737379988496e93ae3zn1FUoJ1",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aa3c117c616e4ea5a4f2c76ac9226f0e",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-00a16c8d-c44d-921b-950c-8c3d361e2255\",\"object\":\"chat.completion\",\"created\":1796557695,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to grade 18 items. Let me think about each.\\n\\nS01: PCR实验室建筑要求表，含净尺寸15150×8600、面积130m²、高度不小于2.6m等关键指标。merged=true, not reviewed. A级（承载关键尺寸约束），enhance. Though small table, merged cells and unreviewed → enhance per rules (复杂表头/合并单元格且有专业内容). Yes A enhance.\\n\\nS02: 装备清单大表，家具设备含尺寸功率，merged, continuation false. A级装备清单关键指标 → enhance.\\n\\nS03: 续表表头，空间类别/房间名称/房间编码，信息量低但含房间编码R4020405，属识别性信息，非设计约束。可判 B? 这是简单表头，转录完整可读。Grade B skip? Rules: C级主要包括普通外观、装饰、出版信息。表头卡片含房间编码分类，属于辅助信息，B级 skip 因简单且已完整转录。我倾向 B skip（简单表头，缩略图清晰可读，无复杂内容）。但merged=true continuation=true... 规则说带跨页、合并单元格且有专业内容的表格应enhance。表头专业内容少（仅编码分类）。可 skip B。为一致性，S03,S06,S08,S12,S15 都是表头卡片，给 B skip。\\n\\nS04: 续装备清单小表（UPS电源、光度仪、紧急喷淋各1），merged，简单但含设备配置。B级? 装备清单属A优先。内容小但为装备清单续表，含安全设施紧急喷淋。给 A enhance? 图清晰简单3行。规则：简单表格完整转录与缩略图可对上时可skip，但simple_table_transcription=null 表示未核对。merged=true → enhance。给 B enhance 或 A enhance。我选 A enhance（装备清单，含紧急喷淋安全配置）。嗯，其实价值中等，B enhance 更合理？装备清单是policy优先覆盖，A。给A enhance。\\n\\nS05: 机电要求表，含照度500lx、色温、插座77、上下水9、温湿度、独立机械排风等关键指标 → A enhance.\\n\\nS06: 表头卡片 放射免疫分析室 → B skip.\\n\\nS07: 平面布局图带尺寸设备布置 → A enhance.\\n\\nS08: 表头 → B skip.\\n\\nS09: 建筑要求 3850×6100 23m² → A enhance.\\n\\nS10: 装备清单 → A enhance.\\n\\nS11: 机电要求 → A enhance.\\n\\nS12: 表头 PI → B skip.\\n\\nS13: 平面图 80m² 10000×8000 带布置说明 → A enhance.\\n\\nS14: 图例 legend → B? 图例说明符号，辅助理解图纸，B skip（简单清晰，符号含义已可读）。或 C? 图例有实质设计信息辅助（符号定义），B skip 合理。\\n\\nS15: 表头 → B skip.\\n\\nS16: 建筑要求 13000×6000 78m²（注意与图10000×8000=80m²不一致，疑点）→ A enhance 复核。\\n\\nS17: 装备清单 → A enhance.\\n\\nS18: 机电要求 → A enhance.\\n\\nWrite reasons concise.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"PCR实验室建筑要求表给出净尺寸15150×8600、面积130㎡、净高≥2.6m及装修洁净约束，属关键设计指标；含合并单元格且未与页面核对，需高清复核。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"完整装备清单含家具设备数量、规格尺寸与功率/质量/洁净度等参数（如生物安全柜、超净台、PCR仪），是装备配置核心证据；多列合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为续表表头（空间类别、房间名称、房间编码R4020405），缩略图文字清晰完整，无额外尺寸或工艺信息，无需二次识别。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单续表补充UPS电源、光度仪、紧急喷淋等安全与保障设备配置，属房间装备关键项；合并单元格表未核对，需高清确认数量。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度500lx、色温3300~5300K、插座77个、上下水9处及独立机械排风与净化联动等硬性指标；复杂合并表头需高清复核。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"房间信息卡表头，仅空间类别与编码R4020409，图像清晰、转录可对应，无实质设计参数。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"放射免疫分析室平面详图标注3850×6100、16㎡/7㎡分区、分析仪与冰箱工作站布置及插座高度，是功能布局与尺寸的直接证据。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"续页表头卡片，仅重复房间名称与编码，缩略图完整可读，不含尺寸或装备信息。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3850×6100、23㎡、净高≥2.6m及吸声顶棚、非通视窗等约束，与平面图互证；合并单元格需高清核对。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单含诊桌、洗手盆500×450×800、工作站600×500×950、分析仪5台等配置与规格，支撑房间装备设计；复杂表头需提取。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求含网络接口7、插座12、照度500lx、上下水1及机械排风达标排放、新风量要求，属放射免疫室关键机电约束，需高清复核合并表。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"PI实验室信息卡表头，仅类别与编码R4020412，图像清晰无复杂内容，可跳过二次识别。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"PI实验室平面详图标注10000×8000、80㎡、中央台与生物安全柜布置、插座间距及AGV预留、隔墙与机电管线策略，功能拓扑与尺寸信息丰富。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图例说明电源插座、呼叫、地漏、感应龙头等符号含义，辅助读图但符号与文字在缩略图中已清晰完整，无需再识别。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"续页表头卡片，仅房间名称与编码，转录与缩略图一致，无设计参数。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表列13000×6000、78㎡，与平面图10000×8000、80㎡存在出入，且含吸声顶棚与采光通风约束，需高清复核尺寸数据。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"PI实验室家具设备清单给出边台3、中央台2、圆凳14、生物安全柜4、紧急洗眼器2、电冰箱4等配置数量，是装备布置依据；合并表需高清提取。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求含网络接口29、插座50、照度500lx、上下水2及机械排风高空排放、补风量大于80%排风量等关键约束，复杂合并表头需复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9242,\"total_tokens\":11131,\"completion_tokens\":1889,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2897,\"text_tokens\":6345},\"completion_tokens_details\":{\"reasoning_tokens\":794}}}",
+  "prompt_hash": "00117e6e00ef0e6562e9a8a0bdecf550be77cc17de5661f5c9278f4824e0e739",
+  "request_model": "qwen4-max"
+}

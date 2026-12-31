@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "42f0cd97f5af683320c0afa1a3340a72e6e269222108871debd320cd16892382",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0096-0005",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "ba0bbb37ca61764771304086",
+      "title": "11.0.3",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0096-0005",
+      "page": 96,
+      "bbox": [
+        0.136,
+        0.465,
+        0.837,
+        0.552
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0096-0005.png",
+        "dpi": 144,
+        "width": 836,
+        "height": 148,
+        "sha256": "ad2fe840cdcd4704ea9d079640f30f6e2d212488ee5364566afec9d4d189d420"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0096.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "acace1dcc55f4dc694a52343d6dbb7fa587960df70d960e724e2427cb14b10bb"
+      },
+      "captions": [
+        "表 11.0.3 蒸汽供应压力"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0096-0004",
+      "page": 96,
+      "unit_id": "ba0bbb37ca61764771304086",
+      "bbox": [
+        0.134,
+        0.415,
+        0.664,
+        0.436
+      ],
+      "origin": "source_transcription",
+      "text": "11.0.3 蒸汽供应压力应符合表 11.0.3 的规定。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 蒸汽供应压力(MPa) | 使用场所 |\n| --- | --- |\n| 0.3~0.8 | 中心(消毒)供应室、厨房、洗衣房、配餐间、污洗间等 |\n| 0.3 | 空气加湿等 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "蒸汽供应压力与使用场所对应关系属设备系统设计约束；两行简单表格转录与缩略图完全对应，可直接沿用。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

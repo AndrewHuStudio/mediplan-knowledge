@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "signature": "b4bccd35a027a998186dd5d63a8b8f9260ebd1b394fe5ee7edf67ec370715ead",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:59:56+00:00",
+  "id": "821f3359ce1a56bb527e-0076-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "title": "患者活动室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0076-0004",
+      "page": 76,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0076-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "afd998669f1463aa1e21cf03bcb46a52137a12024e92c62cf0f4e6faa05bc7e3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0076.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f217caf5f5be62f60ddf9b2bb2e38bbbce10f5723ee06ef4d57bb47f4e3273cc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0075-0005",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.205,
+        0.23,
+        0.807,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:患者活动室是病房区患者活动、交流谈话、餐饮休息的场所。需设置活动区、营养站(餐饮)、报刊架、电视等家具设施。房间内设置长桌以满足餐饮、游戏、治疗功能，区域内需做无障碍设置。"
+    },
+    {
+      "id": "0075-0003",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "27. 患者活动室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e1383e45f5ac486ff0dd51b867dc501e67e6a7759b33aafd7f5af2c05ef60f91",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1c32b7d1997248709fc801cf6783799b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "患者活动室建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式规定患者活动室的净尺寸、装修、门窗、安全私密等建筑设计要求",
+    "applicability": "医疗建筑病房区患者活动室（患者活动、交流谈话、餐饮休息场所）；本表为图册房间详图中的建筑要求条目，非强制性规范条文",
+    "headers": {
+      "level_1": [
+        "建筑要求",
+        "规格"
+      ],
+      "level_2": [],
+      "structure_notes": "两列表格；左列为建筑要求类别，右列为对应规格。左列“净尺寸”“装修”为纵向合并单元格，各对应右列两行内容；“门窗”“安全私密”各对应一行。"
+    },
+    "rows": [
+      {
+        "row_id": "r1",
+        "category": "净尺寸",
+        "merged_category": true,
+        "items": [
+          {
+            "item": "开间×进深",
+            "value": "8000×3500",
+            "unit": null,
+            "unit_note": "原表未标注单位，按建筑制图惯例应为mm",
+            "constraint": null
+          },
+          {
+            "item": "面积",
+            "value": "28",
+            "unit": "m²",
+            "constraint": null
+          },
+          {
+            "item": "高度",
+            "value": "不小于2.6",
+            "unit": "m",
+            "constraint": "不小于"
+          }
+        ]
+      },
+      {
+        "row_id": "r2",
+        "category": "装修",
+        "merged_category": true,
+        "items": [
+          {
+            "item": "墙地面材料",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境，防滑",
+            "unit": null,
+            "constraint": "应"
+          },
+          {
+            "item": "顶棚",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "r3",
+        "category": "门窗",
+        "merged_category": false,
+        "items": [
+          {
+            "item": "门窗",
+            "value": "—",
+            "unit": null,
+            "constraint": null,
+            "note": "原表以破折号“—”填写，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "row_id": "r4",
+        "category": "安全私密",
+        "merged_category": false,
+        "items": [
+          {
+            "item": "安全私密",
+            "value": "—",
+            "unit": null,
+            "constraint": null,
+            "note": "原表以破折号“—”填写，未给出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "未标注（推断为mm）"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图像仅截取“建筑要求”部分表格，同页可能存在其他分区（如家具设备）但本证据未提供"
+    },
+    "design_knowledge": [
+      "患者活动室推荐净开间×进深为8000×3500，对应面积28 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗，不污染环境，并防滑。",
+      "顶棚应采用吸声材料，以控制活动室噪声。",
+      "门窗、安全私密两项在本表中未提出专门要求（填“—”）。",
+      "据关联正文，患者活动室承担病房区患者活动、交流谈话、餐饮休息功能，需设活动区、营养站（餐饮）、报刊架、电视等设施，设长桌满足餐饮、游戏、治疗功能，区域内需做无障碍设置。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“8000×3500”未注单位，按建筑尺寸标注惯例推断为mm；8.0 m×3.5 m=28 m²，与表中面积28 m²一致，可交叉验证。",
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”推断指室内净高（该行归于“净尺寸”类别下）。",
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密填“—”，推断为该图册对本房间此两项无特殊专门要求，而非遗漏；仍须满足通用规范。",
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料与活动室兼作交流、餐饮、游戏等多人聚集功能相适应，属声学控制措施。",
+        "evidence_ids": [
+          "0076-0004",
+          "0075-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图像内未见表格编号与表题，表名依所属房间单元“患者活动室”及表头内容命名。",
+        "evidence_ids": [
+          "0076-0004",
+          "0075-0003"
+        ]
+      },
+      {
+        "statement": "开间×进深数值单位未在表中标注，mm为推断值。",
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "本表是否为整页要求表的一部分（如另有家具/设备分区）无法从所给裁剪区域确认。",
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左列合并单元格）规格为“开间×进深：8000×3500”。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二条规格为“面积：28 m²，高度：不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（左列合并单元格）规格第一条为“墙地面材料应便于清扫、擦洗，不污染环境，防滑”。",
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二条规格为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏填写为“—”。",
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.348
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏填写为“—”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0076-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：患者活动室是病房区患者活动、交流谈话、餐饮休息的场所；需设置活动区、营养站（餐饮）、报刊架、电视等家具设施；房间内设置长桌以满足餐饮、游戏、治疗功能，区域内需做无障碍设置。",
+        "evidence_ids": [
+          "0075-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑图册中“27. 患者活动室”房间详图第76页的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为合并单元格。净尺寸：开间×进深8000×3500（单位未标注，推断为mm），面积28 m²，高度不小于2.6 m（推断为净高）；装修：墙地面材料应便于清扫、擦洗、不污染环境、防滑，顶棚应采用吸声材料；门窗与安全私密两项均填“—”，推断为无专门要求。关联正文（第75页）说明该房间为病房区患者活动、交流谈话、餐饮休息场所，需设活动区、营养站、报刊架、电视及满足餐饮、游戏、治疗的长桌，并需做无障碍设置。表中8000×3500与28 m²可相互校核（推断）。表内未见编号与表题，是否存在其他分区续表无法确认。"
+  }
+}

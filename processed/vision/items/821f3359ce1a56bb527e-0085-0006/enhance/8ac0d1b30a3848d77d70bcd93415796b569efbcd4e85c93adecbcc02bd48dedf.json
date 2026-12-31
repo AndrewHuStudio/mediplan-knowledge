@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "signature": "8ac0d1b30a3848d77d70bcd93415796b569efbcd4e85c93adecbcc02bd48dedf",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:16+00:00",
+  "id": "821f3359ce1a56bb527e-0085-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "48759b13a72815e671eaefa1",
+      "title": "高活性注射室（给药室）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0085-0006",
+      "page": 85,
+      "bbox": [
+        0.154,
+        0.306,
+        0.8,
+        0.786
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0085-0006.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1189,
+        "sha256": "ea9301838199bed9ad641dc645d0070d7ce7296ee7838445de4efdd36d6c8e31"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0085.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6dea8b00b5f33d24286a4533fc988be6079ed471e010132fff16b0aed0dd1ee1"
+      },
+      "captions": [
+        "高活性注射室(给药室)平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0085-0005",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.205,
+        0.23,
+        0.797,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:在核医学诊疗中，将放射性核素及其标记化合物通过注射方式引入人体。使用放射性同位素标记的药物，对某种物质进行定性或者定量的分析，以测定患者体内是否有某种物质或者某种物质的多少，提示是否可能患有某种疾病。"
+    },
+    {
+      "id": "0085-0007",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.313,
+        0.849,
+        0.625,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "图例:电源插座 呼叫 电话 地漏"
+    },
+    {
+      "id": "0085-0008",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.361,
+        0.867,
+        0.622,
+        0.882
+      ],
+      "origin": "source_transcription",
+      "text": "感应龙头 电视 观片灯 网络"
+    },
+    {
+      "id": "0085-0003",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.15,
+        0.122,
+        0.379,
+        0.14
+      ],
+      "origin": "source_transcription",
+      "text": "32. 高活性注射室（给药室）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "43e22dfccfd0ae4a84194415b475265ec44283907876dee7ba361ae408f05cac",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/e1ee9b46108645d2b91323b66239a6f8",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_image_facts_evidence",
+  "knowledge": null
+}

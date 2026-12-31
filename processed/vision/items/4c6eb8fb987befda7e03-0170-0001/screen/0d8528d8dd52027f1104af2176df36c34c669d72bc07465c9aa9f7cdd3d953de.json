@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "0d8528d8dd52027f1104af2176df36c34c669d72bc07465c9aa9f7cdd3d953de",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0170-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0170-0001",
+      "page": 170,
+      "bbox": [
+        0.033,
+        0.062,
+        0.615,
+        0.376
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0170-0001.png",
+        "dpi": 216,
+        "width": 1041,
+        "height": 794,
+        "sha256": "71f93ef23034bbd641332b95c22bf13cee148280378effcd3b6b580bd3023fee"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0170.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1877747ea0bc62adb0c9bcebee4e5ca3ef9e5b71ff9d59605ece4c4dad4dd8ad"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0170-0002",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.646,
+        0.065,
+        0.676,
+        0.077
+      ],
+      "origin": "source_transcription",
+      "text": "剖面"
+    },
+    {
+      "id": "0170-0007",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.033,
+        0.713,
+        0.326,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "伊曼纽尔医疗中心的兰德尔儿童医院  \nandall Children's Hospital at Legacy Emanuel"
+    },
+    {
+      "id": "0170-0009",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.34,
+        0.716,
+        0.509,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 ZGF Architects"
+    },
+    {
+      "id": "0170-0014",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.646,
+        0.703,
+        0.942,
+        0.841
+      ],
+      "origin": "source_transcription",
+      "text": "艺术的运用是理解兰德尔儿童医院的关键。伊曼纽尔医疗中心（Emanuel Medical Center）的儿科服务以前分散在城市各处，现整合于一幢9层建筑。ZGF建筑事务所（Zimmer Gunsul Frasca，ZGF）从项目早期便参与其中，而且积极参与设计标准的制定。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带色彩图例（临床、临床支持、生活设施、办公、结构、花园）与楼层编号的剖面，清晰表达竖向功能分区与屋顶花园位置，需高清提取各层功能对应关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

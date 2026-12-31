@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "741cccfea966fc74665c6a104501c08e5d83c3f22b4ea1f0d183b99299dd2747",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:40+00:00",
+  "id": "821f3359ce1a56bb527e-0116-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "title": "语言治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0116-0003",
+      "page": 116,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0116-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "78a016c130590e79c1ab9fc38ea718bf4da2d28942fdeadd2aa28689fe83bdcc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0116.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e475438455faecd53e84cd4b702f67fb3c7fd0e575eb0b537bd3979d56d2c9b2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0115-0005",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.205,
+        0.231,
+        0.785,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:语言治疗室是言语治疗专业人员对各类言语障碍者进行治疗或矫治的场所。其内容包括对各种言语障碍进行评定、诊断、治疗和研究，对象是存在各类言语障碍的成人和儿童。"
+    },
+    {
+      "id": "0115-0003",
+      "page": 115,
+      "unit_id": "b0c225f932a162a12a09bd68",
+      "bbox": [
+        0.15,
+        0.123,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "47. 语言治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "装备及环境页眉表，仅房间名称编码，无设计数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/796a536404b84f739a812a748caab104",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

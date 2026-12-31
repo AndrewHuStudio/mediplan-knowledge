@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "01811f8795b9cf05790d1899b174fe0343c22eea55bd5b4c735241bfdff432fe",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:48+00:00",
+  "id": "4c6eb8fb987befda7e03-0069-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "title": "医院内外的公共空间:街道、广场、庭院、候诊区、医疗花园",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0069-0006",
+      "page": 69,
+      "bbox": [
+        0.364,
+        0.197,
+        0.96,
+        0.521
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0069-0006.png",
+        "dpi": 216,
+        "width": 1065,
+        "height": 819,
+        "sha256": "b7f60b617883199e4bf77e014de0cc13622f64a2cf3e5b4ccb68429fa7878616"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0069.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "727b43fa247526635abb6cdee936e6f20143f6752fc9a45efa2c6cabfb351e33"
+      },
+      "captions": [
+        "FIG. 14. The visual form of Los Angeles as seen in the field"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0069-0003",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.053,
+        0.481,
+        0.348,
+        0.525
+      ],
+      "origin": "source_transcription",
+      "text": "洛杉矶的视觉形式，凯文·林奇著《城市意象》中的插图，该书首次出版于1960年，解释了寻路的基本因素"
+    },
+    {
+      "id": "0069-0007",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.549,
+        0.964,
+        0.709
+      ],
+      "origin": "source_transcription",
+      "text": "城市和医院有一个共同特点，就是参观者无法一眼就能确定如何到达目的地。通常情况下，由一个医院的主入口分流出不同路线分支。所有的走廊看起来都一样，带有许多医疗部门复杂名称的标识也让搜索目的地变得更加复杂。病人们在这样的医疗空间中漫步会增加更多的压力和刺激。实际上，基于循证设计的思想启发而得到的研究表明，这种找路问题的代价会非常高。因为患者和访客有权向工作人员询问方向，工作人员的精力则会从他们的工作中转移。克雷格·齐姆林（Craig Zimring）发现亚特兰大一家拥有300张床位医院的工作人员每年需花费4500小时处理这些问题，导致损失了22万美元。 $^{106}$"
+    },
+    {
+      "id": "0069-0008",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.714,
+        0.964,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "建筑中合理的物流规划是便于找到指定位置的基础。明确的分区规划和布局对人们了解他们所处位置以及如何到达目的地至关重要。此外，各区域拥有清晰识别的特征、标识系统、数字应用程序等为空间识别提供了补充。这些方面可能非常有用，但它们永远无法弥补混乱现象，也依然让人难以理解整体布局。人们如何识别地方？这个问题的答案所需的理论基础可以从凯文·林奇的开创性著作《城市意象》中找到。虽然他主要撰写关于城市的文章，但他的研究结果也适用于医院等大型多样化建筑。"
+    },
+    {
+      "id": "0069-0004",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.054,
+        0.702,
+        0.349,
+        0.745
+      ],
+      "origin": "source_transcription",
+      "text": "印度班加罗尔（Bangalore）的维多利亚和瓦尼维拉斯（Victoria and Vani Vilas）总医院，1935年。象形图和标牌系统"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "林奇《城市意象》洛杉矶视觉形式图，含路径/边缘/节点/区域/地标中文图例，是寻路设计理论框架图，图例与标注细小需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f5c7f946d8104c9d82f7d86906ebca3f",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

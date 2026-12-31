@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "32d6243f9c41819fff3405ef829acfcda4349b77ea85d983dad534fb06a41bbb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0112-0012",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0112-0012",
+      "page": 112,
+      "bbox": [
+        0.166,
+        0.818,
+        0.865,
+        0.879
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0112-0012.png",
+        "dpi": 144,
+        "width": 833,
+        "height": 104,
+        "sha256": "98b9a3d6178ddf6999f2db1fa7f4059af9292622f56d3da02fc4850fbd29729a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0112.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "172c7fcc2f87850f3b7c8412f89b1a5ac670fe308839d6cc0fa1e979d759bba4"
+      },
+      "captions": [
+        "表 1D 放射科分项检查占比"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0112-0011",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.826,
+        0.764,
+        0.863,
+        0.782
+      ],
+      "origin": "source_transcription",
+      "text": "(4)"
+    },
+    {
+      "id": "0112-0010",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.195,
+        0.736,
+        0.836,
+        0.758
+      ],
+      "origin": "source_transcription",
+      "text": "单项设备机房间数=单项设备日检患者量/单机日均检查量"
+    },
+    {
+      "id": "0112-0009",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.826,
+        0.71,
+        0.862,
+        0.728
+      ],
+      "origin": "source_transcription",
+      "text": "(3)"
+    },
+    {
+      "id": "0112-0007",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.213,
+        0.627,
+        0.532,
+        0.648
+      ],
+      "origin": "source_transcription",
+      "text": "无统计数据时可按下式测算:"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 单项设备 | 分项设备占比 | 单机日均检查量(例/d) |\n| --- | --- | --- |\n| DR | 50% | 60 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表1D首页含DR占比与单机日均检查量，是放射科机房数量测算依据；本项为跨页表起始段，需与续表1D合并复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

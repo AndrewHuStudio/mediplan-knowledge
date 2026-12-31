@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "signature": "b62f24dd95292fad2d259e37459f4c19e0b5b1e383077f79b791f203d7c30a41",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:38:40+00:00",
+  "id": "821f3359ce1a56bb527e-0023-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c762a11843f7b081e27b435b",
+      "title": "单人诊室（独立卫生间）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0023-0006",
+      "page": 23,
+      "bbox": [
+        0.164,
+        0.313,
+        0.806,
+        0.79
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0023-0006.png",
+        "dpi": 216,
+        "width": 1142,
+        "height": 1181,
+        "sha256": "d10369d91c0a3dbf1cf4d12b9671a2a600f05982bff1d387570005f244aa8e97"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0023.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "897f69b257118823ea6dee95190b08db7060495182df0b18b692fdcebd7485bd"
+      },
+      "captions": [
+        "单人诊室（独立卫生间）平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座呼叫电话地漏",
+        "感应龙头电视观片灯网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0023-0007",
+      "page": 23,
+      "bbox": [
+        0.116,
+        0.909,
+        0.504,
+        0.924
+      ],
+      "origin": "source_transcription",
+      "text": "注:本书图内数据单位除有特殊标注外均为毫米（mm）。"
+    },
+    {
+      "id": "0023-0003",
+      "page": 23,
+      "bbox": [
+        0.15,
+        0.122,
+        0.367,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "1. 单人诊室（独立卫生间）"
+    },
+    {
+      "id": "0023-0005",
+      "page": 23,
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人诊室是医生与患者直接交流，进行初步检查、初步诊断并完成诊查记录的场所。患者在护士引导或帮助下进入诊室坐定。医生首先进行问诊，然后根据需要，对患者进行体格检查。此房型为医患共用入口型，设置独立等候区，可提供高端及隐私要求高的医疗服务。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": null,
+  "action": "review",
+  "reason": "invalid_or_missing_screen_decision",
+  "model": "qwen4-max",
+  "receipt": "receipts/78ea64cedbac4c85ad709dc08d1fa307/2041d314ed0b4b5f8eaa1610872a994e",
+  "prompt_sha256": "c72045736d834869911b5aa04af7708769da64476c22ae2b62d82e68acf44f38"
+}

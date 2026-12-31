@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "8d3e4521180e0c0a0770e9ce81b6872b4d8d1ed5ad87ba549240fc4ddf247e1b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0131-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f09be929488508bbd53abcb9",
+      "title": "维伦纽夫·德阿斯克私立医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0131-0007",
+      "page": 131,
+      "bbox": [
+        0.668,
+        0.405,
+        0.96,
+        0.64
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0131-0007.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 595,
+        "sha256": "dddf332d8bec63a6668a9021475df63e0db3e5366a984886ce5d74095dcd8e81"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0131.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c4232396c8aba2561e41c8ac1bdfb7af137e505933fcab84d962dce0d8a11908"
+      },
+      "captions": [
+        "夜间的主立面 | 背立面 | 立面细部，体现色彩的运用。"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0131-0008",
+      "page": 131,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.667,
+        0.715,
+        0.964,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "规模的设施，可充当一个特殊的、正逐步发展的网络节点。该医院还包括一所只有30张床位、尺度适中的门诊诊所。三层总体布局十分相似，主要依据几何结构紧凑的组合排序。医疗流程的横向组织实现各部门的交流，减少交通运输需要。影像、问询空间位于建筑首层前侧；放疗、化疗、药房、后勤服务以及餐厅位于后侧，急诊室位于西侧。二层设有产科室，其中一边是门诊服务，另一边是产科病房与手"
+    },
+    {
+      "id": "0131-0006",
+      "page": 131,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.36,
+        0.715,
+        0.658,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "砖则是对当地乡土建筑的致敬。这次设计竞赛的获胜者——帕尔加德（Pargade）设计出一个窗户上嵌有花卉印花图案的长方形盒子，提升了医院的视觉形象。最显著的特征是首层玻璃画廊，它模仿酒店大堂的设计，让人们从两层通高的入口大厅进入。置入的小型室内花园可以让整栋建筑采光充足，同时照亮手术室。医院有10间手术室以及225张病床，其中42张病床位于产科病房。这似乎表明该医院有一定"
+    },
+    {
+      "id": "0131-0004",
+      "page": 131,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.053,
+        0.715,
+        0.349,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "新的工作方法，并且告知员工该过程可获利，以调动他们工作的积极性。医院董事会设法通过专业知识来确定他们的哪些专业技能无法转移，以及如何组成能够执行分配给他们具体任务的运营单位。无论何种服务，新大楼均可容纳。"
+    },
+    {
+      "id": "0131-0005",
+      "page": 131,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.054,
+        0.839,
+        0.35,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "该建筑位于住宅区和商业区之间，同时兼顾两者体量，尺度显然依据维伦纽夫·德阿斯克医院周边建筑的体量规模。建筑以现代主义风格为主，立面大部分黑"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "夜间立面与窗部彩印细部，说明表皮色彩策略但无尺寸或构造信息，正文已描述花卉印花玻璃做法。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

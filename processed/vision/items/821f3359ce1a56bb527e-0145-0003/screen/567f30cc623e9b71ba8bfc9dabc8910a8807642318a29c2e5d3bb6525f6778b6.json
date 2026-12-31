@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "567f30cc623e9b71ba8bfc9dabc8910a8807642318a29c2e5d3bb6525f6778b6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:07+00:00",
+  "id": "821f3359ce1a56bb527e-0145-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7c0be047ad52f129a9bde1f6",
+      "title": "全景室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0145-0003",
+      "page": 145,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0145-0003.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "751f8c6cdce5c1baccbf1478330328068b06366a093161d4a4ad49f578fbf225"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0145.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3eee43abc913d0a1b5d0b1254849c212f7b9f08bcbecc55fe7df1b12fe5e15b6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0144-0005",
+      "page": 144,
+      "unit_id": "7c0be047ad52f129a9bde1f6",
+      "bbox": [
+        0.228,
+        0.231,
+        0.816,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:全景室是用于拍摄患者口腔全景牙片的房间。该房间是口腔科配套的检查辅助用房，房间需符合《放射诊断放射防护要求》GBZ 130的相关规定，房间最小有效面积为 $5\\mathrm{m}^2$ ，最小单边长度为 $2\\mathrm{m}$ 。"
+    },
+    {
+      "id": "0144-0003",
+      "page": 144,
+      "unit_id": "7c0be047ad52f129a9bde1f6",
+      "bbox": [
+        0.174,
+        0.123,
+        0.265,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "61. 全景室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "续页装备及环境表头，仅房间名称与编码，无设计数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/6f2b1cc983044b728da239495923f7e5",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

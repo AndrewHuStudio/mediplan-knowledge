@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a448ce6053da9486c72b45bc2b0245fac35ebda11fe7a7521b6ada7175ac75f8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0167-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0167-0004",
+      "page": 167,
+      "bbox": [
+        0.058,
+        0.405,
+        0.658,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0167-0004.png",
+        "dpi": 216,
+        "width": 1073,
+        "height": 709,
+        "sha256": "7e73684d3feb259d8e997a25f07f466b63a88e1f9417991f027f3de9a7299f20"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0167.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0569027e4a8dd09dcdea6c5ab5940508f262e9e89ffce68dc13a55a805babc5b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0167-0006",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.056,
+        0.714,
+        0.352,
+        0.77
+      ],
+      "origin": "source_transcription",
+      "text": "片风景增添了一个很棒的地标。建筑师没有把医院设计为主题公园，而是以一种静谧安宁的姿态融入其中。"
+    },
+    {
+      "id": "0167-0008",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.363,
+        0.714,
+        0.658,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "所在地。正如其名，它是一个被众多小湖泊环绕的高密度城市综合体。"
+    },
+    {
+      "id": "0167-0010",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.67,
+        0.714,
+        0.965,
+        0.832
+      ],
+      "origin": "source_transcription",
+      "text": "穆尔儿童医院拥有两个屋顶花园。一个探索性花园侧重于感官体验，芳香的植物刺激嗅觉，愉悦的声音锻炼听力，这个花园为相邻部门接受治疗的儿童设计。另一个屋顶花园向所有人开放，为儿童及其同伴提供路障与健行道等康复设施。"
+    },
+    {
+      "id": "0167-0009",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.363,
+        0.755,
+        0.66,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "该机构充当医学技术与环境支持之间的媒介，整合了两者的优点。根据罗杰·乌尔里希（Roger Ulrich）在20世纪80年代的初步研究，医院设计的指导原则是发挥阳光的积极作用，重视建筑周边环境，即重点关注自然光与景观。建筑师与包括AECOM景观设计师在内的广泛专家团队合作，希望将医院建造在花园中。内"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "屋顶花园鸟瞰实景，可见弧形坐龛、草坪与种植池的景观配置，但无尺寸或功能标注，正文侧重地标与环境描述，补充价值有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

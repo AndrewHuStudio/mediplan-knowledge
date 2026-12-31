@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "6c5f8a1fe24562092844f8d15675893964120f18ac24872f17f4c30a4145f51a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0160-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "title": "Meander Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0160-0001",
+      "page": 160,
+      "bbox": [
+        0.065,
+        0.085,
+        0.858,
+        0.267
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0160-0001.png",
+        "dpi": 216,
+        "width": 1417,
+        "height": 461,
+        "sha256": "d4879dc00859bf058bd6c93909be5a6f765ba960b9540c084246685bd7f0f961"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0160.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d51834164a7a1519787143b5f01c85860c1fdb36e77e3b90854bcea8e3586c83"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0160-0002",
+      "page": 160,
+      "unit_id": "e38a929dbd6f13d034102acb",
+      "bbox": [
+        0.04,
+        0.258,
+        0.098,
+        0.27
+      ],
+      "origin": "source_transcription",
+      "text": "病房布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "病房层平面显示双廊病房单元与编号功能分区（1-6），需高清图核对编号图例与房间尺寸关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

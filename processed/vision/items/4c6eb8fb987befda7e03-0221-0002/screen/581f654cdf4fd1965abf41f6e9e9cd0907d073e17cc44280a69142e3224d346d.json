@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "581f654cdf4fd1965abf41f6e9e9cd0907d073e17cc44280a69142e3224d346d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0221-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0221-0002",
+      "page": 221,
+      "bbox": [
+        0.102,
+        0.516,
+        0.905,
+        0.883
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0221-0002.png",
+        "dpi": 216,
+        "width": 1435,
+        "height": 928,
+        "sha256": "2ce69f31572185a4240ef3d90b2783388509e9fcb0cd3ccd512db3214f90b4b1"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0221.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "be4d86ae3109ee4ca06cbbf7cbb5eb801391497f04c211dcaa4a8acd830e7e34"
+      },
+      "captions": [
+        "一层平面（下层）"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面（下层）标注手术、急救、影像、生物实验室等编号功能，是核心工艺布局图，需高清核对编号与房间对应。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4c0f543a86744c198ed10b0e3f6763cf",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

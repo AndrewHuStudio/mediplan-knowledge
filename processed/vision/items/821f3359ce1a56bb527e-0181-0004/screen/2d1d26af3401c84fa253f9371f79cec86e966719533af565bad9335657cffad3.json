@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "2d1d26af3401c84fa253f9371f79cec86e966719533af565bad9335657cffad3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:40+00:00",
+  "id": "821f3359ce1a56bb527e-0181-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "title": "PCR 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0181-0004",
+      "page": 181,
+      "bbox": [
+        0.189,
+        0.233,
+        0.791,
+        0.335
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0181-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 254,
+        "sha256": "8c878b1757cceb8df816dc500113c8a3530c6efd8964a42009283d5ee4339eed"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0181.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0cf3633a445b70ee6f8ab8020dcc6349a27669ece0af3ba3b45e75cf86147089"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0180-0005",
+      "page": 180,
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "bbox": [
+        0.229,
+        0.231,
+        0.81,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:PCR实验室，即基因扩增实验室。PCR是聚合酶链式反应(Polymerase Chain Reaction)的简称，用于扩增特定的DNA片段，是生物体外的特殊DNA复制。房间需设置缓冲区，防止污染。"
+    },
+    {
+      "id": "0180-0003",
+      "page": 180,
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "bbox": [
+        0.176,
+        0.123,
+        0.3,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "77.PCR 实验室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "PCR实验室建筑要求表给出净尺寸15150×8600、面积130㎡、净高≥2.6m及装修洁净约束，属关键设计指标；含合并单元格且未与页面核对，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aa3c117c616e4ea5a4f2c76ac9226f0e",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

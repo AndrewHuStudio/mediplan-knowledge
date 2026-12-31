@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "signature": "88b4c8d438d21f553a5292a1753ad3fb47293db4d9b5c22072a28776e78bd999",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:11+00:00",
+  "id": "821f3359ce1a56bb527e-0042-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9958924916a82f8be6469494",
+      "title": "妇科诊室（双床）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0042-0005",
+      "page": 42,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0042-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "ead56840bc30c004595722945a7eaa787d638f3acd4b8b28b2087ee18ed70e9b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0042.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1f10c39fa32001710f927b9d9d24f327975ffc2032c900d787a41bb1c7918244"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0041-0005",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:妇科诊室适用于妇科、产科、计划生育科。医生在问诊区了解患者的病情，必要时进入检查区对患者进行检查，患者卧于妇科检查床上，医生对患者进行检查和取液、刮片等处置。室内环境应柔和舒适，房间内应设置隔帘以保护患者隐私。"
+    },
+    {
+      "id": "0041-0003",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "10. 妇科诊室（双床）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "6dbc4748c7ddd26462b43fbe8b55cfe25ac92aafa396d605ab32c6f8f23396f5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1b4194a4d5974cdea1927c6e12804a71",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "妇科诊室（双床）装备清单",
+    "table_number": null,
+    "table_purpose": "列出妇科诊室（双床）房间内家具与设备的名称、数量、规格尺寸及配置备注，作为医疗功能房间详图的装备配置依据",
+    "applicability": "适用于妇科、产科、计划生育科诊室（双床型）的家具与设备配置；规格尺寸未标注单位，按建筑详图惯例应为毫米（mm）",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "span": "合并单元格：左侧为类别列（家具/设备），右侧为具体装备名称列"
+      },
+      {
+        "level": 1,
+        "text": "数量"
+      },
+      {
+        "level": 1,
+        "text": "规格"
+      },
+      {
+        "level": 1,
+        "text": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "specification": "700×1400",
+        "remark": "T形桌，宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "1",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "助手椅",
+        "quantity": "1",
+        "specification": "380",
+        "remark": "直径，带靠背"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "specification": "3300",
+        "remark": "直线形"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "2",
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "治疗车",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "诊床",
+        "quantity": "1",
+        "specification": "1850×700",
+        "remark": "宜安装一次性床垫卷筒纸"
+      },
+      {
+        "category": "设备",
+        "item": "妇科检查床",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "观片灯",
+        "quantity": "1",
+        "specification": "402×506×110",
+        "remark": "（单联）医用观片灯，功率60W（参考）"
+      }
+    ],
+    "units": [
+      {
+        "field": "规格",
+        "unit": "mm（图上未标注单位，按建筑详图惯例推断为毫米）",
+        "status": "inferred"
+      },
+      {
+        "field": "备注-观片灯功率",
+        "unit": "W",
+        "status": "explicit"
+      },
+      {
+        "field": "数量",
+        "unit": "件/个（计数）",
+        "status": "explicit_numeric"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "表结构标记 continuation=false，未见跨页续表标签"
+    },
+    "design_knowledge": [
+      "妇科诊室（双床）家具配置共9项：诊桌1、垃圾桶1、诊椅1、助手椅1、帘轨1、洗手盆1、圆凳2、治疗车1、诊床1。",
+      "设备配置共4项：妇科检查床1、工作站1、显示屏1、观片灯1。",
+      "诊桌规格700×1400，为T形桌，宜采用圆角。",
+      "诊床规格1850×700，宜安装一次性床垫卷筒纸。",
+      "帘轨规格3300，直线形，用于分隔问诊区与检查区并保护隐私。",
+      "洗手盆规格500×450×800，配防水板、纸巾盒、洗手液，镜子为可选项。",
+      "诊椅526×526，带靠背、可升降、可移动；助手椅与圆凳均为直径380。",
+      "观片灯为单联医用观片灯，规格402×506×110，功率60W（参考值）。",
+      "治疗车、妇科检查床、显示屏规格栏为“—”，尺寸根据产品型号确定；工作站含显示器、主机、打印机。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：装备清单、数量、规格、备注；装备清单列左侧为合并的类别单元格（家具、设备）。",
+        "evidence_ids": [
+          "0042-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具类：诊桌，数量1，规格700×1400，备注“T形桌，宜圆角”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：诊椅，数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：助手椅，数量1，规格380，备注“直径，带靠背”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：帘轨，数量1，规格3300，备注“直线形”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：圆凳，数量2，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：治疗车，数量1，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "家具类：诊床，数量1，规格1850×700，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "设备类：妇科检查床，数量1，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "设备类：工作站，数量1，规格栏为“—”，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "设备类：显示屏，数量1，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "设备类：观片灯，数量1，规格402×506×110，备注“（单联）医用观片灯，功率60W（参考）”。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "妇科诊室适用于妇科、产科、计划生育科。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "医生在问诊区了解患者病情，必要时进入检查区对患者进行检查；患者卧于妇科检查床上，医生对患者进行检查和取液、刮片等处置。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "室内环境应柔和舒适，房间内应设置隔帘以保护患者隐私。",
+        "evidence_ids": [
+          "0041-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "房间名称“双床”应指诊床（1850×700）与妇科检查床各1张，共两张床；依据为表中两类床各计1件及房间标题“妇科诊室（双床）”。",
+        "evidence_ids": [
+          "0042-0005",
+          "0041-0003"
+        ]
+      },
+      {
+        "statement": "表中规格数值（如700×1400、1850×700、3300）单位应为毫米（mm），表内未明确标注单位，按医疗建筑详图惯例推断。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "帘轨（3300，直线形）与正文“应设置隔帘以保护患者隐私”相对应，推断其用于问诊区与检查区之间的遮挡分隔。",
+        "evidence_ids": [
+          "0042-0005",
+          "0041-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800中800推断为台面/盆体高度，500×450为平面尺寸；表内未注明各维度含义。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列未标注单位，毫米单位为推断，需与原书凡例核对。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "治疗车、妇科检查床、工作站、显示屏的规格栏为“—”，具体尺寸无法从本表确认，须按产品型号选定。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆备注中“镜子（可选）”的可选项范围仅指镜子还是包含其他配件，表述上以括号紧跟镜子，按原文保留。",
+        "evidence_ids": [
+          "0042-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“妇科诊室（双床）”的装备清单（第42页），适用于妇科、产科、计划生育科诊室。表分四列：装备清单（含家具/设备类别合并单元格）、数量、规格、备注。家具9项：诊桌1（700×1400，T形桌，宜圆角）、垃圾桶1（直径300）、诊椅1（526×526，带靠背、可升降、可移动）、助手椅1（直径380，带靠背）、帘轨1（3300，直线形）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、圆凳2（直径380）、治疗车1（尺寸根据产品型号）、诊床1（1850×700，宜安装一次性床垫卷筒纸）。设备4项：妇科检查床1、工作站1（含显示器、主机、打印机）、显示屏1（以上尺寸均根据产品型号）、观片灯1（402×506×110，单联医用观片灯，功率60W参考）。正文说明医生于问诊区问诊、必要时进入检查区在妇科检查床上为患者检查和取液、刮片；室内环境应柔和舒适，应设隔帘保护隐私。推断：规格单位为毫米；“双床”指诊床与妇科检查床各一张；帘轨对应隐私隔帘要求。治疗车等四项规格为“—”，需按产品型号确定。"
+  }
+}

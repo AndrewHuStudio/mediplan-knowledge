@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "2972cf7a5c0c395db688b4ce17d46ffb534507b2426364fa3cca52642ac13da4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0233-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0233-0002",
+      "page": 233,
+      "bbox": [
+        0.06,
+        0.451,
+        0.964,
+        0.893
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0233-0002.png",
+        "dpi": 216,
+        "width": 1615,
+        "height": 1117,
+        "sha256": "2239d894c69ace39cb3a3204409debcd4fb6da451b25d9fb4a40455cf40ab838"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0233.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3504d7e09bb5e33e12d5573124f5753205bda3707dca4b8e9433a3857d0aea1d"
+      },
+      "captions": [
+        "立面图案（平面设计:广岛前田工作室）"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "立面DNA图形分格图，说明立面图案策略但缩略图已可看清网格与图案分布，无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

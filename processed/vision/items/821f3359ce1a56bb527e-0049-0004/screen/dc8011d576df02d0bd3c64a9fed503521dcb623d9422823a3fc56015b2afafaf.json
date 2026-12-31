@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "dc8011d576df02d0bd3c64a9fed503521dcb623d9422823a3fc56015b2afafaf",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:08+00:00",
+  "id": "821f3359ce1a56bb527e-0049-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7aa94e0f62ed2cd9b9603fed",
+      "title": "生长发育测量室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0049-0004",
+      "page": 49,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0049-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "7d11189a4313c6e9c32bdf7596bd522508fac3b28bb4545e15f1866fcbfae359"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0049.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a4f3c35c76c9b063168f31245f74a09b163ef24c98486072e659580277c66e99"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0049-0005",
+      "page": 49,
+      "unit_id": "7aa94e0f62ed2cd9b9603fed",
+      "bbox": [
+        0.205,
+        0.231,
+        0.799,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:生长发育测量室是对儿童的身高体重、智能发展水平、行为能力等进行评测的场所。检测能够了解儿童身体与智力的发育程度。检查中量取儿童身高、体重、头围、胸围并称重，通常3岁以下儿童需卧姿测量。"
+    },
+    {
+      "id": "0049-0003",
+      "page": 49,
+      "unit_id": "7aa94e0f62ed2cd9b9603fed",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "14. 生长发育测量室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "生长发育测量室表头卡，仅房间名称与编码R1020506，无尺寸或设备信息，缩略图文字完整。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/171952fbdb6047f1bfb572f3e0034e99",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

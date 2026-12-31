@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "signature": "4e8507de0883c2b74a69e56ae53d41a696aa8b081f0b7f4e189a26cf005829e7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0135-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0135-0001",
+      "page": 135,
+      "bbox": [
+        0.053,
+        0.075,
+        0.418,
+        0.277
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0135-0001.png",
+        "dpi": 216,
+        "width": 653,
+        "height": 511,
+        "sha256": "6f5831fe5ad7770f8dbcc276c20174d300dd99f6c875a9d59c889b5b289bee14"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0135.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "aa183ff0db948c0611055dc91f9ca54448ec833063af8aef6e9cdbb7fd4b7fe6"
+      },
+      "captions": [
+        "首层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0135-0005",
+      "page": 135,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.052,
+        0.714,
+        0.349,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "疗服务的设施，以服务更多地区。在乡村地区，医疗机构拥有300张床位已经足够。科灵还与南丹麦大学合作，为医科学生与护理人员提供教育机会。它的功能作为一个医疗健康网络节点需要对既有建筑做完整的改建与扩建。新建部分与原始结构完全分离，因此在视觉上不具有任何层次，每部分均以同样的方式规划布局——沿医院街增加体量。建筑师用一块条形板取代走廊上方的病房，让人想起"
+    },
+    {
+      "id": "0135-0006",
+      "page": 135,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.36,
+        0.714,
+        0.656,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "传统的松饼上火柴盒类型。一侧增加一个紧急病房，旁边则是新的入口大厅，它与原有交通进行连接。玻璃屋顶掩盖了它只有2层的高度，并提供上层建筑以良好视野。人们无需通过垂直交通即可到达医疗部门——医技部位于脊柱中部一侧，门诊位于另一侧。通过战略性决策，建筑师将主入口从建筑的“长端”移动至更中心的位置，从而改善导视功能。这一举措与提供一系列公共空间有关——从迎客门廊"
+    },
+    {
+      "id": "0135-0007",
+      "page": 135,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.667,
+        0.714,
+        0.962,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "下的入口广场，人们可以在穿越敞亮的门厅后乘坐电梯。在这里，访客被带到顶层的住院部。四个中庭打破连续180米长的跨度。医院内设置护士站与病人餐饮/休息等常见功能的同时，还能供人们欣赏到周围的壮丽景色。所有单人病房都带有浴室、卫生间以及个性化的平板显示器。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "首层平面显示医院街、圆形中庭序列及两侧医技与门诊房间布置，是核心功能拓扑资料，需高清识别房间与编号。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "signature": "b8407389aa37eda407168d31d468830b0fde2c52c1c7cd2d7edf864a7ae428b4",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:59:44+00:00",
+  "id": "821f3359ce1a56bb527e-0072-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "title": "核医学单人候诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0072-0006",
+      "page": 72,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0072-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "0bbb7bcae9bb2ba9f956cc4a78b0eb8824dbcf2a67b33aefcf2882794895b9fa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0072.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6c33a9013db22833babbb841abe6ae3feea496b410d942df56b279c64c28356a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0071-0005",
+      "page": 71,
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.791,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核医学单人候诊室用于患者注射或服用核素药品后独立候诊。需设置播放媒体视频宣教的电视机、洗手盆、卫生间等设施。房间需满足放射防护条件，其中含核素排水需单独收集至核素衰变池。"
+    },
+    {
+      "id": "0071-0003",
+      "page": 71,
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "25. 核医学单人候诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b63bb4d6458e0a81957eefd5e0be3d76b8288886898f86c72d160bf6c74aa03f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/793d50faba4e4d978ac3bd3f7a55dd45",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "核医学单人候诊室 机电要求表",
+    "table_number": null,
+    "table_purpose": "规定核医学单人候诊室在医疗气体、弱电、强电、给排水、暖通各专业的机电配置数量、规格及备注要求，作为该功能房间机电设计与装备清单的依据。",
+    "applicability": "适用于核医学科患者注射或服用核素药品后独立候诊的单人候诊室；房间需满足放射防护条件，含核素排水需单独收集至核素衰变池。",
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "span": "类别+项目两列",
+        "children": [
+          "类别",
+          "项目"
+        ]
+      },
+      {
+        "level": 1,
+        "name": "数量"
+      },
+      {
+        "level": 1,
+        "name": "规格"
+      },
+      {
+        "level": 1,
+        "name": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "merged_note": "规格与备注列合并"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "7",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "3",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "merged_note": "数量与规格列合并"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "宜优先采用自然通风",
+        "merged_note": "数量与规格列合并"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": null,
+        "merged_note": "数量与规格列合并"
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": null,
+    "design_knowledge": [
+      "核医学单人候诊室不配置氧气、负压、正压等医疗气体终端（表中均为—）。",
+      "弱电配置网络接口1个(RJ45)、电视接口1个、呼叫接口1个；电话接口数量—、规格RJ11，备注或综合布线。",
+      "强电照明照度300 lx，色温3300～5300 K，显色指数不低于80；电插座7个，220 V、50 Hz，五孔；接地—。",
+      "给排水上下水3处，安装混水器，备注洗手盆；地漏—。",
+      "暖通湿度30～60%，温度18～26℃，宜优先采用自然通风；净化—。",
+      "房间需满足放射防护条件，含核素排水需单独收集至核素衰变池（正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "电视接口(数量1)服务于正文所述用于播放媒体视频宣教的电视机。",
+        "evidence_ids": [
+          "0072-0006",
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "呼叫接口(数量1)用于候诊患者与医护人员的呼叫联系，符合独立候诊需监护沟通的功能。",
+        "evidence_ids": [
+          "0072-0006",
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "上下水3处除洗手盆外，可能对应正文所述卫生间设施的给排水点，具体分配表内未明示。",
+        "evidence_ids": [
+          "0072-0006",
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "医疗气体、地漏、净化等项为—，表示该房间无相应配置要求。",
+        "evidence_ids": [
+          "0072-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气括号内符号辨读为O，原图字形接近0，需核对。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "cell": "医疗气体/氧气"
+      },
+      {
+        "statement": "照明行规格文字横跨规格与备注两列，判为合并单元格；暖通三行数值居中于数量+规格合并区，合并关系依图面竖线缺失推断。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "cell": "强电/照明；暖通/湿度、温度、净化"
+      },
+      {
+        "statement": "上下水数量3的具体用水点分配（洗手盆与卫生间）表内未逐项列出。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "cell": "给排水/上下水"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为机电要求（含类别与项目两级）、数量、规格、备注四列。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.66
+        ]
+      },
+      {
+        "statement": "医疗气体类：氧气(O)、负压(V)、正压(A)的数量与规格均为—。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.66,
+          0.816,
+          0.72
+        ]
+      },
+      {
+        "statement": "弱电类：网络接口数量1、规格RJ45；电话接口数量—、规格RJ11、备注或综合布线；电视接口数量1；呼叫接口数量1。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.72,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "强电类：照明规格为照度300 lx、色温3300～5300 K、显色指数不低于80；电插座数量7、规格220 V 50 Hz、备注五孔；接地—。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.87
+        ]
+      },
+      {
+        "statement": "给排水类：上下水数量3、规格安装混水器、备注洗手盆；地漏—。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.87,
+          0.816,
+          0.92
+        ]
+      },
+      {
+        "statement": "暖通类：湿度/% 30～60；温度/℃ 18～26、备注宜优先采用自然通风；净化—。",
+        "evidence_ids": [
+          "0072-0006"
+        ],
+        "region": [
+          0.212,
+          0.92,
+          0.816,
+          0.99
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "核医学单人候诊室用于患者注射或服用核素药品后独立候诊。",
+        "evidence_ids": [
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "需设置播放媒体视频宣教的电视机、洗手盆、卫生间等设施。",
+        "evidence_ids": [
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "房间需满足放射防护条件，其中含核素排水需单独收集至核素衰变池。",
+        "evidence_ids": [
+          "0071-0005"
+        ]
+      },
+      {
+        "statement": "章节标题为25. 核医学单人候诊室。",
+        "evidence_ids": [
+          "0071-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为核医学单人候诊室的机电要求表，按医疗气体、弱电、强电、给排水、暖通五类列出配置。医疗气体（氧气、负压、正压）均不设置；弱电设网络接口1个(RJ45)、电视接口1个、呼叫接口1个，电话接口规格RJ11、数量—、或综合布线；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座7个五孔220 V 50 Hz；给排水上下水3处、安装混水器、用于洗手盆，地漏—；暖通湿度30～60%、温度18～26℃，宜优先采用自然通风，净化—。结合正文，该房间供注射或服用核素后患者独立候诊，需设宣教电视机、洗手盆、卫生间，满足放射防护且含核素排水单独收集至衰变池。推断：电视接口对应宣教电视、呼叫接口用于医患联系、上下水3处可能含卫生间用水点；—表示无配置要求。"
+  }
+}

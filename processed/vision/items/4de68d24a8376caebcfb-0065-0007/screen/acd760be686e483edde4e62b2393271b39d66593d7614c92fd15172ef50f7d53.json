@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "acd760be686e483edde4e62b2393271b39d66593d7614c92fd15172ef50f7d53",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:52+00:00",
+  "id": "4de68d24a8376caebcfb-0065-0007",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "34ad69ac80022ed146a1854c",
+      "title": "7.1.4",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0065-0007",
+      "page": 65,
+      "bbox": [
+        0.167,
+        0.517,
+        0.867,
+        0.748
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0065-0007.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 390,
+        "sha256": "f800b14f911c853179d395801b9780d50f7c52689f183ff5957de0f321ac0a3c"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0065.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "cd1954d854bc54c6370415e9aeffa6430c462a49d76d8c234e6a955bc915d87d"
+      },
+      "captions": [
+        "表 7.1.4 室内供暖计算温度"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0065-0006",
+      "page": 65,
+      "unit_id": "34ad69ac80022ed146a1854c",
+      "bbox": [
+        0.164,
+        0.467,
+        0.744,
+        0.488
+      ],
+      "origin": "source_transcription",
+      "text": "7.1.4 室内供暖计算温度可按表 7.1.4 的规定选取。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表7.1.4给出病房、手术室、浴室等用房供暖计算温度区间，是暖通设计的关键约束指标；当前无完整转录且未与页面核对，需高清图逐行提取温度范围。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

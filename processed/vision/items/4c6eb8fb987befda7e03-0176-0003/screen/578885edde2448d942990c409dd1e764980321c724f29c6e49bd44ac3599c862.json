@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "578885edde2448d942990c409dd1e764980321c724f29c6e49bd44ac3599c862",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0176-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0176-0003",
+      "page": 176,
+      "bbox": [
+        0.656,
+        0.392,
+        0.949,
+        0.565
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0176-0003.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 438,
+        "sha256": "ee0c2468faebe15ce26c1c6623786497f72d18562800fb3116cf379099c1a4ac"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0176.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "30db9b55e78ff6bd5061921661bb4717b3638bc54b46c29497775abcaa420e05"
+      },
+      "captions": [
+        "中庭景观 | 带运动和理疗设施的北中庭"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0176-0007",
+      "page": 176,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.348,
+        0.723,
+        0.645,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "为了区分不同的护理单元与科室，放射科、小儿麻痹科和麻醉科等增添了明亮而浓烈的色彩。住院部主要为宽敞的单人间，父母可以陪同孩子过夜。在需要分隔的地方，绿色植物可作为自然隔离的形式。建筑内部连续的白色弧形水平带、流畅的空间、大量使用的玻璃和白色地板，创造了明亮而清晰的空间，色彩明丽的家具点缀其中。"
+    },
+    {
+      "id": "0176-0006",
+      "page": 176,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.348,
+        0.702,
+        0.6,
+        0.717
+      ],
+      "origin": "source_transcription",
+      "text": "给人带来明亮、清晰与宁静的感受。"
+    },
+    {
+      "id": "0176-0004",
+      "page": 176,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.041,
+        0.702,
+        0.336,
+        0.8
+      ],
+      "origin": "source_transcription",
+      "text": "公共空间，其中有两个围绕4层的玻璃中庭组织。为了促进儿童医院与绿色环境的融合，扩建部分的手术室从最初规划的外廊式改为内廊式。儿童医院的设计鼓励孩子与他们的父母发现病房外的世界。"
+    },
+    {
+      "id": "0176-0005",
+      "page": 176,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.041,
+        0.805,
+        0.337,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "医院中庭充满阳光，从公共空间可以看到大多数目的地。在朱莉安娜儿童医院中，空间通透是寻路的关键。在整个综合体中，建筑师采用柔和色调。这个基本配色由白色、灰色和一个较深的纯色组成，"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "北中庭另一视角，内容与S06重复，主要为绿植与家具装饰，补充信息有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

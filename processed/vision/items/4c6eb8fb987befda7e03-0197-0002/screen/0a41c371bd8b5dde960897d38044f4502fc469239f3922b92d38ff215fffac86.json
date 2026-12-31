@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "0a41c371bd8b5dde960897d38044f4502fc469239f3922b92d38ff215fffac86",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0197-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "title": "大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0197-0002",
+      "page": 197,
+      "bbox": [
+        0.36,
+        0.346,
+        0.958,
+        0.786
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0197-0002.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 1113,
+        "sha256": "806fa659eac02de38aef53bf4ab4e2a55d23c1b8de464231500e10e7e21e60ca"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0197.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3fadc4d2b5a64e249d9214adddb141a169b5b3950b9d1144b9f27fa01865abb1"
+      },
+      "captions": [
+        "二层平面细节:手术室"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部二层平面细节，含手术室、洁净走廊与辅助用房及设备家具布置，可提取功能拓扑与流线；缩略图分辨率不足以辨认房间名称与门位关系，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

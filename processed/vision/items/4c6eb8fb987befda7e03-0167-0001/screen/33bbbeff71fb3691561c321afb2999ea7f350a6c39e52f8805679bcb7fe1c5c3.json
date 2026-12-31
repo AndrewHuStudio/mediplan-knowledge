@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "33bbbeff71fb3691561c321afb2999ea7f350a6c39e52f8805679bcb7fe1c5c3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0167-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "title": "内穆尔儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0167-0001",
+      "page": 167,
+      "bbox": [
+        0.059,
+        0.075,
+        0.797,
+        0.386
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0167-0001.png",
+        "dpi": 216,
+        "width": 1319,
+        "height": 786,
+        "sha256": "76c5baaaeb060339af0d79a6ca919ae865ce6e42f0c04ff16dc2e2bed23942cf"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0167.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0569027e4a8dd09dcdea6c5ab5940508f262e9e89ffce68dc13a55a805babc5b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0167-0002",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.825,
+        0.23,
+        0.882,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "二层平面"
+    },
+    {
+      "id": "0167-0006",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.056,
+        0.714,
+        0.352,
+        0.77
+      ],
+      "origin": "source_transcription",
+      "text": "片风景增添了一个很棒的地标。建筑师没有把医院设计为主题公园，而是以一种静谧安宁的姿态融入其中。"
+    },
+    {
+      "id": "0167-0008",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.363,
+        0.714,
+        0.658,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "所在地。正如其名，它是一个被众多小湖泊环绕的高密度城市综合体。"
+    },
+    {
+      "id": "0167-0010",
+      "page": 167,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.67,
+        0.714,
+        0.965,
+        0.832
+      ],
+      "origin": "source_transcription",
+      "text": "穆尔儿童医院拥有两个屋顶花园。一个探索性花园侧重于感官体验，芳香的植物刺激嗅觉，愉悦的声音锻炼听力，这个花园为相邻部门接受治疗的儿童设计。另一个屋顶花园向所有人开放，为儿童及其同伴提供路障与健行道等康复设施。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面显示手术/诊疗区与病房翼房间布置及编号分区，属功能拓扑关键图纸，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

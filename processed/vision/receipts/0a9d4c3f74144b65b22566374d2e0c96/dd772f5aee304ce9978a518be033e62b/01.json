@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:51:13.090564+00:00",
+    "elapsed_s": 23.9,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-52c19039-b1b7-9a6e-b080-7ed3fd237708",
+    "usage": {
+      "prompt_tokens": 8932,
+      "total_tokens": 10267,
+      "completion_tokens": 1335,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2215,
+        "text_tokens": 6717
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 397
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611511124783929296e93ae3VeNtyzcN",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-52c19039-b1b7-9a6e-b080-7ed3fd237708\",\"object\":\"chat.completion\",\"created\":1796557875,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Simple grid table, transcription matches image, but carries binding constraints (safety exits). Policy prioritizes complex tables; simple table with complete transcription matching thumbnail → skip allowed, grade A? Grade A is for key indicators/constraints complex tables. This is a simple table with constraints; value A (constraint table) but action skip since transcription verified against image. Rule: \\\"简单表格的完整转录与缩略图可对上时，保留价值等级并给出跳过依据\\\". So grade A, action skip. Hmm A级图纸使用 enhance 或 review — but that's 图纸 (drawings). Tables simple can skip. I'll give A skip. Actually safer: grade A, action skip with reason transcription matches. But instruction \\\"A 级图纸使用 enhance 或 review\\\" refers to drawings. Table simple skip fine.\\n\\nS02: merged cells, complex header, evacuation width per 100 persons — key constraint, A, enhance.\\n\\nS03: merged, emergency lighting duration incl medical buildings — A, enhance.\\n\\nS04: merged, fire duration — A, enhance.\\n\\nS05: simple grid, stair tread dimensions, transcription matches image — A (dimension constraint), skip.\\n\\nS06: simple grid, toilet cubicle min dimensions — A, skip.\\n\\nS07: complex merged table PPE selection with footnotes — relevant to infection control but not architectural design directly; it's operational. Grade B? It informs isolation facility design indirectly. Complex table with footnotes, merged → enhance. Grade B, enhance. Could be A as constraint table for medical infection management. I'd say B enhance (complex, footnotes need high-res).\\n\\nS08–S18: mask wearing procedure line drawings — no architectural design info, C skip.\\n\\nS09: no caption but it's mask fitting drawing — C skip.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"表7.4.1给出仅设1个安全出口公共建筑的层数、面积与人数限值，属约束性指标；但为无合并的简单网格，完整转录与缩略图逐格一致（3层/200/50、25、15人），无需再识别。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"表7.4.7为每100人最小疏散净宽度的强制指标，含双层表头与地上/地下楼层合并单元格，且无完整转录，需高清图复核数值与适用范围。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"表10.1.4直接规定医疗建筑等应急照明备用电源连续供电时间，含合并单元格与多类建筑分档，无转录，需高清提取以确保1.0h/1.5h等指标与适用条件准确。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"表10.1.5规定各类建筑设计火灾延续时间，影响消防用电与水池容量；存在跨行合并的建筑类别列且无转录，应高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"表5.3.9为公共楼梯踏步最小宽度与最大高度的尺寸约束，简单三列表格，转录与缩略图完全对应（0.26/0.165等），可跳过二次识别。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"表5.6.4给出厕所隔间平面最小净尺寸，直接影响卫生间布置；简单两列表，转录与图像一致（0.90×1.30等），无需enhance。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"表B.1按传播途径列出防护用品配置，可支撑隔离与防护相关空间设施配置判断；表头合并、含±上标及多条脚注且无转录，需高清图提取脚注条件。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"系带式口罩佩戴示意线描图，属个人防护操作步骤，不含空间、尺寸或设备布置等建筑设计信息。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"手持口罩鼻夹塑形的手部示意线描，仅为防护用品佩戴操作图解，对医疗建筑设计无实质参考价值。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.3为口罩罩住口鼻的佩戴步骤示意，属操作插图，无空间组织或设施配置信息。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.4为拉下方系带的操作示意线描，仅说明个人防护动作，不涉及建筑设计约束。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.5为拉上方系带的操作示意，属口罩佩戴流程插图，无设计参考价值。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.6为双手按压鼻夹的操作示意线描，仅为防护用品使用步骤，无建筑空间或尺寸信息。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.7为解系带摘口罩的背面示意，属操作插图，不含医疗建筑设计信息。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.8为捏系带丢弃口罩的手部示意，仅为操作图解，无空间或设施设计价值。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.9为摘除防护口罩拉下系带的操作示意线描，属个人防护流程，无建筑设计参考信息。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.10为拉上系带摘口罩的操作示意，与S16同系列步骤图，无空间、尺寸或设备布置内容。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图A.11为捏系带投入医疗废物容器的手部示意，仅说明处置动作，未提供废物间或设施布置的设计信息。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":8932,\"total_tokens\":10267,\"completion_tokens\":1335,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2215,\"text_tokens\":6717},\"completion_tokens_details\":{\"reasoning_tokens\":397}}}",
+  "prompt_hash": "8d32a8a5180f7841652a57c40267dfc0836d3074aef069a865e06facfdbf0635",
+  "request_model": "qwen4-max"
+}

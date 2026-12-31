@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "3eeb4786026f610e4038b032e5638a1e53a3c75c7577d674f929b1567a5a4de7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:00+00:00",
+  "id": "821f3359ce1a56bb527e-0130-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "title": "超声骨密度检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0130-0006",
+      "page": 130,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0130-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "c5c5481ee4da4f6083a853accdd4ae35b28fca880a126dbeb321c349c935f78a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0130.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "433e236e6dd5473d3d84579ea6b9509399416a937ba16426f01991080f152608"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0129-0005",
+      "page": 129,
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "bbox": [
+        0.205,
+        0.23,
+        0.8,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:超声骨密度仪，是利用超声波通过水或耦合剂，通过被测组织来测量人体跟骨、髋骨、腔骨及指骨等的SOS（超声声速）、BUA（超声频率衰减）和BQI（骨质指数）等一组与骨质量相关的参数，计算和反映人体骨质量值，从而诊断被测者的骨质状况的仪器。"
+    },
+    {
+      "id": "0129-0003",
+      "page": 129,
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "54. 超声骨密度检查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表载明照度300lx、色温3300~5300K、插座8个、温湿度与机械排风等设计约束，含合并单元格需复核数值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/8dfedc6d565f48eabd9e5c93831935e2",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "signature": "0158283eae7511e4e74586a08b2871c45f5a9bbeebb4b6adf30c516858150784",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:09:58+00:00",
+  "id": "821f3359ce1a56bb527e-0130-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "title": "超声骨密度检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0130-0004",
+      "page": 130,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0130-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 288,
+        "sha256": "e4df5ae54e118f09388736d2e85b45e803d4aaeed7b1312847ec7fcfaede992f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0130.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "433e236e6dd5473d3d84579ea6b9509399416a937ba16426f01991080f152608"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0129-0005",
+      "page": 129,
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "bbox": [
+        0.205,
+        0.23,
+        0.8,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:超声骨密度仪，是利用超声波通过水或耦合剂，通过被测组织来测量人体跟骨、髋骨、腔骨及指骨等的SOS（超声声速）、BUA（超声频率衰减）和BQI（骨质指数）等一组与骨质量相关的参数，计算和反映人体骨质量值，从而诊断被测者的骨质状况的仪器。"
+    },
+    {
+      "id": "0129-0003",
+      "page": 129,
+      "unit_id": "6d47fddae37fd7e742ba1db6",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "54. 超声骨密度检查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2010c264abf9c00b91ff1316fb714cb90f33d02ebfb716eeee820fe8594ff58a",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/75d51098865f4f8e8bea61b2d4dc0d62",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "超声骨密度检查室建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定超声骨密度检查室的净尺寸、装修、门窗及安全私密等建筑设计要求与规格指标，供功能房间设计参照。",
+    "applicability": "适用于医疗建筑中超声骨密度检查室（第54项功能房间）的建筑专业设计；表中数值为房间净尺寸与最低净高控制要求。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "R1",
+        "category": "净尺寸",
+        "category_row_span": 2,
+        "cells": [
+          {
+            "text": "开间×进深:2700×4600",
+            "value": "2700×4600",
+            "unit": "mm",
+            "qualifier": "开间×进深"
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "category": "净尺寸（续，合并单元格）",
+        "category_row_span": 0,
+        "cells": [
+          {
+            "text": "面积:12 m²，高度:不小于2.6 m",
+            "value": "12 m²；不小于2.6 m",
+            "unit": "m²；m",
+            "qualifier": "面积为12 m²；高度不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "category": "装修",
+        "category_row_span": 2,
+        "cells": [
+          {
+            "text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "value": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "category": "装修（续，合并单元格）",
+        "category_row_span": 0,
+        "cells": [
+          {
+            "text": "顶棚应采用吸声材料",
+            "value": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R5",
+        "category": "门窗",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "text": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风",
+            "value": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R6",
+        "category": "安全私密",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "text": "需设置隔帘保护患者隐私",
+            "value": null,
+            "unit": null,
+            "qualifier": "需"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（图中未标注单位，按建筑尺寸惯例）",
+        "explicit_in_table": false
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "explicit_in_table": true
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "explicit_in_table": true
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标记 continuation=false，图面为完整单表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "超声骨密度检查室净开间×进深为2700 mm×4600 mm，面积12 m²，净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。",
+      "门应设置非透视窗并采用U形门把手；窗户设置应保证自然采光和通风。",
+      "需设置隔帘以保护患者隐私。",
+      "超声骨密度仪通过水或耦合剂发射超声波，测量跟骨、髋骨、腔骨及指骨等的SOS（超声声速）、BUA（超声频率衰减）和BQI（骨质指数）等参数，用于诊断骨质状况（正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“2700×4600”未标单位，按建筑净尺寸表达惯例应为毫米（mm）。",
+        "evidence_ids": [
+          "0130-0004"
+        ]
+      },
+      {
+        "statement": "2.7 m×4.6 m=12.42 m²，与表中“面积:12 m²”基本吻合，说明12 m²为按净尺寸取整后的房间面积指标。",
+        "evidence_ids": [
+          "0130-0004"
+        ]
+      },
+      {
+        "statement": "该表属于第54项功能房间“超声骨密度检查室”的建筑要求规格表，表题由所属房间名称推定，图面本身未印表题与表号。",
+        "evidence_ids": [
+          "0129-0003",
+          "0130-0004"
+        ]
+      },
+      {
+        "statement": "顶棚吸声、门非透视窗与隔帘要求共同指向检查室的声环境与视觉隐私控制，属检查类房间的常规私密性设计策略。",
+        "evidence_ids": [
+          "0130-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "正文中“腔骨”疑为“胫骨”之误，原文照录未作修改。",
+        "evidence_ids": [
+          "0129-0005"
+        ],
+        "cell": "associated_text 0129-0005"
+      },
+      {
+        "statement": "“开间×进深:2700×4600”单元格未标注长度单位，mm为推断。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "cell": "净尺寸 第1行 规格"
+      },
+      {
+        "statement": "图面未见表格编号与表题，table_number 置空。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "cell": "表头上方"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列，表头分别为“建筑要求”和“规格”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.263
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并两行）规格为“开间×进深:2700×4600”，无单位标注。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.263,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二行规格为“面积:12 m²，高度:不小于2.6 m”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.288,
+          0.816,
+          0.312
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并两行）第一条为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.312,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“装修”第二条为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.333,
+          0.816,
+          0.355
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.355,
+          0.816,
+          0.378
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.378,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”两个类别单元格在首列纵向合并，各对应右侧两条规格内容，属非简单网格结构。",
+        "evidence_ids": [
+          "0130-0004"
+        ],
+        "region": [
+          0.212,
+          0.263,
+          0.35,
+          0.355
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：超声骨密度仪利用超声波通过水或耦合剂，通过被测组织测量人体跟骨、髋骨、腔骨及指骨等的SOS（超声声速）、BUA（超声频率衰减）和BQI（骨质指数）等一组与骨质量相关的参数，计算和反映人体骨质量值，从而诊断被测者的骨质状况。",
+        "evidence_ids": [
+          "0129-0005"
+        ]
+      },
+      {
+        "statement": "正文房间条目编号与名称为“54. 超声骨密度检查室”。",
+        "evidence_ids": [
+          "0129-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第130页“超声骨密度检查室”（正文第54项房间）的建筑要求规格表，两列结构：左列“建筑要求”，右列“规格”，其中“净尺寸”“装修”为纵向合并单元格各含两条内容。净尺寸：开间×进深2700×4600（图中未标单位，推断为mm），面积12 m²，高度不小于2.6 m（2.7×4.6=12.42 m²，与12 m²取整指标吻合，为推断）。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗：门应设置非透视窗、U形门把手，窗户设置应保证自然采光和通风。安全私密：需设置隔帘保护患者隐私。正文说明超声骨密度仪通过水或耦合剂以超声波测量跟骨、髋骨、腔骨（原文，疑为胫骨）及指骨的SOS、BUA、BQI等参数以诊断骨质状况。表面无表号、表注及续表，属完整单表；“应”“需”等约束性措辞按原文保留。"
+  }
+}

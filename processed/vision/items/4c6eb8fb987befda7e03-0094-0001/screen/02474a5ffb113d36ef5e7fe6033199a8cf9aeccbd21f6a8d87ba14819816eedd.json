@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "02474a5ffb113d36ef5e7fe6033199a8cf9aeccbd21f6a8d87ba14819816eedd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0094-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7376d966bcbb4561beb02199",
+      "title": "集中仪器准备区",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0094-0001",
+      "page": 94,
+      "bbox": [
+        0.034,
+        0.168,
+        0.325,
+        0.311
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0094-0001.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 362,
+        "sha256": "573076e67c8ed89195e054893b25e4d15e5470057fbf6300ffbb8e1212a295ec"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0094.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6eeb00befd34e0fbc1b1185032702947394434ac0ffa2255ba509a67e2552791"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0094-0002",
+      "page": 94,
+      "unit_id": "7376d966bcbb4561beb02199",
+      "bbox": [
+        0.032,
+        0.321,
+        0.328,
+        0.379
+      ],
+      "origin": "source_transcription",
+      "text": "西班牙穆尔西亚的洛斯·阿科斯·德尔·马·梅诺大学医院（Los Arcos del Mar Menor University Hospital），Casa Solo Arquitectos事务所设计，2011年。运营部门的走廊"
+    },
+    {
+      "id": "0094-0004",
+      "page": 94,
+      "unit_id": "7376d966bcbb4561beb02199",
+      "bbox": [
+        0.338,
+        0.194,
+        0.94,
+        0.23
+      ],
+      "origin": "source_transcription",
+      "text": "另一个问题是麻醉师的流线，可以在手术室内外使用单独的门或污洗室。麻醉师每次手术至少两次进出手术室，在不同气压的空间之间打开门会产生气体干扰。"
+    },
+    {
+      "id": "0094-0005",
+      "page": 94,
+      "unit_id": "7376d966bcbb4561beb02199",
+      "bbox": [
+        0.338,
+        0.234,
+        0.94,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "这会导致空气传播的颗粒（如细菌）进入无菌区域，从而导致污染。在角落中使用较小的单独门有助于将此风险降至最低。邻近手术室入口（或与较小的门相邻）的污洗室可以消除这种风险，但它需要额外的投资和空间。"
+    },
+    {
+      "id": "0094-0003",
+      "page": 94,
+      "unit_id": "7376d966bcbb4561beb02199",
+      "bbox": [
+        0.37,
+        0.169,
+        0.669,
+        0.183
+      ],
+      "origin": "source_transcription",
+      "text": "\\- 两条无菌走廊和一条患者及废弃物走廊。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "手术部走廊两侧凹入式刷手池与双门布置，直接说明麻醉/医护流线与卫生设施配置策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "63f67662a7aa23d4c8700ea7b42be4544edcaaec2e0d65dfafadb46e3f20d68b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:57+00:00",
+  "id": "821f3359ce1a56bb527e-0211-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c67594134fd7b3d11500c082",
+      "title": "更衣室（18 柜）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0211-0006",
+      "page": 211,
+      "bbox": [
+        0.143,
+        0.313,
+        0.789,
+        0.79
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0211-0006.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1181,
+        "sha256": "d9c627cb2656870ff043b3abb6045e4d939b0364a49601b32a31a272d92cd083"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0211.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a06fac679d059186184986aa789d97c80d1a1c91cd238443a9fac095971344d0"
+      },
+      "captions": [
+        "更衣室（18柜）平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0211-0005",
+      "page": 211,
+      "unit_id": "c67594134fd7b3d11500c082",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:更衣室为医护人员更换衣服使用。房间功能与患者更衣室不同，可按照使用人数确定房间大小。可作为独立空间使用，也可与淋浴或卫生间等功能组合。可设置门禁保护医护人员及物品安全。"
+    },
+    {
+      "id": "0211-0003",
+      "page": 211,
+      "unit_id": "c67594134fd7b3d11500c082",
+      "bbox": [
+        0.15,
+        0.122,
+        0.31,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "92. 更衣室 (18 柜)"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "更衣室平面布局图，含2500×4000净尺寸、10㎡面积、更衣柜与洗手盆布置、帘轨及门禁位置，需高清提取尺寸与设备标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/43fdd0373da04758824fce3a01a9290d",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

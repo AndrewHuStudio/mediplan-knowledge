@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "e40ef60e345f849843c95e2937f549ae3568ee93dec5716bab7e4dc157ace8c3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0166-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8af5bdf8028e3c729e352e7c",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0166-0004",
+      "page": 166,
+      "bbox": [
+        0.034,
+        0.393,
+        0.327,
+        0.677
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0166-0004.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 718,
+        "sha256": "8f08a0b8e273b14c7970f37bec60d2263a4f2bb04f19916aa7cbbf68e3afd487"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0166.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b3189e932f32270c8164cc0f797d7efc8559c68dfde1f94cef2d87a4feca566c"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0166-0006",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.715,
+        0.15,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "内穆尔儿童医院"
+    },
+    {
+      "id": "0166-0007",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.735,
+        0.244,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Nemours Children's Hospital"
+    },
+    {
+      "id": "0166-0008",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.752,
+        0.102,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "美国奥兰多"
+    },
+    {
+      "id": "0166-0001",
+      "page": 166,
+      "unit_id": "8af5bdf8028e3c729e352e7c",
+      "bbox": [
+        0.033,
+        0.242,
+        0.092,
+        0.256
+      ],
+      "origin": "source_transcription",
+      "text": "一层平面"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "立面遮阳格栅与彩色玻璃局部照片可佐证色彩/遮阳策略，但无可提取的尺寸或构造细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

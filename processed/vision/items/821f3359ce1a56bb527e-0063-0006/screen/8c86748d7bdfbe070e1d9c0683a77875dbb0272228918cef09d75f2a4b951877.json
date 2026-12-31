@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "8c86748d7bdfbe070e1d9c0683a77875dbb0272228918cef09d75f2a4b951877",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:09+00:00",
+  "id": "821f3359ce1a56bb527e-0063-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "41a11df804d392d045fb536e",
+      "title": "监护岛型单床病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0063-0006",
+      "page": 63,
+      "bbox": [
+        0.159,
+        0.317,
+        0.799,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0063-0006.png",
+        "dpi": 216,
+        "width": 1139,
+        "height": 1179,
+        "sha256": "91734e60e20e640acdde7797b3bc2024f80dd9ee58b4cf7b2b63da7bc8246bb9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0063.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "cec6fbb6eed99a8a65091b7034adad9817321e09e68514d8377fa9dec16756b2"
+      },
+      "captions": [
+        "监护岛型单床病房平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0063-0005",
+      "page": 63,
+      "unit_id": "41a11df804d392d045fb536e",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:监护岛型单床病房内分为护理区和休息区。病房内均设置独立的卫浴，要求无障碍设计，洗浴盥洗间和卫生间彼此隔离。基本的配套家具应包括壁橱（储物和悬挂衣物）、床头柜。"
+    },
+    {
+      "id": "0063-0003",
+      "page": 63,
+      "unit_id": "41a11df804d392d045fb536e",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "21. 监护岛型单床病房"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "监护岛型单床病房平面详图，标注3650×6800开间进深、护理/休息/卫浴分区及床头医疗带、设备位与安装高度，属功能房间详图核心证据，需高清提取尺寸与标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/3c338369daa64c3192be08305f660917",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

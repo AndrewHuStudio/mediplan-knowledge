@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "47ceb8c32cb4da8a8d7f958adef99b351f7f9b31c3a1174af60f3545fd7ef7a7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0224-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0224-0001",
+      "page": 224,
+      "bbox": [
+        0.039,
+        0.066,
+        0.949,
+        0.907
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0224-0001.png",
+        "dpi": 216,
+        "width": 1626,
+        "height": 2125,
+        "sha256": "f2ba0ac79cf88848c7b9b5b197fc04ff99913c039e9c278edef5ee3c5dfce879"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0224.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "4b3d18655d79dded5925d9d6c909076fd5f2f145746f5713a68871f86bde6f5c"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "组图含候诊厅、中庭内侧立面、会诊室与手术室实景，可说明心脏中心公共空间与手术设备配置，值得选择性增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

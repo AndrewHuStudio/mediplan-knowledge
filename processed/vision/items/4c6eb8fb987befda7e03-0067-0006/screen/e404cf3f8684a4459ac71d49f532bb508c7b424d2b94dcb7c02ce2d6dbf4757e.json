@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "e404cf3f8684a4459ac71d49f532bb508c7b424d2b94dcb7c02ce2d6dbf4757e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:48+00:00",
+  "id": "4c6eb8fb987befda7e03-0067-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "title": "医院内外的公共空间:街道、广场、庭院、候诊区、医疗花园",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0067-0006",
+      "page": 67,
+      "bbox": [
+        0.364,
+        0.179,
+        0.963,
+        0.436
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0067-0006.png",
+        "dpi": 216,
+        "width": 1070,
+        "height": 650,
+        "sha256": "7a8e2d5c2492f38ca46e112bc9384465e5457491ab062f450dfb35cdfcdfa00e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0067.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "bb420018fc6a6278713cc07fdbb30b6f11162249cdaa7f4fab53da59be007267"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0067-0002",
+      "page": 67,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.055,
+        0.362,
+        0.344,
+        0.406
+      ],
+      "origin": "source_transcription",
+      "text": "英国巴斯的巴斯圆形医院（Circle Bath），Foster+Partners建筑事务所设计，2009年。公共空间的灵感来自豪华的旅馆大堂"
+    },
+    {
+      "id": "0067-0003",
+      "page": 67,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.055,
+        0.446,
+        0.351,
+        0.534
+      ],
+      "origin": "source_transcription",
+      "text": "丹麦哥本哈根的癌症患者医疗健康中心（Healthcare Center for Cancer Patients），Nord Architects建筑事务所设计，2009年。建筑内部顶棚的暖色木材具有舒适感，与建筑尖锐的外观形成对比，其外观看起来想要抵御入侵者，为里面的人创造一个安全的避风港"
+    },
+    {
+      "id": "0067-0004",
+      "page": 67,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.056,
+        0.549,
+        0.352,
+        0.607
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿默斯福特的米安德医疗中心，Atelier Pro建筑事务所设计，2013年。宽敞的大厅（具有自然景观）分为隔间式单元，可容纳大量人群而不会给人一种拥挤的印象"
+    },
+    {
+      "id": "0067-0005",
+      "page": 67,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.056,
+        0.623,
+        0.352,
+        0.681
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰斯希丹市（Schiedam）的弗利特兰医院（Vlietland Ziekenhuis），EGM建筑事务所设计，2008年。宽敞的大堂和接待空间及其木制顶棚为患者和游客营造了温馨的氛围"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "Circle Bath酒店式大堂休息区氛围照片，以灯具、沙发、钢琴等陈设为主，缺乏可复用的平面或流线信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f5c7f946d8104c9d82f7d86906ebca3f",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "signature": "c73eda04276cc1d1fc30b19393f463ece701c46d765cac7fd17be9ac249c5231",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:08:08+00:00",
+  "id": "821f3359ce1a56bb527e-0120-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "title": "眼科诊室及暗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0120-0005",
+      "page": 120,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0120-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 546,
+        "sha256": "9716a97b8ecae9f370545a2a196d7c4d1ed19824196a792bb1160f60018412bd"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0120.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5b0021d90f81d8f3ff463eb75961f3ce94a4a287128e854717bc2045ae8311d9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0119-0005",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:眼科诊室用于对患者情况进行初步了解、检查，房间内设置裂隙灯等基本检查设备。暗室需采取一定的手段控制房间内照明，调整房间亮度，如在医生侧设置双控开关。诊室应避免强光照射，避免使用红色、橙色等刺激性色彩，要求光线稍暗而均匀、柔和。"
+    },
+    {
+      "id": "0119-0003",
+      "page": 119,
+      "unit_id": "eab041fe08bfa145cf2af99f",
+      "bbox": [
+        0.149,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "49. 眼科诊室及暗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "172b0b52fe48145365221f4626a4e0646f564f19c14185aaed548ca6d87ea032",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/37f8f69074fb4e22b0e462c41b4a8fc6",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "眼科诊室及暗室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出眼科诊室及暗室功能房间所需家具与设备的名称、数量、规格尺寸及配置备注，用于房间装备配置与详图设计对照。",
+    "applicability": "适用于医疗建筑中眼科诊室及暗室功能房间的家具与设备配置；表格未标注面积或房间尺寸限定条件。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span": "占据表格首列区域，下设分类列与名称列",
+        "children": [
+          {
+            "level": 2,
+            "label": "分类（合并单元格，无独立表头文字）",
+            "values": [
+              "家具",
+              "设备"
+            ]
+          },
+          {
+            "level": 2,
+            "label": "装备名称（无独立表头文字）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "specification": "700×1400",
+        "remark": "宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "2",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "2",
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "2",
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "3",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "3",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（家具分类下第1空行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（家具分类下第2空行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（家具分类下第3空行）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "裂隙灯",
+        "quantity": "1",
+        "specification": "560×350",
+        "remark": "功率30 W，卤素灯6 V，质量18 kg"
+      },
+      {
+        "category": "设备",
+        "item": "眼底照相机",
+        "quantity": "1",
+        "specification": "304×567×606",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_status": "空白预留行（设备分类下第1空行）"
+      }
+    ],
+    "units": {
+      "数量": "件/台（表内未标注单位，按计数理解）",
+      "规格": "表内未标注单位；圆凳、垃圾桶备注为“直径”",
+      "裂隙灯电气与质量参数": "功率 W、卤素灯电压 V、质量 kg（表内明确标注）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "表结构标注 continuation=false，未见跨页续表标签。"
+    },
+    "design_knowledge": [
+      "眼科诊室及暗室家具配置包括诊桌1、洗手盆2、圆凳2、垃圾桶2、诊椅3、衣架3。",
+      "诊桌规格700×1400，备注“宜圆角”，属推荐性做法表述。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子为可选项。",
+      "诊椅规格526×526，要求带靠背、可升降、可移动，共3件。",
+      "圆凳规格380（直径）、垃圾桶规格300（直径），各2件。",
+      "设备配置包括工作站1（600×500×950，含显示器、主机、打印机）、裂隙灯1（560×350，功率30 W、卤素灯6 V、质量18 kg）、眼底照相机1（304×567×606）。",
+      "衣架与眼底照相机尺寸均注明“尺寸根据产品型号”，属随产品变化的非固定指标。",
+      "表格采用“家具/设备”两大类合并单元格组织装备清单，并预留空行以便补充。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格栏尺寸（如700×1400、500×450×800、380、526×526等）单位推断为毫米（mm），表内未显式标注单位。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "表首列“家具”“设备”为纵向合并单元格，分别统领其下6条家具记录（含3空行）与4条设备记录（含1空行）。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "裂隙灯为眼科诊室基本检查设备，与本单元正文“房间内设置裂隙灯等基本检查设备”相呼应，装备清单与房间功能定位一致。",
+        "evidence_ids": [
+          "0120-0005",
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "本表属于“49. 眼科诊室及暗室”功能房间单元的配套装备清单页（第120页），与第119页房间说明同属一个房间单元。",
+        "evidence_ids": [
+          "0119-0003",
+          "0120-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列尺寸单位未在表中标注，mm为行业惯例推断，无法从图面直接确认。",
+        "evidence_ids": [
+          "0120-0005"
+        ],
+        "cells": "规格列全部数值单元格"
+      },
+      {
+        "statement": "家具分类下3行、设备分类下1行为空白行，用途（预留补充或排版留白）无法确认。",
+        "evidence_ids": [
+          "0120-0005"
+        ],
+        "cells": "家具第7—9行、设备第4行"
+      },
+      {
+        "statement": "衣架规格单元格为“—”，无具体尺寸，仅备注尺寸根据产品型号。",
+        "evidence_ids": [
+          "0120-0005"
+        ],
+        "cells": "家具-衣架-规格"
+      },
+      {
+        "statement": "表格未见独立表号与表注，表题依据所属房间单元名称确定。",
+        "evidence_ids": [
+          "0120-0005",
+          "0119-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，装备清单下分为分类列（家具、设备）与名称列。",
+        "evidence_ids": [
+          "0120-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具-诊桌：数量1，规格700×1400，备注“宜圆角”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "家具-洗手盆：数量2，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "家具-圆凳：数量2，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "家具-垃圾桶：数量2，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "家具-诊椅：数量3，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "家具-衣架：数量3，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "设备-工作站：数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "设备-裂隙灯：数量1，规格560×350，备注“功率30 W，卤素灯6 V，质量18 kg”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "设备-眼底照相机：数量1，规格304×567×606，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      },
+      {
+        "statement": "首列“家具”“设备”为纵向合并单元格；家具分类下有3个空白行，设备分类下有1个空白行。",
+        "evidence_ids": [
+          "0120-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "眼科诊室用于对患者情况进行初步了解、检查，房间内设置裂隙灯等基本检查设备。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "暗室需采取一定的手段控制房间内照明，调整房间亮度，如在医生侧设置双控开关。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      },
+      {
+        "statement": "诊室应避免强光照射，避免使用红色、橙色等刺激性色彩，要求光线稍暗而均匀、柔和。",
+        "evidence_ids": [
+          "0119-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第120页“49. 眼科诊室及暗室”单元的装备清单，按“家具”“设备”两类合并单元格组织，列为装备清单（分类+名称）、数量、规格、备注。家具含诊桌1（700×1400，宜圆角）、洗手盆2（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、圆凳2（直径380）、垃圾桶2（直径300）、诊椅3（526×526，带靠背、可升降、可移动）、衣架3（尺寸根据产品型号）；设备含工作站1（600×500×950，含显示器、主机、打印机）、裂隙灯1（560×350，功率30 W、卤素灯6 V、质量18 kg）、眼底照相机1（304×567×606，尺寸根据产品型号）。规格尺寸单位表内未标注，推断为毫米。配套正文说明：眼科诊室用于初步了解与检查患者，设裂隙灯等基本检查设备；暗室应控制照明并可在医生侧设双控开关；诊室应避免强光与红橙等刺激性色彩，光线宜稍暗、均匀、柔和。表内家具与设备分类下均留有空白行，用途未确认；未见表号、表注及跨页续表。"
+  }
+}

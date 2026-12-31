@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "signature": "b336bc55d25aa1b0c4c58f58f3189b28432b97c42e0da31d6ca44fbd6b621695",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:24:58+00:00",
+  "id": "821f3359ce1a56bb527e-0208-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "title": "亲子卫生间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0208-0004",
+      "page": 208,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0208-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "f66b89cabca25a246d7dbca6a22036cdc5ddc79f8705eb5f02feddfb0978dc69"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0208.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1a7c4b2e54c4c4afd1a1ba14c20c1a02fee76b72d90e75ce6ee84d47708f282b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0207-0005",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:亲子卫生间是供儿童及家长共同使用的卫生间，内设成人和儿童用洁具，供家长协助儿童如厕。可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作，为儿童及家长提供方便。此房型主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助。"
+    },
+    {
+      "id": "0207-0003",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "90. 亲子卫生间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "3faa9de715b4ad13847cf6a1bed8de673c35cf68bddc8fcc440a74a39691561a",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4b50df00534f42fd8a10a0a3d1e5f27e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "亲子卫生间建筑要求表（规格）",
+    "table_number": null,
+    "table_purpose": "规定亲子卫生间功能房间的净尺寸、装修、门窗及安全私密等建筑要求与规格指标",
+    "applicability": {
+      "scope": "医疗建筑中供儿童及家长共同使用的亲子卫生间房型",
+      "conditions": "主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助（据关联正文说明）",
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "unit_title": "亲子卫生间"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_row_span": 2,
+        "content": "开间×进深：3000×4000",
+        "raw_values": {
+          "开间": "3000",
+          "进深": "4000"
+        },
+        "unit": "mm（图中未标单位，按建筑惯例推断）",
+        "constraint": null
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "category_row_span": null,
+        "content": "面积：12 m²，高度：不小于2.6 m",
+        "raw_values": {
+          "面积": "12",
+          "高度": "不小于2.6"
+        },
+        "unit": "面积 m²；高度 m",
+        "constraint": "高度不小于2.6 m"
+      },
+      {
+        "row_index": 3,
+        "category": "装修",
+        "category_row_span": 2,
+        "content": "墙地面材料应便于清扫、冲洗，不污染环境",
+        "raw_values": {},
+        "unit": null,
+        "constraint": "应便于清扫、冲洗，不污染环境"
+      },
+      {
+        "row_index": 4,
+        "category": "装修",
+        "category_row_span": null,
+        "content": "顶棚应采用耐潮湿材料",
+        "raw_values": {},
+        "unit": null,
+        "constraint": "应采用耐潮湿材料"
+      },
+      {
+        "row_index": 5,
+        "category": "门窗",
+        "category_row_span": 1,
+        "content": "门应具备应急开启功能",
+        "raw_values": {},
+        "unit": null,
+        "constraint": "应具备应急开启功能"
+      },
+      {
+        "row_index": 6,
+        "category": "安全私密",
+        "category_row_span": 1,
+        "content": "需防滑、稳固，降低儿童活动风险",
+        "raw_values": {},
+        "unit": null,
+        "constraint": "需防滑、稳固"
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm",
+        "note": "原表未标注单位，按建筑制图惯例推断为毫米"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "note": "原文标注 m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "note": "原文标注 m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "table_structure.continuation 为 false，未见续表标签"
+    },
+    "design_knowledge": [
+      "亲子卫生间净尺寸参考开间×进深3000×4000，面积12 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、冲洗且不污染环境；顶棚应采用耐潮湿材料。",
+      "门应具备应急开启功能，便于家长或护理人员在紧急情况下从外部开启。",
+      "房间需防滑、稳固，以降低儿童活动风险。",
+      "亲子卫生间内设成人和儿童用洁具，可设婴儿护理台或婴儿椅（据关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“3000×4000”的单位为毫米（mm），即3.0 m×4.0 m。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "表中未标尺寸单位，但同表面积标注为12 m²，3 m×4 m=12 m²，与面积一致，故推断尺寸单位为mm。"
+      },
+      {
+        "statement": "表中“面积：12 m²”与净尺寸3000×4000相互对应，为同一房型的净面积指标。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "两行同属“净尺寸”合并类别，数值换算一致。"
+      },
+      {
+        "statement": "“门应具备应急开启功能”的设计意图是防止儿童在内反锁或跌倒后无法施救。",
+        "evidence_ids": [
+          "0208-0004",
+          "0207-0005"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ],
+        "basis": "结合表中儿童安全要求与正文“供家长协助儿童如厕”“主要服务于低龄儿童”的使用特征推断。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "最后一行类别文字识别为“安全私密”，可能存在末字被截断或原文为“安全私密性”等情况，需核对原书。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.32,
+          0.35
+        ],
+        "cell": "第6行第1列（建筑要求）"
+      },
+      {
+        "statement": "开间×进深数值未标注单位，单位mm为推断而非原文标注。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.32,
+          0.25,
+          0.816,
+          0.28
+        ],
+        "cell": "第1行第2列（规格）"
+      },
+      {
+        "statement": "表格自身无表题与表号，名称依据所属房间单元“亲子卫生间”与表头内容归纳。",
+        "evidence_ids": [
+          "0208-0004",
+          "0207-0003"
+        ],
+        "region": null,
+        "cell": null
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”类别对应两行：开间×进深：3000×4000；面积：12 m²，高度：不小于2.6 m。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“装修”类别对应两行：墙地面材料应便于清扫、冲洗，不污染环境；顶棚应采用耐潮湿材料。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.295,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为：门应具备应急开启功能。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.322,
+          0.816,
+          0.337
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为：需防滑、稳固，降低儿童活动风险。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”为跨两行的合并单元格，表格非简单网格。",
+        "evidence_ids": [
+          "0208-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.32,
+          0.325
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "亲子卫生间是供儿童及家长共同使用的卫生间，内设成人和儿童用洁具，供家长协助儿童如厕。",
+        "evidence_ids": [
+          "0207-0005"
+        ],
+        "region": [
+          0.205,
+          0.23,
+          0.793,
+          0.288
+        ]
+      },
+      {
+        "statement": "可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作，为儿童及家长提供方便。",
+        "evidence_ids": [
+          "0207-0005"
+        ],
+        "region": [
+          0.205,
+          0.23,
+          0.793,
+          0.288
+        ]
+      },
+      {
+        "statement": "此房型主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助。",
+        "evidence_ids": [
+          "0207-0005"
+        ],
+        "region": [
+          0.205,
+          0.23,
+          0.793,
+          0.288
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑“亲子卫生间”功能房间的建筑要求（规格）表，位于第208页，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为跨行合并单元格。净尺寸要求开间×进深3000×4000（单位mm为推断），面积12 m²，高度不小于2.6 m；装修要求墙地面材料应便于清扫、冲洗且不污染环境，顶棚应采用耐潮湿材料；门窗要求门应具备应急开启功能；安全私密要求需防滑、稳固，降低儿童活动风险。关联正文（第207页“90. 亲子卫生间”说明）指出该卫生间供儿童及家长共同使用，内设成人与儿童洁具，可设婴儿护理台或婴儿椅，主要服务低龄儿童，性别与隐私保护要求低，便于异性家长辅助。推断内容：尺寸单位为毫米、面积与净尺寸相互对应、应急开启功能用于防止儿童反锁或意外时无法施救。待核实项：末行类别“安全私密”是否被截断，以及表格自身无表题表号。"
+  }
+}

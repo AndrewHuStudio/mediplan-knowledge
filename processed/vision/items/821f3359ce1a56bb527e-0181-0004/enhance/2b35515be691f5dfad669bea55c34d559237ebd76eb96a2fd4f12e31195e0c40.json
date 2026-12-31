@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "signature": "2b35515be691f5dfad669bea55c34d559237ebd76eb96a2fd4f12e31195e0c40",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:19:46+00:00",
+  "id": "821f3359ce1a56bb527e-0181-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "title": "PCR 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0181-0004",
+      "page": 181,
+      "bbox": [
+        0.189,
+        0.233,
+        0.791,
+        0.335
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0181-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 254,
+        "sha256": "8c878b1757cceb8df816dc500113c8a3530c6efd8964a42009283d5ee4339eed"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0181.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0cf3633a445b70ee6f8ab8020dcc6349a27669ece0af3ba3b45e75cf86147089"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0180-0005",
+      "page": 180,
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "bbox": [
+        0.229,
+        0.231,
+        0.81,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:PCR实验室，即基因扩增实验室。PCR是聚合酶链式反应(Polymerase Chain Reaction)的简称，用于扩增特定的DNA片段，是生物体外的特殊DNA复制。房间需设置缓冲区，防止污染。"
+    },
+    {
+      "id": "0180-0003",
+      "page": 180,
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "bbox": [
+        0.176,
+        0.123,
+        0.3,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "77.PCR 实验室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2d1d26af3401c84fa253f9371f79cec86e966719533af565bad9335657cffad3",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/50b8f0e395ed420ab82c130f65c95103",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "PCR 实验室建筑要求表（表题未在图面显示，依据所属功能房间单元命名）",
+    "table_number": null,
+    "table_purpose": "规定 PCR（基因扩增）实验室功能房间的建筑要求与规格指标，包括净尺寸（开间×进深、面积、净高）、装修材料及门窗、安全私密等要求，供医疗建筑功能房间设计与核查使用。",
+    "applicability": {
+      "scope": "医疗建筑中的 PCR 实验室（基因扩增实验室）功能房间",
+      "conditions": "房间需设置缓冲区，防止污染（见关联正文说明）；表中面积、开间进深为净尺寸指标，高度为不小于 2.6 m 的下限要求",
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "unit_title": "PCR 实验室"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1,
+            "role": "行标题列表头"
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1,
+            "role": "内容列表头"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "row_label_merged": true,
+        "row_label_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_value": "开间×进深:15150×8600",
+            "parameters": [
+              {
+                "name": "开间",
+                "value": 15150,
+                "unit": "mm（表中未标注单位，按建筑净尺寸惯例推断）"
+              },
+              {
+                "name": "进深",
+                "value": 8600,
+                "unit": "mm（表中未标注单位，按建筑净尺寸惯例推断）"
+              }
+            ]
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_value": "面积:130 m²，高度:不小于2.6 m",
+            "parameters": [
+              {
+                "name": "面积",
+                "value": 130,
+                "unit": "m²"
+              },
+              {
+                "name": "高度",
+                "value": "不小于2.6",
+                "constraint": "不小于（下限要求）",
+                "unit": "m"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "row_label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint_wording": "应"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "row_label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "—",
+            "state": "以破折号表示该项无特定要求/未填写"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "row_label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "—",
+            "state": "以破折号表示该项无特定要求/未填写"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "原表未标注单位（推断为 mm）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本表为完整表格，未见跨页续表标记；同房间说明文字位于第180页。"
+    },
+    "design_knowledge": [
+      "PCR 实验室净尺寸参考指标：开间×进深 15150×8600，面积 130 m²。",
+      "PCR 实验室房间净高不应小于 2.6 m（原文表述为“高度:不小于2.6 m”）。",
+      "PCR 实验室墙面、地面材料应便于清扫、擦洗，且不污染环境。",
+      "表中“门窗”“安全私密”两项均以“—”表示，未提出专门规格要求。",
+      "PCR 实验室即基因扩增实验室，PCR 为聚合酶链式反应（Polymerase Chain Reaction）简称，用于扩增特定 DNA 片段，属生物体外的特殊 DNA 复制；房间需设置缓冲区，防止污染（关联正文）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.189,
+          0.233,
+          0.791,
+          0.27
+        ],
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标题纵向合并两行，对应规格分别为“开间×进深:15150×8600”与“面积:130 m²，高度:不小于2.6 m”。",
+        "region": [
+          0.189,
+          0.27,
+          0.791,
+          0.305
+        ],
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行规格为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.189,
+          0.305,
+          0.791,
+          0.32
+        ],
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行与“安全私密”行规格均为“—”。",
+        "region": [
+          0.189,
+          0.32,
+          0.791,
+          0.335
+        ],
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "PCR 实验室即基因扩增实验室；PCR 是聚合酶链式反应（Polymerase Chain Reaction）的简称，用于扩增特定的 DNA 片段，是生物体外的特殊 DNA 复制；房间需设置缓冲区，防止污染。",
+        "evidence_ids": [
+          "0180-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间条目编号与名称为“77.PCR 实验室”。",
+        "evidence_ids": [
+          "0180-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深数值 15150×8600 未标单位，按建筑详图净尺寸惯例推断为毫米（mm）；换算面积 15.15 m×8.6 m≈130.29 m²，与表中“面积:130 m²”基本吻合，可佐证单位为 mm 且面积为取整值。",
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "本表未显示表题，依据所属单元“PCR 实验室”及第180页条目“77.PCR 实验室”推断该表为 PCR 实验室的建筑要求规格表。",
+        "evidence_ids": [
+          "0181-0004",
+          "0180-0003"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”推断指房间室内净高下限，而非结构层高。",
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深“15150×8600”原表未标注计量单位，mm 为推断值，需以原书凡例或图纸标注确认。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”两项填写为“—”，无法确认是表示无要求还是内容在其他页面另行说明。",
+        "cell": "门窗 / 规格；安全私密 / 规格",
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      },
+      {
+        "statement": "图面未出现表号与表题，table_number 置空，表题为依据单元名称的推断命名。",
+        "cell": "表格标题区",
+        "evidence_ids": [
+          "0181-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“PCR 实验室”（条目77）的建筑要求规格表，采用“建筑要求—规格”两列结构，其中“净尺寸”行标题合并两行。表列指标为：开间×进深 15150×8600（原表未注单位，推断为 mm）；面积 130 m²；高度不小于 2.6 m（推断为室内净高下限）。装修要求为墙地面材料应便于清扫、擦洗，不污染环境；门窗与安全私密两项均以“—”表示，未提出专门要求。关联正文说明：PCR 实验室即基因扩增实验室，PCR 为聚合酶链式反应简称，用于扩增特定 DNA 片段，属生物体外特殊 DNA 复制，房间需设置缓冲区防止污染。设计参考要点：该类实验室宜按约 130 m²、净高≥2.6 m 控制房间规模，选用易清洁、不污染环境的墙地面材料，并配置防污染缓冲区（缓冲区要求来自正文说明）。"
+  }
+}

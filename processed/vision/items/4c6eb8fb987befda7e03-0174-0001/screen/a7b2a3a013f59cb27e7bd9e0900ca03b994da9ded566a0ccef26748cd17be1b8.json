@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "a7b2a3a013f59cb27e7bd9e0900ca03b994da9ded566a0ccef26748cd17be1b8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:21+00:00",
+  "id": "4c6eb8fb987befda7e03-0174-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0174-0001",
+      "page": 174,
+      "bbox": [
+        0.033,
+        0.066,
+        0.312,
+        0.328
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0174-0001.png",
+        "dpi": 216,
+        "width": 500,
+        "height": 663,
+        "sha256": "51aa21f8b9d803c45c69b6ca5c6dd550ffb73c16e13f3bcc4baa55627a81d4ca"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0174.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3c095da76530944f88caf0d9b2eb97a8fdc63e6159131ea6bd17507a72f52e41"
+      },
+      "captions": [
+        "部门分布示意"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0174-0004",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.034,
+        0.714,
+        0.167,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "朱莉安娜儿童医院"
+    },
+    {
+      "id": "0174-0005",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.035,
+        0.733,
+        0.23,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Juliana Children's Hospital"
+    },
+    {
+      "id": "0174-0007",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.341,
+        0.717,
+        0.636,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 MVSA Architects事务所（隶属于 VolkerWessels-Haga consortium）"
+    },
+    {
+      "id": "0174-0006",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.035,
+        0.751,
+        0.09,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰海牙"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "朱莉安娜儿童医院分层轴测爆炸图逐层标注技术设施、医技部与临床通道、产科新生儿科、门诊及地下停车等，直接表达垂直功能拓扑与流线关系，需高清提取各层科室对应关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/83540ad5b85e4fd4a8fd125bbac5a191",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

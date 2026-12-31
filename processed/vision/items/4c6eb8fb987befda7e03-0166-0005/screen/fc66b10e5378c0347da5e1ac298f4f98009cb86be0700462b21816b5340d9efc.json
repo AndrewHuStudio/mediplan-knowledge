@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "fc66b10e5378c0347da5e1ac298f4f98009cb86be0700462b21816b5340d9efc",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0166-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8af5bdf8028e3c729e352e7c",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0166-0005",
+      "page": 166,
+      "bbox": [
+        0.342,
+        0.394,
+        0.941,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0166-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 713,
+        "sha256": "fe21fbe29393387cea662f1f27b0d11316c1a4f672a144ad3bf9c0c3d348bcc7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0166.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b3189e932f32270c8164cc0f797d7efc8559c68dfde1f94cef2d87a4feca566c"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0166-0010",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.647,
+        0.705,
+        0.944,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "内穆尔儿童医院从外部看最引人注目的是夜晚的住院病房，病房的灯光颜色由儿童选择，每天都变化着。当代医疗建筑的设计理念之一是患者享有权利，而自由选择灯光是其中一种。这栋建筑服务于住院儿童，因此采用令人愉悦的缤纷色彩。佛罗里达州气候宜人，阳光充沛，有众多主题公园，是美国主要的休闲胜地。奥兰多（Orlando）旅游景点散布，内穆尔儿童医院坐落于城市附近的森林地带，为这"
+    },
+    {
+      "id": "0166-0007",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.735,
+        0.244,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Nemours Children's Hospital"
+    },
+    {
+      "id": "0166-0006",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.715,
+        0.15,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "内穆尔儿童医院"
+    },
+    {
+      "id": "0166-0008",
+      "page": 166,
+      "unit_id": "482ec4929dc116aeba0b94b5",
+      "bbox": [
+        0.035,
+        0.752,
+        0.102,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "美国奥兰多"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "湖景前的建筑全景照片，属环境外观展示，未提供具体设计策略信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

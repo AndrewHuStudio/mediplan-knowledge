@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "signature": "109bcf60430a24adff48377c4e281d61cfbe4826f5b22f656504d663751311ff",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:33:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0127-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0127-0001",
+      "page": 127,
+      "bbox": [
+        0.05,
+        0.078,
+        0.958,
+        0.166
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0127-0001.png",
+        "dpi": 216,
+        "width": 1622,
+        "height": 223,
+        "sha256": "b7993699f9e3a8f8138a67bd1d80bc6b13040bcaaa2f6f0b09beb51c2323bcb9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0127.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a8e99e3f7a630798e1c529eb9e6f0053d7a799922561df5d43736e391c7b8aa3"
+      },
+      "captions": [
+        "南立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "984d9e7f2e537351056453e08218ab6b51bc07f589e6deb0b105b7e865604060",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/6de4f2e721a141fba91ed1a7db627229",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_image_facts",
+  "knowledge": null
+}

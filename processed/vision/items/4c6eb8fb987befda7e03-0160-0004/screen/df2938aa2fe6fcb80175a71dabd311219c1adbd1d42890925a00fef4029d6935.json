@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "signature": "df2938aa2fe6fcb80175a71dabd311219c1adbd1d42890925a00fef4029d6935",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0160-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e38a929dbd6f13d034102acb",
+      "title": "病房布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0160-0004",
+      "page": 160,
+      "bbox": [
+        0.042,
+        0.391,
+        0.332,
+        0.636
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0160-0004.png",
+        "dpi": 216,
+        "width": 518,
+        "height": 620,
+        "sha256": "2795b44b429a209f95b9332d6abafbed7004713f6228528f1c9fb1022847d11b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0160.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d51834164a7a1519787143b5f01c85860c1fdb36e77e3b90854bcea8e3586c83"
+      },
+      "captions": [
+        "橘园阳光房 | 楔形休息室和单人间 | 通往接待室的路径"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0160-0002",
+      "page": 160,
+      "unit_id": "e38a929dbd6f13d034102acb",
+      "bbox": [
+        0.04,
+        0.258,
+        0.098,
+        0.27
+      ],
+      "origin": "source_transcription",
+      "text": "病房布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "橘园阳光房与楔形休息室、单人间及通往接待的路径实景，直接说明以病人为中心的公共空间与病房相邻组织策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

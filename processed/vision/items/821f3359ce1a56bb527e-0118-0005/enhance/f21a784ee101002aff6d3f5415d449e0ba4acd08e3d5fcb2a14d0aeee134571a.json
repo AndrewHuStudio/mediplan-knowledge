@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "signature": "f21a784ee101002aff6d3f5415d449e0ba4acd08e3d5fcb2a14d0aeee134571a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:07:59+00:00",
+  "id": "821f3359ce1a56bb527e-0118-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "title": "儿童视听感统训练室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0118-0005",
+      "page": 118,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0118-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a3404a7891e38f5bc58d4a4cdcaa0133a328057b6c6783ed90403fb843147d4b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0118.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f2caaad1c4f18c12f9fe1665d21f7a74d8d619928e809dd34fcfa70e1cf5c8d7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0117-0005",
+      "page": 117,
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童视听感统训练室内进行的是针对儿童大脑神经中枢指挥系统的训练。通过对视觉、听觉等的刺激，有层次、循序渐进的训练，为儿童建立有序、有层次的大脑神经中枢指挥系统。"
+    },
+    {
+      "id": "0117-0003",
+      "page": 117,
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "bbox": [
+        0.149,
+        0.122,
+        0.353,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "48. 儿童视听感统训练室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8c2054984636745b8d93b46ddac98bd148ca668038b8518f532e49b13c417ee5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/fe9a0aa432bb4ffda452ac4808deb757",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童视听感统训练室装备清单",
+    "table_number": null,
+    "table_purpose": "列出儿童视听感统训练室所需家具与设备的名称、数量、规格尺寸及配置备注，作为该功能房间装备配置与采购、设计的依据。",
+    "applicability": {
+      "room": "儿童视听感统训练室",
+      "catalog_item": "48. 儿童视听感统训练室",
+      "scope": "catalog",
+      "conditions": "适用于以视觉、听觉等刺激对儿童大脑神经中枢指挥系统进行有层次、循序渐进训练的儿童训练房间；表内规格为装备本体尺寸，非房间面积或净尺寸。"
+    },
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "spans_columns": [
+            "分类",
+            "装备名称"
+          ],
+          "merged": true
+        },
+        {
+          "label": "数量",
+          "spans_columns": [
+            "数量"
+          ],
+          "merged": false
+        },
+        {
+          "label": "规格",
+          "spans_columns": [
+            "规格"
+          ],
+          "merged": false
+        },
+        {
+          "label": "备注",
+          "spans_columns": [
+            "备注"
+          ],
+          "merged": false
+        }
+      ],
+      "level_2": [
+        "分类（合并单元格：家具／设备）",
+        "装备名称",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "structure_notes": "首列“装备清单”表头横跨分类列与名称列；分类列“家具”“设备”为纵向合并单元格，分别对应各自下属明细行。"
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "操作台",
+        "quantity": "1",
+        "spec": "700×1400",
+        "remark": "宜圆角",
+        "row_state": "有数据"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）",
+        "row_state": "有数据"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径",
+        "row_state": "有数据"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "1",
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动",
+        "row_state": "有数据"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行（第1行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行（第2行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行（第3行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行（第4行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行（第5行）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "包括显示器、主机、打印机",
+        "row_state": "有数据"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "row_state": "有数据"
+      },
+      {
+        "category": "设备",
+        "item": "音箱",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "row_state": "有数据"
+      },
+      {
+        "category": "设备",
+        "item": "显示器",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "row_state": "有数据"
+      }
+    ],
+    "units": {
+      "stated_in_table": null,
+      "quantity": "件／台／个（表中仅给数字，未标计量单位）",
+      "spec": "表内未标注单位；数值形式为长×宽（×高）或单一直径值",
+      "note": "规格单位未在表内出现，毫米（mm）为专业推断，见 inferences。"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continues_to_next_page": null,
+      "note": "table_structure 标记 continuation=false；图像下缘紧接“显示器”行，是否仍有后续设备行无法从本页确认。"
+    },
+    "design_knowledge": [
+      "儿童视听感统训练室家具配置为操作台1、洗手盆1、垃圾桶1、诊椅1，设备配置为工作站1、显示屏1、音箱2、显示器2。",
+      "操作台规格700×1400，备注“宜圆角”，体现儿童使用家具的防撞安全要求（推荐性表述“宜”）。",
+      "洗手盆规格500×450×800，需配防水板、纸巾盒、洗手液，镜子为可选项。",
+      "垃圾桶规格300，备注明确该数值为直径。",
+      "诊椅规格526×526，要求带靠背、可升降、可移动，便于训练过程中调整位置与高度。",
+      "工作站为组合设备，包括显示器、主机、打印机；显示屏、音箱、显示器规格栏为“—”，尺寸根据产品型号确定。",
+      "音箱与显示器各2件，与房间内视觉、听觉刺激训练的功能定位相匹配（数量与功能对应关系为推断）。",
+      "家具类保留5行空白行，供具体工程补充装备。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首格为“装备清单”，横跨分类列与装备名称列；其余表头依次为“数量”“规格”“备注”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.404
+        ]
+      },
+      {
+        "statement": "分类列纵向合并单元格标注“家具”，其下明细行依次为操作台、洗手盆、垃圾桶、诊椅。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.212,
+          0.404,
+          0.42,
+          0.51
+        ]
+      },
+      {
+        "statement": "家具—操作台行：数量1，规格700×1400，备注“宜圆角”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.404,
+          0.816,
+          0.432
+        ]
+      },
+      {
+        "statement": "家具—洗手盆行：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.432,
+          0.816,
+          0.462
+        ]
+      },
+      {
+        "statement": "家具—垃圾桶行：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.462,
+          0.816,
+          0.49
+        ]
+      },
+      {
+        "statement": "家具—诊椅行：数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.49,
+          0.816,
+          0.518
+        ]
+      },
+      {
+        "statement": "家具分类下诊椅之后有5行完全空白的预留行（名称、数量、规格、备注均为空）。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.518,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "分类列纵向合并单元格标注“设备”，其下明细行依次为工作站、显示屏、音箱、显示器。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.42,
+          0.583
+        ]
+      },
+      {
+        "statement": "设备—工作站行：数量1，规格“—”，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.63,
+          0.816,
+          0.66
+        ]
+      },
+      {
+        "statement": "设备—显示屏行：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.66,
+          0.816,
+          0.69
+        ]
+      },
+      {
+        "statement": "设备—音箱行：数量2，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.69,
+          0.816,
+          0.72
+        ]
+      },
+      {
+        "statement": "设备—显示器行：数量2，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.24,
+          0.72,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "表内所有规格与备注单元格均未出现计量单位符号（如mm）。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "region": [
+          0.42,
+          0.362,
+          0.62,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：儿童视听感统训练室内进行的是针对儿童大脑神经中枢指挥系统的训练；通过对视觉、听觉等的刺激，有层次、循序渐进的训练，为儿童建立有序、有层次的大脑神经中枢指挥系统。",
+        "evidence_ids": [
+          "0117-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名称与序号为“48. 儿童视听感统训练室”。",
+        "evidence_ids": [
+          "0117-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值（700×1400、500×450×800、526×526、300）的单位推断为毫米（mm），依据为家具设备常规尺寸表达习惯；表内未标注单位，属推断而非原始标注。",
+        "evidence_ids": [
+          "0118-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800推断为宽×深×高（含台面安装高度800），操作台700×1400推断为深×长，诊椅526×526推断为平面外廓尺寸；具体轴向定义表内未说明。",
+        "evidence_ids": [
+          "0118-0005"
+        ]
+      },
+      {
+        "statement": "音箱2只、显示屏1与显示器2的配置推断用于营造视觉与听觉刺激环境，与正文所述视、听刺激的感统训练目的相呼应。",
+        "evidence_ids": [
+          "0118-0005",
+          "0117-0005"
+        ]
+      },
+      {
+        "statement": "“宜圆角”为推荐性安全表述，推断针对儿童活动碰撞风险；诊椅“可升降、可移动”推断为适应不同年龄段儿童及训练工位灵活布置。",
+        "evidence_ids": [
+          "0118-0005"
+        ]
+      },
+      {
+        "statement": "本表为装备清单，不含房间面积、净高、门窗及电气点位要求，房间土建与机电指标需另查同单元其他图表。",
+        "evidence_ids": [
+          "0118-0005",
+          "0117-0003"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格下缘紧接“显示器”行即被裁切，设备分类是否还有后续明细行、是否存在续表无法确认。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "cell": "设备分类末尾（显示器行以下）"
+      },
+      {
+        "statement": "规格列单位缺失，mm为推断，无法从本页直接确认。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "cell": "规格列全部单元格"
+      },
+      {
+        "statement": "家具分类下5行空白行的用途（预留补充或排版留白）无法确认，按空白记录，未补全内容。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "cell": "家具分类诊椅以下5行的名称／数量／规格／备注"
+      },
+      {
+        "statement": "“工作站”备注含显示器，与单列“显示器2”是否存在重复计列关系无法确认。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "cell": "设备—工作站备注 与 设备—显示器行"
+      },
+      {
+        "statement": "本页未见表格编号与表注，table_number、footnotes 置空。",
+        "evidence_ids": [
+          "0118-0005"
+        ],
+        "cell": "表格标题区／表下注区"
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第118页“儿童视听感统训练室”（图册条目48）的装备清单，采用四列表头“装备清单（跨分类列与名称列）／数量／规格／备注”，分类列以纵向合并单元格分为“家具”和“设备”。家具部分：操作台1件，规格700×1400，备注“宜圆角”；洗手盆1件，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”；垃圾桶1件，规格300，备注注明为直径；诊椅1件，规格526×526，备注“带靠背，可升降，可移动”；其后另有5行完全空白的预留行。设备部分：工作站1台，规格“—”，备注“包括显示器、主机、打印机”；显示屏1台、音箱2只、显示器2台，规格均为“—”，备注均为“尺寸根据产品型号”。表内未标注计量单位（毫米为专业推断），亦无表格编号与表注。配套正文说明该房间用于针对儿童大脑神经中枢指挥系统的训练，通过视觉、听觉等刺激进行有层次、循序渐进的训练。设计参考价值在于：儿童使用家具宜采用圆角以降低碰撞风险，诊椅需带靠背并可升降移动以适应训练灵活性，洗手盆需配防水板与纸巾盒、洗手液（镜子可选），视听类设备尺寸随产品型号确定，音箱与显示器成对配置（与视听刺激功能的对应关系为推断）。表格底部是否续表、空白行用途及工作站与显示器的计列关系尚不确定。"
+  }
+}

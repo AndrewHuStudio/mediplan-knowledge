@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "signature": "37109a3b1e4b6614b4727eb3d9d05a6b5e65bc913cf837012db34dd512ae8e88",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:57:41+00:00",
+  "id": "821f3359ce1a56bb527e-0062-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "title": "普通病房（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0062-0005",
+      "page": 62,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0062-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "2a1b4db40d9eb367f28614533243558b1d89aa76fa1132b6ad28c8b8f2744166"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0062.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8c0e5f36812b87d335f5c98bc4173cd5161d8f8d628b303148f128b818a79c41"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0061-0005",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人间病房内分为护理区和陪护区。病房内均设置独立的卫浴和基本的配套家具，应包括壁橱（储物和悬挂衣物）、床头柜、陪床沙发。"
+    },
+    {
+      "id": "0061-0003",
+      "page": 61,
+      "unit_id": "71cae3529d18ec954748f1e5",
+      "bbox": [
+        0.15,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "20. 普通病房（单人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "eb5780a393ba186888fd94a064dcac5b9df389baf7bc151b3fb7556ecc6bd5fb",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/2bff1d45e5fb4914a0ac103b177cac68",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "普通病房（单人）装备清单",
+    "table_number": null,
+    "table_purpose": "列出单人普通病房内应配置的家具与医疗设备的名称、数量、规格及备注要求，用于房间装备配置与选型参考",
+    "applicability": "适用于医疗建筑中的普通病房（单人间），对应房间信息卡“20. 普通病房（单人）”",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "children": [
+          {
+            "level": 2,
+            "text": "分类（家具／设备，纵向合并单元格，无表头文字）"
+          },
+          {
+            "level": 2,
+            "text": "装备名称（无表头文字）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量"
+      },
+      {
+        "level": 1,
+        "text": "规格"
+      },
+      {
+        "level": 1,
+        "text": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "陪床沙发",
+        "quantity": "1",
+        "spec": "700×1800",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "病床",
+        "quantity": "1",
+        "spec": "900×2100",
+        "remark": "尺寸根据产品型号（含升降桌）"
+      },
+      {
+        "category": "家具",
+        "item": "储物柜",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "家具",
+        "item": "床头柜",
+        "quantity": "2",
+        "spec": "500×500×700",
+        "remark": "宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "陪床椅",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "U形"
+      },
+      {
+        "category": "家具",
+        "item": "输液吊轨",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "U形"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "空行（预留行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "空行（预留行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "空行（预留行）"
+      },
+      {
+        "category": "设备",
+        "item": "医疗带",
+        "quantity": "1",
+        "spec": null,
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "悬臂显示屏",
+        "quantity": "1",
+        "spec": null,
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "note": "空行（预留行）"
+      }
+    ],
+    "units": {
+      "quantity": "件／个（表中未标注单位）",
+      "spec": "表中未标注单位；按家具尺寸惯例推断为毫米(mm)"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "表内家具类末尾3行、设备类末尾1行为空白预留行，非跨页续表标识"
+    },
+    "design_knowledge": [
+      "单人普通病房家具配置：陪床沙发1、病床1、储物柜2、床头柜2、陪床椅1、帘轨1、输液吊轨1。",
+      "单人普通病房设备配置：医疗带1、悬臂显示屏1。",
+      "病床参考规格900×2100，备注含升降桌，尺寸根据产品型号确定。",
+      "陪床沙发参考规格700×1800，尺寸根据产品型号确定。",
+      "床头柜参考规格500×500×700，宜采用圆角。",
+      "帘轨与输液吊轨均按U形布置。",
+      "医疗带与悬臂显示屏尺寸根据产品型号确定，表中未给出具体规格。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值（700×1800、900×2100、500×500×700）的单位推断为毫米(mm)，表中未明确标注单位。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下第一列为分类列（家具／设备），采用纵向合并单元格，第二列为具体装备名称。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "本表为“20. 普通病房（单人）”房间信息卡对应的装备清单，与第61页说明中所述壁橱、床头柜、陪床沙发等基本配套家具相呼应。",
+        "evidence_ids": [
+          "0062-0005",
+          "0061-0005",
+          "0061-0003"
+        ]
+      },
+      {
+        "statement": "帘轨与输液吊轨备注“U形”推断指围绕病床的U形轨道布置形式，用于隔帘遮挡与输液吊挂。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "医疗带、悬臂显示屏的“规格”单元格为空白，未标注“—”，无法确认是遗漏还是有意留空。",
+        "evidence_ids": [
+          "0062-0005"
+        ],
+        "region": [
+          0.31,
+          0.47,
+          0.55,
+          0.583
+        ]
+      },
+      {
+        "statement": "规格单位未在表中标注，mm为推断值。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "病床备注“（含升降桌）”是否表示病床规格已包含升降桌尺寸，或需另配升降桌，表述不明确。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：装备清单、数量、规格、备注；装备清单列下分为分类与名称两子列。",
+        "evidence_ids": [
+          "0062-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具类：陪床沙发，数量1，规格700×1800，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：病床，数量1，规格900×2100，备注“尺寸根据产品型号（含升降桌）”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：储物柜，数量2，规格“—”，备注空。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：床头柜，数量2，规格500×500×700，备注“宜圆角”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：陪床椅，数量1，规格“—”，备注空。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：帘轨，数量1，规格“—”，备注“U形”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具类：输液吊轨，数量1，规格“—”，备注“U形”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "设备类：医疗带，数量1，规格单元格空白，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "设备类：悬臂显示屏，数量1，规格单元格空白，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0062-0005"
+        ]
+      },
+      {
+        "statement": "家具分类单元格纵向合并覆盖10行（含3行空白），设备分类单元格纵向合并覆盖3行（含1行空白）。",
+        "evidence_ids": [
+          "0062-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.31,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：单人间病房内分为护理区和陪护区。病房内均设置独立的卫浴和基本的配套家具，应包括壁橱（储物和悬挂衣物）、床头柜、陪床沙发。",
+        "evidence_ids": [
+          "0061-0005"
+        ]
+      },
+      {
+        "statement": "房间条目名称为“20. 普通病房（单人）”。",
+        "evidence_ids": [
+          "0061-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第62页“普通病房（单人）”的装备清单表，四列表头为装备清单（含分类与名称两子列）、数量、规格、备注。家具类共7项：陪床沙发1件（700×1800，尺寸根据产品型号）、病床1张（900×2100，尺寸根据产品型号，含升降桌）、储物柜2个（规格—）、床头柜2个（500×500×700，宜圆角）、陪床椅1把（规格—）、帘轨1套（规格—，U形）、输液吊轨1套（规格—，U形）；设备类2项：医疗带1套、悬臂显示屏1套，规格均留空，备注尺寸根据产品型号。表中另有4行空白预留行。规格单位未标注，推断为毫米。结合第61页说明，单人间病房分护理区与陪护区，设独立卫浴，应包括壁橱、床头柜、陪床沙发等基本家具。U形轨道推断为围绕病床的隔帘与输液吊轨布置形式。该表可作为单人病房家具设备配置、数量核算与产品选型的设计参考。"
+  }
+}

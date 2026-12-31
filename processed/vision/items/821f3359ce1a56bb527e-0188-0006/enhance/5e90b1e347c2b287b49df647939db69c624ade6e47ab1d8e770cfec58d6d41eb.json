@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "signature": "5e90b1e347c2b287b49df647939db69c624ade6e47ab1d8e770cfec58d6d41eb",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:21:41+00:00",
+  "id": "821f3359ce1a56bb527e-0188-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "91e7bced127ba9303182f290",
+      "title": "二氧化碳培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0188-0006",
+      "page": 188,
+      "bbox": [
+        0.212,
+        0.593,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0188-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 622,
+        "sha256": "8f411678c5230cad6053fa18f3e8bf34277c3e8b0f1b03bc04824e047fcfb243"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0188.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "422fa0c865272db0ba0271cbf23953935972469c079c50ef335b18f68f3fc5e3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0187-0005",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。"
+    },
+    {
+      "id": "0187-0003",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "80. 二氧化碳培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ff5f028b92f37d69e8970510990772d09805859153cb2afb22001397b1eb34e9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/9a7a451a6628464ebd7da713fe48c869",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "二氧化碳培养室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出二氧化碳培养室在医疗气体、弱电、强电、给排水、暖通五个机电专业方面的配置要求，包括接口/设备数量、规格参数及备注，用于该功能房间的机电设计与设备配置核对。",
+    "applicability": {
+      "room": "二氧化碳培养室",
+      "unit_id": "91e7bced127ba9303182f290",
+      "scope": "catalog",
+      "conditions": "适用于设置二氧化碳培养箱与工作站的二氧化碳培养室（实验室类医疗功能房间）；表中“—”表示该项不作要求或未设置，具体工程应结合工艺与洁净等级要求确定。",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 188
+    },
+    "headers": {
+      "structure": "两级行首（专业大类合并单元格）+ 四个数据列",
+      "row_header_levels": [
+        {
+          "level": 1,
+          "name": "机电专业分类",
+          "values": [
+            "医疗气体",
+            "弱电",
+            "强电",
+            "给排水",
+            "暖通"
+          ],
+          "merged": true
+        },
+        {
+          "level": 2,
+          "name": "机电要求（具体项目）",
+          "merged": false
+        }
+      ],
+      "columns": [
+        {
+          "index": 1,
+          "name": "机电要求",
+          "note": "由合并的专业大类列与子项列共同构成"
+        },
+        {
+          "index": 2,
+          "name": "数量"
+        },
+        {
+          "index": 3,
+          "name": "规格"
+        },
+        {
+          "index": 4,
+          "name": "备注"
+        }
+      ],
+      "merged_cells": [
+        "“医疗气体”纵向合并氧气(O)、负压(V)、正压(A)三行",
+        "“弱电”纵向合并网络接口、电话接口、电视接口、呼叫接口四行",
+        "“强电”纵向合并照明、电插座、接地三行",
+        "“给排水”纵向合并上下水、地漏两行",
+        "“暖通”纵向合并湿度/%、温度/℃、净化三行",
+        "暖通“湿度/%”行的数量列与规格列横向合并，内容为40～45",
+        "暖通“温度/℃”行的数量列与规格列横向合并，内容为冬季:21～22，夏季:26～27"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": "40～45（数量与规格列合并填写）",
+        "specification": "40～45（数量与规格列合并填写）",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": "冬季:21～22，夏季:26～27（数量与规格列合并填写）",
+        "specification": "冬季:21～22，夏季:26～27（数量与规格列合并填写）",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": "Ⅱ级洁净（原1000级）"
+      }
+    ],
+    "units": [
+      {
+        "indicator": "照度",
+        "unit": "lx"
+      },
+      {
+        "indicator": "色温",
+        "unit": "K"
+      },
+      {
+        "indicator": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "indicator": "电压",
+        "unit": "V"
+      },
+      {
+        "indicator": "频率",
+        "unit": "Hz"
+      },
+      {
+        "indicator": "湿度",
+        "unit": "%"
+      },
+      {
+        "indicator": "温度",
+        "unit": "℃"
+      },
+      {
+        "indicator": "数量",
+        "unit": "未标注（接口/插座个数）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标记 continuation=false，本表为完整单页表格。"
+    },
+    "design_knowledge": [
+      "二氧化碳培养室不设氧气、负压、正压等医疗气体终端（表中均为“—”）。",
+      "弱电配置网络接口1个（RJ45）；电话接口规格为RJ11，可采用综合布线替代；不设电视接口与呼叫接口。",
+      "照明要求照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电配置电插座6个，220 V、50 Hz，五孔型式；接地项未列具体要求。",
+      "给排水设上下水并安装混水器，备注为洗手盆；不设地漏。",
+      "暖通控制相对湿度40～45%，温度冬季21～22 ℃、夏季26～27 ℃。",
+      "净化要求为Ⅱ级洁净（原1000级）。",
+      "房间内主要装备为二氧化碳培养箱与工作站（据关联说明文字）。"
+    ],
+    "inferences": [
+      {
+        "statement": "该房间按Ⅱ级洁净（原1000级）环境控制，配合40～45%湿度与冬季21～22 ℃、夏季26～27 ℃的较窄温度区间，可推断是为细胞/组织体外培养提供稳定洁净的环境条件。",
+        "evidence_ids": [
+          "0188-0006",
+          "0187-0005"
+        ],
+        "basis": "表中暖通净化、湿度、温度参数与说明中培养箱模拟体内生长环境的功能描述。"
+      },
+      {
+        "statement": "6个五孔插座的配置可推断用于二氧化碳培养箱、工作站及其他实验设备的供电需求。",
+        "evidence_ids": [
+          "0188-0006",
+          "0187-0005"
+        ],
+        "basis": "表中电插座数量6与说明中房间内设置培养箱、工作站。"
+      },
+      {
+        "statement": "不设地漏、不设医疗气体，可推断该房间为实验培养类用房而非临床诊疗/手术用房，日常给排水仅满足洗手盆使用。",
+        "evidence_ids": [
+          "0188-0006"
+        ],
+        "basis": "医疗气体三行与地漏行均为“—”，上下水备注为洗手盆。"
+      },
+      {
+        "statement": "电话接口数量为“—”但给出RJ11规格并注明“或综合布线”，可推断为按需预留、可由综合布线系统统一实现的弹性配置。",
+        "evidence_ids": [
+          "0188-0006"
+        ],
+        "basis": "弱电电话接口行的数量、规格与备注组合。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "医疗气体首行括号内字符在图面呈现为“0”，按专业惯例应为氧气代号“O”，原字符无法完全确认。",
+        "cell": "医疗气体 / 氧气(O) 行 项目名",
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "暖通“净化”行的数量列为空白，未标注数量或“—”，状态不确定。",
+        "cell": "暖通 / 净化 行 数量列",
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个/处/套），单位无法确认。",
+        "cell": "表头 数量列",
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "图面未显示表号与表题，表名依据所属房间单元标题推定。",
+        "cell": null,
+        "evidence_ids": [
+          "0188-0006",
+          "0187-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”“数量”“规格”“备注”，其中“机电要求”由合并的专业分类列与子项列组成。",
+        "region": [
+          0.212,
+          0.593,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体大类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.665
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量1，规格RJ45，备注空白。",
+        "region": [
+          0.212,
+          0.665,
+          0.816,
+          0.685
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量“—”，规格RJ11，备注“或综合布线”。",
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.702
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.702,
+          0.816,
+          0.727
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，备注空白。",
+        "region": [
+          0.212,
+          0.727,
+          0.816,
+          0.75
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量6，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.767
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.767,
+          0.816,
+          0.783
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量“—”，规格“安装混水器”，备注“洗手盆”。",
+        "region": [
+          0.212,
+          0.783,
+          0.816,
+          0.802
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.802,
+          0.816,
+          0.818
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量列与规格列合并，值为“40～45”，备注空白。",
+        "region": [
+          0.212,
+          0.818,
+          0.816,
+          0.828
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：数量列与规格列合并，值为“冬季:21～22，夏季:26～27”，备注空白。",
+        "region": [
+          0.212,
+          0.828,
+          0.816,
+          0.837
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化：规格列“—”，备注“Ⅱ级洁净（原1000级）”，数量列空白。",
+        "region": [
+          0.212,
+          0.837,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      },
+      {
+        "statement": "专业分类列“医疗气体”“弱电”“强电”“给排水”“暖通”均为纵向合并单元格。",
+        "region": [
+          0.212,
+          0.62,
+          0.32,
+          0.844
+        ],
+        "evidence_ids": [
+          "0188-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。",
+        "evidence_ids": [
+          "0187-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“80. 二氧化碳培养室”。",
+        "evidence_ids": [
+          "0187-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第188页“二氧化碳培养室”（图册房间编号80）的机电要求表，采用“专业大类（合并单元格）+ 具体项目”的行首结构与“数量／规格／备注”三列数据。医疗气体（氧气O、负压V、正压A）全部为“—”，即不配置医用气体终端；弱电设网络接口1个（RJ45），电话接口规格RJ11并注明“或综合布线”，电视与呼叫接口均为“—”；强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80，电插座6个（220 V、50 Hz，五孔），接地项为“—”；给排水设上下水并安装混水器（备注洗手盆），不设地漏；暖通相对湿度40～45%，温度冬季21～22 ℃、夏季26～27 ℃，净化等级为Ⅱ级洁净（原1000级）。关联说明指出该房间设置二氧化碳培养箱与工作站，用于免疫学、肿瘤学、遗传学及生物工程等体外培养实验。推断部分：较窄的温湿度区间与Ⅱ级洁净要求是为细胞培养提供稳定洁净环境；6个五孔插座对应培养箱、工作站等设备用电；不设地漏与医用气体表明其为实验培养类用房而非临床诊疗用房；电话接口可由综合布线弹性实现。不确定项：氧气代号括号字符（O/0）、净化行数量列空白、数量列计量单位未标注、图内无表号表题。"
+  }
+}

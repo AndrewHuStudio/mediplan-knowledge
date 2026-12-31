@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "signature": "e4e6868577c53e6de253e9e4f2f17f282c6f8f9ac4ad552049b104bb1dfe2fbe",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:29:52+00:00",
+  "id": "ea0aca099e69d33b70d4-0030-0006",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "c202235e209fee9634b62d13",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0030-0006",
+      "page": 30,
+      "bbox": [
+        0.097,
+        0.238,
+        0.901,
+        0.868
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0030-0006.png",
+        "dpi": 144,
+        "width": 958,
+        "height": 1062,
+        "sha256": "77076acc1852ace6e86ace1d251ca1782d7a9f87ac0ab611c60efb72789d08ab"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0030.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "3964d300754a45422aa6b588fe4882e74d71b29b295b174b5cd5e2fabb9a4cae"
+      },
+      "captions": [
+        "表H.1 常见传染病潜伏期、隔离期和观察"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0030-0005",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.181,
+        0.205,
+        0.559,
+        0.221
+      ],
+      "origin": "source_transcription",
+      "text": "H.1 常见传染病潜伏期、隔离期和观察见表H.1。"
+    },
+    {
+      "id": "0030-0004",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.355,
+        0.184,
+        0.644,
+        0.2
+      ],
+      "origin": "source_transcription",
+      "text": "常见传染病潜伏期、隔离期和观察期"
+    },
+    {
+      "id": "0030-0003",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.462,
+        0.162,
+        0.537,
+        0.178
+      ],
+      "origin": "source_transcription",
+      "text": "（资料性）"
+    },
+    {
+      "id": "0030-0002",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.464,
+        0.142,
+        0.535,
+        0.157
+      ],
+      "origin": "source_transcription",
+      "text": "附 录 H"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1e808604bbced53bce972d26096daceb099176e5fa0d6897d7dd46fd18f2945e",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/2be296981f1941cea659b572ed7151e2",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "常见传染病潜伏期、隔离期和观察期",
+    "table_number": "表H.1",
+    "table_purpose": "以资料性附录形式列出常见传染病的潜伏期（一般/平均、最短～最长）、患者隔离时间要求以及接触者检疫期与处理措施，供医院隔离管理与感染防控参考。",
+    "applicability": "附录H为资料性附录（非规范性强制条文），适用于医院常见传染病的隔离期限判定与接触者医学观察/检疫管理参考；表中疾病限于病毒性肝炎（甲、乙、丙、丁、戊型）、麻疹、水痘、流行性腮腺炎、脊髓灰质炎、流行性出血热、狂犬病、伤寒、副伤寒等列出的病种。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "疾病名称",
+        "span_columns": 2,
+        "row_span": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "（疾病类别，如“病毒性肝炎”，纵向合并单元格）"
+          },
+          {
+            "level": 2,
+            "label": "（具体疾病名称/分型，如“甲型”“麻疹”）"
+          }
+        ],
+        "note": "表头“疾病名称”横跨两列并占两行；表体第一列为疾病大类，仅“病毒性肝炎”出现并纵向合并5行，其余疾病行该列与疾病名称列合并。"
+      },
+      {
+        "level": 1,
+        "label": "潜伏期",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "一般（平均）"
+          },
+          {
+            "level": 2,
+            "label": "最短～最长"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "隔离时间",
+        "row_span": 2
+      },
+      {
+        "level": 1,
+        "label": "接触者检疫期及处理",
+        "row_span": 2
+      }
+    ],
+    "rows": [
+      {
+        "category": "病毒性肝炎",
+        "disease": "甲型",
+        "incubation_general": "30d",
+        "incubation_range": "15d～45d",
+        "isolation": "发病日起21d",
+        "contact_quarantine": "检疫45d，每周查ALT，观察期间可注射丙种球蛋白"
+      },
+      {
+        "category": "病毒性肝炎",
+        "disease": "乙型",
+        "incubation_general": "60d～90d",
+        "incubation_range": "28d～180d",
+        "isolation": "急性期隔离至HBsAg阴转，恢复期不阴转者按病原携带者处理",
+        "contact_quarantine": "检疫180d，乙肝接触者观察期间可注射乙肝疫苗及HBIG",
+        "cell_merge_note": "“接触者检疫期及处理”单元格纵向合并乙型、丙型、丁型三行"
+      },
+      {
+        "category": "病毒性肝炎",
+        "disease": "丙型",
+        "incubation_general": "60d",
+        "incubation_range": "15d～180d",
+        "isolation": "至ALT恢复正常或血清HCV RNA阴转",
+        "contact_quarantine": "（同乙型合并单元格：检疫180d，乙肝接触者观察期间可注射乙肝疫苗及HBIG）"
+      },
+      {
+        "category": "病毒性肝炎",
+        "disease": "丁型",
+        "incubation_general": "——",
+        "incubation_range": "——",
+        "isolation": "至血清HDV RNA及HDV Ag阴转",
+        "contact_quarantine": "（同乙型合并单元格：检疫180d，乙肝接触者观察期间可注射乙肝疫苗及HBIG）"
+      },
+      {
+        "category": "病毒性肝炎",
+        "disease": "戊型",
+        "incubation_general": "40d",
+        "incubation_range": "10d～75d",
+        "isolation": "发病日起3周",
+        "contact_quarantine": "检疫75d"
+      },
+      {
+        "category": null,
+        "disease": "麻疹",
+        "incubation_general": "8d～12d",
+        "incubation_range": "6d～21d",
+        "isolation": "自发病日起至出疹后5d，伴呼吸道并发症者应延长到出疹后10d",
+        "contact_quarantine": "易感者医学观察21d，接触者可肌注丙种球蛋白"
+      },
+      {
+        "category": null,
+        "disease": "水痘",
+        "incubation_general": "14d～16d",
+        "incubation_range": "10d～24d",
+        "isolation": "隔离至皮疹完全结痂",
+        "contact_quarantine": "医学观察24d"
+      },
+      {
+        "category": null,
+        "disease": "流行性腮腺炎",
+        "incubation_general": "14d～21d",
+        "incubation_range": "8d～30d",
+        "isolation": "自发病日起至21d",
+        "contact_quarantine": "一般不检疫，幼儿园及部队密切接触者医学观察30d"
+      },
+      {
+        "category": null,
+        "disease": "脊髓灰质炎",
+        "incubation_general": "5d～14d",
+        "incubation_range": "3d～35d",
+        "isolation": "自发病日起消化道隔离40d，第1周同时呼吸道隔离",
+        "contact_quarantine": "医学观察35d，观察期间可用减毒活疫苗快速预防免疫"
+      },
+      {
+        "category": null,
+        "disease": "流行性出血热",
+        "incubation_general": "14d～21d",
+        "incubation_range": "4d～60d",
+        "isolation": "隔离至热退",
+        "contact_quarantine": "不需检疫"
+      },
+      {
+        "category": null,
+        "disease": "狂犬病",
+        "incubation_general": "4周～12周",
+        "incubation_range": "4d～10年",
+        "isolation": "病程中应隔离治疗",
+        "contact_quarantine": "被可疑狂犬病或狼咬伤者医学观察并注射疫苗及免疫血清"
+      },
+      {
+        "category": null,
+        "disease": "伤寒",
+        "incubation_general": "8d～14d",
+        "incubation_range": "3d～60d",
+        "isolation": "症状消失后5d起便培养2次阴性或症状消失后15d",
+        "contact_quarantine": "医学观察60d"
+      },
+      {
+        "category": null,
+        "disease": "副伤寒甲、乙",
+        "incubation_general": "6d～10d",
+        "incubation_range": "2d～15d",
+        "isolation": "",
+        "isolation_cell_status": "空白（无内容）",
+        "contact_quarantine": "医学观察15d"
+      },
+      {
+        "category": null,
+        "disease": "副伤寒病",
+        "incubation_general": "1d～3d",
+        "incubation_range": "2d～15d",
+        "isolation": "",
+        "isolation_cell_status": "空白（无内容）",
+        "contact_quarantine": "医学观察15d"
+      }
+    ],
+    "units": [
+      {
+        "symbol": "d",
+        "meaning": "日（天）",
+        "applies_to": "潜伏期、隔离时间、检疫期、医学观察期"
+      },
+      {
+        "symbol": "周",
+        "meaning": "星期",
+        "applies_to": "戊型隔离时间“3周”、狂犬病一般潜伏期“4周～12周”、脊髓灰质炎“第1周”"
+      },
+      {
+        "symbol": "年",
+        "meaning": "年",
+        "applies_to": "狂犬病最短～最长潜伏期上限“10年”"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本页表H.1自表头起完整呈现，未见“续表”标签；是否在后页续接未在本单元证据中体现。"
+    },
+    "design_knowledge": [
+      "隔离期限并非全部按固定天数确定：水痘“隔离至皮疹完全结痂”、流行性出血热“隔离至热退”、乙型/丙型/丁型肝炎以病原学或血清学指标阴转为解除条件，提示隔离病区需具备相应的检验与观察条件及可弹性使用的隔离单元。",
+      "脊髓灰质炎要求“自发病日起消化道隔离40d，第1周同时呼吸道隔离”，即同一病种在不同时段需同时具备消化道隔离与呼吸道隔离条件，对隔离病房的卫生间的污水处理与通风/气流组织提出复合要求（推断）。",
+      "麻疹伴呼吸道并发症者隔离期由出疹后5d延长至10d，说明隔离床位周转与使用时长需按病情并发症预留弹性。",
+      "接触者管理区分“检疫”“医学观察”“不需检疫”三类：甲肝检疫45d、乙肝类检疫180d、戊肝检疫75d、伤寒医学观察60d、麻疹易感者医学观察21d、水痘24d、流腮密切接触者30d、脊灰35d、副伤寒15d，流行性出血热不需检疫；可用于估算应急状态下观察用房/留观床位的规模与占用时长（推断）。",
+      "潜伏期跨度极大（狂犬病4d～10年、流行性出血热4d～60d、伤寒3d～60d），提示接触者观察空间的使用周期具有高度不确定性。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表属资料性附录，所列期限为参考性数据，不构成“应/不应”类强制条文；表中“应延长到出疹后10d”“病程中应隔离治疗”为表内原始约束性措辞，予以保留。",
+        "evidence_ids": [
+          "0030-0003",
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "副伤寒甲、乙与“副伤寒病”两行的“隔离时间”为空白，推断其隔离解除条件参照上一行伤寒（症状消失后5d起便培养2次阴性或症状消失后15d）执行，但原表未明确注明，不能作为确定结论。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "末行疾病名称“副伤寒病”按字面转录，结合上一行“副伤寒甲、乙”的分型逻辑，疑为“副伤寒丙”之误识或原文排印问题，需核对原书页。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "表题在图面标注为“表H.1 常见传染病潜伏期、隔离期和观察”，正文标题为“常见传染病潜伏期、隔离期和观察期”，推断表题末字“期”被截断，完整表题应为“常见传染病潜伏期、隔离期和观察期”。",
+        "evidence_ids": [
+          "0030-0006",
+          "0030-0004"
+        ]
+      },
+      {
+        "statement": "本表内容为传染病临床隔离与接触者管理参数，不含房间面积、尺寸或设备配置指标，对医疗建筑的直接价值在于隔离单元数量、留观用房规模与使用周期的估算依据，而非平面尺寸依据。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "末行疾病名称显示为“副伤寒病”，与常见分型“副伤寒丙”不符，无法确认是原文用词还是识别偏差。",
+        "cell": "疾病名称列 / 末行",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "“副伤寒甲、乙”与末行的“隔离时间”单元格为空白，无法确认是原文留空、沿用上行还是跨页续表中另有规定。",
+        "cell": "隔离时间列 / 副伤寒甲、乙行、副伤寒病行",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "丁型病毒性肝炎的“一般（平均）”与“最短～最长”潜伏期均为“——”，表示原文未给出数据，不得补全。",
+        "cell": "潜伏期两列 / 丁型行",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "表H.1是否在后续页面继续（如更多病种）无法从本单元证据确认。",
+        "cell": "表尾",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "图面表题末尾“观察”后是否含“期”字无法从图像标注确认，captions 文本止于“观察”。",
+        "cell": "表题",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两级：“疾病名称”跨两列两行；“潜伏期”下设“一般（平均）”与“最短～最长”两列；另有“隔离时间”“接触者检疫期及处理”两列各占两行。",
+        "region": [
+          0.097,
+          0.238,
+          0.901,
+          0.3
+        ],
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "第一列“病毒性肝炎”为纵向合并单元格，覆盖甲型、乙型、丙型、丁型、戊型共5行。",
+        "region": [
+          0.097,
+          0.3,
+          0.16,
+          0.55
+        ],
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "甲型行：一般（平均）潜伏期30d，最短～最长15d～45d，隔离时间“发病日起21d”，接触者“检疫45d，每周查ALT，观察期间可注射丙种球蛋白”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "乙型行：60d～90d，28d～180d，隔离时间“急性期隔离至HBsAg阴转，恢复期不阴转者按病原携带者处理”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "丙型行：60d，15d～180d，隔离时间“至ALT恢复正常或血清HCV RNA阴转”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "丁型行：潜伏期两列均为“——”，隔离时间“至血清HDV RNA及HDV Ag阴转”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "乙型、丙型、丁型三行的“接触者检疫期及处理”为同一合并单元格，内容为“检疫180d，乙肝接触者观察期间可注射乙肝疫苗及HBIG”。",
+        "region": [
+          0.78,
+          0.36,
+          0.901,
+          0.53
+        ],
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "戊型行：40d，10d～75d，隔离时间“发病日起3周”，接触者“检疫75d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "麻疹行：8d～12d，6d～21d，隔离时间“自发病日起至出疹后5d，伴呼吸道并发症者应延长到出疹后10d”，接触者“易感者医学观察21d，接触者可肌注丙种球蛋白”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "水痘行：14d～16d，10d～24d，“隔离至皮疹完全结痂”，“医学观察24d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "流行性腮腺炎行：14d～21d，8d～30d，“自发病日起至21d”，“一般不检疫，幼儿园及部队密切接触者医学观察30d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "脊髓灰质炎行：5d～14d，3d～35d，“自发病日起消化道隔离40d，第1周同时呼吸道隔离”，“医学观察35d，观察期间可用减毒活疫苗快速预防免疫”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "流行性出血热行：14d～21d，4d～60d，“隔离至热退”，“不需检疫”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "狂犬病行：一般潜伏期“4周～12周”，最短～最长“4d～10年”，“病程中应隔离治疗”，“被可疑狂犬病或狼咬伤者医学观察并注射疫苗及免疫血清”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "伤寒行：8d～14d，3d～60d，“症状消失后5d起便培养2次阴性或症状消失后15d”，“医学观察60d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "副伤寒甲、乙行：6d～10d，2d～15d，隔离时间单元格空白，“医学观察15d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "末行“副伤寒病”：1d～3d，2d～15d，隔离时间单元格空白，“医学观察15d”。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "表题标注为“表H.1 常见传染病潜伏期、隔离期和观察”，位于表格上方。",
+        "region": [
+          0.097,
+          0.22,
+          0.901,
+          0.24
+        ],
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文H.1规定：“常见传染病潜伏期、隔离期和观察见表H.1。”",
+        "evidence_ids": [
+          "0030-0005"
+        ]
+      },
+      {
+        "statement": "附录H标题为“常见传染病潜伏期、隔离期和观察期”，并标注“（资料性）”，即该附录为资料性内容。",
+        "evidence_ids": [
+          "0030-0004",
+          "0030-0003",
+          "0030-0002"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医院隔离技术标准》资料性附录H中的表H.1“常见传染病潜伏期、隔离期和观察期”，采用两级表头：疾病名称（大类+具体病种/分型）、潜伏期（一般（平均）、最短～最长）、隔离时间、接触者检疫期及处理，时间单位为d（日），个别用“周”“年”。表中“病毒性肝炎”为纵向合并5行（甲、乙、丙、丁、戊型），乙、丙、丁型共用一个接触者管理合并单元格“检疫180d，乙肝接触者观察期间可注射乙肝疫苗及HBIG”。主要数据：甲肝30d/15d～45d、发病日起21d隔离、检疫45d并每周查ALT；乙肝60d～90d/28d～180d、急性期隔离至HBsAg阴转，恢复期不阴转者按病原携带者处理；丙肝60d/15d～180d、至ALT恢复正常或血清HCV RNA阴转；丁肝潜伏期未给出（——）、至血清HDV RNA及HDV Ag阴转；戊肝40d/10d～75d、发病日起3周、检疫75d。麻疹8d～12d/6d～21d，自发病日起至出疹后5d，伴呼吸道并发症者应延长到出疹后10d，易感者医学观察21d并可肌注丙种球蛋白；水痘14d～16d/10d～24d，隔离至皮疹完全结痂，医学观察24d；流行性腮腺炎14d～21d/8d～30d，自发病日起至21d，一般不检疫，幼儿园及部队密切接触者医学观察30d；脊髓灰质炎5d～14d/3d～35d，自发病日起消化道隔离40d且第1周同时呼吸道隔离，医学观察35d并可用减毒活疫苗快速预防免疫；流行性出血热14d～21d/4d～60d，隔离至热退，不需检疫；狂犬病4周～12周/4d～10年，病程中应隔离治疗，被可疑狂犬病或狼咬伤者医学观察并注射疫苗及免疫血清；伤寒8d～14d/3d～60d，症状消失后5d起便培养2次阴性或症状消失后15d，医学观察60d；副伤寒甲、乙6d～10d/2d～15d及末行“副伤寒病”1d～3d/2d～15d，隔离时间栏空白，均医学观察15d。对医疗建筑设计的参考价值（属推断）：可用于估算隔离床位与接触者留观用房的数量、占用周期及弹性；部分病种以症状或病原学阴转为解除条件、脊灰需消化道与呼吸道复合隔离，提示隔离单元需具备相应检验条件、独立卫生间污水处理与通风气流组织能力。不确定项：末行病名“副伤寒病”疑为“副伤寒丙”，两行副伤寒隔离时间空白含义不明，表题末字“期”疑被截断，是否有续表未确认。本表不含面积、尺寸或设备配置指标。"
+  }
+}

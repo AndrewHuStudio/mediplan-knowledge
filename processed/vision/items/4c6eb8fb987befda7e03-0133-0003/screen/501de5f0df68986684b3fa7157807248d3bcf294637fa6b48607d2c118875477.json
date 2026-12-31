@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "501de5f0df68986684b3fa7157807248d3bcf294637fa6b48607d2c118875477",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0133-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f09be929488508bbd53abcb9",
+      "title": "维伦纽夫·德阿斯克私立医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0133-0003",
+      "page": 133,
+      "bbox": [
+        0.067,
+        0.558,
+        0.951,
+        0.64
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0133-0003.png",
+        "dpi": 216,
+        "width": 1580,
+        "height": 208,
+        "sha256": "64e70e29b95955978582a0513c7c8020e79ba116da706fd7b633af1909cb1391"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0133.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "650f7d8f3b37a6abaf274bdab5955981285ca5b5f33f5a80b17cf73acb89f7b3"
+      },
+      "captions": [
+        "西立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "西立面线图，内容同为表皮开窗与体量关系，无可提取的设计指标。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

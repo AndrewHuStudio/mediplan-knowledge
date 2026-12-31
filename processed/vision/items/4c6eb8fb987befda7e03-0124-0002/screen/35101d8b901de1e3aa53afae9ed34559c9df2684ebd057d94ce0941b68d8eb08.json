@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "signature": "35101d8b901de1e3aa53afae9ed34559c9df2684ebd057d94ce0941b68d8eb08",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:41:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0124-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0124-0002",
+      "page": 124,
+      "bbox": [
+        0.342,
+        0.392,
+        0.941,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0124-0002.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 710,
+        "sha256": "4b66d0a8f96bb741e93c439e175047234b8b325f7b16eea1ae2a9c1c764a52eb"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0124.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ed7b838482b127e38def35ac2543e104920b91dac581515b520cf1219306c0fa"
+      },
+      "captions": [
+        "建筑外观带有尖角和银色外墙 | 建筑周边景观概况"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0124-0003",
+      "page": 124,
+      "bbox": [
+        0.036,
+        0.714,
+        0.135,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "巴斯圆形医院 Circle Bath 英国巴斯"
+    },
+    {
+      "id": "0124-0005",
+      "page": 124,
+      "bbox": [
+        0.647,
+        0.704,
+        0.944,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "巴斯圆形医院是一所规模极小的医疗机构，仅有28张非紧急医疗床位。其发起者——私人医疗健康供应商Circle，引领医疗领域的改革。预期会有大量来自英国国家医疗服务体系（National Health Service，NHS）的患者在此接受治疗。（前期建设医院的）部分投资将从公共资金中收回，这就要求服务提供者以类似成本提供符合公共系统标准的医疗服务。因此，相较于国家常规的大型医疗机构，未来的"
+    },
+    {
+      "id": "0123-0001",
+      "page": 123,
+      "bbox": [
+        0.209,
+        0.076,
+        0.966,
+        0.212
+      ],
+      "origin": "source_transcription",
+      "text": "综合医院按照不同使用功能，可分为问诊、治疗、住院护理、实验室、药房、行政管理、公共服务及后勤管理、废物处理与维护服务。除此之外，大多数综合医院还设置急诊科。所有功能区在运作上互不干扰，并通过较短的水平、垂直交通联系。 $^{144}$ 合理的后勤布局与患者流线有助于改善医疗水平，提高就医安全性，增加患者友好度，使综合医院实现流畅运作。"
+    },
+    {
+      "id": "0123-0002",
+      "page": 123,
+      "bbox": [
+        0.212,
+        0.222,
+        0.967,
+        0.389
+      ],
+      "origin": "source_transcription",
+      "text": "时下医疗改革发展将对代表大多医疗机构的综合医院产生深远影响。从公共卫生角度看，综合医院在大多数经济合作与发展组织（Organization for Economic Co-operation and Development, OECD）国家中可能显得有些多余。为应对医疗技术发展，综合医院提供越来越多的数字化护理途径，更加重视患者的授权，提高医疗结果的透明度与满意度。为弥合预防与危机管控之间的差距，许多综合医院将努力使用更小的、量身定制且不失灵活的建筑来取代大量现有设施，以适应一系列相关疗法。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为巴斯圆形医院银色尖角外墙的外观与周边景观照片，未说明具体空间组织或设计策略，属普通外观实景。",
+  "model": "qwen4-max",
+  "receipt": "receipts/fcbba5015e3b4a28a76f83d031ff0f28/e0ce2deef9344d1383e71f40648e086a",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e"
+}

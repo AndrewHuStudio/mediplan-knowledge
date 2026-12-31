@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "signature": "3e90ef21ef5f787b56a27cdd6b05b58a77a8e49c2f8c5067b2c704b609c8c14b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0111-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "c11fd23965d84fa9db9c4ebe",
+      "title": "ICU内部监控和管理的集中和分散模式",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0111-0002",
+      "page": 111,
+      "bbox": [
+        0.372,
+        0.18,
+        0.744,
+        0.474
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0111-0002.png",
+        "dpi": 216,
+        "width": 665,
+        "height": 744,
+        "sha256": "a4319f92e2a0a0667ef00a4fb20a24efa078b3d31e3a343cb7ec6e0e1143fc53"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0111.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "5467a426c56bcbdc56ef50b93f82668510153b31e2ae5af376825d5dc862839f"
+      },
+      "captions": [],
+      "footnotes": [
+        "1. 吊挂式监控设备",
+        "2. 可调节检查灯",
+        "3. 吊挂式人工呼吸机",
+        "4. 便盆消毒器（可选）",
+        "5. 监测站"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0111-0001",
+      "page": 111,
+      "unit_id": "c11fd23965d84fa9db9c4ebe",
+      "bbox": [
+        0.053,
+        0.18,
+        0.346,
+        0.238
+      ],
+      "origin": "source_transcription",
+      "text": "具有典型组件的重症监护室:专门的患者区域（棕黄色）、可容纳额外的医疗设备（粉红色）、自选的污洗室（蓝色）、自选的家庭区域（绿色）、（可能是个人的）监测站（紫色）"
+    },
+    {
+      "id": "0111-0004",
+      "page": 111,
+      "unit_id": "34eccb254830d7dba56ecdf9",
+      "bbox": [
+        0.056,
+        0.584,
+        0.349,
+        0.611
+      ],
+      "origin": "source_transcription",
+      "text": "房间永久配备带有监控和通风的标准设备，通常悬挂在顶棚上，以保留尽可能多的空间"
+    },
+    {
+      "id": "0111-0003",
+      "page": 111,
+      "unit_id": "34eccb254830d7dba56ecdf9",
+      "bbox": [
+        0.057,
+        0.56,
+        0.16,
+        0.573
+      ],
+      "origin": "source_transcription",
+      "text": "重症监护室布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "重症监护室详图标注1.8m、1.2m医疗设备区尺寸及吊挂监控、呼吸机、检查灯、污洗与家庭区分色关系，含关键尺寸与设备布置。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

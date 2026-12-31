@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "27301644a8a5355209f49d2bdcc763a8b6e19dcfc39c187536f6d110e2e42170",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0255-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3333fce80bf989b53951de2",
+      "title": "西伦敦麦琪中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0255-0003",
+      "page": 255,
+      "bbox": [
+        0.053,
+        0.405,
+        0.345,
+        0.55
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0255-0003.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 368,
+        "sha256": "9e60d8892a6be78cf40a3e7c2de8a0f69a2513bf084787cf9cabfa7c6160cc4d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0255.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f778278be6e8ca7e20184159735fa3de83086d91f669b0db1ad5da0bb4e7b088"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0255-0005",
+      "page": 255,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.053,
+        0.715,
+        0.346,
+        0.791
+      ],
+      "origin": "source_transcription",
+      "text": "为奇。该中心不需要正式的注册流程就可以使用，中心通常包括一个花园和一个厨房，并充分利用优质材料创造一个舒适的环境。"
+    },
+    {
+      "id": "0255-0007",
+      "page": 255,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.36,
+        0.715,
+        0.655,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "保护包裹，与医院的简朴形成对比。漂浮的屋顶覆盖在外墙之上，使空间充满阳光；加上防护墙和通向三个花园之一的窗户，所有这些都是为了拥抱游客并将他们吸引到位于建筑中心的厨房。该建筑的中心是一个双层通高的公共空间，它作为一个中庭和广场，周围是一个图书馆以及一系列大大小小的起居室和讨论室，这些房间在规模上更适合一个家庭居住。桦木饰面胶合板和抛光的混凝土地板吸收了从玻"
+    },
+    {
+      "id": "0255-0006",
+      "page": 255,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.053,
+        0.798,
+        0.347,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "麦琪的西伦敦中心位于查令十字医院（Charing Cross Hospital）的场地上，于2008年开业。它坐落在医院前西北角一个繁忙的十字路口，与一个停车场接壤。明亮的橘色亭子坐落在新的景观场地内，其灵感来源于心脏的概念，心脏被建筑的四面墙"
+    },
+    {
+      "id": "0255-0009",
+      "page": 255,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.667,
+        0.715,
+        0.96,
+        0.854
+      ],
+      "origin": "source_transcription",
+      "text": "璃窗射进来的阳光，起过渡作用的墙壁提供了可以容纳私人聊天和瑜伽课程的灵活空间。在创造一个亲密但开放和受欢迎的空间时，麦琪的西伦敦中心体现了一种新的医院建筑类型，它重视个人高于机构，通过对自然、光线、舒适和团聚的整体体验而不是单一的医疗过程表达医疗保健。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "厨房兼交流空间室内实景，印证中心厨房组织策略，但无平面尺寸信息，缩略图已可判断。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

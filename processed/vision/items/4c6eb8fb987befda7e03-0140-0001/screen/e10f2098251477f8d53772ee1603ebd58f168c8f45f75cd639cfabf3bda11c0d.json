@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "e10f2098251477f8d53772ee1603ebd58f168c8f45f75cd639cfabf3bda11c0d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:06+00:00",
+  "id": "4c6eb8fb987befda7e03-0140-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0140-0001",
+      "page": 140,
+      "bbox": [
+        0.045,
+        0.065,
+        0.887,
+        0.202
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0140-0001.png",
+        "dpi": 216,
+        "width": 1505,
+        "height": 347,
+        "sha256": "18c2f405c4a73216876ec3f25b249c8def2f950369dc594f4f341a98abb64c9b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0140.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1a9cd79bc00b6788b486d9b0b90e2a63625cc06a7e256fd5bc0bbf3555838f1d"
+      },
+      "captions": [
+        "纵剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0140-0009",
+      "page": 140,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.656,
+        0.703,
+        0.953,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "Zaans医疗中心是欧洲第一家精益医疗机构。精益医院的关键在于防止各个方面（如金钱、时间以及资源等）的浪费。该医院规模相对较小，高度上几乎不超过附近树木，实现与赞丹市的柔和过渡。所谓的“护理林荫大道”（care boulevard）旨在建筑与城市环境实现无缝结合。这条“林荫大道”具有清晰的步行路线标识，引导人们进入医院。大道里有各种商店，实现医院与城市之间的连接。已通过15个"
+    },
+    {
+      "id": "0140-0005",
+      "page": 140,
+      "unit_id": "d940973df3b12eb99f564e2f",
+      "bbox": [
+        0.043,
+        0.714,
+        0.152,
+        0.728
+      ],
+      "origin": "source_transcription",
+      "text": "Zaans医疗中心"
+    },
+    {
+      "id": "0140-0006",
+      "page": 140,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.043,
+        0.733,
+        0.221,
+        0.746
+      ],
+      "origin": "source_transcription",
+      "text": "Zaans Medisch Centrum"
+    },
+    {
+      "id": "0140-0007",
+      "page": 140,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.045,
+        0.75,
+        0.099,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰赞丹"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "纵剖面带房间编号，反映各层功能分区与护理林荫大道的竖向关系，需高清复核编号与层高。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c744c4e3a6c6413bb6d1f1c7609a6bcc",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

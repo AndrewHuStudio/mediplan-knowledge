@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "c0138f8f70f1e48951f0e6cab8c9760eaa4462c335ca05f976462346856bb894",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0217-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "title": "克利夫兰诊所卢鲁沃脑健康中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0217-0001",
+      "page": 217,
+      "bbox": [
+        0.058,
+        0.078,
+        0.966,
+        0.688
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0217-0001.png",
+        "dpi": 216,
+        "width": 1623,
+        "height": 1541,
+        "sha256": "4b6bbed65118ffc53c8c09895dc9194dd4890e01b6cadc7d289fd1bf835f3bf4"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0217.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d23a9e0c55e59aada4e23c6b904dbbf75dc490c90aa9dbbbf52b5acc845e6d9a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0217-0002",
+      "page": 217,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.057,
+        0.715,
+        0.354,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "因阿尔茨海默病（老年痴呆症）去世的父亲卢（Lou）而设立的。KMA是该中心的筹款机构，旨在提高人们对老年痴呆症和其他神经认知障碍的认识。2009年，KMA与克利夫兰诊所合作创建克利夫兰诊所卢鲁沃脑健康中心。"
+    },
+    {
+      "id": "0217-0004",
+      "page": 217,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.364,
+        0.715,
+        0.661,
+        0.875
+      ],
+      "origin": "source_transcription",
+      "text": "成。它独一无二的建筑样式增强了中心的知名度，使其成为理想的营销工具。建筑独特的外形经过精心设计，以引起人们的注意。活动中心被出租用于举办各种活动，包括婚礼、晚餐、会议等，其中所有的收益都用于KMA的运营。到目前为止，它已经成为拉斯维加斯的一个重要慈善机构，也是美国抗击老年痴呆症的关键参与者。"
+    },
+    {
+      "id": "0217-0006",
+      "page": 217,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.671,
+        0.715,
+        0.967,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "18000个独特的不锈钢墙面板组成的立面，并对每一部分构件进行编码，使德国工程团队能跟踪到每一个单独的部分，并比较其与相邻单元之间的关系，以确定是否需要调整。工程总共耗时65000小时，并耗费3年3个月13天完成这个非凡的建筑地标。从中国运送预制材料到拉斯维加斯，路途中跨越了两个大陆、一片海洋和一片沙漠。该中心作为拉斯维加斯市中心的热门目的地，同时也是希望的象征。"
+    },
+    {
+      "id": "0217-0003",
+      "page": 217,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.057,
+        0.839,
+        0.355,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "该中心由一个包含13个检查室的诊所、医疗从业者和研究人员办公室、一个所谓的“精神博物馆”（Museum of The Mind）以及一个可容纳400人的活动中心组"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "卢鲁沃脑健康中心二层平面，含房间分隔与功能布局，缩略图标注过小需高清提取房间名称与流线关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4c0f543a86744c198ed10b0e3f6763cf",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

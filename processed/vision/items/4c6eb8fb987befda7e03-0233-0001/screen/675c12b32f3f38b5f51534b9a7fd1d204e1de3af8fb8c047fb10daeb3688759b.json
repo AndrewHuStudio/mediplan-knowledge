@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "675c12b32f3f38b5f51534b9a7fd1d204e1de3af8fb8c047fb10daeb3688759b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0233-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0233-0001",
+      "page": 233,
+      "bbox": [
+        0.058,
+        0.112,
+        0.658,
+        0.392
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0233-0001.png",
+        "dpi": 216,
+        "width": 1073,
+        "height": 709,
+        "sha256": "8fae0743dff12d5bbd19bc9416e7eee005fdb5733fb7a25cead4c938d7088d5c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0233.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3504d7e09bb5e33e12d5573124f5753205bda3707dca4b8e9433a3857d0aea1d"
+      },
+      "captions": [
+        "总平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "总平面图，标示街道、入口与场地边界关系，可支撑用地与出入口组织判断，需高清读取标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

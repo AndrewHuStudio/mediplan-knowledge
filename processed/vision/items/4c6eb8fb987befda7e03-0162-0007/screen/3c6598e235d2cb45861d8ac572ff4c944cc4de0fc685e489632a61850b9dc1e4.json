@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "3c6598e235d2cb45861d8ac572ff4c944cc4de0fc685e489632a61850b9dc1e4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0162-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "title": "阿布扎比克利夫兰诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0162-0007",
+      "page": 162,
+      "bbox": [
+        0.344,
+        0.717,
+        0.638,
+        0.88
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0162-0007.png",
+        "dpi": 216,
+        "width": 526,
+        "height": 413,
+        "sha256": "0a1e5bf3fa0b0485e2a4b506c90f592b4519d047a6d9c55a54af11b4a52e3df1"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0162.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a517485da02b6231e407773a8e9b0bdacfa442272a24d96e88e3f472a3856e87"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0162-0008",
+      "page": 162,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.651,
+        0.703,
+        0.949,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "以往，阿拉伯联合酋长国的居民前往欧洲、美国接受先进的医学治疗与护理。但近年来，政府与国际领先的医疗机构合作，开始尝试投资新设备与技术，为国家带来专业的知识技能。2015年3月阿布扎比克利夫兰诊所开业，阿联酋的居民可享受到精细化的护理服务，这是美国克利夫兰诊所在北美外做出的第一个尝试。克利夫兰诊所的网络覆盖俄亥俄州、拉斯维加斯、佛罗里达州和多伦多等地区。阿布扎"
+    },
+    {
+      "id": "0162-0005",
+      "page": 162,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.038,
+        0.733,
+        0.243,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "Cleveland Clinic Abu Dhabi"
+    },
+    {
+      "id": "0162-0004",
+      "page": 162,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.038,
+        0.714,
+        0.204,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "阿布扎比克利夫兰诊所"
+    },
+    {
+      "id": "0162-0006",
+      "page": 162,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.039,
+        0.75,
+        0.197,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "阿拉伯联合酋长国阿布扎比"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑师 | HDR |\n| --- | --- |\n| 业主 | 穆巴达拉开发公司(Mubadala Development Company) |\n| 完成时间 | 2015年 |\n| 建筑面积 | 409234平方米 |\n| 床位数 | 364张(可扩展至490张) |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "项目信息表含建筑面积与床位数等关键指标，简单两列表格转录与缩略图完全一致，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

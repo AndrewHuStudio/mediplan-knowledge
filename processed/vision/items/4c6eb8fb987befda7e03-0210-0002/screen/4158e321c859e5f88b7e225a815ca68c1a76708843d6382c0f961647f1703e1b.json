@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "4158e321c859e5f88b7e225a815ca68c1a76708843d6382c0f961647f1703e1b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0210-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0210-0002",
+      "page": 210,
+      "bbox": [
+        0.047,
+        0.392,
+        0.953,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0210-0002.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 715,
+        "sha256": "4d51cae239b49a26fddd4617239952f825741c21e910768dca28074f740e8645"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0210.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2fc6f0635d6051754f293bc7ffe3dcbc82a12b1619b18be151da927bf275285d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0210-0012",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.659,
+        0.703,
+        0.955,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "伊拉斯谟医学中心医院是一个翻新项目，全称是伊拉斯谟大学医学中心（Erasmus University Medical Center）。它是荷兰第二大医院（容纳1320床），也是伊拉斯谟大学的附属教学医院。最初是由荷兰建筑师阿里·哈古特（Arie Hagoort）在20世纪60年代与让·普鲁维（Jean Prouvé）合作设计的代尔夫特OD205办公室（Delft office OD205），因为面积太小不能满足现在的需求。因此，原有建筑的一部分被一个代表"
+    },
+    {
+      "id": "0210-0003",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.046,
+        0.714,
+        0.29,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "伊拉斯谟医学中心医院和教育中心"
+    },
+    {
+      "id": "0210-0007",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.354,
+        0.716,
+        0.641,
+        0.746
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 EGM architects; KAAN Architecten (教育中心)"
+    },
+    {
+      "id": "0210-0004",
+      "page": 210,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.047,
+        0.734,
+        0.34,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Erasmus MC Hospital and Education"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "塔楼外观与校园鸟瞰照片，仅表现体量与绿化屋顶外观，无功能分区或流线等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

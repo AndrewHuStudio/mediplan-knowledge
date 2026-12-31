@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "00106e5cce6e37551e3215647c1ae7ab68709ed57eec7c3ac0839d43031a2f3c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0244-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0244-0002",
+      "page": 244,
+      "bbox": [
+        0.041,
+        0.393,
+        0.947,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0244-0002.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 716,
+        "sha256": "490675ef1d3716d511749e6cfff92efd98848369983fcf8e4133276db260c427"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0244.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "adbd3c78f79dc2a21f6f4cca2c608ba84e4c3e60cf05f8e612afa2bc7f839bb2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0244-0009",
+      "page": 244,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.652,
+        0.704,
+        0.95,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "该门诊大楼由迈克尔·W.福洛尼斯（Michael W. Folonis，校长）和鲁迪·冈萨雷斯（Rudy Gonzalez，项目建筑师）设计，是其对面住院大楼的辅助设施。该建筑是典型的加利福尼亚风格，其特点是室内外的连接以及丰富的室内采光。室内装潢采用天然材料，将加利福尼亚典型的现代几何风格与居家温暖风格相结合，创造出悠闲愉快的氛围。室内外植物景观将视线连接，病人可在首层的室外花园中等"
+    },
+    {
+      "id": "0244-0003",
+      "page": 244,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.04,
+        0.714,
+        0.334,
+        0.768
+      ],
+      "origin": "source_transcription",
+      "text": "加利福尼亚大学洛杉矶分校门诊医疗大楼\nUCLA Outpatient Surgery and Medical Office Building"
+    },
+    {
+      "id": "0244-0005",
+      "page": 244,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.347,
+        0.718,
+        0.61,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Michael W. Folonis Architects"
+    },
+    {
+      "id": "0244-0006",
+      "page": 244,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.347,
+        0.749,
+        0.545,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 The Nautilus Group"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为门诊楼夜景与入口外观照片，无尺寸、功能或构造信息，属普通外观实景。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

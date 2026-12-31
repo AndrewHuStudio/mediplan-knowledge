@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "signature": "f1571db2399b597735e7269af0de6f3e58c0e939b9f1c349950c8de2ae475508",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:43+00:00",
+  "id": "821f3359ce1a56bb527e-0108-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "title": "新生儿重症监护病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0108-0003",
+      "page": 108,
+      "bbox": [
+        0.179,
+        0.164,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0108-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 140,
+        "sha256": "b53a24a4994995c8ab46b3df347052258151e96898fb1c59e624860e0315cbc2"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0108.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "97b309ee2ea0b217e6fcb2efd1cb111256e6b9bff2b5417def96e0a96042d784"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0107-0003",
+      "page": 107,
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "bbox": [
+        0.149,
+        0.122,
+        0.351,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "43. 新生儿重症监护病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "装备及环境页识别表头，仅房间名称与编码R2110411，简单可读，无实质设计数据，跳过。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d7c3fd7a99b401f9f3257d80a974f8b",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

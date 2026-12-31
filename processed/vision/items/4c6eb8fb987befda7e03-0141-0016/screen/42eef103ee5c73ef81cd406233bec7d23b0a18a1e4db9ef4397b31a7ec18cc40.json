@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "42eef103ee5c73ef81cd406233bec7d23b0a18a1e4db9ef4397b31a7ec18cc40",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0141-0016",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0141-0016",
+      "page": 141,
+      "bbox": [
+        0.536,
+        0.094,
+        0.896,
+        0.21
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0141-0016.png",
+        "dpi": 216,
+        "width": 644,
+        "height": 294,
+        "sha256": "b20e163e35a536d50d88a86e99c606680b35d0012b72d9e69ee4a3a4093f4849"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0141.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9ef503c92a3c97e0b1862c78e182758b9d8640a9aca935a33699f65bdde0933e"
+      },
+      "captions": [
+        "横剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0007",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.208,
+        0.262,
+        0.295,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "10. 患者电梯"
+    },
+    {
+      "id": "0141-0003",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.207,
+        0.233,
+        0.259,
+        0.245
+      ],
+      "origin": "source_transcription",
+      "text": "8. 服务"
+    },
+    {
+      "id": "0141-0005",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.207,
+        0.248,
+        0.259,
+        0.259
+      ],
+      "origin": "source_transcription",
+      "text": "9. 客梯"
+    },
+    {
+      "id": "0141-0009",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.208,
+        0.277,
+        0.281,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "11. 后勤区"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "横剖面图，标注患者电梯、服务等编号，可读出护理街道跨度与两侧体量层高关系，属关键功能剖面。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

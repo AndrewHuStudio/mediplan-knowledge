@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "signature": "ddb77fd8ddd590248991dcd2671e512777ea51cbf23ca26f98e6a260daa7273a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:38+00:00",
+  "id": "821f3359ce1a56bb527e-0084-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7bea775641448374cd3e41f3",
+      "title": "处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0084-0006",
+      "page": 84,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0084-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "3d48a29999d6d3ef7c3043ff9f2b4cfeeca0f09641f6388090e2848f1a6a502e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0084.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ab35c48197322c7357b8a23968521db6a0ae258e409a459ed71bc9e6c810545e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0083-0005",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.204,
+        0.23,
+        0.785,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "说明:处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。"
+    },
+    {
+      "id": "0083-0003",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "31. 处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e71ac74c6521d558dc817c1e27bf7ae65399cff2d3ed02304eb21de24d518032",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/90b3a8bddc24467997e20340886214a7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "处置室机电要求表",
+    "table_number": null,
+    "table_purpose": "规定处置室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": "适用于医疗建筑中的处置室（进行垃圾处理、治疗车消毒及污染治疗操作的房间）；表中要求需结合房间应采取消毒措施的前提使用。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span": "跨两列（专业分类列 + 具体项目列），合并表头"
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span": "单列"
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span": "单列"
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span": "单列"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "5",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "note": "该行“数量”与“规格”两列合并为一个单元格，值为30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "note": "该行“数量”与“规格”两列合并为一个单元格，值为18～26"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": "应采用一定的消毒方式",
+        "note": "该行“数量”与“规格”两列合并为一个单元格，值为—"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量",
+        "unit": "个/处（表中未注明计数单位）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "表结构标记 continuation=false，本表未见跨页续表标识。"
+    },
+    "design_knowledge": [
+      "处置室不配置医疗气体终端：氧气、负压、正压的数量与规格均为“—”。",
+      "弱电配置1个RJ45网络接口；电话接口规格为RJ11，备注“或综合布线”，数量未设。",
+      "照明设计指标：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "配置5个五孔电插座，电源规格220 V、50 Hz。",
+      "给排水设1处上下水，用于洗手盆，并要求安装混水器；地漏未设。",
+      "室内相对湿度控制在30%～60%，温度控制在18～26 ℃。",
+      "通风“宜优先采用自然通风”；净化“应采用一定的消毒方式”，与处置室用于垃圾处理、治疗车消毒及污染治疗操作的功能定位一致。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“31. 处置室”功能房间的机电要求（装备）表，表题依据同单元正文标题及说明推定，图面本身未显示表题与编号。",
+        "evidence_ids": [
+          "0083-0003",
+          "0083-0005",
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "表中“—”表示该房间不设置或未要求该项配置（如医疗气体终端、电视/呼叫接口、地漏、接地），而非数据缺失。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "暖通“净化”行备注“应采用一定的消毒方式”与正文“房间内应采取一定的消毒措施”相呼应，说明处置室因污染操作需强化消毒而非设置净化空调系统。",
+        "evidence_ids": [
+          "0084-0006",
+          "0083-0005"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”括号内字符在图面转写中显示为“0”，按医疗气体惯例应为字母O（Oxygen），无法完全确认原字符。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.13,
+          0.62,
+          0.24,
+          0.65
+        ],
+        "cell": "医疗气体 / 氧气(O)"
+      },
+      {
+        "statement": "多数“备注”单元格为空白，记录为空值，不代表有未识别文字。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.55,
+          0.594,
+          0.816,
+          0.845
+        ],
+        "cell": "备注列（氧气、负压、正压、网络接口、电视接口、呼叫接口、照明、接地、地漏、湿度各行）"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共四列：“机电要求”（合并跨两子列：专业分类与具体项目）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体分类含三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.68
+        ]
+      },
+      {
+        "statement": "弱电分类含四行：网络接口 数量1 规格RJ45；电话接口 数量— 规格RJ11 备注“或综合布线”；电视接口与呼叫接口 数量、规格均为“—”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.75
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.775
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量5，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格均为“—”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量1，规格“安装混水器”，备注“洗手盆”；地漏行数量与规格均为“—”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：“数量”与“规格”合并单元格值为“30～60”，备注空白。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.82,
+          0.816,
+          0.83
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：合并单元格值“18～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.84
+        ]
+      },
+      {
+        "statement": "暖通—净化行：合并单元格值“—”，备注“应采用一定的消毒方式”。",
+        "evidence_ids": [
+          "0084-0006"
+        ],
+        "region": [
+          0.212,
+          0.84,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作；房间内应采取一定的消毒措施。",
+        "evidence_ids": [
+          "0083-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号及名称为“31. 处置室”。",
+        "evidence_ids": [
+          "0083-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑“31. 处置室”的机电要求表（表题为依据正文推定），按医疗气体、弱电、强电、给排水、暖通五个专业列出配置项目、数量、规格与备注。处置室不设氧气、负压、正压等医疗气体终端；弱电设1个RJ45网络接口，电话接口规格RJ11（或综合布线），电视与呼叫接口不设；照明要求照度300 lx、色温3300～5300 K、显色指数不低于80；设5个五孔插座（220 V、50 Hz），接地未列要求；给排水设1处上下水供洗手盆使用并安装混水器，不设地漏；暖通要求相对湿度30%～60%、温度18～26 ℃，通风宜优先采用自然通风，净化项不设系统但应采用一定的消毒方式。结合正文，处置室用于垃圾处理、治疗车消毒及污染治疗操作，房间内应采取一定的消毒措施。表中“—”推断为不设置或未要求该项；暖通三行的数量与规格列为合并单元格。该表可作为处置室机电设计与装备清单编制的参考依据。"
+  }
+}

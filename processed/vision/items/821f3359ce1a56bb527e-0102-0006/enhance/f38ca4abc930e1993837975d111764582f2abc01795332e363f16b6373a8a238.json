@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "signature": "f38ca4abc930e1993837975d111764582f2abc01795332e363f16b6373a8a238",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:04:59+00:00",
+  "id": "821f3359ce1a56bb527e-0102-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "title": "VIP 输液室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0102-0006",
+      "page": 102,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0102-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "66b490181ae9db7c4b88052446335073fbc8c6e053d847bdff8363b8a9caed7f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0102.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "30eb5415bba45c69502a56b18528aa2c976275846093ea604b9e46f7034b17e8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0101-0005",
+      "page": 101,
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "bbox": [
+        0.205,
+        0.231,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:该室用于VIP患者的输液治疗，房间基本要求与输液大厅单元相同，座椅及输液床间距需满足治疗车通过、护士静脉注射等操作所需空间。应注意房间的隐私和安静，可设置在距护士站较近的角落。"
+    },
+    {
+      "id": "0101-0003",
+      "page": 101,
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "bbox": [
+        0.15,
+        0.123,
+        0.267,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "40.VIP 输液室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1861e51ec3523e06676544b2c2a482a7ab953e4457c44766c28bb4c4d40e803f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ee1fa6c00b784a5e86df6847c5c10ae0",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "VIP 输液室机电要求表（表题未在图面显示，按表头“机电要求”及所属房间拟定）",
+    "table_number": null,
+    "table_purpose": "规定 VIP 输液室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": "适用于医疗建筑中的 VIP 输液室（图册第 40 项功能房间，见 P101—P102）；房间基本要求与输液大厅单元相同，本表为其机电配置专项要求。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "name": "机电要求",
+          "span_columns": 2,
+          "sub_columns": [
+            "专业分类（医疗气体/弱电/强电/给排水/暖通，纵向合并单元格）",
+            "具体项目"
+          ]
+        },
+        {
+          "name": "数量",
+          "span_columns": 1
+        },
+        {
+          "name": "规格",
+          "span_columns": 1
+        },
+        {
+          "name": "备注",
+          "span_columns": 1
+        }
+      ],
+      "merged_cells": [
+        "“机电要求”表头横向合并覆盖专业分类列与项目列",
+        "医疗气体（跨 3 行）、弱电（跨 4 行）、强电（跨 3 行）、给排水（跨 2 行）、暖通（跨 3 行）为纵向合并",
+        "暖通“湿度/%”行的数量与规格单元格横向合并，值 30~60",
+        "暖通“净化”行的数量与规格单元格横向合并，值“新风量满足规定要求”"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300~5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "1",
+        "specification": "小于1 Ω",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30~60",
+        "remark": null,
+        "note": "数量与规格单元格合并，30~60 为湿度百分比范围"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季:20~24；夏季:23~26",
+        "remark": "机械排风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "新风量满足规定要求",
+        "remark": null,
+        "note": "数量与规格单元格合并"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "接地电阻",
+        "unit": "Ω"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量",
+        "unit": "个/处（表内未标注单位）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图面未见“续表”标签；本表为 VIP 输液室机电要求部分，房间说明文字位于 P101。"
+    },
+    "design_knowledge": [
+      "VIP 输液室需设氧气与负压终端各 1 处，正压(A)数量为“—”（不配置）。",
+      "弱电配置网络接口(RJ45)、电视接口、呼叫接口各 1；电话接口数量为“—”，规格 RJ11，可采用综合布线替代。",
+      "照明照度 300 lx，色温 3300~5300 K，显色指数不低于 80。",
+      "电插座 6 个，220 V、50 Hz，五孔型式；接地 1 处，接地电阻小于 1 Ω。",
+      "设上下水 1 处，用于洗手盆并安装混水器；地漏数量为“—”（不设）。",
+      "室内相对湿度 30%~60%；温度冬季 20~24 ℃、夏季 23~26 ℃，采用机械排风；新风量满足规定要求。",
+      "正文说明：该室用于 VIP 患者输液治疗，基本要求与输液大厅单元相同；座椅及输液床间距需满足治疗车通过与护士静脉注射操作空间；应注意隐私与安静，可设在距护士站较近的角落。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“—”表示该项不配置或不作要求（如正压、地漏、电话接口数量），而非数据缺失。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "本表为 P101“40.VIP 输液室”房间信息卡的机电要求部分，与同页房间说明配套使用。",
+        "evidence_ids": [
+          "0101-0003",
+          "0101-0005",
+          "0102-0006"
+        ]
+      },
+      {
+        "statement": "氧气项括号内字符按医疗气体惯例判读为字母 O（图面字形近似数字 0）。",
+        "evidence_ids": [
+          "0102-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(0)”括号内字符字形接近数字 0，疑为字母 O 的印刷/识别差异，需核对原书。",
+        "cell": "医疗气体—氧气 行，项目列",
+        "evidence_ids": [
+          "0102-0006"
+        ]
+      },
+      {
+        "statement": "图面未显示表格编号与正式表题，table_title 为按表头与房间名称拟定。",
+        "cell": "表题位置（图面缺失）",
+        "evidence_ids": [
+          "0102-0006"
+        ]
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个/处/套），按点位数量理解。",
+        "cell": "数量列全部单元格",
+        "evidence_ids": [
+          "0102-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（含专业分类与项目两子列）、数量、规格、备注。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体：氧气(O) 数量 1、规格—；负压(V) 数量 1、规格—；正压(A) 数量—、规格—。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.68
+        ]
+      },
+      {
+        "statement": "弱电：网络接口 1/RJ45；电话接口 —/RJ11，备注“或综合布线”；电视接口 1/—；呼叫接口 1/—。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.74
+        ]
+      },
+      {
+        "statement": "强电：照明 数量—，规格“照度:300 lx，色温:3300~5300 K，显色指数:不低于80”；电插座 6，220 V，50 Hz，备注“五孔”；接地 1，小于1 Ω。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.735,
+          0.816,
+          0.79
+        ]
+      },
+      {
+        "statement": "给排水：上下水 1，规格“安装混水器”，备注“洗手盆”；地漏 —/—。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.785,
+          0.816,
+          0.815
+        ]
+      },
+      {
+        "statement": "暖通：湿度/% 合并单元格值 30~60；温度/℃ 冬季:20~24、夏季:23~26，备注“机械排风”；净化 合并单元格“新风量满足规定要求”。",
+        "evidence_ids": [
+          "0102-0006"
+        ],
+        "region": [
+          0.212,
+          0.81,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "该室用于 VIP 患者的输液治疗，房间基本要求与输液大厅单元相同；座椅及输液床间距需满足治疗车通过、护士静脉注射等操作所需空间；应注意房间的隐私和安静，可设置在距护士站较近的角落。",
+        "evidence_ids": [
+          "0101-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号为“40.VIP 输液室”。",
+        "evidence_ids": [
+          "0101-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图册中“40.VIP 输液室”（P101—P102）的机电要求表，按医疗气体、弱电、强电、给排水、暖通五类专业列出配置项目、数量、规格与备注。医疗气体设氧气与负压终端各 1，正压为“—”；弱电设网络接口(RJ45)、电视接口、呼叫接口各 1，电话接口数量“—”、规格 RJ11 并可“或综合布线”；强电照明照度 300 lx、色温 3300~5300 K、显色指数不低于 80，电插座 6 个（220 V、50 Hz、五孔），接地 1 处且电阻小于 1 Ω；给排水设上下水 1 处（洗手盆、安装混水器），地漏“—”；暖通要求湿度 30%~60%，温度冬季 20~24 ℃、夏季 23~26 ℃，机械排风，新风量满足规定要求。配套正文说明该室基本要求与输液大厅单元相同，座椅与输液床间距需满足治疗车通行和静脉注射操作，注重隐私与安静，可布置在距护士站较近的角落。推断内容：表内“—”表示不配置或不作要求；表题为按表头拟定（图面未显示表号与表题）；“氧气(0)”括号字符推断为字母 O。"
+  }
+}

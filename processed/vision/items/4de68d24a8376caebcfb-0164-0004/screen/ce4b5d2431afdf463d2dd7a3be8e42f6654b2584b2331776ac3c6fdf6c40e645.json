@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "signature": "ce4b5d2431afdf463d2dd7a3be8e42f6654b2584b2331776ac3c6fdf6c40e645",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:54+00:00",
+  "id": "4de68d24a8376caebcfb-0164-0004",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0164-0004",
+      "page": 164,
+      "bbox": [
+        0.168,
+        0.492,
+        0.868,
+        0.881
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0164-0004.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 656,
+        "sha256": "5093650f82ea9e0bc27e4cf7aa3d1130f56625ca4d222aa89ea8b063ffbd8816"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0164.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "068cb3e8ee9f24c8ddea87a4e6690a2ea06eeb1cfce0d9d46a854aa77588e9ee"
+      },
+      "captions": [
+        "表 5 信息点布置"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0164-0003",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.215,
+        0.441,
+        0.652,
+        0.462
+      ],
+      "origin": "source_transcription",
+      "text": "信息点的确定可参见信息点布置(表 5)。"
+    },
+    {
+      "id": "0164-0002",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.164,
+        0.334,
+        0.872,
+        0.436
+      ],
+      "origin": "source_transcription",
+      "text": "9.2.4 本条对信息插座的安装作了灵活的考虑,标准一般要求是按照距地300mm设置,然而在医院中有许多特殊的设备、工作台面和医疗带,需要就近安装信息插座,以减少线缆接插的凌乱而影响工作,当信息插座安装在工作台上时,宜在其上方100mm处。"
+    },
+    {
+      "id": "0164-0001",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.164,
+        0.121,
+        0.87,
+        0.33
+      ],
+      "origin": "source_transcription",
+      "text": "宽、节能、环保的优势，运维水平较高的医院可以考虑采用此技术。医院内部使用的专用网采用冗余配置的设置，可提高网络的可靠性和安全性。设备网承载视频监控系统、出入口控制系统、停车场管理系统、建筑设备监控系统、建筑能效监管系统、医用气体监测系统、智能照明控制系统、变配电监控等。目前 WiFi、物联网、5G 医疗专网等无线网技术发展较快，各种应用也层出不穷，应根据各医院自身的各类移动应用需要，在医院独立部署或融合部署 WiFi、物联网、5G 医疗专网等不同类型的无线网络。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表5信息点布置按门诊部各医疗场所列出基本/一般/扩大需求插座数量与备注，含合并单元格且无转录，属设备配置约束需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

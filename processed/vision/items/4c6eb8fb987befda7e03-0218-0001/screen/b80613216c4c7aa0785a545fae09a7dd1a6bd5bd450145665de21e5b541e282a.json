@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "b80613216c4c7aa0785a545fae09a7dd1a6bd5bd450145665de21e5b541e282a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0218-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "title": "克利夫兰诊所卢鲁沃脑健康中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0218-0001",
+      "page": 218,
+      "bbox": [
+        0.033,
+        0.067,
+        0.937,
+        0.324
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0218-0001.png",
+        "dpi": 216,
+        "width": 1616,
+        "height": 650,
+        "sha256": "df3444421e076bbad838ce6f6e5f2f0e43c067721d9c82468998ca2a17726c1e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0218.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ad16b34d663b1d2aac33074a0d32ff3e4f2b55974f817959a9508dfca4c8f11a"
+      },
+      "captions": [
+        "东西向剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0218-0010",
+      "page": 218,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.644,
+        0.705,
+        0.94,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "该外科诊所是克里斯蒂安·德·包赞巴克在医疗建筑领域的第一次尝试，它毗邻一座历史悠久的医院大楼且该大楼处在一个可以俯瞰城市的平台上。与专业公司相比，客户更喜欢这位著名的设计师，并希望他能重新思考医院和城市之间的关系。通过对历史建筑的借鉴和地下空间的优化利用，这座6层建筑尽管相当长，但并不会喧宾夺主，为此包赞巴克设计了一个较大的长方形体量，延续旧医院的形体，"
+    },
+    {
+      "id": "0218-0003",
+      "page": 218,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.031,
+        0.715,
+        0.206,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "拉克罗伊-鲁塞外科诊所"
+    },
+    {
+      "id": "0218-0005",
+      "page": 218,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.338,
+        0.719,
+        0.632,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 克里斯蒂安·德·包赞巴克工作室 (Atelier Christian de Portzamparc)"
+    },
+    {
+      "id": "0218-0004",
+      "page": 218,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.031,
+        0.735,
+        0.285,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "Surgical Clinic of La Croix-Rousse  \n法国里昂"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "东西向剖面显示新建体量退台与历史医院的层数对应及地下层利用，可补充垂直空间组织信息，需高清辨认层数与地下部分。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4c0f543a86744c198ed10b0e3f6763cf",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

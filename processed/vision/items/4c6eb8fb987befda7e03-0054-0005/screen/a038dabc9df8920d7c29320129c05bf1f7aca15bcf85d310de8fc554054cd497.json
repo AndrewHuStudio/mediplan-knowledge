@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a038dabc9df8920d7c29320129c05bf1f7aca15bcf85d310de8fc554054cd497",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0054-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "fa07360358597b73ee4b1214",
+      "title": "高层医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0054-0005",
+      "page": 54,
+      "bbox": [
+        0.039,
+        0.742,
+        0.33,
+        0.901
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0054-0005.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 402,
+        "sha256": "63aa4d62a9d100e9f3a77a727297be6382d4133ab4e197c095c89701835abf63"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0054.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "145b81d4366dc0ab00ce49c25593bedeee9cee27115286c7817d4c87e71817b9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0054-0004",
+      "page": 54,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.037,
+        0.69,
+        0.331,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "法国圣保罗的法美纪念医院，保罗·尼尔森设计，1945—1954年。该医院因在欧洲引入“宽脚（Breitfuß）”模式而享有盛誉"
+    },
+    {
+      "id": "0054-0011",
+      "page": 54,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.343,
+        0.744,
+        0.947,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "从20世纪50年代后期开始，Breitfuß或宽脚模型开始兴起〔也被称为树状医院（hôpital arbre），含底座的塔台（socle-tour）或在英国称为“火柴盒”（matchbox on a muffin），即平台上面插入高塔〕。患者病房不需要经常翻新和重建，技术创新使医疗领域几乎可以按常规进行改造，从而使最多3层的低矮且伸展出的建筑和住院部的高层塔楼或平板相互结合。建筑业的投资有效促进了“火柴盒”的建造，借助空调系统和大跨度框架结构，像百货商店一样在一个连续的楼层中规划医院，使整个医院占据整个楼层。 $^{89}$ 德国俗称的塔台式类型最初是在美国建设开发，在美国多家军事医院中使用。在相当长的时间后成为所有医院的标准类型。戈登·班夏恩（Gordon Bunshaft）被认为是第一个探索纽约布鲁"
+    },
+    {
+      "id": "0054-0010",
+      "page": 54,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.342,
+        0.579,
+        0.946,
+        0.739
+      ],
+      "origin": "source_transcription",
+      "text": "在南方医院和巴塞尔公民医院的基础上继续进行创新，人们开发了许多以字母为原型的类型，例如T型和K型。 $^{87}$ T型是一种简单的形式，治疗区位于垂直元素中。扬·皮特·克鲁斯（Jan Piet Kloos）在格罗宁根（Groningen）设计的基督教医院（Diakonessenhuis）（1965年）是K型的一个代表示例，在患者病房区弯折，使得房间朝南吸收阳光。瑞典和瑞士的医院可以作为H型的示例，其中一个平行的翼楼容纳治疗空间，另一个容纳病房。治疗区域通常情况下可划分出住院患者区域，以及供患者接受治疗后就离开的门诊区域。每个部分都放置在单独的翼楼中。将不同功能的翼楼分开有利于将来扩建，因为该机构某一部分的工作变化不会导致医院其他部分发生问题。 $^{88}$"
+    },
+    {
+      "id": "0054-0009",
+      "page": 54,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.343,
+        0.538,
+        0.945,
+        0.574
+      ],
+      "origin": "source_transcription",
+      "text": "由于战后人口迅速增长，随之而来的是整个欧洲和美国对医院需求的空前增长。由于预计需求将持续增长，因此需要一种可以在不造成后勤管理混乱的情况下大幅扩展的建筑物。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "法美纪念医院鸟瞰轴测绘制图展示低层伸展裙房与住院塔楼的“宽脚”总体布局及场地关系，可补充类型组织知识。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

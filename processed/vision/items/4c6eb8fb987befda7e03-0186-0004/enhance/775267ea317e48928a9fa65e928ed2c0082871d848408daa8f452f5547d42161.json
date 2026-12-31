@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "signature": "775267ea317e48928a9fa65e928ed2c0082871d848408daa8f452f5547d42161",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:40:02+00:00",
+  "id": "4c6eb8fb987befda7e03-0186-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e080549bf7d839306fe0de92",
+      "title": "典型急诊室",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0186-0004",
+      "page": 186,
+      "bbox": [
+        0.324,
+        0.356,
+        0.663,
+        0.607
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0186-0004.png",
+        "dpi": 216,
+        "width": 607,
+        "height": 635,
+        "sha256": "f2ad41c13b16279921f60e060776a8392ceac86484186e2ce75d90a3e2c2c9cf"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0186.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "072e961360cdf6fb4772ba027a68cab5d4d4368e477cd55fcbf61711c6a7eb9d"
+      },
+      "captions": [
+        "十四层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0186-0002",
+      "page": 186,
+      "unit_id": "e080549bf7d839306fe0de92",
+      "bbox": [
+        0.682,
+        0.269,
+        0.753,
+        0.281
+      ],
+      "origin": "source_transcription",
+      "text": "典型急诊室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "0be0790f3dab30a91430db7347fe61c833d4a58f3e42d369ec140e71b1ff0e61",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c8f53f3c9cbc46d88fe114236eef6944",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "建筑平面图（标准层/十四层平面）",
+    "title": "十四层平面",
+    "spatial_functions": [
+      {
+        "space": "周边小房间带",
+        "function": "沿建筑外周边连续布置的重复性小房间，内含床/桌类家具符号；具体用途（病房或办公室）图面文字不可辨认",
+        "source": "image"
+      },
+      {
+        "space": "中部开敞区",
+        "function": "布置多组家具簇（疑似成组工作台/办公位）的开敞区域",
+        "source": "image"
+      },
+      {
+        "space": "中央核心筒",
+        "function": "集中布置电梯、楼梯及卫生间的服务核心",
+        "source": "image"
+      },
+      {
+        "space": "左侧大空间",
+        "function": "图面左侧中部的大面积空白矩形房间，无家具标注，用途不明",
+        "source": "image"
+      },
+      {
+        "space": "右侧休息/接待区",
+        "function": "右侧中部可见弧形沙发类座椅组合，疑似休息或接待角落",
+        "source": "image"
+      }
+    ],
+    "dimensions": [],
+    "equipment_and_furniture": [
+      {
+        "item": "电梯组",
+        "description": "中部可见成排带阴影线的矩形井道/轿厢符号，至少两组电梯bank",
+        "region": "图面中部核心"
+      },
+      {
+        "item": "楼梯",
+        "description": "核心及左侧区域可见带踏步线的楼梯符号，多处分布",
+        "region": "中部核心及左翼"
+      },
+      {
+        "item": "卫生设施",
+        "description": "核心附近小房间内可见马桶/洗手盆等洁具符号",
+        "region": "中部核心周边"
+      },
+      {
+        "item": "工作台/桌类家具簇",
+        "description": "开敞区内多组4~6个桌位组合的家具簇，周边小房间内亦有桌/床类符号",
+        "region": "中部开敞区及周边房间"
+      },
+      {
+        "item": "会议桌/长桌",
+        "description": "左翼及右侧部分房间内可见长桌或椭圆桌符号，疑似会议/讨论用途",
+        "region": "左翼及右侧房间"
+      },
+      {
+        "item": "沙发座椅组合",
+        "description": "右侧中部弧形沙发与座椅组合",
+        "region": "右侧中部"
+      }
+    ],
+    "spatial_layout": "平面呈不规则L形/折线形轮廓。外周边为一圈重复性小房间（部分外墙呈锯齿状折线），内部为开敞家具簇区域，中央为核心筒（电梯、楼梯、卫生间）。左翼伸出一个含大空白房间和会议类房间的体量。右下角另附一张矩形网格图（约6列×12行），以引线与平面右侧及下侧相连，疑似柱网或立面模块示意。",
+    "spatial_relationships": [
+      {
+        "relation": "周边小房间环绕中部开敞区布置，开敞区包围中央核心筒",
+        "source": "image"
+      },
+      {
+        "relation": "电梯、楼梯、卫生间集中于核心筒，服务整层",
+        "source": "image"
+      },
+      {
+        "relation": "右下网格图通过引线指向平面右边缘与下边缘，表示其与平面轴网/外立面相关",
+        "source": "image"
+      }
+    ],
+    "circulation": [
+      {
+        "flow": "推断的层内环线：围绕核心筒的走道串联周边小房间与开敞区，核心筒电梯厅为到达点；图面未绘流线箭头",
+        "type": "inferred"
+      }
+    ],
+    "design_knowledge": [
+      {
+        "knowledge": "典型高层塔楼标准层组织模式：周边单元式房间+中部开敞区+中央服务核心，核心集中垂直交通与卫生间，外围房间获得天然采光",
+        "type": "inferred_from_layout"
+      },
+      {
+        "knowledge": "锯齿状折线外墙为周边重复房间提供朝向变化/采光面，附网格图可能用于控制立面或结构模块的标准化",
+        "type": "inferred_from_layout"
+      }
+    ],
+    "visible_text": [
+      "十四层平面（图注）",
+      "典型急诊室（关联正文短语，与图注对应关系不明）"
+    ],
+    "inferences": [
+      {
+        "statement": "该图为塔楼标准层平面，采用周边单元房间+开敞中区+中央核心的组织方式",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "全图"
+      },
+      {
+        "statement": "中部成排阴影矩形为电梯bank，带踏步线符号为疏散楼梯，核心附近洁具符号表明卫生间集中于核心",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "中部核心"
+      },
+      {
+        "statement": "右下网格图为柱网/立面模块示意，引线表明其与平面轴网对应",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "右下"
+      },
+      {
+        "statement": "关联正文'典型急诊室'应为同页其他内容的标题，与'十四层平面'无直接对应（急诊通常位于低层，且图面为塔楼标准层形态）",
+        "evidence_ids": [
+          "0186-0002",
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "层内交通推断为核心筒电梯厅到达后经环形走道可达周边房间与开敞区，图面未绘箭头",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面分辨率低，房间名称、尺寸标注均不可辨认，无法确认各房间具体功能",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "周边小房间内家具符号似床又似桌，无法确认该层为病房层还是办公/行政层",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "左侧大空白房间用途不明（可能为大厅、预留空间或图示留白）",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "关联正文'典型急诊室'与图注'十四层平面'存在语义冲突，无法确认正文是否描述本图",
+        "evidence_ids": [
+          "0186-0002",
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "右下网格图含义（结构柱网或立面分格）无法确认",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "图注为'十四层平面'",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "图注"
+      },
+      {
+        "statement": "建筑外周边连续布置重复性小房间，内含床/桌类家具符号，部分外墙呈锯齿折线",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "上、下、左、右周边"
+      },
+      {
+        "statement": "中部开敞区布置多组4~6桌位组合的家具簇",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "中部开敞区"
+      },
+      {
+        "statement": "中部核心可见成排带阴影线矩形（电梯符号）及带踏步线楼梯符号，核心附近小房间含洁具符号",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "中部核心"
+      },
+      {
+        "statement": "左翼中部为一大面积空白矩形房间，无家具；其旁有长桌类房间",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "左翼"
+      },
+      {
+        "statement": "右侧中部可见弧形沙发座椅组合",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "右侧中部"
+      },
+      {
+        "statement": "右下角附矩形网格图（约6列×12行），以引线连接平面右缘与下缘",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "右下"
+      },
+      {
+        "statement": "图面无可辨认的尺寸数字与房间名称标注",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": "全图"
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "关联正文仅含短语'典型急诊室'（第186页，来源转录），未提供其与本图的对应说明",
+        "evidence_ids": [
+          "0186-0002"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为《医院建筑设计指南》第186页的'十四层平面'，呈不规则折线形塔楼标准层：外周边环绕重复性小房间（家具符号似床/桌，功能不可确认），中部为布置成组工作台簇的开敞区，中央核心筒集中电梯、楼梯与卫生间，左翼含一大空白房间及会议类房间，右侧有沙发休息角；右下附网格图以引线关联平面，推断为柱网或立面模块示意。层内流线推断为电梯厅到达后经环形走道联系各区（图面未绘箭头）。同页正文'典型急诊室'与本图对应关系不明，标记为冲突待核。图面无可读尺寸与房间名，所有功能判断均为基于图面的推断，不作为规范依据。"
+  }
+}

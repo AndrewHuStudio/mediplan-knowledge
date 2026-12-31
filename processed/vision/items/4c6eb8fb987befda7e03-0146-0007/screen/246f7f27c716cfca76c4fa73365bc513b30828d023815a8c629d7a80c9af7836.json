@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "246f7f27c716cfca76c4fa73365bc513b30828d023815a8c629d7a80c9af7836",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0146-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0146-0007",
+      "page": 146,
+      "bbox": [
+        0.346,
+        0.707,
+        0.64,
+        0.922
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0146-0007.png",
+        "dpi": 216,
+        "width": 526,
+        "height": 544,
+        "sha256": "8c21f2e7dd531695081ec31a127b453fdb1c6a49433868b51d45bc597b4dfcb2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0146.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d33e7bb896428d6c46f4e7eeeb055175fa05a97eb2ca3eb1d8e9a672d2f8506b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0146-0008",
+      "page": 146,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.652,
+        0.703,
+        0.95,
+        0.925
+      ],
+      "origin": "source_transcription",
+      "text": "Riviera-Chablais医院位于沃州（Vaud）和瓦莱州（Valais）两个瑞士行政区（“州”）边界的一个小村庄附近，由两个地区医院合并而成。它将整合目前分散在5个区域的医疗设施。在农村地区，这被视为提供高质量护理的唯一选择。由于大多患者与医护人员希望乘坐汽车抵达医院，因此将医院建在靠近主要交通干道的位置是十分关键的。2011年，Group-6和GD建筑设计事务所赢得新厂房的设计竞赛。方案中的医院布局似乎是对20世纪60年代首次引"
+    },
+    {
+      "id": "0146-0005",
+      "page": 146,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.041,
+        0.734,
+        0.22,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Hôpital Riviera-Chablais"
+    },
+    {
+      "id": "0146-0004",
+      "page": 146,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.039,
+        0.715,
+        0.195,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "Riviera-Chablais医院"
+    },
+    {
+      "id": "0146-0006",
+      "page": 146,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.041,
+        0.751,
+        0.108,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "瑞士伦纳兹"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑师 | Groupe-6 ( Denis Bouvier ),GD建筑事务所(Laurent Geninasca ) |\n| --- | --- |\n| 业主 | Conseil d’EtablissementHôpital Riviera-Chablais,Vaud-Valais |\n| 完成时间 | 2019年 |\n| 建筑面积 | 60000平方米 |\n| 床位数 | 350张 |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "项目信息表含建筑面积60000㎡、床位350张等指标，但为简单网格且转录与缩略图逐行一致，无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

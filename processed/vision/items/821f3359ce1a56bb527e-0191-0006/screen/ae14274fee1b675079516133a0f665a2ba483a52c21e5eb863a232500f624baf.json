@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "ae14274fee1b675079516133a0f665a2ba483a52c21e5eb863a232500f624baf",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:50+00:00",
+  "id": "821f3359ce1a56bb527e-0191-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9fd960fd7f58c8b6c9ab8fee",
+      "title": "病房配剂室（三间套）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0191-0006",
+      "page": 191,
+      "bbox": [
+        0.144,
+        0.313,
+        0.784,
+        0.79
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0191-0006.png",
+        "dpi": 216,
+        "width": 1139,
+        "height": 1181,
+        "sha256": "d9570cc1fbaae41cdf7bc88ae5611f5753db5ceca9d19d3851255d877b94a385"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0191.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "44a56daa2707692e04c84e59b41ca8a82c8bbf0838f172eab01e12647d7c0f0d"
+      },
+      "captions": [
+        "病房配剂室（三间套）平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0191-0005",
+      "page": 191,
+      "unit_id": "9fd960fd7f58c8b6c9ab8fee",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:病房配剂室是用于护理单元的输液配剂、输液前准备的功能房间。室内设置配剂台、药品车、输液车、耗材柜、器械柜等。宜邻近护士站设置，以便于护士操作，减少行走距离。室内有洁净度要求，建议进行洁污分区，使用过的输液车通过前室消毒后，进入配剂区。房间内可采用紫外线或其他方式消毒，若有条件，可设置超净台用于配剂。"
+    },
+    {
+      "id": "0191-0003",
+      "page": 191,
+      "unit_id": "9fd960fd7f58c8b6c9ab8fee",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "82. 病房配剂室（三间套）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "三间套平面（配剂区17㎡、处置区6㎡、库房5㎡）标注7300×3800、配剂台/治疗车/抢救车预留位与洁污分区流线，属核心工艺布置图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c251d8ba6430459cb55cab68dd39be5e",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "signature": "61659dbbf9b21c0d61b743065a3315116a7a414b6d8753efb5de9a4d56ced1e0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:32:13+00:00",
+  "id": "4c6eb8fb987befda7e03-0069-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "title": "医院内外的公共空间:街道、广场、庭院、候诊区、医疗花园",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0069-0006",
+      "page": 69,
+      "bbox": [
+        0.364,
+        0.197,
+        0.96,
+        0.521
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0069-0006.png",
+        "dpi": 216,
+        "width": 1065,
+        "height": 819,
+        "sha256": "b7f60b617883199e4bf77e014de0cc13622f64a2cf3e5b4ccb68429fa7878616"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0069.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "727b43fa247526635abb6cdee936e6f20143f6752fc9a45efa2c6cabfb351e33"
+      },
+      "captions": [
+        "FIG. 14. The visual form of Los Angeles as seen in the field"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0069-0003",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.053,
+        0.481,
+        0.348,
+        0.525
+      ],
+      "origin": "source_transcription",
+      "text": "洛杉矶的视觉形式，凯文·林奇著《城市意象》中的插图，该书首次出版于1960年，解释了寻路的基本因素"
+    },
+    {
+      "id": "0069-0007",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.549,
+        0.964,
+        0.709
+      ],
+      "origin": "source_transcription",
+      "text": "城市和医院有一个共同特点，就是参观者无法一眼就能确定如何到达目的地。通常情况下，由一个医院的主入口分流出不同路线分支。所有的走廊看起来都一样，带有许多医疗部门复杂名称的标识也让搜索目的地变得更加复杂。病人们在这样的医疗空间中漫步会增加更多的压力和刺激。实际上，基于循证设计的思想启发而得到的研究表明，这种找路问题的代价会非常高。因为患者和访客有权向工作人员询问方向，工作人员的精力则会从他们的工作中转移。克雷格·齐姆林（Craig Zimring）发现亚特兰大一家拥有300张床位医院的工作人员每年需花费4500小时处理这些问题，导致损失了22万美元。 $^{106}$"
+    },
+    {
+      "id": "0069-0008",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.36,
+        0.714,
+        0.964,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "建筑中合理的物流规划是便于找到指定位置的基础。明确的分区规划和布局对人们了解他们所处位置以及如何到达目的地至关重要。此外，各区域拥有清晰识别的特征、标识系统、数字应用程序等为空间识别提供了补充。这些方面可能非常有用，但它们永远无法弥补混乱现象，也依然让人难以理解整体布局。人们如何识别地方？这个问题的答案所需的理论基础可以从凯文·林奇的开创性著作《城市意象》中找到。虽然他主要撰写关于城市的文章，但他的研究结果也适用于医院等大型多样化建筑。"
+    },
+    {
+      "id": "0069-0004",
+      "page": 69,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.054,
+        0.702,
+        0.349,
+        0.745
+      ],
+      "origin": "source_transcription",
+      "text": "印度班加罗尔（Bangalore）的维多利亚和瓦尼维拉斯（Victoria and Vani Vilas）总医院，1935年。象形图和标牌系统"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "01811f8795b9cf05790d1899b174fe0343c22eea55bd5b4c735241bfdff432fe",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/92146590de53457bafdca6df261f956b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "城市意象分析图／认知地图（凯文·林奇式意象要素示意地图，非医疗建筑平面图）",
+    "title": "FIG. 14. The visual form of Los Angeles as seen in the field（洛杉矶的视觉形式，实地调查所得）",
+    "spatial_functions": [
+      {
+        "name": "路径（Paths）",
+        "function": "城市尺度的通行通道，图中以粗实线／虚线表示，如 Harbor Freeway、Hollywood Freeway、Broadway、Wilshire、Olympic、Sunset、Seventh 等街道与快速路",
+        "source": "image",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "name": "边缘（Edges）",
+        "function": "以密集竖向排线（主要）与细排线（次要）表示的线性界面／屏障，沿 Broadway 一带、市中心南北向条带及西侧街区分布",
+        "source": "image",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "name": "节点（Nodes）",
+        "function": "以圆形表示的活动集中点，如 Pershing Sq.、Plaza 等圆形节点，实心灰圆为主要节点、点纹圆为次要节点",
+        "source": "image",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "name": "区域（Districts）",
+        "function": "以面状色块表示的可识别片区，实心灰面为主要区域、点纹面为次要区域，分布于市中心东侧、南侧及东部",
+        "source": "image",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "name": "地标（Landmarks）",
+        "function": "以六角星（主要）与实心倒三角（次要）表示的点状参照物，如 City Hall、Biltmore、Library、Bus Depot、Union Depot、Plaza Ch.、Gas Tanks 等",
+        "source": "image",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "dimensions": [
+      {
+        "item": "图示比例尺",
+        "value": "1000 FT",
+        "unit": "英尺（FT）",
+        "note": "图右下角线段比例尺标注，为城市尺度图示比例，非建筑尺寸",
+        "region": "图面右下角",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "equipment_and_furniture": [],
+    "spatial_layout": "图面为洛杉矶市中心及其周边的抽象意象地图：横向粗黑路径（Broadway 一线）贯穿中部，Harbor Freeway 横贯北部，Hollywood Freeway 自东北向南弯折贯穿东侧；西侧为由 Olympic、North 等虚线路径与短横向边缘线构成的网格街区（Barkers、Low Wood Build.、Robinsons、Haggartys、May 等标注沿西侧排列）；中部偏东为一大片实心灰色区域，内含 City Hall 地标并被多条次要边缘线穿过；南侧与东侧分布点纹次要区域（含 Bus Depot 一带）；Pershing Sq. 与 Plaza 为两个圆形节点。右下角有指北针（N）与 1000 FT 比例尺，左下角为五类要素×主要／次要两级的图例。",
+    "spatial_relationships": [
+      {
+        "description": "Broadway 沿线的主要路径与多条主要边缘（密集排线）重合叠置，说明同一线性要素在认知上可同时承担路径与边缘角色",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "description": "Pershing Sq. 圆形节点位于 Biltmore 地标与 Broadway 主要路径之间；City Hall 六角星地标位于东侧实心主要区域内部",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "description": "Plaza 圆形节点紧邻 Plaza Ch. 地标，位于 Hollywood Freeway 以东、Union Depot 西北",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "description": "Bus Depot 次要地标（倒三角）位于南侧点纹次要区域的北缘，Seventh 路径纵穿该区域",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "circulation": [
+      {
+        "type": "城市尺度通行结构（非医院患者／医护流线）",
+        "description": "以快速路与主干街道构成的路径网络表达城市移动骨架，主要路径为粗实线、次要路径为虚线；图中未绘制方向箭头，不表达单向或有组织的洁污分流",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "design_knowledge": [
+      {
+        "knowledge": "凯文·林奇《城市意象》（1960年初版）提出的路径、边缘、节点、区域、地标五类意象要素，可用图示化方法分层（主要／次要）表达一个环境的可识别结构，是寻路（wayfinding）分析的基础工具",
+        "source": "image+text",
+        "evidence_ids": [
+          "0069-0006",
+          "0069-0003"
+        ]
+      },
+      {
+        "knowledge": "正文指出：医院与城市同样存在“无法一眼确定如何到达目的地”的问题，主入口后路线分支多、走廊外观雷同、科室名称复杂标识加剧寻路困难；林奇的城市研究结论亦适用于医院这类大型多样化建筑",
+        "source": "text",
+        "evidence_ids": [
+          "0069-0007",
+          "0069-0008"
+        ]
+      },
+      {
+        "knowledge": "正文明确：合理的物流／流线规划是易于找到目的地的基础，明确的分区规划与布局至关重要；区域特征、标识系统、数字应用程序只是补充手段，无法弥补混乱的整体布局",
+        "source": "text",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      },
+      {
+        "knowledge": "寻路成本的研究例证：Craig Zimring 发现亚特兰大一家 300 床医院的工作人员每年花费 4500 小时处理问路，折合损失 22 万美元（文献注 106），说明寻路问题会转移医护工作精力",
+        "source": "text",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      }
+    ],
+    "visible_text": [
+      "FIG. 14. The visual form of Los Angeles as seen in the field",
+      "路径 边缘 节点 区域 地标",
+      "主要因素 / 次要因素",
+      "1000 FT",
+      "N（指北针）",
+      "Harbor Freeway",
+      "Hollywood Freeway",
+      "Wilshire",
+      "Olympic",
+      "Broadway",
+      "Sunset",
+      "North",
+      "Seventh",
+      "Barkers",
+      "Low Wood Build.",
+      "Robinsons",
+      "Haggartys",
+      "May",
+      "Bullocks",
+      "Biltmore",
+      "Pershing Sq.",
+      "Richfield（图面作 Richtied/Richfield，辨识存疑）",
+      "Genl. Petro.",
+      "Library",
+      "The B'way",
+      "Central Mkt.",
+      "L.A. Times",
+      "State",
+      "City Hall",
+      "Plaza",
+      "Plaza Ch.",
+      "Union Depot",
+      "Bus Depot",
+      "Gas Tanks"
+    ],
+    "inferences": [
+      {
+        "statement": "本图在《医院建筑设计指南》中作为寻路理论的参照插图使用，而非医院建筑设计图；其价值在于提供“可意象性”分析框架",
+        "basis": "图面为城市尺度地图并含 1000 FT 比例尺与城市地名，正文将其与医院寻路问题并置讨论",
+        "evidence_ids": [
+          "0069-0006",
+          "0069-0007",
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "可将五要素框架类比转译至医院平面：主街→医院主廊／医疗街，边缘→功能区分界与界面，节点→入口大厅、楼梯电梯厅与交叉口，区域→门诊／医技／住院等功能分区，地标→中庭、艺术品、独特造型体量等可记忆参照点，从而在方案阶段建立可识别的空间骨架",
+        "basis": "图例的五类要素分层表达 + 正文称林奇结论适用于医院等大型多样化建筑（属专业类比推断，图面未直接表达医院内容）",
+        "evidence_ids": [
+          "0069-0006",
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "图例区分“主要因素／次要因素”提示：并非所有通道与界面同等重要，医院设计中应识别并强化少数主要路径与主要节点，避免所有走廊同质化",
+        "basis": "图例两级符号体系 + 正文“所有的走廊看起来都一样”导致寻路困难的论述",
+        "evidence_ids": [
+          "0069-0006",
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "图中未绘箭头，路径的方向性与流量无法判读，仅表达要素类型与相对强弱层级",
+        "basis": "图面仅有线型／填充差异，无流向符号",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "部分地名英文标注模糊，如“Richtied/Richfield”“Genl. Petro.”“State”“Low Wood Build.”的准确拼写无法确认",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "associated_text 中 0069-0004（印度班加罗尔 Victoria and Vani Vilas 总医院，1935年，象形图与标牌系统）为同页另一幅图的图注，与本图（洛杉矶意象图）不对应，不应作为本图内容",
+        "evidence_ids": [
+          "0069-0004",
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "图中各区域、节点的实际范围与面积无法量化，仅有 1000 FT 线段比例尺可作粗略估量",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "正文未给出该图的原始出版页码与授权来源细节，仅注明《城市意象》1960年初版",
+        "evidence_ids": [
+          "0069-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "图左下角图例列出五类意象要素：路径、边缘、节点、区域、地标，并分“主要因素”“次要因素”两级",
+        "region": "图面左下图例区 [0.02,0.80,0.55,0.99]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "主要路径为粗实心黑线，次要路径为粗虚线；主要边缘为密集竖向排线条带，次要边缘为细排线／细虚线",
+        "region": "图例第一、二列",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "主要节点为实心灰圆，次要节点为点纹圆；主要区域为实心灰面块，次要区域为点纹面块",
+        "region": "图例第三、四列",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "主要地标符号为六角星，次要地标符号为实心倒三角；图右下另有“Gas Tanks”倒三角标注示例",
+        "region": "图例第五列及图面右下",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "图右下角标注线段比例尺“1000 FT”，其上方为指北针符号“N”",
+        "region": "[0.85,0.70,0.99,0.83]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "Harbor Freeway 以粗黑主要路径横贯图面上部；Hollywood Freeway 以粗黑曲线自东北贯穿至图面南部",
+        "region": "图面上部与右侧",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "Broadway 一线为横贯中部的粗黑主要路径，其上叠加密集排线的主要边缘条带",
+        "region": "图面中部 [0.10,0.46,0.60,0.54]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "西侧标注 Barkers、Low Wood Build.、Robinsons、Haggartys、May 等，沿 Olympic（虚线）与网格状短边缘线排列",
+        "region": "图面左侧 [0.05,0.22,0.25,0.50]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "Pershing Sq. 以实心灰圆（主要节点）标注，邻近 Biltmore 六角星地标与 Bullocks 六角星地标",
+        "region": "图面中部偏左 [0.26,0.38,0.42,0.48]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "City Hall 六角星地标位于图面中东部的实心灰色主要区域内部，该区域内分布多个次要倒三角地标",
+        "region": "[0.58,0.22,0.78,0.66]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "Plaza 以实心灰圆标注，旁有 Plaza Ch. 倒三角地标；Union Depot 六角星位于其东南",
+        "region": "[0.72,0.50,0.88,0.68]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "Bus Depot 以倒三角次要地标标注于南侧点纹次要区域北缘，Seventh 路径纵向穿过该区域",
+        "region": "[0.20,0.60,0.50,0.80]",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "图中另有 Library、The B'way、Central Mkt.、L.A. Times、Genl. Petro.、Richfield 等次要倒三角地标标注",
+        "region": "图面中部",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      },
+      {
+        "statement": "全图未出现方向箭头、房间名称、房间面积或建筑尺寸标注，属城市尺度抽象分析图",
+        "region": "全图",
+        "evidence_ids": [
+          "0069-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明该插图为凯文·林奇《城市意象》中的“洛杉矶的视觉形式”，该书首次出版于1960年，解释了寻路的基本因素",
+        "evidence_ids": [
+          "0069-0003"
+        ]
+      },
+      {
+        "statement": "正文指出城市和医院的共同特点是参观者无法一眼确定如何到达目的地；通常由医院主入口分流出不同路线分支",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "正文指出所有走廊看起来都一样、带有许多医疗部门复杂名称的标识使搜索目的地更复杂，病人在此漫步会增加压力与刺激",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "正文引述基于循证设计思想的研究：克雷格·齐姆林（Craig Zimring）发现亚特兰大一家拥有300张床位的医院，工作人员每年需花费4500小时处理问路问题，导致损失22万美元（注106）；该数据为特定案例研究结果，非通用指标",
+        "evidence_ids": [
+          "0069-0007"
+        ]
+      },
+      {
+        "statement": "正文认为建筑中合理的物流规划是便于找到指定位置的基础，明确的分区规划和布局对人们了解所处位置及如何到达目的地至关重要",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "正文认为各区域清晰识别的特征、标识系统、数字应用程序等为空间识别提供补充，但“永远无法弥补混乱现象”，仍难以理解整体布局",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      },
+      {
+        "statement": "正文指出林奇主要撰写关于城市的文章，但其研究结果也适用于医院等大型多样化建筑",
+        "evidence_ids": [
+          "0069-0008"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为《医院建筑设计指南》第69页引用的凯文·林奇《城市意象》插图“FIG. 14. The visual form of Los Angeles as seen in the field（洛杉矶的视觉形式）”，属城市尺度的认知／意象分析地图，而非医疗建筑平面图。图面以五类符号系统表达城市可意象性结构：路径（粗实线为主要、虚线为次要，如 Harbor Freeway、Hollywood Freeway、Broadway、Wilshire、Olympic、Sunset、Seventh）、边缘（密集排线条带）、节点（圆形，如 Pershing Sq.、Plaza）、区域（面状色块，实心为主要、点纹为次要）、地标（六角星为主要、倒三角为次要，如 City Hall、Biltmore、Union Depot、Library、Bus Depot、Gas Tanks）；图例明确区分“主要因素／次要因素”两级，右下角有指北针与 1000 FT 线段比例尺，全图无房间名称、面积、尺寸与流向箭头。关联正文将其作为医院寻路（wayfinding）理论的支撑：医院与城市同样存在主入口后路线分支多、走廊同质化、科室标识复杂导致的寻路困难，并引用 Craig Zimring 对亚特兰大某300床医院的研究（每年4500小时问路、损失22万美元，属个案数据）说明寻路成本；正文强调合理的流线／分区规划是寻路基础，标识系统与数字应用仅为补充，无法弥补混乱布局，并指出林奇的城市结论适用于医院等大型建筑。基于图例与正文的专业推断（图面未直接表达）：可将“路径—边缘—节点—区域—地标”框架类比转译为医院的主廊／医疗街、功能区界面、入口与交通核节点、功能分区及中庭等记忆性地标，并通过强化少数主要路径与节点避免走廊同质化。需注意同页图注“印度班加罗尔 Victoria and Vani Vilas 总医院（1935年）象形图与标牌系统”对应另一幅图，不属于本图内容；部分英文地名拼写辨识存疑。"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "signature": "592592a636d61f1d958e6645ceb529ef939c2ef2c625d4b2581cf279b8b5dac2",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:51+00:00",
+  "id": "821f3359ce1a56bb527e-0098-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "title": "早期发展治疗室（含培训）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0098-0004",
+      "page": 98,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.336
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0098-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 256,
+        "sha256": "83c28b9968a48ea2da6f07e36555653be27dc426b5da3dc78f91d509cc0bbfe8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0098.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4e727a473767d24706d2f4cdab6eaddc7db1654455f476347655f6e765aee5e7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0097-0005",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:早期综合发展治疗室包含喂养、感知、言语、运动、依恋等治疗项目，同时需要预留培训教育条件。将心理治疗原理同时应用于多人组中进行团体心理治疗（Group Psychotherapy），通过他们之间的互动和相互影响达到心理治疗目的。通常情况下由一位或两位团体治疗师主持一个小组的治疗。座位不分主次，随意入座，以创造放松的氛围。"
+    },
+    {
+      "id": "0097-0003",
+      "page": 97,
+      "unit_id": "10982132be66dd03f4a7ddb1",
+      "bbox": [
+        0.15,
+        0.122,
+        0.396,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "38. 早期发展治疗室（含培训）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d708c29c5393760e1003bd2c4ab4768c388389c4e56cbdc8eb4f0eb49089bb65",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/252b30b26b6e4aadba61ae116c8ee61a",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "早期发展治疗室（含培训）——建筑要求",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式给出早期发展治疗室（含培训）房间的净尺寸、面积、净高及装修、门窗、安全私密等建筑设计要求，供功能房间详图设计与核查使用。",
+    "applicability": {
+      "scope": "医疗建筑中早期（儿童）综合发展治疗室，含培训教育功能",
+      "conditions": "房间需容纳喂养、感知、言语、运动、依恋等治疗项目并预留培训教育条件；可开展团体心理治疗（据关联正文）",
+      "source": "books/医疗功能房间详图3.pdf 第98页房间信息卡建筑要求部分，房间名称见第97页“38. 早期发展治疗室（含培训）”"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "col_span": 1,
+        "row_span": 1
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "col_span": 1,
+        "row_span": 1
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "开间×进深：4600×7000",
+            "parameter": "开间×进深",
+            "value": "4600×7000",
+            "unit": null,
+            "unit_inferred": "mm",
+            "constraint": null
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "面积：32 m²，高度：宜不小于2.8 m",
+            "parameters": [
+              {
+                "parameter": "面积",
+                "value": "32",
+                "unit": "m²",
+                "constraint": null
+              },
+              {
+                "parameter": "高度",
+                "value": "2.8",
+                "unit": "m",
+                "constraint": "宜不小于"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "地面装修应便于清扫，不污染环境",
+            "parameter": "地面装修",
+            "value": null,
+            "unit": null,
+            "constraint": "应便于清扫，不污染环境"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "窗户设置应保证自然采光和通风的需要",
+            "parameter": "窗户设置",
+            "value": null,
+            "unit": null,
+            "constraint": "应保证自然采光和通风的需要"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "—",
+            "parameter": "安全私密",
+            "value": "—",
+            "unit": null,
+            "constraint": null,
+            "note": "原表以破折号“—”表示，未提出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "（原表未标注单位）",
+        "inferred_unit": "mm"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本表为第98页房间信息卡中“建筑要求”栏目，未见续表标签；同房间说明文字位于第97页。"
+    },
+    "design_knowledge": [
+      "早期发展治疗室（含培训）推荐净开间×进深为4600×7000，净面积约32 m²。",
+      "房间净高宜不小于2.8 m。",
+      "地面装修应便于清扫且不污染环境。",
+      "窗户设置应保证自然采光和通风的需要。",
+      "安全私密一栏为“—”，本表未对该房间提出专门的安全私密要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”单元格纵向合并，对应右列两行内容。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.305
+        ],
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸第一行：开间×进深：4600×7000（原表未标单位）。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸第二行：面积：32 m²，高度：宜不小于2.8 m。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "装修行：地面装修应便于清扫，不污染环境。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "门窗行：窗户设置应保证自然采光和通风的需要。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "安全私密行规格栏为“—”。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "早期综合发展治疗室包含喂养、感知、言语、运动、依恋等治疗项目，同时需要预留培训教育条件。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "将心理治疗原理同时应用于多人组中进行团体心理治疗（Group Psychotherapy），通过互动和相互影响达到心理治疗目的；通常情况下由一位或两位团体治疗师主持一个小组的治疗。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "座位不分主次，随意入座，以创造放松的氛围。",
+        "evidence_ids": [
+          "0097-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深4600×7000按毫米理解，4.6 m×7.0 m=32.2 m²，与表中面积32 m²基本一致，可判断面积指标为净面积的取整值。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "结合正文需容纳多种治疗项目并开展小组团体治疗、预留培训条件，32 m²左右的矩形空间宜采用可灵活布置座椅的布局，以支持“座位不分主次、随意入座”的使用方式。",
+        "evidence_ids": [
+          "0098-0004",
+          "0097-0005"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏为“—”推测为该房间无附加安全私密专项要求，而非遗漏。",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：4600×7000”未标注单位，mm为按图集惯例的推断。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0098-0004"
+        ]
+      },
+      {
+        "statement": "表格无正式表名与编号，标题依据第97页房间名称“38. 早期发展治疗室（含培训）”确定。",
+        "evidence_ids": [
+          "0097-0003",
+          "0098-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第98页“早期发展治疗室（含培训）”房间信息卡的建筑要求表，两列结构（建筑要求｜规格），“净尺寸”行纵向合并对应两条规格：开间×进深4600×7000（未标单位，推断为mm），面积32 m²、高度宜不小于2.8 m；装修要求地面装修应便于清扫、不污染环境；门窗要求窗户设置应保证自然采光和通风的需要；安全私密栏为“—”，未提专项要求。关联正文（第97页）说明该房间含喂养、感知、言语、运动、依恋等治疗项目并需预留培训教育条件，可开展由一至两位治疗师主持的团体心理治疗，座位不分主次、随意入座以营造放松氛围。推断：4.6 m×7.0 m≈32.2 m²与表面积指标一致；空间宜支持灵活座椅布置以满足团体治疗与培训。"
+  }
+}

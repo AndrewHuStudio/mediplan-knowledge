@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "87318e2f6ede5eb73c2b3a3b177f8b49ee53fb87b3b4347cfae4e0dd4019a4ff",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0113-0002",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0113-0002",
+      "page": 113,
+      "bbox": [
+        0.141,
+        0.141,
+        0.842,
+        0.286
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0113-0002.png",
+        "dpi": 144,
+        "width": 836,
+        "height": 245,
+        "sha256": "5ed541e1338c144604fe5fcca2b1824ef68b0d7ef10d552a9f53e1efe2372159"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0113.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "7db6407f04259692d5d7144deef6a62fa43421b6bde0b6a3b0e170c23bef38b0"
+      },
+      "captions": [
+        "续表1D"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0113-0003",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.189,
+        0.293,
+        0.519,
+        0.313
+      ],
+      "origin": "source_transcription",
+      "text": "(4)超声科诊疗量参数参考值。"
+    },
+    {
+      "id": "0113-0004",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.187,
+        0.319,
+        0.506,
+        0.339
+      ],
+      "origin": "source_transcription",
+      "text": "有统计数据时可按下式测算:"
+    },
+    {
+      "id": "0113-0006",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.132,
+        0.422,
+        0.848,
+        0.469
+      ],
+      "origin": "source_transcription",
+      "text": "新设计超声室间数=(日门诊量+床位数)×23%/单机日均检查量\n(6)"
+    },
+    {
+      "id": "0113-0007",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.803,
+        0.45,
+        0.84,
+        0.469
+      ],
+      "origin": "source_transcription",
+      "text": "(6)"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": true,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 单项设备 | 分项设备占比 | 单机日均检查量(例/d) |\n| --- | --- | --- |\n| CT | 30% | 50 |\n| MRI | 8% | 30 |\n| 胃肠 | 7% | 20 |\n| 其他(乳腺、骨密度、胸透等) | 5% | — |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "续表1D的CT/MRI/胃肠/其他占比与单机日均检查量转录与缩略图逐格一致，跨页起始段已由S11覆盖，无需重复识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

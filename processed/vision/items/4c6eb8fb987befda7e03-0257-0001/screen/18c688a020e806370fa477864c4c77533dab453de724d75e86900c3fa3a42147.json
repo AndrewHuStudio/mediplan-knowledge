@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "18c688a020e806370fa477864c4c77533dab453de724d75e86900c3fa3a42147",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0257-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3333fce80bf989b53951de2",
+      "title": "西伦敦麦琪中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0257-0001",
+      "page": 257,
+      "bbox": [
+        0.049,
+        0.075,
+        0.931,
+        0.369
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0257-0001.png",
+        "dpi": 216,
+        "width": 1576,
+        "height": 743,
+        "sha256": "f825eef0b4764a378dba838c3479c650fece100ff71f5d64f5881a8acf1ed600"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0257.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "601bcd50eba78edb8f9c7861c336c73501838507c0e282f304b0d9ce92f22fb4"
+      },
+      "captions": [
+        "轴测图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0257-0004",
+      "page": 257,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.053,
+        0.714,
+        0.348,
+        0.77
+      ],
+      "origin": "source_transcription",
+      "text": "作一个标志性建筑。格拉斯哥中心的任务是为面临生存危机的人们创造一个小而亲密的环境。"
+    },
+    {
+      "id": "0257-0006",
+      "page": 257,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.36,
+        0.714,
+        0.656,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "斯的女儿莉莉·詹克斯（Lily Jencks）设计的景观区。环环相扣的房间围绕着一个中心花园布置，自然是该中心的基本元素。外面的绿色空间标志着一个过渡地带，传递着一个明确的信息:在这里，你离开医院，进入一个完全不同的世界、一个可以依靠的舒适的世界。进入中心后，一系列的空间——客厅、更大的社交空间、图书馆、厨房——遵循着一种逻辑:在隐私和社区患者群体的公共性之间寻求平衡。该"
+    },
+    {
+      "id": "0257-0007",
+      "page": 257,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.667,
+        0.714,
+        0.962,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "中心平面的关键是“L”形房间的布置，能够容纳病人在住院期间不同时刻的各种情绪。房间序列有坡道，坡道遵循倾斜的场地地形，每个单个区域可以通过大型滑动门关闭。带有山毛榉顶棚的混凝土屋顶与平面相互协调，增加了室内这种平衡性。"
+    },
+    {
+      "id": "0257-0005",
+      "page": 257,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.053,
+        0.776,
+        0.349,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "在格拉斯哥的麦琪中心，所有的房间都围绕着一个中央花园布置，看似随意分布，但空间之间的边界十分流畅，使用者可以在建筑中漫步，享受连续的不同场景。这些房间坐落在山上，可以看到Gartnavel综合医院的校园和城市的景色。中心周围是由创始人麦琪·凯瑟克·詹克"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带房间标注（咨询室、起居室、厨房、图书馆等）的轴测图与平面并置，直接表达围绕中心庭院的功能拓扑，需高清提取标注与房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

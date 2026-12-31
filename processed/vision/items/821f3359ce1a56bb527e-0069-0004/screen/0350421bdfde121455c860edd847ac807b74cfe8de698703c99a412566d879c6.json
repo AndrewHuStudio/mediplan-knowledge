@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "0350421bdfde121455c860edd847ac807b74cfe8de698703c99a412566d879c6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:09+00:00",
+  "id": "821f3359ce1a56bb527e-0069-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "title": "单人隔离病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0069-0004",
+      "page": 69,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0069-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "92e5d4ed94c39bff598dca3af367128aaf5acf4b3566def78cc72bde199ba586"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0069.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "de8022002d268b775fd7af8d2bca81d261a647858132d37e32693ed3c93262c7"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0069-0005",
+      "page": 69,
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人隔离病房用于收治发热待查、呼吸道感染、尿路感染、皮肤软组织感染等患者。房间内布置旨在着重保护医护工作人员和防止患者之间交叉感染，病房需设独立通道，且医护进入过渡区需要更换防护服。"
+    },
+    {
+      "id": "0069-0003",
+      "page": 69,
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "24. 单人隔离病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "单人隔离病房信息卡表头，仅空间类别与编码R1120705，缩略图文字已完整可读，无设计数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/3c338369daa64c3192be08305f660917",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

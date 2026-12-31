@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "signature": "354b6eb437fd2fa5a141ae914953d3f6a9b7ee683b1886c62325d92c434c6812",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:04+00:00",
+  "id": "821f3359ce1a56bb527e-0092-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "title": "婴儿洗澡间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0092-0004",
+      "page": 92,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0092-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "5d5ad8f27cfed8d482374e73fe56db7db8c5d0967c8458038c17ec7fe7bb575a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0092.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "109688600d13cae9f8129ad231a2ab4910a3a30c1a99d8b417376fe8f8850993"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0091-0005",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.205,
+        0.23,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:婴儿洗澡间用于为新生儿、婴儿定期洗澡，可进行量体称重、洗澡、按摩抚触等项目。为新生儿区的辅助功能房间，房间内恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜，婴儿洗澡池需设置温控装置，防止婴儿烫伤。此房型多为新生儿区集中洗澡时用。"
+    },
+    {
+      "id": "0091-0003",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "35. 婴儿洗澡间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "9f080051e00647a462bc9058e9b73e86b4e55b695ef3275f2d9ed0b0f67c9b96",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/f569da713570426a8752c026dc44a5c3",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "规定婴儿洗澡间的建筑要求与规格，包括净尺寸、装修、门窗、安全私密等指标，作为该功能房间的建筑设计的依据。",
+    "applicability": "适用于新生儿区辅助功能房间婴儿洗澡间（集中洗澡房型），房间内恒温恒湿，设洗婴池、抚触台、清洁物品储存柜。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "column": 1
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "column": 2
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged_label_rows": 2,
+        "specifications": [
+          "开间×进深：2700×5000",
+          "面积：13.5 m²，高度：不小于2.6 m"
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged_label_rows": 2,
+        "specifications": [
+          "墙地面材料应便于清扫、擦洗，不污染环境，防水、防滑",
+          "顶棚应采用吸声材料"
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged_label_rows": 1,
+        "specifications": [
+          "—"
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged_label_rows": 1,
+        "specifications": [
+          "—"
+        ]
+      }
+    ],
+    "units": {
+      "area": "m²",
+      "height": "m",
+      "linear_dimensions": "表内未标注单位（2700×5000，按惯例推断为mm）"
+    },
+    "footnotes": [],
+    "continuation": null,
+    "design_knowledge": [
+      "婴儿洗澡间净尺寸开间×进深为2700×5000，面积13.5 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗，不污染环境，防水、防滑。",
+      "顶棚应采用吸声材料。",
+      "门窗、安全私密两项在表中以“—”表示，未列专项要求。",
+      "结合正文：婴儿洗澡池需设置温控装置防止烫伤，房间恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“35. 婴儿洗澡间”的建筑要求表，表名与编号在截取图面中未显示，归属依据为同单元正文标题及单元名称。",
+        "evidence_ids": [
+          "0091-0003",
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深2700×5000的单位推断为mm，与表面积13.5 m²（2.7 m×5.0 m）换算一致。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密栏的“—”推断为该项无额外专项要求，而非数据缺失。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格名称与编号未在图面中出现，无法确认正式表题。",
+        "evidence_ids": [
+          "0092-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "线性尺寸2700×5000未标注单位，mm为推断值。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "截取区域仅含“建筑要求—规格”表块，页面上下是否另有装备清单等其他表块无法确认。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "evidence_ids": [
+          "0092-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.262
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左栏跨两行）规格第一行：开间×进深：2700×5000。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格第二行：面积：13.5 m²，高度：不小于2.6 m。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（左栏跨两行）规格第一行：墙地面材料应便于清扫、擦洗，不污染环境，防水、防滑。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行规格第二行：顶棚应采用吸声材料。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“—”。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“—”。",
+        "evidence_ids": [
+          "0092-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "婴儿洗澡间用于为新生儿、婴儿定期洗澡，可进行量体称重、洗澡、按摩抚触等项目；为新生儿区的辅助功能房间，房间内恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜；此房型多为新生儿区集中洗澡时用。",
+        "evidence_ids": [
+          "0091-0005"
+        ]
+      },
+      {
+        "statement": "婴儿洗澡池需设置温控装置，防止婴儿烫伤。",
+        "evidence_ids": [
+          "0091-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为婴儿洗澡间（编号35，归属为推断）的建筑要求表，两栏结构“建筑要求—规格”。净尺寸：开间×进深2700×5000（单位推断为mm），面积13.5 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗，不污染环境，防水、防滑，顶棚应采用吸声材料；门窗与安全私密均为“—”（推断为无专项要求）。结合正文，该房间为新生儿区集中洗澡的辅助房间，恒温恒湿，设洗婴池、抚触台、清洁物品储存柜，洗婴池需设温控装置防烫伤。表名、编号及线性尺寸单位未在图面标注，已列入不确定项。"
+  }
+}

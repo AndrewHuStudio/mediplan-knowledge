@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "6e521e08999974e0e20c379d508ec8db7a1a004a8dd046809cdcc083e7416ca9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:01+00:00",
+  "id": "821f3359ce1a56bb527e-0142-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "title": "DR 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0142-0003",
+      "page": 142,
+      "bbox": [
+        0.179,
+        0.164,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0142-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 140,
+        "sha256": "a5b797ee32d753de2b0056b7621eafeefeccbfab29f4b545a9c73d9fbf47574b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0142.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4f9b2023831ed22274197f786b74858ea001bdb8bf6d33b8725264cd1c028095"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0005",
+      "page": 141,
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "bbox": [
+        0.205,
+        0.231,
+        0.79,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:DR室是通过将X射线信号透射过人体获得数字影像，并将影像数据文件传送到计算机进行储存、处理、打印的房间。房间门宽应保证可以抬入担架病人，房间的布置要保证病床可以顺利拐弯。本房间为常规要求的单板DR设备布局，房间的射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工。"
+    },
+    {
+      "id": "0141-0003",
+      "page": 141,
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "bbox": [
+        0.151,
+        0.123,
+        0.228,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "60.DR 室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "续页房间名称与编码表头，仅为标识信息，无实质设计内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/2a89065559f744e0b958e648da4ba626",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

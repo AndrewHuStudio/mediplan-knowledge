@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "fade2009a93be2a0319aac96343ae95e624b3bdd6d8d28b3c69e95bfb656449c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0040-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d01cb117c0472f23d98e2319",
+      "title": "产妇/新生儿套房的布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0040-0003",
+      "page": 40,
+      "bbox": [
+        0.068,
+        0.269,
+        0.37,
+        0.527
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0040-0003.png",
+        "dpi": 216,
+        "width": 540,
+        "height": 653,
+        "sha256": "75e91887b6243514819227418c264c7692fb47325d3a25607674f8c79e761845"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0040.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0cf578440ae80ab2f08df4b0f6d164e23ddccf8d261b88612fa62b51ba788e4a"
+      },
+      "captions": [],
+      "footnotes": [
+        "典型配置的产房:母婴同室区（绿色）、病人区（黄色）、医疗人员区（棕黄色）、婴儿复苏区（粉色）、病人浴室（蓝色）"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0040-0002",
+      "page": 40,
+      "unit_id": "d01cb117c0472f23d98e2319",
+      "bbox": [
+        0.373,
+        0.249,
+        0.585,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "基斯·德维特和劳拉·布劳参与本章写作。"
+    },
+    {
+      "id": "0040-0001",
+      "page": 40,
+      "unit_id": "d01cb117c0472f23d98e2319",
+      "bbox": [
+        0.34,
+        0.166,
+        0.944,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "产科病房正从以流程为导向和以专业为中心的设施演变为侧重以病人和家庭为中心的护理设施。这种改变也发生在其他领域，并且医院设计必须考虑到许多的变化，比如数量、类型、不同功能结构、医疗技术和流程、文化需求、经济限制。这些变化持续影响整个建筑使用周期，但不需要进行重大的结构调整。"
+    },
+    {
+      "id": "0040-0005",
+      "page": 40,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.068,
+        0.786,
+        0.203,
+        0.8
+      ],
+      "origin": "source_transcription",
+      "text": "产房的布局备选方案"
+    },
+    {
+      "id": "0040-0007",
+      "page": 40,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.601,
+        0.885,
+        0.729,
+        0.897
+      ],
+      "origin": "source_transcription",
+      "text": "有婴儿复苏表的婴儿复苏区"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "典型产房分区详图，标注婴儿复苏区及0.6/0.9/1.2m等关键净距尺寸，承载设备布置与设计约束。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

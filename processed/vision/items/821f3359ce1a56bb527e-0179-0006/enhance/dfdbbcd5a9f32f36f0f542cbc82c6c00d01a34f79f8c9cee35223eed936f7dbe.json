@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "signature": "dfdbbcd5a9f32f36f0f542cbc82c6c00d01a34f79f8c9cee35223eed936f7dbe",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:19:46+00:00",
+  "id": "821f3359ce1a56bb527e-0179-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "title": "电泳室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0179-0006",
+      "page": 179,
+      "bbox": [
+        0.189,
+        0.594,
+        0.791,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0179-0006.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 620,
+        "sha256": "01d798eb55ac512a91ea85471cd348cb5494529f3d87c93e1bd27475d7040a87"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0179.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ed0a2e3533fbd720c2a62ab6677d80c669092def8cb9e6a57c11c798c97bbcf1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0178-0005",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.229,
+        0.231,
+        0.784,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。"
+    },
+    {
+      "id": "0178-0003",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.176,
+        0.123,
+        0.265,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "76. 电泳室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "cd50b60a1bfcbb340a04a2ad32f7418820ec25c7f5a2c4a3335ada798d2edc4a",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/05e283ea4a79416999e8fe76ce9c4d47",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "电泳室机电要求表（表题未在图面显示，依据所属房间单元“电泳室”确定）",
+    "table_number": null,
+    "table_purpose": "列出电泳室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置要求，包括接口/设备数量、技术规格及备注，用于房间机电设计与装备配置核对。",
+    "applicability": "适用于医疗建筑（检验/实验类）中的电泳室功能房间；房间用途为电泳试验，室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备。",
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "name": "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+            "merged_rows": true
+          },
+          {
+            "level": 2,
+            "name": "具体项目（如氧气(O)、网络接口、照明、上下水、湿度/%等）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "name": "数量"
+      },
+      {
+        "level": 1,
+        "name": "规格"
+      },
+      {
+        "level": 1,
+        "name": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "4",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:500 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "15",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "2",
+        "spec": "安装混水器",
+        "remark": "洗手盆、水槽"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～65",
+        "remark": null,
+        "note": "数量与规格列合并，数值30～65填于合并单元格"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24;夏季:23～26",
+        "remark": "设置机械排风系统，处理达标后排放",
+        "note": "数量与规格列合并"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足规定要求",
+        "remark": null,
+        "note": "数量与规格列合并"
+      }
+    ],
+    "units": [
+      {
+        "indicator": "照度",
+        "unit": "lx"
+      },
+      {
+        "indicator": "色温",
+        "unit": "K"
+      },
+      {
+        "indicator": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "indicator": "电压",
+        "unit": "V"
+      },
+      {
+        "indicator": "频率",
+        "unit": "Hz"
+      },
+      {
+        "indicator": "湿度",
+        "unit": "%"
+      },
+      {
+        "indicator": "温度",
+        "unit": "℃"
+      },
+      {
+        "indicator": "数量",
+        "unit": "未标注（接口/插座/上下水处数，按个/处计）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图面未见续表标签，表格结构完整"
+    },
+    "design_knowledge": [
+      "电泳室不配置氧气、负压、正压等医疗气体终端（表中均为“—”）。",
+      "弱电配置网络接口4个（RJ45）、电话接口1个（RJ11，或采用综合布线）；电视接口与呼叫接口不设置。",
+      "强电照明要求照度500 lx、色温3300～5300 K、显色指数不低于80；配置五孔电插座15个，220 V、50 Hz。",
+      "给排水设上下水2处，安装混水器，服务于洗手盆、水槽；不设地漏。",
+      "暖通要求相对湿度30～65%，温度冬季20～24℃、夏季23～26℃；新风量满足规定要求。",
+      "暖通备注要求设置机械排风系统，排风处理达标后排放。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“—”表示该房间不设置或无相应要求，而非数据缺失。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.189,
+          0.594,
+          0.791,
+          0.844
+        ]
+      },
+      {
+        "statement": "电泳室属实验/检验类房间，其机械排风及排风处理达标要求与电泳试验中使用化学试剂、产生有害挥发物的工况相关。",
+        "evidence_ids": [
+          "0178-0005",
+          "0179-0006"
+        ]
+      },
+      {
+        "statement": "上下水2处分别对应备注中的洗手盆与水槽，混水器用于提供可调温水。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.7,
+          1.0,
+          0.78
+        ]
+      },
+      {
+        "statement": "本表为“电泳室”房间的机电要求配套表，与前一页房间说明及详图共同构成房间信息卡。",
+        "evidence_ids": [
+          "0178-0003",
+          "0178-0005",
+          "0179-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表格名称与编号，表题依据房间单元名称推定。",
+        "evidence_ids": [
+          "0179-0006",
+          "0178-0003"
+        ]
+      },
+      {
+        "statement": "“设置机械排风系统，处理达标后排放”备注位于“温度/℃”行，是否同时约束湿度与净化行（即整个暖通类别）无法从图面确认。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.57,
+          0.88,
+          1.0,
+          0.94
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（个/处），按接口与洁具数量理解。",
+        "evidence_ids": [
+          "0179-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（含专业分类与具体项目两级）、数量、规格、备注。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.0,
+          1.0,
+          0.11
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.11,
+          1.0,
+          0.29
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口数量4、规格RJ45；电话接口数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口均为“—”。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.29,
+          1.0,
+          0.52
+        ]
+      },
+      {
+        "statement": "强电行：照明数量“—”，规格“照度:500 lx，色温:3300～5300 K，显色指数:不低于80”；电插座数量15、规格“220 V，50 Hz”、备注“五孔”；接地为“—”。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.52,
+          1.0,
+          0.7
+        ]
+      },
+      {
+        "statement": "给排水行：上下水数量2、规格“安装混水器”、备注“洗手盆、水槽”；地漏数量与规格为“—”。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.7,
+          1.0,
+          0.82
+        ]
+      },
+      {
+        "statement": "暖通行：湿度/%为30～65；温度/℃为“冬季:20～24;夏季:23～26”，备注“设置机械排风系统，处理达标后排放”；净化为“新风量满足规定要求”；此三行数量与规格列合并。",
+        "evidence_ids": [
+          "0179-0006"
+        ],
+        "region": [
+          0.0,
+          0.82,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。",
+        "evidence_ids": [
+          "0178-0005"
+        ]
+      },
+      {
+        "statement": "该房间编号为76，名称为电泳室。",
+        "evidence_ids": [
+          "0178-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“76. 电泳室”的机电要求配置表，按医疗气体、弱电、强电、给排水、暖通五类专业列出数量、规格与备注。电泳室不设医疗气体终端、电视/呼叫接口、接地专项及地漏（表中标“—”，推断为不设置）。弱电设RJ45网络接口4个、RJ11电话接口1个（或综合布线）；强电照明照度500 lx、色温3300～5300 K、显色指数不低于80，五孔插座15个（220 V、50 Hz）；给排水设上下水2处并安装混水器，对应洗手盆与水槽（推断对应关系）；暖通控制湿度30～65%、温度冬季20～24℃、夏季23～26℃，新风量满足规定要求，并要求设置机械排风系统、排风处理达标后排放。结合正文，该房间配置电泳仪、离心机、微波炉、凝胶成像仪等用于电泳试验，排风处理要求与试验挥发物工况相关（推断）。表题与编号未在图面显示，暖通排风备注的适用范围（是否覆盖全部暖通项）无法确认。"
+  }
+}

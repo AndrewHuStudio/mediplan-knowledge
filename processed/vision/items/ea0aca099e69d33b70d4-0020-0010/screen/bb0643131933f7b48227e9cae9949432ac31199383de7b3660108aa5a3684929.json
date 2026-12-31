@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "bb0643131933f7b48227e9cae9949432ac31199383de7b3660108aa5a3684929",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:36+00:00",
+  "id": "ea0aca099e69d33b70d4-0020-0010",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "ad1ba6ed62ce417c8ec956e0",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0020-0010",
+      "page": 20,
+      "bbox": [
+        0.484,
+        0.358,
+        0.66,
+        0.446
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0020-0010.png",
+        "dpi": 144,
+        "width": 210,
+        "height": 149,
+        "sha256": "6ff7dd7eb20f2b096665b504112265cd67f4eb6174265917adb80e0d04d82c6f"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0020.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "ab2532112ca0af21b2c651d50736c0a5a9aa59427a910a6a57c173c535adfe4f"
+      },
+      "captions": [
+        "图 C.3"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0020-0007",
+      "page": 20,
+      "unit_id": "ad1ba6ed62ce417c8ec956e0",
+      "bbox": [
+        0.145,
+        0.304,
+        0.851,
+        0.339
+      ],
+      "origin": "source_transcription",
+      "text": "C.1.3 捏起另一只袋口，以戴着手套的手指插入另一只手套的翻边内面，将手套戴好。然后将手套的翻转处套在工作衣袖外面，如图 C.3、图 C.4。"
+    },
+    {
+      "id": "0020-0006",
+      "page": 20,
+      "unit_id": "ad1ba6ed62ce417c8ec956e0",
+      "bbox": [
+        0.144,
+        0.281,
+        0.776,
+        0.298
+      ],
+      "origin": "source_transcription",
+      "text": "C.1.2 另一手捏住手套翻折部分(手套内面)取出手套，对准五指戴上，如图 C.2。"
+    },
+    {
+      "id": "0020-0005",
+      "page": 20,
+      "unit_id": "ad1ba6ed62ce417c8ec956e0",
+      "bbox": [
+        0.144,
+        0.26,
+        0.582,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "C.1.1 打开手套包，一手掀起口袋的开口处，如图 C.1。"
+    },
+    {
+      "id": "0020-0013",
+      "page": 20,
+      "unit_id": "ad1ba6ed62ce417c8ec956e0",
+      "bbox": [
+        0.145,
+        0.53,
+        0.741,
+        0.546
+      ],
+      "origin": "source_transcription",
+      "text": "C.2.1 用戴着手套的手捏住另一只手套污染面的边缘将手套脱下，如图 C.5。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "图C.3为戴第二只手套的手法示意，属操作规程插图，无建筑或设备布置内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c007ba65bd9f4fe9874297405aece42c",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

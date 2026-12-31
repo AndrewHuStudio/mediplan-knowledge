@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "signature": "7fdea0dc71c929908bff9a87e0a7c4885615e128eba34fe6a6efa8cec843bb51",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "ea0aca099e69d33b70d4-0023-0006",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "50b4f3ab59dda5ca1b09c8d5",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0023-0006",
+      "page": 23,
+      "bbox": [
+        0.148,
+        0.271,
+        0.798,
+        0.555
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0023-0006.png",
+        "dpi": 144,
+        "width": 775,
+        "height": 479,
+        "sha256": "e80aeb83a75862fdd569d4a70247f923aaf5f0551a16dd52ebb50e30bf146d1a"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0023.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "3c893be43a0a17077beda7534f251e90beb1a52b7fd5ed6d686c4cfe8ac85ac6"
+      },
+      "captions": [
+        "图 D.13",
+        "图 D.14",
+        "图 D.15",
+        "图 D.16"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0023-0005",
+      "page": 23,
+      "unit_id": "50b4f3ab59dda5ca1b09c8d5",
+      "bbox": [
+        0.146,
+        0.224,
+        0.852,
+        0.259
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.2.8 不再使用时，将脱下的隔离衣，污染面向内，卷成包裹状，放入医疗废物容器内或放入回收袋中，如图 D.16。"
+    },
+    {
+      "id": "0023-0007",
+      "page": 23,
+      "unit_id": "50b4f3ab59dda5ca1b09c8d5",
+      "bbox": [
+        0.146,
+        0.599,
+        0.411,
+        0.615
+      ],
+      "origin": "source_transcription",
+      "text": "D.2 医用一次性防护服穿脱方法"
+    },
+    {
+      "id": "0023-0004",
+      "page": 23,
+      "unit_id": "50b4f3ab59dda5ca1b09c8d5",
+      "bbox": [
+        0.145,
+        0.184,
+        0.851,
+        0.218
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.2.7 左手握住领子，右手将隔离衣两边对齐，污染面向外悬挂污染区；如果悬挂污染区外，则污染面向里。"
+    },
+    {
+      "id": "0023-0008",
+      "page": 23,
+      "unit_id": "50b4f3ab59dda5ca1b09c8d5",
+      "bbox": [
+        0.146,
+        0.636,
+        0.366,
+        0.652
+      ],
+      "origin": "source_transcription",
+      "text": "D.2.1 穿医用一次性防护服"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "隔离衣穿脱动作示意组图（D.10–D.16），仅表现个人防护操作步骤，无空间组织、尺寸或工艺流线等建筑设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

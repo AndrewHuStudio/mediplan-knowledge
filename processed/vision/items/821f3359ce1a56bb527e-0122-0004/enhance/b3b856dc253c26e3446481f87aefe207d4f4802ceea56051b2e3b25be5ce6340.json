@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "signature": "b3b856dc253c26e3446481f87aefe207d4f4802ceea56051b2e3b25be5ce6340",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:08:14+00:00",
+  "id": "821f3359ce1a56bb527e-0122-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "title": "眼科配镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0122-0004",
+      "page": 122,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0122-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "715bd255f2e11b290833d227f21466df169a9e6553f2762c9d104cbd2fae47f0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0122.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9cadd5491a1034c51011370a3ae173bbb637f293d48c78195d8e55d2cdaa2f22"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0121-0005",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.204,
+        0.231,
+        0.706,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。"
+    },
+    {
+      "id": "0121-0003",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "50. 眼科配镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "77787cfb00d80af244e9113d2becd234c5fc092f97d39c7b198a6aaf8dfb6496",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/51727a672d1043fb90e8d15d0c05e6ea",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "眼科配镜室 建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定眼科配镜室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计与核查使用。",
+    "applicability": "适用于眼科验光配镜用房（眼科配镜室），含自动验光、手动验光配镜等功能；表中数值为该房间的建筑专业控制指标。",
+    "headers": {
+      "level_1": [
+        "建筑要求",
+        "规格"
+      ],
+      "level_2": [],
+      "structure_note": "两列表格；左列“建筑要求”为要求类别，右列“规格”为对应内容。“净尺寸”“装修”两类在左列为合并单元格，各对应右列两行内容；“门窗”“安全私密”各对应一行。"
+    },
+    "rows": [
+      {
+        "row_id": 1,
+        "category": "净尺寸",
+        "merged_left_cell": true,
+        "sub_rows": [
+          {
+            "item": "开间×进深",
+            "value": "2700×4100",
+            "unit": "mm（表中未标注单位，按详图惯例推断）",
+            "raw_text": "开间×进深:2700×4100"
+          },
+          {
+            "item": "面积／高度",
+            "value": "面积:11 m²，高度:不小于2.6 m",
+            "unit": "m²／m",
+            "raw_text": "面积:11 m²， 高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_id": 2,
+        "category": "装修",
+        "merged_left_cell": true,
+        "sub_rows": [
+          {
+            "item": "墙地面",
+            "value": "墙地面应便于清扫，不污染环境",
+            "raw_text": "墙地面应便于清扫，不污染环境"
+          },
+          {
+            "item": "顶棚",
+            "value": "顶棚应采用吸声材料，避免采用红色、橙色等刺激性色彩，色调宜柔和、均匀",
+            "raw_text": "顶棚应采用吸声材料，避免采用红色、橙色等刺激性色彩，色调宜柔和、均匀"
+          }
+        ]
+      },
+      {
+        "row_id": 3,
+        "category": "门窗",
+        "merged_left_cell": false,
+        "sub_rows": [
+          {
+            "item": "门窗",
+            "value": "门应设置非通视窗，窗户设置应保证自然采光和通风",
+            "raw_text": "门应设置非通视窗，窗户设置应保证自然采光和通风"
+          }
+        ]
+      },
+      {
+        "row_id": 4,
+        "category": "安全私密",
+        "merged_left_cell": false,
+        "sub_rows": [
+          {
+            "item": "安全私密",
+            "value": "房间如果为落地窗，应设置安全栏杆保护医患安全",
+            "raw_text": "房间如果为落地窗，应设置安全栏杆保护医患安全"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（推断，表中未注单位）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整表段，未见续表标签。"
+    },
+    "design_knowledge": [
+      "眼科配镜室净尺寸控制：开间×进深 2700×4100，面积 11 m²，净高不小于 2.6 m。",
+      "装修要求：墙地面应便于清扫、不污染环境；顶棚应采用吸声材料，避免红色、橙色等刺激性色彩，色调宜柔和、均匀。",
+      "门窗要求：门应设置非通视窗；窗户设置应保证自然采光和通风。",
+      "安全私密要求：房间如为落地窗，应设置安全栏杆保护医患安全。",
+      "房间功能定位（正文）：配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.262
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行标注：开间×进深:2700×4100（无单位标注）。",
+        "region": [
+          0.212,
+          0.262,
+          0.816,
+          0.292
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行标注：面积:11 m²，高度:不小于2.6 m。",
+        "region": [
+          0.212,
+          0.292,
+          0.816,
+          0.318
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第一子行标注：墙地面应便于清扫，不污染环境。",
+        "region": [
+          0.212,
+          0.318,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行标注：顶棚应采用吸声材料，避免采用红色、橙色等刺激性色彩，色调宜柔和、均匀（“红色”“橙色”在原图中以红色字体强调）。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.372
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行标注：门应设置非通视窗，窗户设置应保证自然采光和通风。",
+        "region": [
+          0.212,
+          0.372,
+          0.816,
+          0.398
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行标注：房间如果为落地窗，应设置安全栏杆保护医患安全。",
+        "region": [
+          0.212,
+          0.398,
+          0.816,
+          0.425
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”为跨两行的合并单元格，右列对应两条规格内容。",
+        "region": [
+          0.212,
+          0.262,
+          0.3,
+          0.372
+        ],
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。",
+        "evidence_ids": [
+          "0121-0005"
+        ]
+      },
+      {
+        "statement": "房间条目编号与名称为“50. 眼科配镜室”。",
+        "evidence_ids": [
+          "0121-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 2700×4100 的单位推断为 mm：2.7 m×4.1 m=11.07 m²，与表中面积 11 m² 相符，且符合医疗建筑详图以 mm 标注尺寸的惯例。",
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "该表为“50. 眼科配镜室”房间信息卡中的建筑要求部分，与第121页房间标题及功能说明属同一房间条目。",
+        "evidence_ids": [
+          "0122-0004",
+          "0121-0003",
+          "0121-0005"
+        ]
+      },
+      {
+        "statement": "顶棚吸声与柔和色调要求可推断与验光检查需要安静、低干扰光环境有关；此为设计意图解释，非表中明文。",
+        "evidence_ids": [
+          "0122-0004",
+          "0121-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格本身无表号与表题，名称系依据所属房间条目（50. 眼科配镜室）归纳。",
+        "evidence_ids": [
+          "0122-0004",
+          "0121-0003"
+        ]
+      },
+      {
+        "statement": "“2700×4100”未在图中标注单位，mm 为推断值。",
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      },
+      {
+        "statement": "面积 11 m² 为取整值（2.7×4.1=11.07 m²），是否为净面积或使用面积表中未明确。",
+        "evidence_ids": [
+          "0122-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“50. 眼科配镜室”房间信息卡的建筑要求表（第122页），采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为合并单元格。净尺寸：开间×进深2700×4100（单位mm为推断），面积11 m²，高度不小于2.6 m。装修：墙地面应便于清扫、不污染环境；顶棚应采用吸声材料，避免采用红色、橙色等刺激性色彩，色调宜柔和、均匀。门窗：门应设置非通视窗，窗户设置应保证自然采光和通风。安全私密：房间如果为落地窗，应设置安全栏杆保护医患安全。关联正文说明配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。表中“应”“宜”“避免”等约束性措辞均按原文保留；尺寸单位mm及面积取整关系为推断内容。"
+  }
+}

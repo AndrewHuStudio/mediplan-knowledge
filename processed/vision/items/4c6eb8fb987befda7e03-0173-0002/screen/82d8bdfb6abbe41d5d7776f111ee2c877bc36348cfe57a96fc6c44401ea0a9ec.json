@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "82d8bdfb6abbe41d5d7776f111ee2c877bc36348cfe57a96fc6c44401ea0a9ec",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0173-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0173-0002",
+      "page": 173,
+      "bbox": [
+        0.125,
+        0.304,
+        0.777,
+        0.585
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0173-0002.png",
+        "dpi": 216,
+        "width": 1165,
+        "height": 711,
+        "sha256": "b4632ea411cb568bcc5a82df3094483a968c9ad2be9a2f5c156b168fe0ecfbfb"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0173.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "89c63dcb328376190e98213924054d28e18a654c0066b4a37bbc543a188a23df"
+      },
+      "captions": [
+        "三层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "三层平面含病房单元、支持区及大面积露台花园布局，可提取NICU层与康复花园的邻接关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

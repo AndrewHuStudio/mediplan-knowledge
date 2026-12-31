@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "signature": "dab9a1db122857a07e7189b55d7c19ad99b4573ee64b7f580240a135d8930159",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:55:58+00:00",
+  "id": "821f3359ce1a56bb527e-0026-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3799e60efaa30bf530498fae",
+      "title": "急诊诊室（双入口）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0026-0005",
+      "page": 26,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0026-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "d8952b9a898c1a744a418cae6379fa797c9f3acb9a24b80f7cc2756d2bad9bbf"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0026.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "18d20e1973ab2314bc00925f37b99ce1072bbd15830763599ec14de33dcb4c05"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0025-0005",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.794,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:急诊诊室是用于急诊问询、诊查并完成记录的场所。根据医疗行为特点，可考虑检查床外置。诊室入口处预留一定的活动空间，更利于推床进出及医生观察下一位患者情况。需保证平车、轮椅的使用及无障碍需求。房间对静音要求不高，患者入口侧可设隔帘，建议净面积不小于 $11\\mathrm{m}^2$ 。"
+    },
+    {
+      "id": "0025-0003",
+      "page": 25,
+      "unit_id": "3799e60efaa30bf530498fae",
+      "bbox": [
+        0.149,
+        0.122,
+        0.33,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "2. 急诊诊室（双入口）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c6d8611f3d282fa3abed12814337dbf15e9e5e4637cd3f93c60b3b17f1c18567",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/123622bf081a45f88a0ba9b911df4c76",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "急诊诊室（双入口）装备清单",
+    "table_number": null,
+    "table_purpose": "列出急诊诊室（双入口）房间内家具与设备的名称、数量、规格尺寸及配置备注，作为房间装备配置与深化设计的依据",
+    "applicability": "适用于医疗建筑急诊部急诊诊室（双入口，即患者入口与医护入口分设）的房间装备配置；规格尺寸为产品参考值，部分尺寸随产品型号确定",
+    "headers": {
+      "level1": [
+        {
+          "label": "装备清单",
+          "spans_columns": 2,
+          "note": "该表头下分为类别列（家具/设备，纵向合并单元格）与品名列"
+        },
+        {
+          "label": "数量",
+          "spans_columns": 1
+        },
+        {
+          "label": "规格",
+          "spans_columns": 1
+        },
+        {
+          "label": "备注",
+          "spans_columns": 1
+        }
+      ],
+      "level2": [
+        {
+          "label": "类别（家具／设备）",
+          "parent": "装备清单",
+          "merged_vertically": true
+        },
+        {
+          "label": "品名",
+          "parent": "装备清单"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": 2,
+        "spec": "700×1400",
+        "remark": "T形桌，宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "诊床",
+        "quantity": 1,
+        "spec": "1850×700",
+        "remark": "宜安装一次性床垫卷筒纸"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": 1,
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": 2,
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": 2,
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": 1,
+        "spec": "3300",
+        "remark": "直线形"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": 1,
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": 2,
+        "spec": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（原表预留空行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（原表预留空行）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": 2,
+        "spec": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "显示屏",
+        "quantity": 1,
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "观片灯",
+        "quantity": 2,
+        "spec": "402×506×110",
+        "remark": "（单联）医用观片灯，功率60W（参考）"
+      }
+    ],
+    "units": {
+      "规格尺寸": "mm（表内未标注单位，按建筑装备清单惯例推断为毫米）",
+      "功率": "W",
+      "数量": "件／个（表内未标注计数单位）",
+      "面积（正文）": "m²"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图像底部在“观片灯”行处截断，设备类别是否还有后续行无法确认"
+    },
+    "design_knowledge": [
+      "急诊诊室（双入口）家具配置以2套诊桌＋2把诊椅＋2个圆凳对应双工位/双入口就诊组织，另设1张诊床供诊查使用",
+      "诊桌宜采用T形桌并做圆角处理，规格700×1400，便于医患交流与安全",
+      "诊床1850×700，宜安装一次性床垫卷筒纸，满足急诊快速更换与卫生要求",
+      "帘轨1道、长3300、直线形，对应正文“患者入口侧可设隔帘”的私密性措施",
+      "洗手盆500×450×800，配防水板、纸巾盒、洗手液，镜子为可选项，满足手卫生要求",
+      "工作站2套（600×500×950，含显示器、主机、打印机），另设显示屏1个、单联医用观片灯2个（402×506×110，功率60W参考）",
+      "衣架、显示屏规格以“—”表示，尺寸根据产品型号确定"
+    ],
+    "inferences": [
+      {
+        "statement": "规格栏数值单位应为毫米（mm），因表内未显式标注单位，依建筑装备清单惯例及数值量级推断",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "诊桌、诊椅、圆凳、工作站、观片灯数量均为2，推断该诊室按两个诊查工位（对应双入口）配置",
+        "evidence_ids": [
+          "0026-0005",
+          "0025-0003"
+        ]
+      },
+      {
+        "statement": "帘轨3300直线形与正文“患者入口侧可设隔帘”对应，用于患者入口侧视线遮挡",
+        "evidence_ids": [
+          "0026-0005",
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆规格500×450×800中800推断为盆台面高度，500×450为平面尺寸",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图像下边缘截断于“观片灯”行，设备类别下方是否仍有其他行或表注无法确认",
+        "evidence_ids": [
+          "0026-0005"
+        ],
+        "region": [
+          0.212,
+          0.55,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "规格栏单位未在原表标注，mm为推断值",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具类别末尾两行为空白预留行，无内容",
+        "evidence_ids": [
+          "0026-0005"
+        ],
+        "region": [
+          0.212,
+          0.47,
+          0.816,
+          0.52
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，其中“装备清单”下含纵向合并的类别列（家具、设备）与品名列",
+        "evidence_ids": [
+          "0026-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具－诊桌：数量2，规格700×1400，备注“T形桌，宜圆角”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－诊床：数量1，规格1850×700，备注“宜安装一次性床垫卷筒纸”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－垃圾桶：数量1，规格300，备注“直径”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－诊椅：数量2，规格526×526，备注“带靠背，可升降，可移动”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－衣架：数量2，规格“—”，备注“尺寸根据产品型号”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－帘轨：数量1，规格3300，备注“直线形”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－洗手盆：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具－圆凳：数量2，规格380，备注“直径”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "设备－工作站：数量2，规格600×500×950，备注“包括显示器、主机、打印机”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "设备－显示屏：数量1，规格“—”，备注“尺寸根据产品型号”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "设备－观片灯：数量2，规格402×506×110，备注“（单联）医用观片灯，功率60W（参考）”",
+        "evidence_ids": [
+          "0026-0005"
+        ]
+      },
+      {
+        "statement": "家具类别末尾有两行空白单元格，无品名、数量、规格与备注",
+        "evidence_ids": [
+          "0026-0005"
+        ],
+        "region": [
+          0.212,
+          0.47,
+          0.816,
+          0.52
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "急诊诊室是用于急诊问询、诊查并完成记录的场所；根据医疗行为特点，可考虑检查床外置",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "诊室入口处预留一定的活动空间，更利于推床进出及医生观察下一位患者情况；需保证平车、轮椅的使用及无障碍需求",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      },
+      {
+        "statement": "房间对静音要求不高，患者入口侧可设隔帘，建议净面积不小于11m²",
+        "evidence_ids": [
+          "0025-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“急诊诊室（双入口）”的装备清单，分家具与设备两类。家具含诊桌2（700×1400，T形桌、宜圆角）、诊床1（1850×700，宜安装一次性床垫卷筒纸）、垃圾桶1（直径300）、诊椅2（526×526，带靠背、可升降、可移动）、衣架2（尺寸根据产品型号）、帘轨1（3300，直线形）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、圆凳2（直径380），另有两行空白预留行。设备含工作站2（600×500×950，包括显示器、主机、打印机）、显示屏1（尺寸根据产品型号）、观片灯2（402×506×110，单联医用观片灯，功率60W参考）。规格尺寸单位未标注，推断为毫米。配套正文说明该房间用于急诊问询、诊查与记录，可考虑检查床外置，入口需预留推床活动空间并满足平车、轮椅及无障碍需求，对静音要求不高，患者入口侧可设隔帘，建议净面积不小于11m²。推断：成对配置的诊桌、诊椅、圆凳、工作站与观片灯对应双入口两工位组织；帘轨对应患者入口侧隔帘。图像底部截断，设备类是否续行不确定。"
+  }
+}

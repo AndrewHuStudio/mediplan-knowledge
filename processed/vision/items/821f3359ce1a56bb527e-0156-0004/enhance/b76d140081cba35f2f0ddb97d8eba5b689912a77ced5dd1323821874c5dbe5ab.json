@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "signature": "b76d140081cba35f2f0ddb97d8eba5b689912a77ced5dd1323821874c5dbe5ab",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:15:17+00:00",
+  "id": "821f3359ce1a56bb527e-0156-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "041b684076db13c6ef71cce6",
+      "title": "CT 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0156-0004",
+      "page": 156,
+      "bbox": [
+        0.212,
+        0.232,
+        0.816,
+        0.379
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0156-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 364,
+        "sha256": "6ca2fd2cfacfdc4bae6c33ebb8b10e5c58dcb69aa4363e4a57df35d02f2d37b3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0156.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "380d88a70754ace181dff4db7473ad4c3aff0020934eaf04baa0818ed807df55"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "09fb8d23e08bb640a0b077dd1d2bcd0483e75dc1db8c187527178bfeeefe5634",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a139a10f193a4bc9a6fa3c0f956eee13",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "CT 室场地要求技术指标表（表题未在图面出现，依所属房间条目命名）",
+    "table_number": null,
+    "table_purpose": "规定 CT 室在场地方面的技术要求，包括地面平整度、地面基础与基座、检查区降板、电缆沟设置与尺寸，以及设备运输的尺寸、质量与运输通道净尺寸限值。",
+    "applicability": "适用于 CT 室（扫描/检查区与控制区）的土建与场地设计；运输类参数以西门子公司 64 排 CT 设备技术参数为参考，其他型号设备需另行核对。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "场地要求",
+              "rowspan": 1,
+              "colspan": 1
+            },
+            {
+              "text": "技术指标",
+              "rowspan": 1,
+              "colspan": 3,
+              "note": "跨其下所有指标列（含子项名、数值列、说明列）"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "implicit_columns": [
+            "场地要求分类（地面／电缆沟／运输，纵向合并）",
+            "指标子项名称",
+            "指标数值",
+            "说明／备注"
+          ]
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "地面",
+        "category_rowspan": 4,
+        "item": "平整度要求",
+        "value": "任意两点间水平差不超2 mm",
+        "value_unit": "mm",
+        "remark": null,
+        "merged_note": "数值与说明列合并为一格"
+      },
+      {
+        "category": "地面",
+        "item": "地面基础",
+        "value": "按设备要求进行准备",
+        "value_unit": null,
+        "remark": null,
+        "merged_note": "数值与说明列合并为一格",
+        "sub_rows": [
+          {
+            "item": null,
+            "value": "CT主机和检查床下制作基座，用于固定主机和床",
+            "value_unit": null,
+            "remark": null,
+            "merged_note": "隶属“地面基础”下的附加行，指标名格为空（纵向合并）"
+          }
+        ]
+      },
+      {
+        "category": "地面",
+        "item": "检查区",
+        "value": "房间地面可整体降板，降板要求是-200 mm",
+        "value_unit": "mm",
+        "remark": null,
+        "merged_note": "数值与说明列合并为一格"
+      },
+      {
+        "category": "电缆沟",
+        "category_rowspan": 1,
+        "item": "电缆沟尺寸(宽×深)",
+        "value": "300×200",
+        "value_unit": "未标注（推断为 mm）",
+        "remark": "检查区和控制区之间需做电缆沟"
+      },
+      {
+        "category": "运输",
+        "category_rowspan": 3,
+        "item": "最大运输设备尺寸",
+        "value": "3190×931×1987",
+        "value_unit": "未标注（推断为 mm）",
+        "remark": "—"
+      },
+      {
+        "category": "运输",
+        "item": "最大质量",
+        "value": "2389 kg",
+        "value_unit": "kg",
+        "remark": "参考西门子公司64排CT设备技术参数"
+      },
+      {
+        "category": "运输",
+        "item": "运输通道(宽×高)",
+        "value": "1500（在通道为2400）×2100",
+        "value_unit": "未标注（推断为 mm）",
+        "remark": null,
+        "merged_note": "数值与说明列合并为一格"
+      }
+    ],
+    "units": {
+      "长度/尺寸/高差/降板": "mm（平整度、降板明确标注 mm；电缆沟、设备尺寸、运输通道未标注单位）",
+      "质量": "kg"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "图面未见“续表”标签"
+    },
+    "design_knowledge": [
+      "CT 室地面平整度：任意两点间水平差不超 2 mm。",
+      "地面基础按设备要求进行准备；CT 主机和检查床下需制作基座，用于固定主机和床。",
+      "检查区房间地面可整体降板，降板要求为 -200 mm。",
+      "检查区和控制区之间需做电缆沟，电缆沟尺寸（宽×深）300×200。",
+      "设备运输控制指标：最大运输设备尺寸 3190×931×1987，最大质量 2389 kg，参考西门子公司 64 排 CT 设备技术参数。",
+      "运输通道（宽×高）1500（在通道为 2400）×2100。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为 CT 室的场地要求技术指标表（图面无表题，依所属房间条目“CT 室”判定）。",
+        "evidence_ids": [
+          "0156-0004"
+        ],
+        "region": [
+          0.212,
+          0.232,
+          0.816,
+          0.379
+        ]
+      },
+      {
+        "statement": "电缆沟尺寸 300×200、最大运输设备尺寸 3190×931×1987、运输通道 1500（在通道为 2400）×2100 的单位推断为 mm，依据同表平整度与降板均以 mm 标注，且数值量级与建筑毫米制图一致。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "“最大运输设备尺寸”与“最大质量”两行的说明列合并理解为同一参考来源，即西门子公司 64 排 CT 设备技术参数。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "检查区整体降板 -200 mm 与检查区/控制区之间电缆沟 300×200（宽×深）配合，推断用于设备电缆及管线敷设空间；表内未明示该用途。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "运输通道数值原文为“1500（在通道为2400）×2100”，括号内“在通道”表述不明（疑为“主通道”等），无法确认其具体含义与适用位置。",
+        "cell": "运输 / 运输通道(宽×高) / 数值",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "平整度要求原文“任意两点间水平差不超2 mm”疑漏“过”字，按图面原样保留，未作补全。",
+        "cell": "地面 / 平整度要求 / 数值",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "电缆沟尺寸、最大运输设备尺寸、运输通道尺寸均未标注单位，mm 为推断值。",
+        "cell": "电缆沟尺寸、最大运输设备尺寸、运输通道 数值列",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "表格无编号、无表题、无表注，且未提供关联正文，无法确认其规范属性（强制性要求或推荐指标）。",
+        "evidence_ids": []
+      },
+      {
+        "statement": "“CT主机和检查床下制作基座…”一行的指标名单元格为空，判定为“地面基础”项下的合并子行，具体合并方式无法完全确认。",
+        "cell": "地面 / 地面基础 下附加行",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“场地要求”与“技术指标”，其中“技术指标”横向跨越其下全部指标列。",
+        "evidence_ids": [
+          "0156-0004"
+        ],
+        "region": [
+          0.212,
+          0.232,
+          0.816,
+          0.262
+        ]
+      },
+      {
+        "statement": "“地面”分类纵向合并 4 行，子项依次为“平整度要求”“地面基础”（含一附加行）“检查区”。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "地面—平整度要求：任意两点间水平差不超2 mm。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "地面—地面基础：按设备要求进行准备；其下一行为“CT主机和检查床下制作基座，用于固定主机和床”。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "地面—检查区：房间地面可整体降板，降板要求是-200 mm。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "电缆沟—电缆沟尺寸(宽×深)：300×200；说明列“检查区和控制区之间需做电缆沟”。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "运输—最大运输设备尺寸：3190×931×1987，说明列为“—”。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "运输—最大质量：2389 kg，说明列“参考西门子公司64排CT设备技术参数”。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "运输—运输通道(宽×高)：1500（在通道为2400）×2100，数值与说明列合并。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      },
+      {
+        "statement": "“运输”分类纵向合并 3 行（最大运输设备尺寸、最大质量、运输通道）。",
+        "evidence_ids": [
+          "0156-0004"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本表为 CT 室（房间条目“CT 室”）的场地要求技术指标表，表头分“场地要求”与“技术指标”两大类，无表号与表注。地面部分：平整度要求为任意两点间水平差不超 2 mm；地面基础按设备要求进行准备，并在 CT 主机和检查床下制作基座以固定主机和床；检查区房间地面可整体降板，降板要求 -200 mm。电缆沟部分：电缆沟尺寸（宽×深）300×200，检查区和控制区之间需做电缆沟。运输部分：最大运输设备尺寸 3190×931×1987，最大质量 2389 kg，参考西门子公司 64 排 CT 设备技术参数；运输通道（宽×高）1500（在通道为 2400）×2100。推断内容：表名依所属房间条目确定；电缆沟、设备尺寸与运输通道尺寸单位推断为 mm；降板与电缆沟推断用于电缆管线敷设（表内未明示）。存疑内容：括号内“在通道为2400”表述不清，“不超2 mm”疑漏字，均按图面原样保留；因无关联正文，无法判定各条为强制要求或推荐指标。"
+  }
+}

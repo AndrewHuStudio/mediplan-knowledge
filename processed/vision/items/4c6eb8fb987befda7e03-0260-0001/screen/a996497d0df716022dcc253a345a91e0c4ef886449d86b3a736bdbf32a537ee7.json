@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a996497d0df716022dcc253a345a91e0c4ef886449d86b3a736bdbf32a537ee7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0260-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0260-0001",
+      "page": 260,
+      "bbox": [
+        0.043,
+        0.062,
+        0.797,
+        0.366
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0260-0001.png",
+        "dpi": 216,
+        "width": 1348,
+        "height": 769,
+        "sha256": "ec846f41376e3523d32cc0f28821ba3aea2cbbebc2633e19c10254d9743fc6ed"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0260.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0743fae46d5318476bd3ca52b0610af345921c66bf727c3161e84824f8ab43da"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0260-0010",
+      "page": 260,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.655,
+        0.703,
+        0.953,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "利夫斯鲁姆（Livsrum）癌症咨询中心的主要目的是为来访者提供有关癌症类型和治疗方法的相关见解以及社会支持。该项目包括一个图书馆、一个厨房、一个私人会议室、一个休息室、一个工作室、一个健身区和一个医疗咨询场所。EFFEKT没有将这些功能全部整合在一个体量中，而是设计了7座建筑，它们都采用了相同的住宅风格。三个延伸的体量像所有其他覆盖着山墙屋顶的体量一样，划"
+    },
+    {
+      "id": "0260-0003",
+      "page": 260,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.043,
+        0.713,
+        0.144,
+        0.728
+      ],
+      "origin": "source_transcription",
+      "text": "癌症治疗中心"
+    },
+    {
+      "id": "0260-0006",
+      "page": 260,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.35,
+        0.716,
+        0.545,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 EFFEKT Arkitekter"
+    },
+    {
+      "id": "0260-0004",
+      "page": 260,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.043,
+        0.732,
+        0.234,
+        0.748
+      ],
+      "origin": "source_transcription",
+      "text": "Cancer Counseling Center"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "Livsrum一层平面清晰表达七个体量围合两个庭院的功能布局与家具布置，需高清提取房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

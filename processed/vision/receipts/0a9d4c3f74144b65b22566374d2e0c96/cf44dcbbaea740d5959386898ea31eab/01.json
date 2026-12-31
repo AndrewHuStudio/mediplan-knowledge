@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:33.440915+00:00",
+    "elapsed_s": 21.714,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-3472a2b1-cd66-9139-bd66-22758d77d995",
+    "usage": {
+      "prompt_tokens": 9819,
+      "total_tokens": 11206,
+      "completion_tokens": 1387,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2957,
+        "text_tokens": 6862
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611473246389785496e93ae3Zb3rzAVN",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cf44dcbbaea740d5959386898ea31eab",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-3472a2b1-cd66-9139-bd66-22758d77d995\",\"object\":\"chat.completion\",\"created\":1796557654,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to judge each item. These are tables with merged cells, not reviewed against page. Policy: room detail tables with dimensions, equipment lists, MEP requirements are A-grade (key indicators/design constraints). Merged=true, simple_grid=false, reviewed_against_page=false → should enhance per instructions (\\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\").\\n\\nHeader cards (空间类别/房间名称/房间编码) — small info cards, simple, contain room code. These are B or C? They carry room编码 and classification, minimal design info. Probably C skip (出版信息-like metadata) or B. The header card gives room code R3220604 etc., minimal. I'd grade C skip: only classification metadata, no design substance. But merged cells... they're simple enough visually readable. C skip is fine.\\n\\nActually room code could be useful for cataloging but not design. C skip.\\n\\nDrawings (平面布局图) A enhance.\\n\\nTables: 建筑要求 A enhance, 装备清单 A enhance, 机电要求 A enhance.\\n\\nLet's produce.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"LEEP刀治疗室建筑要求表，含净尺寸4000×5000、面积20㎡、净高及门窗、隐私栏杆等设计约束；存在合并单元格且未与页面核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"LEEP刀治疗室家具设备装备清单，含数量、规格尺寸与安装备注（如防水板、床垫卷筒纸），属关键配置指标；合并单元格表需高清提取。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表列医疗气体、弱电接口、照度300lx/色温/显色指数、插座数量与温湿度等关键指标；合并单元格且未核对，需enhance。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别/房间名称/编码的信息卡表头，无尺寸、设备或布局等实质设计信息，缩略图已可完整读取。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"阴道镜检查室平面布局详图，标注3000×(3800+2800)分区尺寸、检查区11㎡/接诊缓冲区8㎡及家具设备与电源高度，需高清提取尺寸与标注。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头信息卡，仅房间名称与编码，无设计参数，图像清晰可跳过。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"阴道镜检查室建筑要求表，含3000×6700净尺寸、20㎡、吸声顶棚与隔帘隐私要求；合并单元格未核对，需复核。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"阴道镜检查室装备清单，妇科床、阴道镜、显微镜等规格尺寸与备注齐全，是设备布置依据；合并单元格表需高清提取。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表含网络接口3、插座13、照度与色温、温湿度及净化消毒要求等关键指标；合并单元格需enhance复核。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"VIP超声检查室表头信息卡，仅类别、名称与房间编码R3230205，无实质设计信息。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"VIP超声检查室平面详图，标注3000×6600、分析区13.5㎡与等候区6㎡、医患家具及电源高度，体现VIP独立等候区组织，需高清提取。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头信息卡，仅房间名称与编码，图像清晰且无设计参数。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"VIP超声检查室建筑要求表，含3000×6600、20㎡、净高2.6m、吸声顶棚与隔帘隐私要求；合并单元格未核对需复核。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"VIP超声检查室装备清单，含超声检查床1850×600、双人沙发含茶几、饮水机等VIP特有配置与尺寸；合并单元格表需高清提取。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表含插座8、照度300lx、色温显色指数、温湿度与净化要求等设计指标；合并单元格且未核对，需enhance。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"超声骨密度检查室表头信息卡，仅类别、名称与编码R3230501，无尺寸或设备信息。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"超声骨密度检查室平面详图，2700×4600、12㎡，标注分析区/检查区/患者准备区与足跟、上臂骨密度仪位置及电源高度，需高清提取。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头信息卡，仅房间名称与编码，缩略图已完整可读，无设计实质内容。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9819,\"total_tokens\":11206,\"completion_tokens\":1387,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":2957,\"text_tokens\":6862},\"completion_tokens_details\":{\"reasoning_tokens\":237}}}",
+  "prompt_hash": "a1baed59a2275d63eaa05f028509f7ec55d835fd05874beea9d255499cf75bbe",
+  "request_model": "qwen4-max"
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "signature": "efd1e37985854a024fb09b943d40898dbed4776108a4a149456f72b833c3867a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:16:42+00:00",
+  "id": "821f3359ce1a56bb527e-0164-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "title": "内镜洗消室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0164-0004",
+      "page": 164,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0164-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "483e13672621987027e9b617999c833410bdfce02847b210ea5fdce064058101"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0164.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "d9bc743ecc5f5ee782a6f346b92d0f9d2e6688e5dde1d637fa44bf6f12e005db"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0163-0005",
+      "page": 163,
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "bbox": [
+        0.205,
+        0.231,
+        0.798,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:内镜洗消室是用于内镜清洗消毒的房间，是内镜中心的配套辅助用房。下图为消化内镜清洗室（上、下消化道），室内分为污染区和清洁区，内镜从污染区入口回收，清洗消毒干燥后经清洁区出口送至储镜室。清洗消毒机为成品设备，房间需预留上下水、网络、电源接口。"
+    },
+    {
+      "id": "0163-0003",
+      "page": 163,
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "69. 内镜洗消室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "bed0e316ce9d39663e98030b299e7200a124af0c98cd58d2007384dd11d9b8ec",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/75085c8333444e61a7821c0e798d33e5",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "内镜洗消室 建筑要求",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照表形式规定内镜洗消室的净尺寸、装修、门窗及安全私密等建筑设计要求，作为该功能房间详图的配套指标表。",
+    "applicability": "适用于内镜中心配套辅助用房——内镜洗消室（图示案例为消化内镜清洗室，上、下消化道）；表中数值为该房间详图所示方案的净尺寸与建筑要求。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，纵向表头列"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，右侧内容列（跨全宽居中）"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "value": "开间×进深：5600×3300",
+            "raw": "开间×进深:5600×3300",
+            "unit": "mm（图上未标单位，按建筑制图惯例推断）"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "value": "面积：18 m²，高度：不小于2.6 m",
+            "raw": "面积:18 m²，高度:不小于2.6 m",
+            "unit": "面积 m²；高度 m",
+            "constraint": "高度为下限值“不小于2.6 m”"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、冲洗，不污染环境",
+            "raw": "墙地面材料应便于清扫、冲洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "value": "顶棚应采用吸声、防潮材料",
+            "raw": "顶棚应采用吸声、防潮材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "raw": "—",
+            "note": "原表以破折号表示无特殊要求/未提出指标"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "raw": "—",
+            "note": "原表以破折号表示无特殊要求/未提出指标"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（推断，表中未注明）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度（净高）",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本表为“内镜洗消室”房间信息卡的建筑要求部分，位于第164页；房间说明及平面图见第163页。"
+    },
+    "design_knowledge": [
+      "内镜洗消室参考净尺寸：开间5600×进深3300，面积约18 m²，净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、冲洗且不污染环境，以适应清洗消毒作业的溅水与污物处理。",
+      "顶棚应采用吸声、防潮材料，兼顾清洗设备噪声与室内高湿环境。",
+      "门窗、安全私密两项未提出专门指标（表中为“—”）。",
+      "房间属内镜中心配套辅助用房，室内分污染区与清洁区，内镜由污染区入口回收，清洗消毒干燥后经清洁区出口送至储镜室（正文说明）。",
+      "清洗消毒机为成品设备，房间需预留上下水、网络、电源接口（正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深5600×3300的单位为毫米（mm），即5.6 m×3.3 m。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "basis": "表中未注单位，按医疗建筑详图与建筑制图惯例，房间开间进深以mm标注。"
+      },
+      {
+        "statement": "5.6 m×3.3 m=18.48 m²，表中“面积18 m²”应为取整后的净面积指标。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "basis": "由表中开间进深与面积数值计算比对得出。"
+      },
+      {
+        "statement": "“高度：不小于2.6 m”指房间净高下限，属控制性要求而非推荐值。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "basis": "该项列于“净尺寸”行，与开间进深、面积并列，故理解为室内净高。"
+      },
+      {
+        "statement": "墙地面易冲洗、顶棚吸声防潮的要求与室内设置清洗消毒机、上下水接口的高湿噪声工况相对应。",
+        "evidence_ids": [
+          "0164-0004",
+          "0163-0005"
+        ],
+        "basis": "装修要求与正文所述清洗消毒工艺、设备接口条件相互印证。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：5600×3300”未标注单位，mm为推断。",
+        "cell": "净尺寸 / 规格 第1子行",
+        "evidence_ids": [
+          "0164-0004"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密两栏均为“—”，无法确认是“无特殊要求”还是“详见其他条文/另页”。",
+        "cell": "门窗 / 规格；安全私密 / 规格",
+        "evidence_ids": [
+          "0164-0004"
+        ]
+      },
+      {
+        "statement": "本表未见独立表号与表题，标题依据第163页房间名称“69. 内镜洗消室”与本表首列“建筑要求”归纳。",
+        "cell": "表题",
+        "evidence_ids": [
+          "0164-0004",
+          "0163-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头为“建筑要求”与“规格”。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行纵向合并两个子行，规格分别为“开间×进深:5600×3300”和“面积:18 m²，高度:不小于2.6 m”。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“装修”行纵向合并两个子行，规格分别为“墙地面材料应便于清扫、冲洗，不污染环境”和“顶棚应采用吸声、防潮材料”。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏为“—”。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "面积数值原文写作“18 m²”，高度原文写作“不小于2.6 m”，保留下限措辞。",
+        "evidence_ids": [
+          "0164-0004"
+        ],
+        "region": [
+          0.28,
+          0.28,
+          0.62,
+          0.3
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "内镜洗消室是用于内镜清洗消毒的房间，是内镜中心的配套辅助用房。",
+        "evidence_ids": [
+          "0163-0005"
+        ]
+      },
+      {
+        "statement": "图示案例为消化内镜清洗室（上、下消化道），室内分为污染区和清洁区。",
+        "evidence_ids": [
+          "0163-0005"
+        ]
+      },
+      {
+        "statement": "内镜从污染区入口回收，清洗消毒干燥后经清洁区出口送至储镜室。",
+        "evidence_ids": [
+          "0163-0005"
+        ]
+      },
+      {
+        "statement": "清洗消毒机为成品设备，房间需预留上下水、网络、电源接口。",
+        "evidence_ids": [
+          "0163-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“69. 内镜洗消室”。",
+        "evidence_ids": [
+          "0163-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第164页“69. 内镜洗消室”房间信息卡中的“建筑要求—规格”表。表内规定：净尺寸为开间×进深5600×3300（单位未标，推断为mm），面积18 m²，高度不小于2.6 m；装修方面墙地面材料应便于清扫、冲洗且不污染环境，顶棚应采用吸声、防潮材料；门窗与安全私密两项均为“—”，未提出专门指标。结合第163页说明，内镜洗消室为内镜中心配套辅助用房，室内分污染区与清洁区，内镜由污染区入口回收、清洗消毒干燥后经清洁区出口送储镜室；清洗消毒机为成品设备，需预留上下水、网络与电源接口。推断部分：5600×3300按mm理解，其乘积18.48 m²取整为表中18 m²；“高度不小于2.6 m”理解为室内净高下限；易冲洗墙地面与吸声防潮顶棚对应清洗消毒作业的高湿、噪声工况。该表可用于内镜洗消室的面积与净高控制、装修选材及机电预留条件的设计参考。"
+  }
+}

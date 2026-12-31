@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a06cd2511b58a0067cc7c45c67ae57388a62c88ba1018f55a34c1f5cddc6d893",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:26+00:00",
+  "id": "4c6eb8fb987befda7e03-0240-0010",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0240-0010",
+      "page": 240,
+      "bbox": [
+        0.652,
+        0.393,
+        0.944,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0240-0010.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 716,
+        "sha256": "ea5c96c9fda7391c6773eb74a202542127b76e5a3552c2170fb96b813a2a5314"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0240.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "475c02c5111e2b150f2480c09033574147bab8eba861a3d091b29c2be148d9d8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0240-0011",
+      "page": 240,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.65,
+        0.704,
+        0.946,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "标准化一直是建筑的一个重要议题。通过医疗建筑的案例证明:建筑标准化的对策并不只局限于批量生产房子。在医疗建筑中，标准化的范围可以从病房的平面到门诊的布局。马德里市有着三家平面几乎相同的城市医疗中心。它们秉持着这样的理念:如果是相同的项目，为何建筑方案要有所不同？因此基地的条件并不重要:三块用地处于以社会住房为主的场地中（社会住房也常常是标准化的）。对于"
+    },
+    {
+      "id": "0240-0006",
+      "page": 240,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.344,
+        0.718,
+        0.529,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Estudio Entresitio"
+    },
+    {
+      "id": "0240-0009",
+      "page": 240,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.345,
+        0.825,
+        0.633,
+        0.854
+      ],
+      "origin": "source_transcription",
+      "text": "建筑面积 1989平方米（圣布拉斯，维拉维尔德）  \n1452平方米（乌塞拉）"
+    },
+    {
+      "id": "0240-0007",
+      "page": 240,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.345,
+        0.749,
+        0.506,
+        0.777
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Madrid+Salud 马德里市议会"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "天井照片表现蓝瓷砖与植栽景观，天井策略正文已述且交通空间照片另有覆盖，此图补充有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fea68d69453b4f788da063b106a5b39e",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

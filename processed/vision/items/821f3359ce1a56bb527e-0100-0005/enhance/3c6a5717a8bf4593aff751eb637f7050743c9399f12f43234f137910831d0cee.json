@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "signature": "3c6a5717a8bf4593aff751eb637f7050743c9399f12f43234f137910831d0cee",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:04:29+00:00",
+  "id": "821f3359ce1a56bb527e-0100-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "49794417713aa90e6907a946",
+      "title": "中医理疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0100-0005",
+      "page": 100,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0100-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "9c886c83996ea8e03a96180851339d61c2cd7c5c21635276a3fd27ab4a778ab9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0100.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2847ef07bb426734c5b8e68ac1d64be4b24614ec974bff914ea0b62f100fa94a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0099-0005",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.204,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医理疗室是用于中医治疗操作的场所。房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。"
+    },
+    {
+      "id": "0099-0003",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "39. 中医理疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a19daaa03232bdaf0100aa27915ab307dede2f02a0d889a74517ccd22a8cfcd4",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7a1633517c1d40358211e26828ec03ce",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中医理疗室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出中医理疗室房间内所需家具与设备的名称、数量、规格及配置备注，作为功能房间详图的装备配置依据。",
+    "applicability": "适用于医疗建筑中的中医理疗室（房间编号39）；据关联正文，该房间用于展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等中医治疗操作，一般为一医一患，医患共用入口。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "装备清单",
+          "spans_columns": [
+            "分类",
+            "名称"
+          ],
+          "note": "表头“装备清单”下分为左侧合并的分类列与右侧的物品名称列"
+        },
+        {
+          "label": "数量",
+          "spans_columns": [
+            "数量"
+          ]
+        },
+        {
+          "label": "规格",
+          "spans_columns": [
+            "规格"
+          ]
+        },
+        {
+          "label": "备注",
+          "spans_columns": [
+            "备注"
+          ]
+        }
+      ],
+      "level_2": [
+        "分类（合并单元格：家具／设备）",
+        "名称",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "治疗床",
+        "quantity": "1",
+        "spec": "700×1850",
+        "remark": "宜安装一次性床垫卷筒纸"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "1",
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "spec": "2700",
+        "remark": "直线形"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（家具分类下预留空行1）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（家具分类下预留空行2）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（家具分类下预留空行3）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（家具分类下预留空行4）"
+      },
+      {
+        "category": "设备",
+        "item": "设备",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "如：灯、灸、电针"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（设备分类下预留空行1）"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "空白行（设备分类下预留空行2）"
+      }
+    ],
+    "units": {
+      "spec_unit_on_table": null,
+      "spec_unit_inferred": "mm（毫米，表内未标注单位，按建筑装备清单惯例推断）",
+      "quantity_unit": "件／个（表中仅给出数量数字，未标单位）",
+      "notes": [
+        "治疗床 700×1850：宽×长",
+        "垃圾桶 300：备注明确为“直径”",
+        "洗手盆 500×450×800：三维尺寸（长×宽×高，顺序未在表中说明）",
+        "诊椅 526×526：平面尺寸",
+        "帘轨 2700：长度，备注“直线形”"
+      ]
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标记 continuation=false，未见续表标签"
+    },
+    "design_knowledge": [
+      "中医理疗室基本家具配置为：治疗床1、垃圾桶1、洗手盆1、诊椅1、衣架1、帘轨1，各1件。",
+      "治疗床规格700×1850，备注“宜安装一次性床垫卷筒纸”，属推荐性配置表述。",
+      "洗手盆规格500×450×800，配套防水板、纸巾盒、洗手液，镜子标注为“（可选）”。",
+      "诊椅规格526×526，要求带靠背、可升降、可移动，满足一医一患诊疗操作需要。",
+      "帘轨规格2700、直线形，用于房间隐私遮挡；衣架规格为“—”，尺寸根据产品型号确定。",
+      "设备栏合并为“设备”1项，规格“—”，备注举例“如：灯、灸、电针”，为示例性而非穷举清单。",
+      "家具与设备分类下均预留空白行，供具体工程补充装备。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值单位应为毫米（mm），如治疗床700×1850对应0.7m×1.85m的床体尺寸。",
+        "evidence_ids": [
+          "0100-0005"
+        ],
+        "basis": "表内未标单位，依建筑家具尺寸惯例与数值量级推断。"
+      },
+      {
+        "statement": "帘轨（2700，直线形）与治疗床配合使用，用于床边隔帘遮挡，呼应正文“需注意隐私保护”的要求。",
+        "evidence_ids": [
+          "0100-0005",
+          "0099-0005"
+        ],
+        "basis": "表列帘轨项与正文隐私保护说明的对应关系推断，图面未给出安装位置。"
+      },
+      {
+        "statement": "“设备”行的灯、灸、电针对应正文所述针（艾）灸、理疗等治疗项目所需器具。",
+        "evidence_ids": [
+          "0100-0005",
+          "0099-0005"
+        ],
+        "basis": "备注示例与正文治疗项目的语义对应。"
+      },
+      {
+        "statement": "本表为房间编号39“中医理疗室”的配套装备清单。",
+        "evidence_ids": [
+          "0099-0003",
+          "0099-0005"
+        ],
+        "basis": "同unit_id关联正文标题与说明；表本身未标注房间名。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列未在表内标注计量单位，mm为推断值。",
+        "cell": "规格列全部单元格",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆500×450×800三维尺寸的长/宽/高对应顺序表中未说明。",
+        "cell": "家具-洗手盆-规格",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "诊椅526×526两向尺寸的含义（座面宽深或外形轮廓）未说明。",
+        "cell": "家具-诊椅-规格",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "“设备”行为概括条目，具体设备种类与各自数量未逐项列出，数量1的含义（1套/1组）无法确认。",
+        "cell": "设备-设备-数量/备注",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下4行、设备分类下2行为空白，无法确认是预留行还是漏印内容。",
+        "cell": "家具/设备分类空白行",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头依次为“装备清单”“数量”“规格”“备注”，其中“装备清单”覆盖左侧分类列与名称列两列。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ],
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "左侧分类列为合并单元格，分别为“家具”（覆盖治疗床至帘轨及其后4个空行）与“设备”（覆盖设备行及其后2个空行）。",
+        "region": [
+          0.212,
+          0.42,
+          0.32,
+          0.583
+        ],
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-治疗床：数量1，规格700×1850，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-垃圾桶：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-洗手盆：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-诊椅：数量1，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-衣架：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具-帘轨：数量1，规格2700，备注“直线形”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "设备-设备：数量1，规格“—”，备注“如：灯、灸、电针”。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下有4个空白行、设备分类下有2个空白行，名称、数量、规格、备注均为空。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      },
+      {
+        "statement": "表内未出现尺寸单位标注，也未出现表下附注。",
+        "evidence_ids": [
+          "0100-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "中医理疗室是用于中医治疗操作的场所，房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "中医理疗室一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "关联正文标题为“39. 中医理疗室”，即该房间在图册中的序号为39。",
+        "evidence_ids": [
+          "0099-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中房间序号39“中医理疗室”的装备清单表（第100页），表头为装备清单（含分类与名称两列）、数量、规格、备注。家具类共6项，各1件：治疗床700×1850（宜安装一次性床垫卷筒纸）、垃圾桶300（直径）、洗手盆500×450×800（配防水板、纸巾盒、洗手液，镜子可选）、诊椅526×526（带靠背、可升降、可移动）、衣架（规格—，尺寸根据产品型号）、帘轨2700（直线形）；设备类合并为“设备”1项，规格—，备注举例“如：灯、灸、电针”。家具与设备分类下各有若干空白预留行。表内未标尺寸单位，推断为毫米；帘轨用于隐私遮挡、设备示例对应针灸理疗项目均为结合正文的推断。关联正文说明该房间用于展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等中医治疗，一般一医一患，需一定活动空间并注意隐私保护，医患共用入口。该表可作为中医理疗室家具设备配置与选型的设计参考。"
+  }
+}

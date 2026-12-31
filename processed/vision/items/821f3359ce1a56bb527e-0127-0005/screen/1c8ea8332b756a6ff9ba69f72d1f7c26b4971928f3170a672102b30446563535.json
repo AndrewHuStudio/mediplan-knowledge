@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "signature": "1c8ea8332b756a6ff9ba69f72d1f7c26b4971928f3170a672102b30446563535",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:55+00:00",
+  "id": "821f3359ce1a56bb527e-0127-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "title": "VIP 超声检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0127-0005",
+      "page": 127,
+      "bbox": [
+        0.156,
+        0.316,
+        0.744,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0127-0005.png",
+        "dpi": 216,
+        "width": 1046,
+        "height": 1184,
+        "sha256": "1d16eaf216e48bfe873c809ec913258f21a6590ade248eb516206d1c8dc4674d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0127.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "17facd5c676d1049050254614a83acf14bb564c6fe37b8ede4449c1ed85f0745"
+      },
+      "captions": [
+        "VIP超声检查室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0127-0004",
+      "page": 127,
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.8,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:超声检查室是利用超声设备进行检查的医疗功能房间。患者应就近上检查床，医生右手位操作超声检查仪对患者进行检查。超声设备对电源有特殊要求，建议使用纯净电源。由于病人检查时可能需要脱去衣服，因此需要考虑保护病人隐私的设施。VIP检查室专门设置单独等候区，方便患者或家属休息、等候。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "VIP超声检查室平面详图，标注3000×6600、分析区13.5㎡与等候区6㎡、医患家具及电源高度，体现VIP独立等候区组织，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cf44dcbbaea740d5959386898ea31eab",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

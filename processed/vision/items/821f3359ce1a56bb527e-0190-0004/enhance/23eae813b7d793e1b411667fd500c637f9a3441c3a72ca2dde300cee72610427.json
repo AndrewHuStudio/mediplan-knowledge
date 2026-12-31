@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "signature": "23eae813b7d793e1b411667fd500c637f9a3441c3a72ca2dde300cee72610427",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:21:27+00:00",
+  "id": "821f3359ce1a56bb527e-0190-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b7b960ba55b5511419853d07",
+      "title": "细胞培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0190-0004",
+      "page": 190,
+      "bbox": [
+        0.214,
+        0.233,
+        0.816,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0190-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 288,
+        "sha256": "d8241fa104e3d4c51f9b98582fad6c305315e1ba9f8b3088cd5130c8c85302ad"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0190.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4a459639950639f5fcac382279bb937ab2330796989fa712d76c7e836db0b4fe"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0189-0005",
+      "page": 189,
+      "unit_id": "b7b960ba55b5511419853d07",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:细胞培养室是进行组织细胞或血细胞体外培养的实验室。细胞培养为后续的实验提供实验样品，如染色体核型分析、基因检测等实验。室内有洁净度要求，需要净化处理。房间内设置超净层流台、培养箱等设备。"
+    },
+    {
+      "id": "0189-0003",
+      "page": 189,
+      "unit_id": "b7b960ba55b5511419853d07",
+      "bbox": [
+        0.151,
+        0.122,
+        0.279,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "81. 细胞培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "781d1f1f0f6475ffdb664bac5c0d4c722b3024df61b14bfa6fff7a6ed573c78e",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/6845b393d8814486b2e90cd4114fbcad",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "细胞培养室建筑要求表",
+    "table_number": "81",
+    "table_purpose": "规定细胞培养室的净尺寸、装修、门窗及安全私密等建筑设计要求与规格指标",
+    "applicability": "适用于进行组织细胞或血细胞体外培养的细胞培养室，室内有洁净度要求、需净化处理",
+    "headers": [
+      {
+        "level": 1,
+        "label": "建筑要求"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      }
+    ],
+    "rows": [
+      {
+        "建筑要求": "净尺寸",
+        "merged": true,
+        "sub_rows": [
+          {
+            "规格": "开间×进深:5200×5000"
+          },
+          {
+            "规格": "面积:25 m²，高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "建筑要求": "装修",
+        "merged": true,
+        "sub_rows": [
+          {
+            "规格": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "规格": "屋顶应采用洁净材料"
+          }
+        ]
+      },
+      {
+        "建筑要求": "门窗",
+        "规格": "—"
+      },
+      {
+        "建筑要求": "安全私密",
+        "规格": "—"
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（表中未标注单位，按建筑惯例推断）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": null
+    },
+    "design_knowledge": [
+      "细胞培养室净尺寸开间×进深为5200×5000，面积25 m²，净高不小于2.6 m",
+      "墙地面材料应便于清扫、擦洗且不污染环境，屋顶应采用洁净材料，以满足洁净度要求",
+      "门窗、安全私密两项在表中以“—”表示，未提出专门要求"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深数值5200×5000的单位为毫米(mm)，符合建筑尺寸标注惯例",
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "装修要求采用洁净、易清洁材料，与说明中细胞培养室的洁净度与净化处理需求相呼应",
+        "evidence_ids": [
+          "0190-0004",
+          "0189-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表中面积为25 m²，而开间×进深5200×5000按毫米计算约为26 m²，两者存在数值差异，忠实保留原表数据",
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密单元格为“—”，含义为无专门规定或未列出，无法确认具体设计约束",
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“建筑要求”和“规格”两列",
+        "region": [
+          0.214,
+          0.233,
+          0.816,
+          0.28
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸行（合并两子行）：开间×进深:5200×5000",
+        "region": [
+          0.214,
+          0.28,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸行第二子行：面积:25 m²，高度:不小于2.6 m",
+        "region": [
+          0.214,
+          0.31,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "装修行（合并两子行）第一子行：墙地面材料应便于清扫、擦洗，不污染环境",
+        "region": [
+          0.214,
+          0.34,
+          0.816,
+          0.37
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "装修行第二子行：屋顶应采用洁净材料",
+        "region": [
+          0.214,
+          0.37,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "门窗行规格为“—”",
+        "region": [
+          0.214,
+          0.4,
+          0.816,
+          0.43
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      },
+      {
+        "statement": "安全私密行规格为“—”",
+        "region": [
+          0.214,
+          0.43,
+          0.816,
+          0.46
+        ],
+        "evidence_ids": [
+          "0190-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "细胞培养室是进行组织细胞或血细胞体外培养的实验室，为染色体核型分析、基因检测等后续实验提供样品；室内有洁净度要求，需要净化处理，设置超净层流台、培养箱等设备",
+        "evidence_ids": [
+          "0189-0005"
+        ]
+      },
+      {
+        "statement": "房间编号与名称为“81. 细胞培养室”",
+        "evidence_ids": [
+          "0189-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为编号81“细胞培养室”的建筑要求表，含“建筑要求”与“规格”两列。净尺寸：开间×进深5200×5000（单位推断为mm），面积25 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，屋顶应采用洁净材料；门窗、安全私密均以“—”表示无专门要求。据关联说明，细胞培养室用于组织细胞或血细胞体外培养，为染色体核型分析、基因检测等提供样品，有洁净度要求需净化处理，配置超净层流台、培养箱等设备（此设备与用途信息来自正文说明）。推断：尺寸单位为毫米；装修洁净要求与净化需求相呼应。注意：表面积25 m²与5200×5000推算的约26 m²存在差异，已忠实保留原值。"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "signature": "07eadb91e56f81c4bcaae555a7e7a55534be8f9843633e2438e580a777136829",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0186-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e080549bf7d839306fe0de92",
+      "title": "典型急诊室",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0186-0005",
+      "page": 186,
+      "bbox": [
+        0.334,
+        0.637,
+        0.66,
+        0.896
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0186-0005.png",
+        "dpi": 216,
+        "width": 583,
+        "height": 655,
+        "sha256": "136b8bb448d2356f947342d1400a3c4a3d73fed69607b9bf47ee520a8ce0c39a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0186.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "072e961360cdf6fb4772ba027a68cab5d4d4368e477cd55fcbf61711c6a7eb9d"
+      },
+      "captions": [
+        "十二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0186-0002",
+      "page": 186,
+      "unit_id": "e080549bf7d839306fe0de92",
+      "bbox": [
+        0.682,
+        0.269,
+        0.753,
+        0.281
+      ],
+      "origin": "source_transcription",
+      "text": "典型急诊室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "十二层平面显示自助餐厅、会议中心、礼拜堂等社交功能与弧形公共空间组织，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

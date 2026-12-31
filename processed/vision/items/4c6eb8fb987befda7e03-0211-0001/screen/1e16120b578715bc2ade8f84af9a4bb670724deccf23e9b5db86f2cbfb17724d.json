@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "1e16120b578715bc2ade8f84af9a4bb670724deccf23e9b5db86f2cbfb17724d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0211-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "title": "伊拉斯谟医学中心医院和教育中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0211-0001",
+      "page": 211,
+      "bbox": [
+        0.059,
+        0.081,
+        0.744,
+        0.366
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0211-0001.png",
+        "dpi": 216,
+        "width": 1224,
+        "height": 721,
+        "sha256": "5a2d8f5a68a76f30039acf927693b8969a1d62f3a523edd725e79cdd879f8583"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0211.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "05fb1f567648f2de93de2fe0146eac233a384b58b372fcb256d27d2a77fc9c09"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0211-0004",
+      "page": 211,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.056,
+        0.716,
+        0.353,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "当今医院规划艺术水平的医疗城所取代。其中一座将被拆除的建筑是由阿德·维格弗（Aad Viergever）设计的板式迪克齐特·齐肯胡斯医院（Dijkzigt Ziekenhuis）。它于1961年开业，在荷兰引入了双廊模式。由于内城场地的限制，翻新并不可行。在20世纪60年代，迪克齐特·齐肯胡斯医院升级为大学医院后，与丹尼尔·登·霍德癌症研究所（Daniel den Hoed）合并，增加了新建筑，并更名为伊拉斯谟大学医学中"
+    },
+    {
+      "id": "0211-0005",
+      "page": 211,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.363,
+        0.716,
+        0.659,
+        0.896
+      ],
+      "origin": "source_transcription",
+      "text": "心。由让·普鲁维设计的白色教学楼，曾经是这座城市最高的建筑，也是最引人注目的特色。1993年，当OD205办公室增加伊拉斯谟医学中心索非亚儿童医院（Erasmus MC Sophia child–children's hospital）时，医院得到扩建；2007年，由EGM建筑事务所设计的“麦当劳叔叔之家”完成。EGM建筑事务所为儿童医院进行翻新，并加建了一层。"
+    },
+    {
+      "id": "0211-0007",
+      "page": 211,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.67,
+        0.716,
+        0.965,
+        0.855
+      ],
+      "origin": "source_transcription",
+      "text": "停车场，儿童医院与2013年的教育中心将被整合到新的总体规划中。新建筑的空间结构十分简单。如平面图中的黄色所示，U形拉长的医院街位于一层，起到串联内部交通功能的作用。医院街与经过翻新的停车场相连接，为实现免下车的目的提供了核心转换空间。"
+    },
+    {
+      "id": "0211-0008",
+      "page": 211,
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "bbox": [
+        0.671,
+        0.861,
+        0.965,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "设有顶棚的林荫大道将现有建筑与新医院的几个入口相连，引导患者、到访者、学生与工作人员抵达医院大楼。研究"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层彩色功能分区平面，图例区分交通、办公、服务、共享空间，可复核双廊模式与医院街串联关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

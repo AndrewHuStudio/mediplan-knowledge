@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "cc34fc49e9ffd8ab7148b52e237c9eae49db6cff8ab86c3ffd3f78baaf144a26",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:58+00:00",
+  "id": "821f3359ce1a56bb527e-0206-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "689d569940ad209984a26ece",
+      "title": "无障碍卫生间（助浴）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0003",
+      "page": 206,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0206-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "434aa2c30d08feea055dc92aca9673c6a426765fe92b4052c7abc44f7f8318e5"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0206.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "951782e17209176a6334d3d40c56f5a597099cea0d2327bac815713138353765"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0205-0005",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:助浴式无障碍卫生间具备卫生间、助浴的功能。助浴是对行动不便、洗浴困难的患者进行辅助洗浴的服务。通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求。房间需满足无障碍需求。"
+    },
+    {
+      "id": "0205-0003",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "89. 无障碍卫生间（助浴）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "装备及环境页表头，仅重复房间名称与编码R5230102，信息已完整可读，无新增设计内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dbd8c826ddac4f31b8c5ab13a97ce623",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

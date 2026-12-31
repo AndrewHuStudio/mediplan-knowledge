@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "cbecfd49e55d797e18fd53b46ca6b3b7836fcd9f0e942c138e6a61e37efb1eb2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0106-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "title": "袋鼠式护理病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0106-0003",
+      "page": 106,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0106-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "229e1b71e71722304c885d74bf443b3abc8e121b302a0b48a0d15d2930b49bf0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0106.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5948d24f201549f0ab8bc6e75d341bfb6319493aae67cf4bcc43a85d739d9413"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0105-0005",
+      "page": 105,
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "bbox": [
+        0.205,
+        0.23,
+        0.798,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:袋鼠式护理是指早产儿的母（父）亲以类似于袋鼠、无尾熊等有袋动物抚育幼崽的方式照顾婴儿。此方法能够减少或减轻产后抑郁症，同时促进乳汁的分泌，有利于母乳喂养，在保温方面的效果也比暖箱好。更重要的是，这种方法有助于婴儿的心理发育。"
+    },
+    {
+      "id": "0105-0003",
+      "page": 105,
+      "unit_id": "3be0ad7a8d7c5008850d1f49",
+      "bbox": [
+        0.15,
+        0.122,
+        0.314,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "42. 袋鼠式护理病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "装备及环境页眉卡，仅重复房间名称与编码，无尺寸、设备或构造信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dbb7230376384f6eb633238cc06bb7fe",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

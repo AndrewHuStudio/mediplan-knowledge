@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "890388c9ba7a83ccf051f11a33aa1f7f2d95e0bd836b0f771080babe0fb7e17b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0037-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "title": "病人、访客和工作人员",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0037-0002",
+      "page": 37,
+      "bbox": [
+        0.356,
+        0.178,
+        0.954,
+        0.46
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0037-0002.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 713,
+        "sha256": "48b6e52b912d328fe0baa13c44ea02d098ca3eb2fb6e2726add10da13fd8520a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0037.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "55d02312c94ed7f6fddb7f2510e69aefceb6adab01d652bdefca44e768e01dd4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0037-0001",
+      "page": 37,
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "bbox": [
+        0.046,
+        0.403,
+        0.342,
+        0.461
+      ],
+      "origin": "source_transcription",
+      "text": "英国贝尔法斯特的安特里姆妇产医院（Antrim Maternity Hospital），RPP建筑事务所设计，2011年。产科病房的翻新设计了明亮的空间和部分墙壁的木质覆层"
+    },
+    {
+      "id": "0037-0003",
+      "page": 37,
+      "unit_id": "730d226c4db87ea340537859",
+      "bbox": [
+        0.356,
+        0.488,
+        0.395,
+        0.503
+      ],
+      "origin": "source_transcription",
+      "text": "空间"
+    },
+    {
+      "id": "0037-0004",
+      "page": 37,
+      "unit_id": "730d226c4db87ea340537859",
+      "bbox": [
+        0.356,
+        0.507,
+        0.957,
+        0.667
+      ],
+      "origin": "source_transcription",
+      "text": "由特定的产房（或套房）和常规的产后护理病房组成的产科病房，逐渐被设计成普通的、家庭或旅馆式的环境。“参加产前检查通常是女性第一次接触医疗设施，该设施应该看起来有吸引力且便于使用。安静、轻松的氛围将保持妇女的信心和尊严。伴侣、朋友或其他家庭成员，包括孩子，都可以陪伴她，因此在规划等候区时应考虑提供游玩区、饮水区和卫生间。墙壁装饰应该是非临床性质的，不应装饰医学图表”，这样有助于营造一种“欢迎与非正式的气氛”。 $^{50}$ 产科病房还提供怀孕评估与紧急会诊空间，因此设有会诊室和检查室、超声室或可移动超声诊断设备及等候区。由于会诊的性质往往比较紧张，最好是与产房和产后病房位于不同地方。"
+    },
+    {
+      "id": "0037-0005",
+      "page": 37,
+      "unit_id": "730d226c4db87ea340537859",
+      "bbox": [
+        0.356,
+        0.672,
+        0.957,
+        0.832
+      ],
+      "origin": "source_transcription",
+      "text": "产房作为妇产科的核心，需要为分娩提供像家一样自在的环境。“这里的环境应该尽可能地非临床化，拥有舒适、非机构的氛围感，并且在隐私方面能够自我管理。产房设计应使妇女对分娩流程有一定的选择和控制，使其正常进行，并欢迎家庭成员的参与。” $^{51}$ 例如，维舍（Wischer）指出，与其把空间按照线性序列组合起来，不如将产房中的各种功能集合起来，从而实现类似于家庭的设计；特别需要考虑的是，家庭的地位不应该被遗忘。 $^{52}$ 这些建议得到普遍认可。如果出现并发症，需要手术室和儿童复苏的设施，即使在产科手术室，适宜的家庭环境也是必不可少的，因为女性在剖腹产过程中要保持清醒，并且需要伴侣陪伴。因此，室内配色和照明应营造轻松的氛围，但照明不应影响临床功能。 $^{53}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "安特里姆产科病房照片主要展示明亮空间与木质墙板氛围，床位与床头设备带信息有限且正文已说明，暂不加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

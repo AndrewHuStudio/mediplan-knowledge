@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "signature": "267c8c10435703e2dbfc6e15b30f6bf0850d65aaee60e6e66d0414416d9148cb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:26+00:00",
+  "id": "4c6eb8fb987befda7e03-0239-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0239-0001",
+      "page": 239,
+      "bbox": [
+        0.056,
+        0.078,
+        0.451,
+        0.359
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0239-0001.png",
+        "dpi": 216,
+        "width": 706,
+        "height": 710,
+        "sha256": "3709539d6e99397c349c9acbe784f645ce0c270023d58edd9ba376524423d74d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0239.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6c0986ee71641ea209f2ede7f5ac02e1b76f5fe9eac0ace42f5354366c06ecf0"
+      },
+      "captions": [
+        "总平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0239-0004",
+      "page": 239,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.055,
+        0.715,
+        0.351,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "面。大部分治疗区和咨询室沿着平面轮廓布置。宽阔的条形窗可以欣赏到附近的松林景观。诊所立面以一道弧形墙为标志，墙体上看似随意地开取了一些窗洞，使建筑的入口充满人性化和趣味性。木质框架向前方广场突出，标志着入口。外墙由覆盖着松木的铝材组成，随着时间推移，松木会逐渐变为灰色。木质屋顶向外出挑，保护其下方的玻璃不受恶劣天气影响。\nalt Arkkitehdit的建筑师Ville-Pekka Ikola解"
+    },
+    {
+      "id": "0239-0006",
+      "page": 239,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.361,
+        0.715,
+        0.658,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "释说:厚重的屋檐使立面覆层不受天气的影响，并以严肃沉稳的形象将自由形式的外墙与旧有建筑连接起来。中间的主入口通向一个宽敞的大厅，大厅连接着两条走廊，分别通向咨询和治疗空间。不同的科室单元如牙科、健康护理、儿童保健设施，都围绕着建筑中心的大厅展开。走廊尽端是敞开的，避免给人留下“死胡同”的感受。芬兰桦木饰面和白色墙面赋予了室内一种友好的，像家一样的感觉。虽然"
+    },
+    {
+      "id": "0239-0008",
+      "page": 239,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.668,
+        0.715,
+        0.964,
+        0.833
+      ],
+      "origin": "source_transcription",
+      "text": "诊所规模相对较小，但是其当代的建筑语言与相邻建筑形成鲜明对比，使得诊所具有很强的存在感。该项目与Martti Karsikas（Architecture Office Karsikas）合作完成，并在2016年威尼斯双年展的北欧展馆中展出。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "总平面图标示诊所用地与周边道路、铁路及建筑关系，属场地组织与流线参考图纸，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fea68d69453b4f788da063b106a5b39e",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

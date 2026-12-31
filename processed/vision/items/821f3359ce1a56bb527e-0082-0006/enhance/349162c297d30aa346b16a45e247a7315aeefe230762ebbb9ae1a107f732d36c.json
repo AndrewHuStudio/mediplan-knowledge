@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "signature": "349162c297d30aa346b16a45e247a7315aeefe230762ebbb9ae1a107f732d36c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:29+00:00",
+  "id": "821f3359ce1a56bb527e-0082-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "title": "心肺复苏室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0082-0006",
+      "page": 82,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0082-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "fa737a6181a6fc5612f7662de131ec83b3c8fd8f400ba3304ed5a3f72c9faa6e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0082.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f1c029c0a34ac2bd020ceab3b64525ebbfab534f78fa97e5f876fa06e22a89b2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0081-0005",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.205,
+        0.231,
+        0.805,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心肺复苏室为急诊抢救用房，用于对各种原因引起的心跳骤停实施救护和操作，以保护心、脑等重要器官。房间内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及各种抢救药品、物品。"
+    },
+    {
+      "id": "0081-0003",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "30. 心肺复苏室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "62a30054491c060ad2cc1a5a7bc4f7e1fca18083ef1b4d12fc6d02b74b6ac6b9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/d3ce464952354c2da5d5bff59a707579",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "心肺复苏室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出心肺复苏室所需的医疗气体、弱电、强电、给排水、暖通各专业的机电配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": "适用于医疗建筑急诊部心肺复苏室（抢救用房）的机电专业设计与配置；表中指标为该房间的配套要求，需结合房间平面详图与装备清单共同使用。",
+    "headers": [
+      {
+        "level": 1,
+        "title": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "title": "专业分类（合并单元格，纵向合并）",
+            "values": [
+              "医疗气体",
+              "弱电",
+              "强电",
+              "给排水",
+              "暖通"
+            ]
+          },
+          {
+            "level": 2,
+            "title": "具体项目"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "title": "数量"
+      },
+      {
+        "level": 1,
+        "title": "规格"
+      },
+      {
+        "level": 1,
+        "title": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:750 lx，色温:3300~5300 K，显色指数:不低于90",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "15",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "1",
+        "specification": "小于1 Ω",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30~60",
+        "remark": null,
+        "cell_note": "该行“数量”与“规格”两列合并为一个单元格，内填 30~60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季:20~24; 夏季:23~26",
+        "remark": "机械排风",
+        "cell_note": "该行“数量”与“规格”两列合并为一个单元格"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "新风量满足规定要求",
+        "remark": null,
+        "cell_note": "该行“数量”与“规格”两列合并为一个单元格"
+      }
+    ],
+    "units": [
+      {
+        "unit_id": "5f945160ce8362a0bfc866d8",
+        "title": "心肺复苏室",
+        "kind": "room",
+        "scope": "catalog"
+      },
+      {
+        "indicator": "照度",
+        "unit": "lx"
+      },
+      {
+        "indicator": "色温",
+        "unit": "K"
+      },
+      {
+        "indicator": "显色指数",
+        "unit": "无量纲（不低于90）"
+      },
+      {
+        "indicator": "电压/频率",
+        "unit": "V / Hz"
+      },
+      {
+        "indicator": "接地电阻",
+        "unit": "Ω"
+      },
+      {
+        "indicator": "湿度",
+        "unit": "%"
+      },
+      {
+        "indicator": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面未见续表标签，表格为完整单页表。"
+    },
+    "design_knowledge": [
+      "心肺复苏室需同时配置氧气、负压（吸引）、正压（压缩空气）三类医疗气体终端，各1处。",
+      "弱电配置为网络接口2个（RJ45）、电话接口1个（RJ11，或采用综合布线）、呼叫接口1个；电视接口数量为“—”。",
+      "照明质量要求较高：照度750 lx，色温3300~5300 K，显色指数不低于90，适应抢救操作的辨识需求。",
+      "电源插座数量多达15个，规格220 V、50 Hz，五孔型式，反映抢救仪器集中用电需求。",
+      "设置接地1处，接地电阻小于1 Ω。",
+      "给排水设上下水1处，安装混水器，用途为洗手盆；地漏项为“—”。",
+      "室内相对湿度控制在30%~60%；温度冬季20~24 ℃、夏季23~26 ℃；备注要求机械排风。",
+      "净化要求为新风量满足规定要求，表中未给出具体换气次数或洁净等级。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中氧气(O)、负压(V)、正压(A)的字母代号通常分别对应氧气(Oxygen)、真空吸引(Vacuum)、压缩空气(Air)终端，数量“1”应为终端接口数量而非气体用量。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "该机电表归属于“心肺复苏室”，因图面未印表题，其归属由同单元正文标题与说明推定。",
+        "evidence_ids": [
+          "0081-0003",
+          "0081-0005",
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "15个五孔插座与高照度、高显色照明配置，与正文所述呼吸机、除颤仪、起搏器、心电图机等多台抢救仪器同时使用的需求相匹配。",
+        "evidence_ids": [
+          "0082-0006",
+          "0081-0005"
+        ]
+      },
+      {
+        "statement": "“电视接口”“地漏”“照明数量”填“—”，推断为该房间不设置该项或数量不作规定，而非数据缺失。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表格编号与表题，无法确认原书表号。",
+        "cell": "表题/表号",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体三项及呼叫接口的“规格”列均为“—”，未给出终端型号、压力或流量参数。",
+        "cell": "医疗气体—规格；弱电/呼叫接口—规格",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "“净化”仅写“新风量满足规定要求”，未指明所依据规范及具体新风量数值。",
+        "cell": "暖通/净化—规格",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "备注列多行空白，无法确认是否为“无备注”或原表未填。",
+        "cell": "备注列（氧气、负压、正压、网络接口、电视接口、呼叫接口、照明、接地、地漏、湿度、净化行）",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "“机械排风”标注于温度行备注，其是否同时适用于湿度与净化行无法从图面确认。",
+        "cell": "暖通/温度—备注",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共四列：机电要求、数量、规格、备注；“机电要求”下分为专业分类列与具体项目列，专业分类为纵向合并单元格。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ],
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—氧气(O)：数量1，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—负压(V)：数量1，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体—正压(A)：数量1，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量2，规格RJ45。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口：数量“—”，规格“—”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "弱电—呼叫接口：数量1，规格“—”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度:750 lx，色温:3300~5300 K，显色指数:不低于90”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量15，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地：数量1，规格“小于1 Ω”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量1，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏：数量“—”，规格“—”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数量与规格列合并，值为“30~60”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃：数量与规格列合并，值为“冬季:20~24; 夏季:23~26”，备注“机械排风”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化：数量与规格列合并，值为“新风量满足规定要求”。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      },
+      {
+        "statement": "图面未出现表格编号、表题及表注文字。",
+        "evidence_ids": [
+          "0082-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：心肺复苏室为急诊抢救用房，用于对各种原因引起的心跳骤停实施救护和操作，以保护心、脑等重要器官。",
+        "evidence_ids": [
+          "0081-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：房间内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及各种抢救药品、物品。",
+        "evidence_ids": [
+          "0081-0005"
+        ]
+      },
+      {
+        "statement": "正文条目标题为“30. 心肺复苏室”。",
+        "evidence_ids": [
+          "0081-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为心肺复苏室（急诊抢救用房）的机电要求配置表，按医疗气体、弱电、强电、给排水、暖通五个专业分列项目、数量、规格与备注。医疗气体设氧气(O)、负压(V)、正压(A)各1处，规格未注明；弱电设网络接口2个(RJ45)、电话接口1个(RJ11，或综合布线)、呼叫接口1个，电视接口为“—”；强电照明照度750 lx、色温3300~5300 K、显色指数不低于90，电插座15个(220 V、50 Hz、五孔)，接地1处且电阻小于1 Ω；给排水设上下水1处并安装混水器供洗手盆使用，地漏为“—”；暖通要求湿度30%~60%，温度冬季20~24 ℃、夏季23~26 ℃，备注机械排风，净化要求新风量满足规定要求。表中“数量”与“规格”在暖通三行为合并单元格。结合正文，该房间用于心跳骤停抢救，需容纳呼吸机、除颤仪、起搏器、心电图机等仪器，故插座数量与照明质量要求较高（此为推断）。表中氧气/负压/正压的字母代号对应氧气、真空吸引、压缩空气终端亦属推断；表号、表题、部分规格与备注在原图中缺失或未填写，已记入不确定项。"
+  }
+}

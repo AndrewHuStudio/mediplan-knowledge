@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "signature": "311fbc5d123e9d61b44588f890072919cdac50751d6d56d5a0f3b8128179baae",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:55:59+00:00",
+  "id": "821f3359ce1a56bb527e-0024-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c762a11843f7b081e27b435b",
+      "title": "单人诊室（独立卫生间）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0024-0004",
+      "page": 24,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0024-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "74453dc936a2310156505d538db7ddbbb3cc5eda2ee8ef56b40e1794b08b6b52"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0024.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8ccf1e89ff72055ff1a8fd4e4001474b2a2f751bc55771c628c903494cab95d6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0023-0005",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人诊室是医生与患者直接交流，进行初步检查、初步诊断并完成诊查记录的场所。患者在护士引导或帮助下进入诊室坐定。医生首先进行问诊，然后根据需要，对患者进行体格检查。此房型为医患共用入口型，设置独立等候区，可提供高端及隐私要求高的医疗服务。"
+    },
+    {
+      "id": "0023-0003",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.367,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "1. 单人诊室（独立卫生间）"
+    },
+    {
+      "id": "0023-0007",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.116,
+        0.909,
+        0.504,
+        0.924
+      ],
+      "origin": "source_transcription",
+      "text": "注:本书图内数据单位除有特殊标注外均为毫米（mm）。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2edb0f843b2d004830f2daf51a9d8a86d4aed4bab8743a16ea525a4bb7b501b1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/d60af30e29314d10bf123def97085a4a",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "单人诊室（独立卫生间）建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定单人诊室（独立卫生间）房型的净尺寸、装修、门窗及安全私密等建筑设计要求，供房间详图设计与核查使用。",
+    "applicability": "适用于本书医疗功能房间详图中的“单人诊室（独立卫生间）”房型；该房型为医患共用入口型，设置独立等候区，可提供高端及隐私要求高的医疗服务。表内数值为净尺寸要求。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行（含各分项子行）"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "sub_rows": [
+          {
+            "item": "开间×进深",
+            "value": "4050×5500",
+            "unit": "mm",
+            "raw_text": "开间×进深：4050×5500"
+          },
+          {
+            "item": "面积／高度",
+            "value": "面积：22 m²；高度：不小于2.6 m",
+            "unit": "m²／m",
+            "raw_text": "面积：22 m²， 高度：不小于2.6 m"
+          }
+        ],
+        "merged_cells": "“净尺寸”单元格纵向合并，对应右侧两行规格内容"
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "sub_rows": [
+          {
+            "item": "墙地面",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "item": "顶棚",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "raw_text": "顶棚应采用吸声材料"
+          }
+        ],
+        "merged_cells": "“装修”单元格纵向合并，对应右侧两行规格内容"
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "sub_rows": [
+          {
+            "item": "门窗要求",
+            "value": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+            "unit": null,
+            "raw_text": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要"
+          }
+        ],
+        "merged_cells": null
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "sub_rows": [
+          {
+            "item": "隐私与安全防护",
+            "value": "需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全",
+            "unit": null,
+            "raw_text": "需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全"
+          }
+        ],
+        "merged_cells": null
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深（净尺寸）",
+        "unit": "mm",
+        "basis": "本书图内数据除特殊标注外均为毫米"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度（净高）",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [
+      {
+        "text": "注:本书图内数据单位除有特殊标注外均为毫米（mm）。",
+        "source": "associated_text:0023-0007",
+        "scope": "全书图内数据通用注，非本表专属表注"
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on": null,
+      "note": "本页表格为完整的“建筑要求—规格”表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "单人诊室（独立卫生间）净开间×进深为4050×5500 mm，面积22 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料，兼顾清洁与诊室声学私密。",
+      "门应设置非透视窗并采用U形门把手；窗户设置应保证自然采光和通风需要。",
+      "需设置隔帘保护病患隐私；如设落地窗，应设置安全栏杆保护医患安全。",
+      "表内“应”“需”为约束性表述，设计时须落实；高度为“不小于2.6 m”的下限控制。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“单人诊室（独立卫生间）”房型的建筑要求表：表本身无表题，房型名称来自同单元前页标题。",
+        "evidence_ids": [
+          "0024-0004",
+          "0023-0003"
+        ]
+      },
+      {
+        "statement": "4050×5500 mm 折算约22.3 m²，与表面积22 m² 基本一致，面积应为按净尺寸取整的指标值（推断）。",
+        "evidence_ids": [
+          "0024-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”结合行首“净尺寸”推断指房间净高而非层高（推断）。",
+        "evidence_ids": [
+          "0024-0004"
+        ]
+      },
+      {
+        "statement": "非透视窗、吸声顶棚、隔帘等要求与该房型“隐私要求高的医疗服务”定位相呼应（推断）。",
+        "evidence_ids": [
+          "0024-0004",
+          "0023-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无独立表号与表题，table_title 为依据所属房型标题的归纳命名，非原图标注。",
+        "evidence_ids": [
+          "0024-0004",
+          "0023-0003"
+        ]
+      },
+      {
+        "statement": "表内未列出独立卫生间自身的尺寸与设备配置，无法从本表确认卫生间面积是否计入22 m²。",
+        "evidence_ids": [
+          "0024-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行：开间×进深：4050×5500（单位mm，按全书通用注）。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行：面积：22 m²，高度：不小于2.6 m。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ]
+      },
+      {
+        "statement": "“装修”行第一子行：墙地面材料应便于清扫、擦洗，不污染环境。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行：顶棚应采用吸声材料。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“门窗”行：门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行：需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”左列单元格各纵向合并两行，右侧“规格”分为两条子项。",
+        "evidence_ids": [
+          "0024-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "单人诊室是医生与患者直接交流，进行初步检查、初步诊断并完成诊查记录的场所；患者在护士引导或帮助下进入诊室坐定，医生先问诊，再根据需要进行体格检查。",
+        "evidence_ids": [
+          "0023-0005"
+        ]
+      },
+      {
+        "statement": "此房型为医患共用入口型，设置独立等候区，可提供高端及隐私要求高的医疗服务。",
+        "evidence_ids": [
+          "0023-0005"
+        ]
+      },
+      {
+        "statement": "本书图内数据单位除有特殊标注外均为毫米（mm）。",
+        "evidence_ids": [
+          "0023-0007"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“单人诊室（独立卫生间）”房型的“建筑要求—规格”对照表（表题为依据前页房型标题的归纳，原表无表号）。表分两列，左列为建筑要求类别，右列为规格；“净尺寸”“装修”两类各合并两条子项。净尺寸：开间×进深4050×5500 mm，面积22 m²，高度不小于2.6 m（推断为净高；4050×5500约22.3 m²，与22 m² 为取整关系，属推断）。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗：门应设置非透视窗、U形门把手，窗户设置应保证自然采光和通风的需要。安全私密：需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全。正文说明该房型为医患共用入口型、设独立等候区，适用于高端及隐私要求高的医疗服务，用于医生问诊、初步检查、初步诊断与诊查记录。全书图内数据除特殊标注外单位为毫米。表内未给出独立卫生间尺寸与装备信息，是否计入22 m² 无法确认。"
+  }
+}

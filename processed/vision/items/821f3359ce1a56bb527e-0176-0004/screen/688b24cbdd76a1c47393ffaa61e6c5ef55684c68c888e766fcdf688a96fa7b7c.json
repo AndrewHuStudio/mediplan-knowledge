@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "688b24cbdd76a1c47393ffaa61e6c5ef55684c68c888e766fcdf688a96fa7b7c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:32+00:00",
+  "id": "821f3359ce1a56bb527e-0176-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f6aa52ecaef1187643a1167f",
+      "title": "血气分析实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0176-0004",
+      "page": 176,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0176-0004.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "e3dab8835b260345bb28fb2d6d21b6e3ec1d9bdcdf4ca2037c46af3bfdaf9714"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0176.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "21e13e10c9f56710a77cfdaf212b7b34bc4129450f70203b1cb2f57f773ffc00"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0176-0005",
+      "page": 176,
+      "unit_id": "f6aa52ecaef1187643a1167f",
+      "bbox": [
+        0.228,
+        0.23,
+        0.816,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:血气分析实验室是对血液的酸碱度 $(\\mathrm{pH})$ 、二氧化碳分压 $\\left(\\mathrm{PCO}_2\\right)$ 和氧分压 $\\left(\\mathrm{PO}_2\\right)$ 等相关数据指标进行测定、分析的功能房间。血气分析的最佳标本是动脉血，在医学上常用于判断机体是否存在酸碱平衡失调以及缺氧和缺氧程度等。"
+    },
+    {
+      "id": "0176-0003",
+      "page": 176,
+      "unit_id": "f6aa52ecaef1187643a1167f",
+      "bbox": [
+        0.174,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "75. 血气分析实验室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为空间类别/房间名称编码表头卡，无尺寸、设备或布局等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/ae216ac6404b42199b3b7aafcf08c4d4",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

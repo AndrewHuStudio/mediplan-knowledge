@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "f214d35c494975c0410340059533faa91de0d66c512d2472316c451fcb14a703",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0103-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "8a08c7395325f652bd68389a",
+      "title": "器具准备区域的配置选项",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0103-0001",
+      "page": 103,
+      "bbox": [
+        0.148,
+        0.178,
+        0.788,
+        0.52
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0103-0001.png",
+        "dpi": 216,
+        "width": 1144,
+        "height": 865,
+        "sha256": "19b4376e32511eec7a322fa5f82d8c2d486c3b9ecde172e40819db896b8a0a47"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0103.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "95131c9d42d0d8082255547207cc3c2b58d219b7f725aaf7a99275f50d0929b6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术部无菌走廊、外科医生/麻醉师区位与患者、废弃物处理及中央供应流线的功能拓扑图，含风压系统标注，属核心工艺流线资料，需高清复核细小文字。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

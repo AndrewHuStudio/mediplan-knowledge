@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:10.533686+00:00",
+    "elapsed_s": 27.627,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-c1505ae8-8f26-920d-b5b9-4942ff274686",
+    "usage": {
+      "prompt_tokens": 10112,
+      "total_tokens": 12022,
+      "completion_tokens": 1910,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3033,
+        "text_tokens": 7079
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 642
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611470955790689596e93ae3olR2U46f",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fe1ad02c09de4db98df098bee3b61bc3",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-c1505ae8-8f26-920d-b5b9-4942ff274686\",\"object\":\"chat.completion\",\"created\":1796557633,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: 治疗处置室建筑要求表 — merged cells, key dimensions (3000×4100, 12m², 2.6m), 装修、门窗、安全私密 requirements. A级, enhance (merged, not reviewed).\\n\\nS02: 装备清单 with sizes, merged cells. A级 enhance.\\n\\nS03: 机电要求表 with照度、色温、插座数量、温湿度等指标. A级 enhance.\\n\\nS04: 空间类别/房间编码表头 — 仅房间编码R2040102与分类，信息量小。B? It's a header table giving room code and category — minimal design info. Could be C (publication-like metadata)? It carries room code which is cataloging info, not design. Grade C skip? Or B skip. I'd say C skip: 仅房间编码与类别标识，无尺寸/设备/布局等实质设计信息。Hmm but it's part of信息卡. Policy: 相同房间信息卡若已有完整文字可跳过. The code R2040102 is not in associated text. But low design value. I'll grade B skip? Guidance: C级主要包括普通外观、装饰图、出版信息和缺少实质设计信息的效果图. A header table with room code is basically metadata. I'll use C skip with reason: 表头仅空间类别与房间编码，无尺寸或配置信息。Actually could be B since it identifies功能分类. To be safe, grade B, action skip, reason 编码与分类信息已由正文标题覆盖，无额外设计指标。Hmm, code not covered. Either acceptable. I'll choose C skip for these header tables consistently — they're标识性表头. Let me pick B skip actually... Decide: C skip, reason清晰低价值依据: 仅为房间编码与类别表头，不含尺寸、设备或布局等设计信息。\\n\\nS05: 平面布局图 A enhance.\\n\\nS06: header 装备及环境 — same as S04, C skip.\\n\\nS07: 建筑要求 3000×4100, 12m² — A enhance.\\n\\nS08: 装备清单 with沙发等 — A enhance.\\n\\nS09: 机电要求 — A enhance.\\n\\nS10: header C skip.\\n\\nS11: 平面布局图 A enhance.\\n\\nS12: header C skip.\\n\\nS13: 建筑要求 4600×7000 32m² A enhance.\\n\\nS14: 装备清单 A enhance.\\n\\nS15: 机电 A enhance.\\n\\nS16: header C skip.\\n\\nS17: 平面图 A enhance.\\n\\nS18: header C skip.\\n\\nNote S01's room建筑要求 is part of治疗处置室 whose平面 not included here, fine.\\n\\nAll merged tables not reviewed → enhance.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"治疗处置室建筑要求表给出净尺寸3000×4100、面积12㎡、净高不小于2.6m及装修、门窗、隔帘隐私等设计约束，属关键指标；含合并单元格且未与页面核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单列出治疗床、吊柜操作台等家具设备数量与规格尺寸（如1800×700×600、1400×650×1850），是设备布置依据；合并单元格表格未经核对，需增强提取。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表载明医疗气体、弱电接口、照度300lx/色温3300~5300K、插座8个、温湿度及机械排风等设计指标，属关键约束；复杂合并表头需高清复核。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为信息卡表头，内容为空间类别与房间编码R2040102，不含尺寸、设备或布局等实质设计信息。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"个人心理治疗室平面布局图标注3000×4100、12㎡、门宽900及医患座位、沙发、洗手盆、预留距地300等布置，是核心功能房间详图，需高清提取标注。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅重复房间名称与编码，无设计参数或配置内容。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出3000×4100、12㎡、净高宜不小于2.6m及地面装修、采光通风要求，为房间尺寸与建筑约束依据；合并表格未核对，需增强。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单详列医生座椅、资料柜900×400×1850、单人/三人/催眠沙发及隐藏摄像头等配置与规格，直接支撑家具设备布置；合并单元格需高清复核。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表给出网络接口2个、插座4个、照度与色温显色指标、湿度40~60%、温度20~26℃及自然通风优先等设计约束，需高清提取核对。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"表头仅含空间类别、房间名称与编码R2040103，无尺寸、装备或流线信息。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"早期发展治疗室平面图标注4600×7000、32㎡、门1000，并划分活动区/准备区/讲解区与坐垫环形布置、培训大屏距地1400，体现功能分区与团体治疗流线，需高清提取。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅房间名称与编码，无实质设计数据。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出4600×7000、32㎡、净高宜不小于2.8m及地面装修、采光通风要求，是关键尺寸约束；合并表格需增强复核。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单含讲台、圆凳380、洗手盆500×450×800、储物柜900×400×1850三组及若干坐垫（可席地而坐），支撑多功能培训布置；合并单元格需高清提取。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表列网络接口4个、插座6个、照度300lx、湿度30~60%、温度18~26℃及自然通风优先等指标，属设计约束，需高清复核合并表头。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别与房间编码R2041003表头，不含尺寸、设备或布局信息。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"中医理疗室平面图标注2700×3800、10㎡、门900及治疗床、治疗车、帘轨、洗手盆布置，并注明艾灸需加强排风，是功能房间详图与工艺约束，需高清提取。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页表头，仅重复房间名称与编码，无设计参数。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10112,\"total_tokens\":12022,\"completion_tokens\":1910,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":3033,\"text_tokens\":7079},\"completion_tokens_details\":{\"reasoning_tokens\":642}}}",
+  "prompt_hash": "747c32807f8e3968187dff6787b90ef1ce90a3dea974e7788ef76fd1474b4297",
+  "request_model": "qwen4-max"
+}

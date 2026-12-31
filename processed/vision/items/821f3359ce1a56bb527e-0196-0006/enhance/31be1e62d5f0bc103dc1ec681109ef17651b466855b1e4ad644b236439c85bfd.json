@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "signature": "31be1e62d5f0bc103dc1ec681109ef17651b466855b1e4ad644b236439c85bfd",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:03+00:00",
+  "id": "821f3359ce1a56bb527e-0196-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "title": "推车清洗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0196-0006",
+      "page": 196,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0196-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "007ca7ae8ed3fc776035d6664e7310fe4a15a1a12cdd38853619fac1423d6867"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0196.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "289d8d66b48644f4b65c72b55315154c49bc2624ca99bc385892e0a7e8929f20"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0195-0005",
+      "page": 195,
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "bbox": [
+        0.204,
+        0.231,
+        0.79,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中心供应室推车清洗室是进行污车清洗、消毒处理的场所。室内分为清洗区和干燥区。地面要做好防水防滑，应便于清扫、冲洗，不污染环境。"
+    },
+    {
+      "id": "0195-0003",
+      "page": 195,
+      "unit_id": "14d3ab298407b59cdff4e2c6",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "84. 推车清洗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "41f5b6c6f67419f97899730cfd8e3a53fd0829470e383070ddfe683990d266b3",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/3e6ac9c3c32d4062a8fc8ea37139f035",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "推车清洗室机电要求表（表题未在图面显示，按房间名称归纳）",
+    "table_number": null,
+    "table_purpose": "列出中心供应室推车清洗室的机电（医疗气体、弱电、强电、给排水、暖通）配置项目、数量、规格及备注要求，供房间机电设计与装备配置对照使用。",
+    "applicability": {
+      "room": "推车清洗室（中心供应室内污车清洗、消毒处理房间）",
+      "scope": "catalog",
+      "conditions": "室内分清洗区与干燥区；地面需防水防滑、便于清扫冲洗；本表为图册房间机电要求清单，非规范强制条文原文。"
+    },
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "span": "合并表头，下含两个子列（专业类别列 + 机电项目列）",
+          "merged": true
+        },
+        {
+          "label": "数量",
+          "span": "单列"
+        },
+        {
+          "label": "规格",
+          "span": "单列"
+        },
+        {
+          "label": "备注",
+          "span": "单列"
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "机电要求",
+          "label": "专业类别（医疗气体/弱电/强电/给排水/暖通，纵向合并单元格）"
+        },
+        {
+          "parent": "机电要求",
+          "label": "机电项目（氧气、负压、正压、网络接口等）"
+        }
+      ],
+      "notes": "“暖通”专业下的湿度、温度、净化三行，其“数量”与“规格”两列合并为一个单元格填写数值或“—”。"
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "—",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "水槽"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null,
+        "cell_status": "备注空白"
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "cell_status": "数量与规格列合并，值为30～60；备注空白",
+        "merged_cells": [
+          "数量",
+          "规格"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "需设置机械排风",
+        "merged_cells": [
+          "数量",
+          "规格"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": "应采用一定的消毒方式",
+        "merged_cells": [
+          "数量",
+          "规格"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量（上下水、地漏）",
+        "unit": "未标注（按处/个计）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "图面未见续表标签，表格结构完整（含表头与末行暖通）。"
+    },
+    "design_knowledge": [
+      "推车清洗室不设医疗气体终端：氧气、负压、正压的数量与规格均为“—”。",
+      "弱电按网络接口 RJ45、电话接口 RJ11（或综合布线）配置，电视接口与呼叫接口为“—”。",
+      "照明指标：照度 300 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "电插座规格 220 V、50 Hz，备注为五孔插座；接地项数量与规格为“—”。",
+      "给排水：上下水 1（处），安装混水器，配水槽；地漏 2（个）。",
+      "暖通环境控制：相对湿度 30～60%，温度 18～26℃；备注要求需设置机械排风。",
+      "净化项无具体等级指标（“—”），但备注明确“应采用一定的消毒方式”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（合并表头，下分专业类别列与项目列）、数量、规格、备注。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O)、负压(V)、正压(A) 的数量与规格均填“—”，备注空白。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.7
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口规格 RJ45；电话接口规格 RJ11，备注“或综合布线”；电视接口、呼叫接口规格为“—”；四项数量均为“—”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.76
+        ]
+      },
+      {
+        "statement": "强电—照明行规格栏标注“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，数量为“—”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.755,
+          0.816,
+          0.785
+        ]
+      },
+      {
+        "statement": "强电—电插座行规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格为“—”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.78,
+          0.816,
+          0.815
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量 1，规格“安装混水器”，备注“水槽”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.81,
+          0.816,
+          0.83
+        ]
+      },
+      {
+        "statement": "给排水—地漏行：数量 2，规格“—”，备注空白。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.825,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "暖通—湿度/% 行的数量与规格列合并，值“30～60”；温度/℃ 行合并值“18～26”，备注“需设置机械排风”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.84,
+          0.816,
+          0.87
+        ]
+      },
+      {
+        "statement": "暖通—净化行合并单元格为“—”，备注“应采用一定的消毒方式”。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.24,
+          0.865,
+          0.816,
+          0.885
+        ]
+      },
+      {
+        "statement": "专业类别“医疗气体”“弱电”“强电”“给排水”“暖通”为纵向合并单元格，分别对应 3、4、3、2、3 个项目行。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.28,
+          0.885
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：中心供应室推车清洗室是进行污车清洗、消毒处理的场所；室内分为清洗区和干燥区；地面要做好防水防滑，应便于清扫、冲洗，不污染环境。",
+        "evidence_ids": [
+          "0195-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "上下水 1 处配混水器与水槽，推断服务于清洗区的污车冲洗作业，混水器用于提供可调温冲洗用水。",
+        "evidence_ids": [
+          "0196-0006",
+          "0195-0005"
+        ]
+      },
+      {
+        "statement": "设置 2 个地漏，推断与说明中地面便于清扫、冲洗的要求对应，用于清洗区地面排水（图面未给出地漏定位）。",
+        "evidence_ids": [
+          "0196-0006",
+          "0195-0005"
+        ]
+      },
+      {
+        "statement": "“需设置机械排风”与“应采用一定的消毒方式”推断用于控制污车清洗产生的湿气、气溶胶与污染，属污染控制措施而非洁净等级要求。",
+        "evidence_ids": [
+          "0196-0006",
+          "0195-0005"
+        ]
+      },
+      {
+        "statement": "医疗气体与呼叫、电视接口均为“—”，推断该房间为后勤支持用房，不承担患者诊疗与呼叫功能。",
+        "evidence_ids": [
+          "0196-0006",
+          "0195-0005"
+        ]
+      },
+      {
+        "statement": "本表属图册房间机电配置清单（设计参考指标），非规范强制性条文原文；其中“应”“需”等措辞按原表保留。",
+        "evidence_ids": [
+          "0196-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气项括号内符号图面显示为“0”，按专业惯例应为字母 O（氧气代号），原样保留存疑。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "cell": "医疗气体 / 氧气(O) 项目名"
+      },
+      {
+        "statement": "“数量”列未标注计量单位（处/个/套），上下水 1、地漏 2 的单位无法从图面确认。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "cell": "数量列"
+      },
+      {
+        "statement": "表内“—”未定义含义，可能表示无要求或不适用，无法确认。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "cell": "多处“—”单元格"
+      },
+      {
+        "statement": "图面未显示表题与表编号，table_title 为依据房间名称的归纳，非原文标注。",
+        "evidence_ids": [
+          "0196-0006",
+          "0195-0003"
+        ]
+      },
+      {
+        "statement": "净化项无级别指标，仅要求“一定的消毒方式”，具体消毒方式与净化等级未明确。",
+        "evidence_ids": [
+          "0196-0006"
+        ],
+        "cell": "暖通 / 净化"
+      }
+    ],
+    "semantic_summary": "本表为中心供应室“推车清洗室”（图册编号84）的机电要求清单，四列表头为机电要求（含专业类别与项目两个子列）、数量、规格、备注。医疗气体（氧气O、负压V、正压A）全部为“—”；弱电设网络接口 RJ45、电话接口 RJ11（或综合布线），电视与呼叫接口为“—”；强电照明要求照度 300 lx、色温 3300～5300 K、显色指数不低于 80，电插座 220 V/50 Hz 五孔，接地为“—”；给排水上下水 1 处、安装混水器并配水槽，地漏 2 个；暖通湿度 30～60%、温度 18～26℃（数量与规格列合并），备注需设置机械排风，净化无指标但应采用一定的消毒方式。配套说明指出该房间用于污车清洗消毒，分清洗区与干燥区，地面应防水防滑、便于清扫冲洗且不污染环境。推断：混水器水槽服务于清洗区冲洗，2 个地漏用于地面排水，机械排风与消毒措施用于污染控制；该房间为后勤支持用房，不设医疗气体与呼叫接口。存疑：氧气代号 O/0 字形、数量列单位、“—”的确切含义及表题编号均未在图面明确。"
+  }
+}

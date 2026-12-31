@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "0eefa0153439a630a3b648abf04628dfad2290d4c8e5837bf71cc28e679c3bc7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0141-0018",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0141-0018",
+      "page": 141,
+      "bbox": [
+        0.054,
+        0.404,
+        0.446,
+        0.686
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0141-0018.png",
+        "dpi": 216,
+        "width": 701,
+        "height": 713,
+        "sha256": "85ff302abab16ea3dfba28f9fd8a2ffbc62ca935eb0454490896bbe364182aa6"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0141.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9ef503c92a3c97e0b1862c78e182758b9d8640a9aca935a33699f65bdde0933e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0020",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.053,
+        0.715,
+        0.348,
+        0.751
+      ],
+      "origin": "source_transcription",
+      "text": "科室的真人尺寸模型对精益设计如何结合疗愈环境原理进行了测试实验。"
+    },
+    {
+      "id": "0141-0022",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.36,
+        0.715,
+        0.656,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "的补充。而这些主题组又产生指定区域，如疼痛研究中心、运动中心、设施肿瘤学（与Hoorn的Westfriesgasthuis和Purmerend的Waterlandziekenhuis合作）和心血管中心。医院诊所位于五、六层，阳台则提供患者与外界接触的条件。"
+    },
+    {
+      "id": "0141-0021",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.053,
+        0.757,
+        0.35,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "Zaans医疗中心将患者分为五类:急诊、分诊、门诊、诊断（支持初级护理）以及临床。首层、二层以及三层作为门诊与医技部的预留场地，配有8间手术室，重症监护室、心脏护理、诊断中心、日托中心、实验室、药房以及公共职能用房。医院根据“店中店”（shop-in-shop）原则组织多个主题组，并将其作为这些部门"
+    },
+    {
+      "id": "0141-0014",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.053,
+        0.32,
+        0.12,
+        0.333
+      ],
+      "origin": "source_transcription",
+      "text": "7. 手术室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "室内艺术墙面（帆船线描）特写照片，以装饰艺术品为主，未提供尺寸、设施配置或可复核的设计策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

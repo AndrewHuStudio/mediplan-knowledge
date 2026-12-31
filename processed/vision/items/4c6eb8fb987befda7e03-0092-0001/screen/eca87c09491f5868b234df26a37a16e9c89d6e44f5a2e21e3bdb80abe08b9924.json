@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "eca87c09491f5868b234df26a37a16e9c89d6e44f5a2e21e3bdb80abe08b9924",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0092-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "10ef134bbb78a224be8f019f",
+      "title": "交通与物流",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0092-0001",
+      "page": 92,
+      "bbox": [
+        0.034,
+        0.167,
+        0.325,
+        0.464
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0092-0001.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 751,
+        "sha256": "299056798465279fcb62239af7ea51ffa99e233688b73b17d42d6cfa30b0c289"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0092.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6d5458725de00b92b217a584de0dfc9eb3a03cfe086d620f71eb67b99d2c4a5e"
+      },
+      "captions": [],
+      "footnotes": [
+        "荷兰贝亨奥普佐姆（Bergen op Zoom）的洛文斯堡医院（Ziekenhuis Lievensberg），De Jong Gortemaker Algra事务所设计，2009年。手术室"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0092-0002",
+      "page": 92,
+      "unit_id": "10ef134bbb78a224be8f019f",
+      "bbox": [
+        0.342,
+        0.168,
+        0.941,
+        0.203
+      ],
+      "origin": "source_transcription",
+      "text": "尽管如此，这种模式仍然可以通过使用特殊空间，让无菌器械安全使用。并在无菌密封手推车中运输，同时使用其他容器放置废物和已使用过的医疗设备。"
+    },
+    {
+      "id": "0092-0005",
+      "page": 92,
+      "unit_id": "10ef134bbb78a224be8f019f",
+      "bbox": [
+        0.342,
+        0.379,
+        0.941,
+        0.434
+      ],
+      "origin": "source_transcription",
+      "text": "手术室中的废弃物流线可以与无菌流线分离开来。专用“无菌走廊”将无菌设备带入工作场所，“废物处理走廊”可以运输废物和已使用过的材料。这样选择的结果会产生很大影响:"
+    },
+    {
+      "id": "0092-0003",
+      "page": 92,
+      "unit_id": "10ef134bbb78a224be8f019f",
+      "bbox": [
+        0.372,
+        0.214,
+        0.67,
+        0.228
+      ],
+      "origin": "source_transcription",
+      "text": "所有交通共享一扇门（图例，第88页，A）"
+    },
+    {
+      "id": "0092-0006",
+      "page": 92,
+      "unit_id": "10ef134bbb78a224be8f019f",
+      "bbox": [
+        0.373,
+        0.445,
+        0.653,
+        0.46
+      ],
+      "origin": "source_transcription",
+      "text": "专用废物处理路线（图例，第88页，B）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "手术室实景显示整面送风/照明顶棚与吊塔、麻醉设备沿墙布置，可补充洁净气流与设备布置的构造措施。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

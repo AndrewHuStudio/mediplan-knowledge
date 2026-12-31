@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "5ce94102eee52b3ac526e9a0f7f46e6a7cbab24d32aebca319585b9cd747d626",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0202-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0202-0003",
+      "page": 202,
+      "bbox": [
+        0.34,
+        0.208,
+        0.94,
+        0.34
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0202-0003.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 334,
+        "sha256": "fffc73319e6b762f3d5d4f805c0fcf35cb13875a6f79c18d1ae57ff46bb23a9e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0202.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2870e8190586b3a9e9fdb1b5d06fc32b485b663569caa02548fe9d0d0272d73b"
+      },
+      "captions": [
+        "庭院和内部街道的横剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0202-0014",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.646,
+        0.704,
+        0.942,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "在2009年，C. F. Møller建筑事务所设计的阿克斯胡斯大学医院赢得“改善医疗奖”（Building Better Healthcare Award）。这座获奖建筑的灵感来自20世纪90年代在医疗建筑中流行的几个创新理念:为病人和医护人员提供非正式的空间环境，关注患者而不是医疗过程，而且意识到病人在住院期间不应与外界的日常生活隔绝。建筑师决定不采取消隐建筑体量的设计策略。相反，他们借鉴城市主义理念，通过"
+    },
+    {
+      "id": "0202-0009",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.34,
+        0.717,
+        0.554,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 C. F. Møller Architects"
+    },
+    {
+      "id": "0202-0010",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.341,
+        0.748,
+        0.539,
+        0.761
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Helse Sør-Øst RHF"
+    },
+    {
+      "id": "0202-0011",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.341,
+        0.779,
+        0.457,
+        0.792
+      ],
+      "origin": "source_transcription",
+      "text": "建成时间 2014年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "庭院与内部街道横剖面显示地下层、街道层通高中庭与两侧病房翼的竖向空间关系，是理解内部街道策略的辅助剖面，需高清确认层数与中庭界面。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

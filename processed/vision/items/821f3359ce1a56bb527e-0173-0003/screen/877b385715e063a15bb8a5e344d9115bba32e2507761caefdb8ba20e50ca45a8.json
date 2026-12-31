@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "877b385715e063a15bb8a5e344d9115bba32e2507761caefdb8ba20e50ca45a8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:33+00:00",
+  "id": "821f3359ce1a56bb527e-0173-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "title": "储源室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0173-0003",
+      "page": 173,
+      "bbox": [
+        0.179,
+        0.164,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0173-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 140,
+        "sha256": "8db03c5f41c7e34600e040a9020bee0dc7d8ec4dfbbef2b844490c2f13ed3d43"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0173.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cc7742b3351c5c7124dfb76d115583e1b385ba6cc0ef6ea06f7b6d37903344b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0172-0005",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:储源室是核医学检查或治疗中存储核素药品的房间。医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。"
+    },
+    {
+      "id": "0172-0003",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.175,
+        0.122,
+        0.267,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "73. 储源室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "信息卡表头只有类别、名称与编码，无实质设计数据，同页建筑与装备表已覆盖。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0565375fd52a47c29df90a49378fa792",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

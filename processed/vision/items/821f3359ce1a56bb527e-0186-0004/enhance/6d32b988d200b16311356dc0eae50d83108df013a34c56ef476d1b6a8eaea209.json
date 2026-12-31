@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "signature": "6d32b988d200b16311356dc0eae50d83108df013a34c56ef476d1b6a8eaea209",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:20:40+00:00",
+  "id": "821f3359ce1a56bb527e-0186-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "title": "PI 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0186-0004",
+      "page": 186,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0186-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "d4e12112d6951e3630e5597b1763925fa5b2300b445ce1251497ca395c9fe3f7"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0186.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e63da2c11dfc3d040049f90ca72f53a2be9ff7e09a14e932cbd50150d0c0ad2a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0185-0005",
+      "page": 185,
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "bbox": [
+        0.205,
+        0.231,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:PI制是现代科学技术活动的一种组织形式，它以某个学术带头人为核心，适度配备人力、装备、资金等资源。在这个组织单元中，学术带头人处于至高地位，负有保持单元存在、持续与发展的责任。"
+    },
+    {
+      "id": "0185-0003",
+      "page": 185,
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "bbox": [
+        0.151,
+        0.123,
+        0.259,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "79.PI 实验室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "4f832d259699d9637fc68c332b4e193c889417163c5209886a267a642aa019b8",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/855eaf2a8b2e4281887b20d3e90e6933",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "PI 实验室 建筑要求",
+    "table_number": null,
+    "table_purpose": "规定 PI 实验室功能房间的建筑要求与规格指标，包括净尺寸、装修、门窗及安全私密要求",
+    "applicability": "医疗建筑中的 PI 实验室（编号 79）功能房间设计；PI 制为以学术带头人为核心的科研组织单元",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "左侧类别列"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "右侧内容列"
+      }
+    ],
+    "rows": [
+      {
+        "category": "净尺寸",
+        "merged_category": true,
+        "items": [
+          {
+            "label": "开间×进深",
+            "value": "13000×6000",
+            "unit": "mm（图上未标单位，按惯例推断）",
+            "raw": "开间×进深:13000×6000"
+          },
+          {
+            "label": "面积",
+            "value": "78",
+            "unit": "m²",
+            "raw": "面积:78 m²"
+          },
+          {
+            "label": "高度",
+            "value": "不小于2.6",
+            "unit": "m",
+            "constraint": "不小于",
+            "raw": "高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "category": "装修",
+        "merged_category": true,
+        "items": [
+          {
+            "raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "raw": "顶棚应采用吸声材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "category": "门窗",
+        "merged_category": false,
+        "items": [
+          {
+            "raw": "窗户设置应保证自然采光和通风",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "category": "安全私密",
+        "merged_category": false,
+        "items": [
+          {
+            "raw": "—",
+            "state": "以破折号表示无要求或未列出"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（推断）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为建筑要求部分，未见续表标记；同房间其他信息（如装备清单）可能位于相邻页"
+    },
+    "design_knowledge": [
+      "PI 实验室推荐净尺寸为开间 13000 mm × 进深 6000 mm，面积 78 m²，室内净高不小于 2.6 m",
+      "墙地面材料应便于清扫、擦洗且不污染环境，体现实验室易清洁、防污染要求",
+      "顶棚应采用吸声材料，控制室内噪声",
+      "窗户设置应保证自然采光和通风",
+      "安全私密一栏为“—”，未提出专门要求"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格纵向合并两行）：开间×进深:13000×6000；面积:78 m²，高度:不小于2.6 m",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格纵向合并两行）：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行：窗户设置应保证自然采光和通风",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为“—”",
+        "evidence_ids": [
+          "0186-0004"
+        ],
+        "region": [
+          0.212,
+          0.35,
+          0.816,
+          0.36
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：PI 制是现代科学技术活动的一种组织形式，以某个学术带头人为核心，适度配备人力、装备、资金等资源；学术带头人处于至高地位，负有保持单元存在、持续与发展的责任",
+        "evidence_ids": [
+          "0185-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 13000×6000 的单位推断为 mm，与面积 78 m² 相符（13 m × 6 m = 78 m²），图上未直接标注单位",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "该表为“79. PI 实验室”房间信息卡的建筑要求部分，房间编号 79 来自第 185 页标题",
+        "evidence_ids": [
+          "0185-0003",
+          "0186-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值 13000×6000 未标注单位，mm 为推断",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏“—”含义无法确认，可能表示无要求或不适用",
+        "evidence_ids": [
+          "0186-0004"
+        ]
+      },
+      {
+        "statement": "表格无表号与表题，标题依据关联正文“79. PI 实验室”及左列表头“建筑要求”组合而成",
+        "evidence_ids": [
+          "0185-0003",
+          "0186-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“79. PI 实验室”房间的建筑要求表，采用“建筑要求—规格”两列结构，净尺寸与装修类别为纵向合并单元格。净尺寸要求：开间×进深 13000×6000（单位 mm 为推断，与面积一致），面积 78 m²，高度不小于 2.6 m。装修要求：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗要求：窗户设置应保证自然采光和通风。安全私密栏为“—”，未列具体要求。关联正文说明 PI 制是以学术带头人为核心、配备人力装备资金的科研组织形式，可作为理解该实验室功能定位的背景。该表可用于 PI 实验室的面积、净高、装修与采光通风设计取值参考。"
+  }
+}

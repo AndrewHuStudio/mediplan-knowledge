@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "7819a3b4d13738fa618192247e56bc299b8dbc85c6ae5abc4ea30da6a0d617e5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:00+00:00",
+  "id": "821f3359ce1a56bb527e-0222-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a41273b85f016d544662bb74",
+      "title": "仪器设备库房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0003",
+      "page": 222,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0222-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "4fd781b851baf57c52d254a33ce6cf72aefeaf29e4f91cd7c42b084320c8e69d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0222.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6fad79ead0aa308391a32ad281b18dd2c2c7af7cc65c3c7bb0b112ff6e92267f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0221-0005",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:仪器设备库房是用于医疗设备储存的辅助用房。房间应充分利用立体空间，合理收纳，分类存放，并为满足设备充电需要预留足够插座。房间多设于病房护理单元、ICU护理单元等区域。"
+    },
+    {
+      "id": "0221-0003",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "97. 仪器设备库房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "装备及环境页简单信息卡，仅房间名与编码，图像与转录一致，无额外设计价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9b36785064e048dfa62346d55dd6bcf0",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

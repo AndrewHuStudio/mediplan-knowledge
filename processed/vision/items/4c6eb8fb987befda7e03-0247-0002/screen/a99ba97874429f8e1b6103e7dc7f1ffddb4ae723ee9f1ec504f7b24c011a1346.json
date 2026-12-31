@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a99ba97874429f8e1b6103e7dc7f1ffddb4ae723ee9f1ec504f7b24c011a1346",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0247-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "title": "New QEII Hospital",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0247-0002",
+      "page": 247,
+      "bbox": [
+        0.057,
+        0.406,
+        0.962,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0247-0002.png",
+        "dpi": 216,
+        "width": 1617,
+        "height": 711,
+        "sha256": "7d06a3dfe94a280b565c92eaaee529c3f65b781b3fa9c962197b3b108c8f330e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0247.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ee796b1fc35adc154b6a7d14b446109e2bf059957fe11ed5b5724bef3bf50a29"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0247-0003",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.058,
+        0.717,
+        0.245,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "面倾斜并重新分配的趋势。"
+    },
+    {
+      "id": "0247-0005",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.363,
+        0.717,
+        0.569,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "信息支持）系统之间的不足。"
+    },
+    {
+      "id": "0247-0007",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.669,
+        0.717,
+        0.965,
+        0.876
+      ],
+      "origin": "source_transcription",
+      "text": "单坡屋顶下，倾斜的屋顶覆盖着镀锌铝板，富有节奏。所有外立面都覆盖手工釉面瓷砖，玻璃、木材以及涂料等材料，给人以友好的印象。窗户的可开启扇使用艺术家夏洛特·曼恩（Charlotte Mann）设计的金属网作为保护，从而避免设置安全栏杆。整栋建筑的设计符合高能效标准，并获得了BREEAM的“优秀”评级。"
+    },
+    {
+      "id": "0247-0004",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.055,
+        0.737,
+        0.353,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "尽管医院有内窥镜科，但并不提供外科手术，急救中心和救护车只用于轻症处理。院内没有住院床位，需要进一步治疗的患者将被送往邻近城镇的李斯特医院（Lister Hospital），或者其他更高等级的，专注于高水平治疗的医疗机构。新伊丽莎白二世女王医院作为社区卫生中心这种新型医疗设施模式，以社区为基础，弥补了危机管理（传统医院）和预防保健（提供"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "庭院景观与室内走廊照片，说明庭院围合与视线联系，但相关组织关系已由平面、剖面覆盖，暂不加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

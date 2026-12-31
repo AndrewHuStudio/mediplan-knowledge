@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "1f3c708f38767d4803ad030917227d08777c0c746ab7fd1789cbfae2eb706f8d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0011-0011",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "0ba3e78e07b3d24c7fa085c6",
+      "title": "",
+      "kind": "page_context",
+      "scope": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0011-0011",
+      "page": 11,
+      "bbox": [
+        0.149,
+        0.505,
+        0.782,
+        0.531
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0011-0011.png",
+        "dpi": 216,
+        "width": 1126,
+        "height": 66,
+        "sha256": "5946179375ffea319017cd647be370920c305c959a3642ec574e3d92ab4b3e39"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0011.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f78c13f10c55c09544e38f8c8c9df53a054caeb33e5c7d1714c243a8b64f3e7a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0011-0010",
+      "page": 11,
+      "unit_id": "0ba3e78e07b3d24c7fa085c6",
+      "bbox": [
+        0.149,
+        0.485,
+        0.213,
+        0.5
+      ],
+      "origin": "source_transcription",
+      "text": "成果链:"
+    },
+    {
+      "id": "0011-0012",
+      "page": 11,
+      "unit_id": "0ba3e78e07b3d24c7fa085c6",
+      "bbox": [
+        0.149,
+        0.557,
+        0.472,
+        0.58
+      ],
+      "origin": "source_transcription",
+      "text": "二、医疗工艺设计“八步法”"
+    },
+    {
+      "id": "0011-0009",
+      "page": 11,
+      "unit_id": "0ba3e78e07b3d24c7fa085c6",
+      "bbox": [
+        0.114,
+        0.388,
+        0.888,
+        0.476
+      ],
+      "origin": "source_transcription",
+      "text": "医院工艺条件设计阶段是以技术指标为目标，通过对医疗功能房间内的医疗行为需求的研究，对房间内应具有的各项技术条件提出完整的要求。工艺条件设计需要采用图纸和表格的形式表达，力求清晰完善，使各个专业工程师都能够理解，并按此需求搭建机电系统或其他技术体系，以满足房间内的行为需求。"
+    },
+    {
+      "id": "0011-0013",
+      "page": 11,
+      "unit_id": "0ba3e78e07b3d24c7fa085c6",
+      "bbox": [
+        0.15,
+        0.607,
+        0.35,
+        0.623
+      ],
+      "origin": "source_transcription",
+      "text": "1.\t 整体计划与全程控制"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "八步法成果链流程条，说明设计步骤；文字简单完整可读，跳过。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

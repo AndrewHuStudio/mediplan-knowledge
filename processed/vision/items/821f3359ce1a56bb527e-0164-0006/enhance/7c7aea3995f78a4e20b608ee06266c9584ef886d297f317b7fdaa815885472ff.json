@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "signature": "7c7aea3995f78a4e20b608ee06266c9584ef886d297f317b7fdaa815885472ff",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:16:46+00:00",
+  "id": "821f3359ce1a56bb527e-0164-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "title": "内镜洗消室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0164-0006",
+      "page": 164,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0164-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "b343d542f61e6913e3893e645117b569822c3c9161e147a08b54dba99a8a1fe9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0164.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "d9bc743ecc5f5ee782a6f346b92d0f9d2e6688e5dde1d637fa44bf6f12e005db"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0163-0005",
+      "page": 163,
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "bbox": [
+        0.205,
+        0.231,
+        0.798,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:内镜洗消室是用于内镜清洗消毒的房间，是内镜中心的配套辅助用房。下图为消化内镜清洗室（上、下消化道），室内分为污染区和清洁区，内镜从污染区入口回收，清洗消毒干燥后经清洁区出口送至储镜室。清洗消毒机为成品设备，房间需预留上下水、网络、电源接口。"
+    },
+    {
+      "id": "0163-0003",
+      "page": 163,
+      "unit_id": "b243ad6f184e61506f4cf42d",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "69. 内镜洗消室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "25b7b534685a91f859c2cefb01609eee7ca810ed0ce8dd87ae90630f4a6d33c1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/fce1013a5ebd4df59cff8395191b3c3a",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "内镜洗消室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出内镜洗消室所需的医疗气体、弱电、强电、给排水及暖通等机电配置要求，包括数量、规格和备注说明，用于指导该功能房间的机电设计。",
+    "applicability": "适用于内镜中心配套辅助用房——内镜洗消室（消化内镜清洗室，上、下消化道），室内分污染区与清洁区。",
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "span": "含两级：专业类别（医疗气体/弱电/强电/给排水/暖通）+ 具体项目"
+      },
+      {
+        "level": 1,
+        "name": "数量"
+      },
+      {
+        "level": 1,
+        "name": "规格"
+      },
+      {
+        "level": 1,
+        "name": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "喷洗枪动力，可设备自带"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "11",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "3",
+        "spec": "安装混水器",
+        "remark": "洗手盆、初洗池；清洗设备需供应纯水"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "note": "暖通行的数量与规格列合并，数值30～60位于合并单元格"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "需设置机械排风",
+        "note": "数量与规格列合并"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": "房间设置消毒措施",
+        "note": "数量与规格列合并"
+      }
+    ],
+    "units": [
+      "照度: lx",
+      "色温: K",
+      "电压: V",
+      "频率: Hz",
+      "湿度: %",
+      "温度: ℃",
+      "数量: 个/处（表中未标注单位）"
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为内镜洗消室机电要求表，非跨页续表。"
+    },
+    "design_knowledge": [
+      "内镜洗消室需配置正压(A)1处，作为喷洗枪动力，可由设备自带。",
+      "弱电需网络接口2个(RJ45)，电话接口规格RJ11或采用综合布线。",
+      "照明照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座11个，220 V、50 Hz，五孔。",
+      "上下水3处，安装混水器，用于洗手盆、初洗池，清洗设备需供应纯水；地漏1个。",
+      "暖通湿度30～60%，温度18～26℃，需设置机械排风，房间设置消毒措施。",
+      "氧气、负压、电视接口、呼叫接口、接地等本项目不作配置（—）。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为第69项‘内镜洗消室’房间信息卡的机电要求部分，与163页说明及平面详图配套使用。",
+        "evidence_ids": [
+          "0163-0003",
+          "0163-0005",
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "清洗消毒机为成品设备，房间预留上下水、网络、电源接口与表中上下水3处、网络2个、插座11个的配置相呼应。",
+        "evidence_ids": [
+          "0163-0005",
+          "0164-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表中‘数量’列未注明计量单位，按个/处理解。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行的数量与规格列在图面上合并，数值归入规格列描述。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为内镜洗消室（内镜中心配套辅助用房，分污染区与清洁区）的机电要求表。医疗气体仅设正压(A)1处作喷洗枪动力（可设备自带），氧气、负压不配置；弱电设网络接口2个(RJ45)，电话接口RJ11或综合布线，电视、呼叫接口不配置；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座11个(220 V、50 Hz、五孔)，接地不配置；给排水上下水3处安装混水器（洗手盆、初洗池，清洗设备需供应纯水），地漏1个；暖通湿度30～60%、温度18～26℃，需设置机械排风，房间设置消毒措施。结合163页说明，内镜从污染区入口回收，清洗消毒干燥后经清洁区出口送储镜室，清洗消毒机为成品设备，房间需预留上下水、网络、电源接口（此为正文说明，非图上标注）。",
+    "image_facts": [
+      {
+        "statement": "表头为‘机电要求、数量、规格、备注’四列，机电要求列分专业类别与项目两级。",
+        "evidence_ids": [
+          "0164-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.66
+        ]
+      },
+      {
+        "statement": "医疗气体-正压(A)：数量1，规格—，备注‘喷洗枪动力，可设备自带’。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体-氧气(O)、负压(V)：数量与规格均为—。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "弱电-网络接口：数量2，规格RJ45；电话接口：数量—，规格RJ11，备注‘或综合布线’；电视接口、呼叫接口均为—。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "强电-照明：规格‘照度:300 lx，色温:3300～5300 K，显色指数:不低于80’；电插座：数量11，规格‘220 V，50 Hz’，备注‘五孔’；接地为—。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "给排水-上下水：数量3，规格‘安装混水器’，备注‘洗手盆、初洗池；清洗设备需供应纯水’；地漏：数量1，规格—。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      },
+      {
+        "statement": "暖通-湿度/%：30～60；温度/℃：18～26，备注‘需设置机械排风’；净化：—，备注‘房间设置消毒措施’；该三行数量与规格列合并。",
+        "evidence_ids": [
+          "0164-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "内镜洗消室是用于内镜清洗消毒的房间，是内镜中心的配套辅助用房；下图为消化内镜清洗室（上、下消化道），室内分为污染区和清洁区，内镜从污染区入口回收，清洗消毒干燥后经清洁区出口送至储镜室；清洗消毒机为成品设备，房间需预留上下水、网络、电源接口。",
+        "evidence_ids": [
+          "0163-0005"
+        ]
+      },
+      {
+        "statement": "房间条目编号为‘69. 内镜洗消室’。",
+        "evidence_ids": [
+          "0163-0003"
+        ]
+      }
+    ]
+  }
+}

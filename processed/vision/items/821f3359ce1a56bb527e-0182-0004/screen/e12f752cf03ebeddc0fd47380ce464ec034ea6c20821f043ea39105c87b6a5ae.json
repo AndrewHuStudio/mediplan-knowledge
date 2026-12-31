@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "signature": "e12f752cf03ebeddc0fd47380ce464ec034ea6c20821f043ea39105c87b6a5ae",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:40+00:00",
+  "id": "821f3359ce1a56bb527e-0182-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "title": "PCR 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0182-0004",
+      "page": 182,
+      "bbox": [
+        0.214,
+        0.232,
+        0.816,
+        0.306
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0182-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 184,
+        "sha256": "ae05e2134e4fc544dfabc01360d5f80537f72a4487060fa019b13fcfcd011e76"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0182.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "36bde2df82175b300a226a46f30a2339b3f0d4155f27b77d2610cbd8837dd81a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单续表补充UPS电源、光度仪、紧急喷淋等安全与保障设备配置，属房间装备关键项；合并单元格表未核对，需高清确认数量。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aa3c117c616e4ea5a4f2c76ac9226f0e",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

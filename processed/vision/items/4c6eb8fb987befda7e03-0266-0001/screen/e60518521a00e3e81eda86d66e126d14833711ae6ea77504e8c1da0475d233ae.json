@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "e60518521a00e3e81eda86d66e126d14833711ae6ea77504e8c1da0475d233ae",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0266-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0266-0001",
+      "page": 266,
+      "bbox": [
+        0.039,
+        0.065,
+        0.947,
+        0.677
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0266-0001.png",
+        "dpi": 216,
+        "width": 1623,
+        "height": 1546,
+        "sha256": "f28d027e0a3356a85691e705f159130f54e5e8fc63e2b6f391460e8cfbe4efb9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0266.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a63bc23d3cbd2f484bb2bfc30a9608dae2d72bbf9cdb8d47e7e77efd7c16b3e4"
+      },
+      "captions": [],
+      "footnotes": [
+        "“过程设计”演变而来，这种方法结合了多学科的工作方式，其中包括了癌症康复的患者和专家。"
+      ]
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "照片拼贴含康复空间、大厅与天窗采光，图注已转录且信息为氛围性，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

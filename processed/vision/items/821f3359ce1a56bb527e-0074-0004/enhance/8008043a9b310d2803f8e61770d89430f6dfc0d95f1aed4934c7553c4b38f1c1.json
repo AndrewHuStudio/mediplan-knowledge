@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "signature": "8008043a9b310d2803f8e61770d89430f6dfc0d95f1aed4934c7553c4b38f1c1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:59:48+00:00",
+  "id": "821f3359ce1a56bb527e-0074-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "title": "结构化教室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0074-0004",
+      "page": 74,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0074-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "d5cf4021acf9ee9fb8fe6e17c2c1e7a12a45e3bdb275c5e52a30b9814a3ab47f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0074.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "539c7cf9911b466340e5e388bb31e3676440a028da83438cbf5ba896efd7f682"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0073-0005",
+      "page": 73,
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结构化教学法(TEACCH)，即“孤独症和相关交流障碍儿童的治疗和教育”，是针对孤独症和相关交流障碍儿童的一套教育和训练方法。指导者安排有组织、有系统的学习环境，并尽量利用视觉提示，通过个别化学习计划，帮助自闭症儿童建立良好的行为习惯，培养他们独立生活的能力，以便融入集体和社会。"
+    },
+    {
+      "id": "0073-0003",
+      "page": 73,
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "26. 结构化教室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "4ebc0e58df29b4e023ae804dec4e62d57c546f1935ca8e4de34239bbaf4c7836",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/2385f81b252d4f33a63bb163a0ac3ca2",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "结构化教室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "规定结构化教室的净尺寸、面积、高度及装修等建筑要求，作为该功能房间的建筑设计与装修依据。",
+    "applicability": {
+      "room": "结构化教室",
+      "scope": "catalog",
+      "conditions": "适用于采用结构化教学法（TEACCH）的孤独症及相关交流障碍儿童教育训练用房；表内要求针对该房间的建筑专业（净尺寸、装修、门窗、安全私密）。",
+      "source_section": "26. 结构化教室（见正文 0073-0003）"
+    },
+    "headers": {
+      "structure": "两列表格：左列为要求类别，右列为“规格”；左列“净尺寸”“装修”各纵向合并覆盖两行内容。",
+      "columns": [
+        {
+          "label": "建筑要求",
+          "level": 1
+        },
+        {
+          "label": "规格",
+          "level": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "净尺寸",
+          "span_rows": 2
+        },
+        {
+          "cell": "装修",
+          "span_rows": 2
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "净尺寸",
+        "items": [
+          {
+            "parameter": "开间×进深",
+            "value": "8000×6500",
+            "unit": null,
+            "unit_note": "图中未标注单位，推断为mm"
+          },
+          {
+            "parameter": "面积",
+            "value": "53",
+            "unit": "m²"
+          },
+          {
+            "parameter": "高度",
+            "value": "不小于2.6",
+            "unit": "m",
+            "constraint": "不小于（下限要求）"
+          }
+        ]
+      },
+      {
+        "category": "装修",
+        "items": [
+          {
+            "parameter": "墙地面材料",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "parameter": "顶棚",
+            "value": "顶棚应采用吸声材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "category": "门窗",
+        "items": [
+          {
+            "parameter": "门窗",
+            "value": "—",
+            "note": "原表为破折号，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "category": "安全私密",
+        "items": [
+          {
+            "parameter": "安全私密",
+            "value": "—",
+            "note": "原表为破折号，未给出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "未标注（推断为mm）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "notes": null
+    },
+    "design_knowledge": [
+      "结构化教室推荐净尺寸为开间8000×进深6500（单位推断为mm），面积53 m²，室内高度不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境，体现易清洁、低污染的装修原则。",
+      "顶棚应采用吸声材料，控制室内声学环境，适应孤独症儿童对声环境敏感的训练需求（后者为推断）。",
+      "门窗与安全私密两项在本表中未列出具体要求（原表为“—”）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行：开间×进深：8000×6500，图中未标注单位。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行：面积：53 m²，高度：不小于2.6 m。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ]
+      },
+      {
+        "statement": "“装修”行第一子行：墙地面材料应便于清扫、擦洗，不污染环境。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行：顶棚应采用吸声材料。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”单元格各纵向合并，对应右侧两行规格内容。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.32,
+          0.34
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：结构化教学法（TEACCH），即“孤独症和相关交流障碍儿童的治疗和教育”，是针对孤独症和相关交流障碍儿童的一套教育和训练方法；指导者安排有组织、有系统的学习环境，并尽量利用视觉提示，通过个别化学习计划，帮助自闭症儿童建立良好的行为习惯，培养独立生活能力，以便融入集体和社会。",
+        "evidence_ids": [
+          "0073-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“结构化教室”的建筑要求表：表名依据正文节标题“26. 结构化教室”及房间条目归属确定，图面本身未印表题。",
+        "evidence_ids": [
+          "0073-0003",
+          "0074-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深8000×6500的单位推断为mm（即8.0 m×6.5 m），与面积53 m²量级相符；图中未直接标注该单位。",
+        "evidence_ids": [
+          "0074-0004"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的要求与孤独症儿童训练需要安静、低噪声干扰的环境相适应，此为结合TEACCH说明的专业解释，非表内原文。",
+        "evidence_ids": [
+          "0074-0004",
+          "0073-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值8000×6500未在图中标注单位，mm为推断值。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "cell": "净尺寸—开间×进深"
+      },
+      {
+        "statement": "按8.0 m×6.5 m计算净面积约为52 m²，与表列53 m²存在约1 m²差异，原文未解释（可能为取整或计入其他部分），照录原值53 m²。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "cell": "净尺寸—面积"
+      },
+      {
+        "statement": "“门窗”“安全私密”两项规格为“—”，无法确认是表示无特殊要求还是内容留待其他章节，按原样记录。",
+        "evidence_ids": [
+          "0074-0004"
+        ],
+        "cell": "门窗；安全私密"
+      }
+    ],
+    "semantic_summary": "本表为医疗/康复教育建筑中“结构化教室”（第26项，用于孤独症及相关交流障碍儿童的TEACCH结构化教学）的建筑要求表。表分“建筑要求”与“规格”两列：净尺寸要求开间×进深8000×6500（单位推断为mm），面积53 m²，高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗与安全私密两项原表为“—”，未给出具体要求。正文说明TEACCH通过有组织的学习环境和视觉提示帮助自闭症儿童建立行为习惯并融入社会。推断内容：尺寸单位为mm、吸声顶棚与降低噪声干扰的训练需求相关；表列面积53 m²与尺寸乘积约52 m²略有差异，均照录原值。"
+  }
+}

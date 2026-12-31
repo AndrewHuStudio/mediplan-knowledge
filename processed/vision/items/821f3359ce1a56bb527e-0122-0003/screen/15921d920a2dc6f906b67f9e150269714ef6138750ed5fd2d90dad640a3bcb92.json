@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "15921d920a2dc6f906b67f9e150269714ef6138750ed5fd2d90dad640a3bcb92",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:58+00:00",
+  "id": "821f3359ce1a56bb527e-0122-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "title": "眼科配镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0122-0003",
+      "page": 122,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0122-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "96c71212fb1dc0f098b034a3866c443482fcfcda25a580e983b8bc8dc1340c58"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0122.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9cadd5491a1034c51011370a3ae173bbb637f293d48c78195d8e55d2cdaa2f22"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0121-0005",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.204,
+        0.231,
+        0.706,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。"
+    },
+    {
+      "id": "0121-0003",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "50. 眼科配镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "与S10重复的页眉标识表（装备及环境），无实质设计内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/6fae69292fa347899d3725dfb41b7d50",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

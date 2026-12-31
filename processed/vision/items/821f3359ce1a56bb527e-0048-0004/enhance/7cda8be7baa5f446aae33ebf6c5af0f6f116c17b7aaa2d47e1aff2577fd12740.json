@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "signature": "7cda8be7baa5f446aae33ebf6c5af0f6f116c17b7aaa2d47e1aff2577fd12740",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:54:54+00:00",
+  "id": "821f3359ce1a56bb527e-0048-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "title": "儿童智力筛查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0048-0004",
+      "page": 48,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0048-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "972185928df89589f612fc2a49f1022bc4ce43862c8652dfd72dcf98292e4e36"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0048.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b75cfcde351a50c1e19fc6c6ef6e0a0ce33fe860860947caa6b8219d3bb35977"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0047-0005",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童智力筛查，也称为智力残疾筛查，包含交流能力、运动能力、语言能力、精细动作能力等测试。使用标准化发育筛查量表，包括小儿智能发育筛查量表（DDST）或0～6岁儿童发育筛查量表（DST）、盖塞尔（Gesell）发展诊断量表等工具。房间内应设置测查桌子、椅子、测查床、小楼梯、测试设备等，环境需相对安静，四壁不进行过度装饰，避免分散儿童注意力。"
+    },
+    {
+      "id": "0047-0003",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "13. 儿童智力筛查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ab8992d0a5fb7bebf1af95248e7c51d3c98894b80df3f339d37aa6f0e45af8f1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a1dcdca1fd454576b549c1f5e1ed9373",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童智力筛查室建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定儿童智力筛查室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中儿童智力筛查室（智力残疾筛查，含交流、运动、语言、精细动作等能力测试）的单体功能房间设计；表中数值为该房间的建筑要求规格。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，表头行",
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，表头行",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_cell_span": "左侧“净尺寸”单元格纵向合并2行",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "开间×进深:2700×4500",
+            "value_parsed": {
+              "开间": 2700,
+              "进深": 4500
+            },
+            "unit": "mm（图中未标注单位，按建筑净尺寸惯例推断）",
+            "qualifier": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "category_cell_span": "与上一行合并",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "面积:13 m²，高度:不小于2.6 m",
+            "value_parsed": {
+              "面积": 13,
+              "高度": "不小于2.6"
+            },
+            "unit": "面积 m²；高度 m",
+            "qualifier": "高度为下限值“不小于”"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "装修",
+        "category_cell_span": "左侧“装修”单元格纵向合并2行",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "value_parsed": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "装修",
+        "category_cell_span": "与上一行合并",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "顶棚应采用吸声材料",
+            "value_parsed": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "category": "门窗",
+        "category_cell_span": "单行",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+            "value_parsed": null,
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "category": "安全私密",
+        "category_cell_span": "单行",
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "需相对安静、避免噪声影响",
+            "value_parsed": null,
+            "unit": null,
+            "qualifier": "需"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm",
+        "note": "原表未书写单位，按净尺寸数值量级推断为毫米"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "note": "原表明确标注"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "note": "原表明确标注"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整的“建筑要求”部分，未见续表标签"
+    },
+    "design_knowledge": [
+      "儿童智力筛查室净开间×进深为2700×4500，面积13 m²，净高不小于2.6 m，属小型单人测查房间尺度。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料，以配合筛查测试所需的安静环境。",
+      "门应设非透视窗与U形门把手；窗户设置应保证自然采光和通风需要。",
+      "安全私密要求为相对安静、避免噪声影响，与正文“环境需相对安静、四壁不进行过度装饰”一致。",
+      "房间内应配置测查桌子、椅子、测查床、小楼梯及测试设备（见正文说明），家具布置需与2700×4500的净空间相匹配。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“开间×进深:2700×4500”未注单位，按医疗建筑净尺寸表述惯例推断为毫米（2.7 m×4.5 m）。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "2.7 m×4.5 m 计算面积为12.15 m²，表中标注13 m²，推断为向上取整或按含墙体轴线的建筑面积计，设计取值应以表面标注13 m²为准。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "顶棚吸声、墙地面易清洁与“相对安静、避免噪声影响”共同指向该房间应布置在医疗街或候诊区之外的低噪声区段。",
+        "evidence_ids": [
+          "0048-0004",
+          "0047-0005"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "门设非透视窗推断用于保护被测儿童隐私并减少外部视线干扰；U形门把手便于儿童及陪同家长开启。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2700×4500”单元格未标注长度单位，mm为推断值。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "标注面积13 m²与净尺寸乘积12.15 m²不完全一致，无法确认面积计算口径（净面积或含墙面积）。",
+        "cell": "净尺寸 / 面积",
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "表格自身未见表题与表号，房间名称依据同单元正文标题“13. 儿童智力筛查室”确定。",
+        "cell": "表头以外区域",
+        "evidence_ids": [
+          "0048-0004",
+          "0047-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头左列为“建筑要求”，右列为“规格”。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格纵向合并两行）规格为“开间×进深:2700×4500”，原表未注长度单位。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二行规格为“面积:13 m²，高度:不小于2.6 m”，高度为下限约束。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格纵向合并两行）第一条规格为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”第二条规格为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要”。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.332,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需相对安静、避免噪声影响”。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "region": [
+          0.212,
+          0.342,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文标题为“13. 儿童智力筛查室”，据此确定本表所属功能房间。",
+        "evidence_ids": [
+          "0047-0003"
+        ]
+      },
+      {
+        "statement": "儿童智力筛查也称智力残疾筛查，包含交流能力、运动能力、语言能力、精细动作能力等测试，使用DDST、0～6岁儿童发育筛查量表（DST）、盖塞尔（Gesell）发展诊断量表等标准化工具。",
+        "evidence_ids": [
+          "0047-0005"
+        ]
+      },
+      {
+        "statement": "房间内应设置测查桌子、椅子、测查床、小楼梯、测试设备等；环境需相对安静，四壁不进行过度装饰，避免分散儿童注意力。",
+        "evidence_ids": [
+          "0047-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“儿童智力筛查室”的建筑要求规格表（第48页），采用“建筑要求—规格”两列结构，净尺寸与装修各为纵向合并的两行。净尺寸要求开间×进深2700×4500（单位未标，推断为mm），面积13 m²，高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗要求门应设置非透视窗、U形门把手，窗户设置应保证自然采光和通风的需要；安全私密要求需相对安静、避免噪声影响。结合同单元正文，该房间用于DDST、DST、Gesell等标准化发育筛查，应配置测查桌子、椅子、测查床、小楼梯及测试设备，四壁不作过度装饰。推断内容：尺寸单位为毫米；13 m²与2.7×4.5=12.15 m²的差值可能源于取整或计算口径；房间宜置于低噪声区段，非透视窗用于保护儿童隐私。表中无表号与表注，亦无跨页续表。"
+  }
+}

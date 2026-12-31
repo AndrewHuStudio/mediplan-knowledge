@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "status": "processed",
+  "built_at": "2026-12-06T09:13:03+00:00",
+  "build_signature": "ed2b37d7895c0a2206562fa088bef14e705d54e41203a817d52dbc20a88c984c",
+  "source": {
+    "document_id": "f2dfdcb76cacf8cd58e9",
+    "relative_path": "guidelines/民用建筑通用规范.pdf",
+    "sha256": "048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557",
+    "pages": 24,
+    "size": 3533794,
+    "profile": "clause",
+    "tier": "standard",
+    "pdf_metadata": {
+      "format": "PDF 1.5",
+      "title": "<33383336322047422035355858582D3230325820C3F1D3C3BDA8D6FECDA8D3C3B9E6B7B620B2F0B7D6B0E62E706466>",
+      "author": "Administrator",
+      "subject": "",
+      "keywords": "",
+      "creator": "PScript5.dll Version 5.2.2",
+      "producer": "Acrobat Distiller 9.0.0 (Windows)",
+      "creationDate": "D:20220725110456+08'00'",
+      "modDate": "D:20261206150210+08'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "edition": {
+    "label": null,
+    "effective_from": null,
+    "status": "source_identity_only",
+    "revision_notice": null,
+    "primary_source": null,
+    "body_pages": null,
+    "commentary_pages": null,
+    "native_evidence": {
+      "1": "",
+      "2": "",
+      "3": ""
+    },
+    "reported_identifiers": {}
+  },
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "backends": {
+    "small_model": "onnx",
+    "vlm": "llama-cpp",
+    "weights": "local"
+  },
+  "evidence_renderer": {
+    "name": "PyMuPDF",
+    "version": "2.1"
+  },
+  "source_snapshot": "metadata/cache/sources/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/source.pdf",
+  "products": {
+    "chunks": "chunks/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/units.jsonl",
+    "tables": "tables/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/tables.jsonl",
+    "markdown": "markdown/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/mineru.md",
+    "page_evidence": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/pages.jsonl",
+    "quality": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/quality.json",
+    "assets": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/ed2b37d7895c-68c5449afa16/assets.json"
+  },
+  "quality": {
+    "passed": true,
+    "pages_expected": 24,
+    "pages_parsed": 24,
+    "pages_with_evidence": 24,
+    "pages_with_blocks": 24,
+    "blocks": 297,
+    "units_by_kind": {
+      "page_context": 24,
+      "clause": 142
+    },
+    "visual_blocks": {
+      "table": 2
+    },
+    "room_codes_from_index": 0,
+    "room_code_status_counts": {},
+    "visually_reviewed_recoveries": [],
+    "review_counts": {},
+    "blocking": []
+  }
+}

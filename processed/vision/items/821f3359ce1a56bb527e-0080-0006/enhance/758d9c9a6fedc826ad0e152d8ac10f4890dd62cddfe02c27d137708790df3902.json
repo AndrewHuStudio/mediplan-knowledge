@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "signature": "758d9c9a6fedc826ad0e152d8ac10f4890dd62cddfe02c27d137708790df3902",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:02+00:00",
+  "id": "821f3359ce1a56bb527e-0080-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "title": "小型哺乳室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0080-0006",
+      "page": 80,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0080-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "ad67bd6a57f2f991f6626b8a73beb934820f19840c272cb7636312a1975f818a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0080.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7407661602b8884d687e2ace3afffa1dcf2c385bbca3e1f3450e1f6df11e2b7e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0079-0005",
+      "page": 79,
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:哺乳室是为母亲给婴儿哺乳、换尿布及临时休息提供的房间。相对较安静，布置温馨。应遵循以人为本的原则，色彩设计应与环境协调，宜采用温馨柔和的色彩。哺乳室应设置哺乳区、婴儿护理区，多人间宜单独设置哺乳小间。"
+    },
+    {
+      "id": "0079-0003",
+      "page": 79,
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "29. 小型哺乳室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f98f4ca3037c0b7e2a62c060be59b094945cb87f725822178c8f4fdc38805381",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ed4aa38bc5e6472590e14c7d1724db89",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "列出小型哺乳室的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括数量、规格与备注，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": "适用于医疗建筑中的小型哺乳室（依据所属单元标题与房间说明）。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "span_columns": 2,
+          "note": "该表头下分为专业类别列与具体项目列"
+        },
+        {
+          "label": "数量",
+          "span_columns": 1
+        },
+        {
+          "label": "规格",
+          "span_columns": 1
+        },
+        {
+          "label": "备注",
+          "span_columns": 1
+        }
+      ],
+      "level_2": [
+        {
+          "parent": "机电要求",
+          "label": "专业类别（医疗气体/弱电/强电/给排水/暖通，纵向合并单元格）"
+        },
+        {
+          "parent": "机电要求",
+          "label": "具体机电项目"
+        }
+      ],
+      "column_order": [
+        "专业类别",
+        "机电项目",
+        "数量",
+        "规格",
+        "备注"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "category_rowspan": 3,
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "category_rowspan": 4,
+        "item": "网络接口",
+        "quantity": "—",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "category_rowspan": 3,
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_merge": "规格与备注两列合并为一格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "2",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "category_rowspan": 2,
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "category_rowspan": 3,
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "cell_merge": "数值“30～60”横跨数量与规格两列"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风",
+        "cell_merge": "数值横跨数量与规格两列"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "新风量满足要求（有外窗，过渡季可采用自然通风）",
+        "remark": null,
+        "cell_merge": "内容横跨数量、规格、备注三列"
+      }
+    ],
+    "units": {
+      "数量": "个/处（表中未标注单位，仅给出数字）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "页面未见续表标签；表格底部“净化”行后是否仍有后续行无法从本图确认。"
+    },
+    "design_knowledge": [
+      "小型哺乳室不配置医疗气体（氧气、负压、正压均为“—”）。",
+      "弱电设置网络接口（RJ45）、电话接口（RJ11，或综合布线）、电视接口，并设呼叫接口1个。",
+      "照明照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "设五孔电插座2个，220 V、50 Hz；接地项为“—”。",
+      "设上下水1处，安装混水器，用于洗手盆；不设地漏。",
+      "室内湿度30～60%，温度冬季20～24℃、夏季23～26℃，采用机械排风。",
+      "净化要求为新风量满足要求，有外窗时过渡季可采用自然通风。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求（占两列）| 数量 | 规格 | 备注”，左侧机电要求下按医疗气体、弱电、强电、给排水、暖通纵向合并分类。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.65
+        ]
+      },
+      {
+        "statement": "医疗气体三行（氧气(O)、负压(V)、正压(A)）的数量与规格均为“—”，备注为空。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ]
+      },
+      {
+        "statement": "弱电：网络接口规格RJ45、数量“—”；电话接口规格RJ11、数量“—”、备注“或综合布线”；电视接口数量与规格“—”；呼叫接口数量1、规格“—”。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.685,
+          0.816,
+          0.755
+        ]
+      },
+      {
+        "statement": "强电照明行规格与备注合并，内容为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，数量为“—”。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.775
+        ]
+      },
+      {
+        "statement": "电插座数量2，规格“220 V，50 Hz”，备注“五孔”；接地数量与规格均为“—”。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "给排水：上下水数量1，规格“安装混水器”，备注“洗手盆”；地漏数量与规格均为“—”。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "暖通：湿度/%行数值“30～60”横跨数量与规格列；温度/℃行“冬季:20～24；夏季:23～26”，备注“机械排风”；净化行合并内容为“新风量满足要求（有外窗，过渡季可采用自然通风）”。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:哺乳室是为母亲给婴儿哺乳、换尿布及临时休息提供的房间。相对较安静，布置温馨。应遵循以人为本的原则，色彩设计应与环境协调，宜采用温馨柔和的色彩。哺乳室应设置哺乳区、婴儿护理区，多人间宜单独设置哺乳小间。",
+        "evidence_ids": [
+          "0079-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“29. 小型哺乳室”的机电要求/装备配置表，图面未显示表题，依据所属单元与相邻页房间标题判断。",
+        "evidence_ids": [
+          "0079-0003",
+          "0080-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”推断表示该项不设置或无要求（如医疗气体、地漏、电视接口等），而非数据缺失。",
+        "evidence_ids": [
+          "0080-0006"
+        ]
+      },
+      {
+        "statement": "上下水1处对应洗手盆，结合正文婴儿护理需求，推断用于哺乳前后清洁及护理操作。",
+        "evidence_ids": [
+          "0080-0006",
+          "0079-0005"
+        ]
+      },
+      {
+        "statement": "色温3300～5300 K的宽范围与正文“宜采用温馨柔和的色彩”相呼应，推断照明设计兼顾温馨氛围与护理辨识需求。",
+        "evidence_ids": [
+          "0080-0006",
+          "0079-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未见表格名称与编号，无法确认原书表题。",
+        "evidence_ids": [
+          "0080-0006"
+        ]
+      },
+      {
+        "statement": "“净化”行位于图像底边，其后是否还有续行或被裁切内容无法确认。",
+        "evidence_ids": [
+          "0080-0006"
+        ],
+        "region": [
+          0.212,
+          0.835,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "“数量”列未标注计量单位，1、2等数字的单位（个/处）为推断。",
+        "evidence_ids": [
+          "0080-0006"
+        ]
+      },
+      {
+        "statement": "备注列多处为空白，无法区分是“无备注”还是排版留白。",
+        "evidence_ids": [
+          "0080-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为小型哺乳室（第29项功能房间，表题系依据相邻页标题推断）的机电要求表，表头为机电要求（分专业类别与项目两列）、数量、规格、备注。医疗气体（氧气O、负压V、正压A）均不设置（“—”，推断为无要求）。弱电设网络接口RJ45、电话接口RJ11（备注“或综合布线”）、电视接口（—）及呼叫接口1个。强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80；五孔电插座2个（220 V、50 Hz）；接地为“—”。给排水设上下水1处，安装混水器，供洗手盆使用；不设地漏。暖通要求相对湿度30～60%，温度冬季20～24℃、夏季23～26℃，采用机械排风；净化要求新风量满足要求，有外窗时过渡季可采用自然通风。关联正文规定哺乳室应设置哺乳区与婴儿护理区，多人间宜单独设置哺乳小间，色彩宜温馨柔和。表格底部是否有续行无法确认。"
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "schema_version": 1,
+  "signature": "42c2a4aa4e38d64a2232a021368ceae63150ec683ea484b4ddae498350e5e7bc",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:42+00:00",
+  "id": "821f3359ce1a56bb527e-0090-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "title": "接婴室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0090-0005",
+      "page": 90,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0090-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 546,
+        "sha256": "6a703dbd6c3aa98cb8044f5022ee22a7ec90ab5f2fab21b8996ac2f8a49541b8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0090.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bd2f6351f18e537f9af6a6350c3bffecdc58324698d881455d3bd5a2bb34d5b3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0089-0005",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.204,
+        0.231,
+        0.799,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。房间内需设置患儿保温设备、监控及拾音设备。"
+    },
+    {
+      "id": "0089-0003",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.151,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "34. 接婴室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "13a563c25e86226daf27c7919c104eb276534c648fcc6fe2218b1cb73031d113",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/913bdc4049e44935b7032932bc47ee61",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "接婴室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出医疗功能房间“接婴室”所需家具与设备的名称、数量、规格尺寸及配置备注，作为房间装备配置与采购、设计布置的依据。",
+    "applicability": {
+      "room": "接婴室",
+      "scope": "新生儿病房及NICU重症监护室的患儿接收房间（据同单元说明文字）",
+      "conditions": [
+        "表中多项规格标注“尺寸根据产品型号”，实际尺寸随选定产品调整",
+        "洗手盆备注中的镜子标注为“（可选）”"
+      ]
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "装备清单",
+              "colspan": 2,
+              "note": "表头“装备清单”横跨左侧类别列与名称列"
+            },
+            {
+              "label": "数量",
+              "colspan": 1
+            },
+            {
+              "label": "规格",
+              "colspan": 1
+            },
+            {
+              "label": "备注",
+              "colspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "label": "（类别列，无表头文字）",
+              "values": [
+                "家具",
+                "设备"
+              ],
+              "merged": true
+            },
+            {
+              "label": "（装备名称列，无表头文字）"
+            },
+            {
+              "label": "数量"
+            },
+            {
+              "label": "规格"
+            },
+            {
+              "label": "备注"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "类别",
+          "value": "家具",
+          "row_span": 9,
+          "note": "含4条有内容行与5条空白行"
+        },
+        {
+          "column": "类别",
+          "value": "设备",
+          "row_span": 4,
+          "note": "含3条有内容行与1条空白行"
+        },
+        {
+          "column": "装备清单（表头）",
+          "col_span": 2
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": 3,
+        "spec": "700×1200",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": 2,
+        "spec": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": 1,
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": 1,
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      },
+      {
+        "category": "设备",
+        "item": "摄像监控头",
+        "quantity": 3,
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": 1,
+        "spec": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "医疗带",
+        "quantity": 1,
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行"
+      }
+    ],
+    "units": {
+      "quantity": "件/个（表中未标注单位，按数量计）",
+      "spec": "表内未标注单位；数值形式为长×宽（×高），家具设备规格通常为mm（推断）",
+      "note": "垃圾桶规格“300”备注为“直径”"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本表为完整单页表格，未见续表标签"
+    },
+    "design_knowledge": [
+      "接婴室家具基本配置：诊桌3张、座椅2把、洗手盆1个、垃圾桶1个。",
+      "接婴室设备基本配置：摄像监控头3个、工作站1套、医疗带1条。",
+      "座椅要求带靠背、可升降、可移动，适应医患交接与询问时的坐姿变化。",
+      "洗手盆需配套防水板、纸巾盒、洗手液，镜子为可选项，体现接收房间的洁手与感控配置。",
+      "工作站为集成配置，包括显示器、主机、打印机，用于患儿信息登记与查询。",
+      "诊桌、摄像监控头、医疗带的规格均标注“尺寸根据产品型号”，属随产品选型确定的可变项。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头由左至右为“装备清单”“数量”“规格”“备注”，其中“装备清单”横跨类别列与名称列两列。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "左侧类别列合并单元格分为“家具”与“设备”两组。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.3,
+          0.582
+        ]
+      },
+      {
+        "statement": "家具行：诊桌，数量3，规格700×1200，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.375,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具行：座椅，数量2，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.398,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.42,
+          0.816,
+          0.44
+        ]
+      },
+      {
+        "statement": "家具行：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.44,
+          0.816,
+          0.46
+        ]
+      },
+      {
+        "statement": "设备行：摄像监控头，数量3，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.52,
+          0.816,
+          0.545
+        ]
+      },
+      {
+        "statement": "设备行：工作站，数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.545,
+          0.816,
+          0.565
+        ]
+      },
+      {
+        "statement": "设备行：医疗带，数量1，规格栏为“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.565,
+          0.816,
+          0.582
+        ]
+      },
+      {
+        "statement": "家具组内含5行空白行、设备组末尾含1行空白行，均无任何填写内容。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.28,
+          0.46,
+          0.816,
+          0.52
+        ]
+      },
+      {
+        "statement": "表格未标注规格尺寸单位，也未标注房间面积指标。",
+        "evidence_ids": [
+          "0090-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.582
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。",
+        "evidence_ids": [
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "房间内需设置患儿保温设备、监控及拾音设备。",
+        "evidence_ids": [
+          "0089-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值（如700×1200、500×450×800、600×500×950）的单位推断为毫米(mm)，符合家具设备规格惯例；表内未明确标注。",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      },
+      {
+        "statement": "三维规格按长×宽×高解读，如洗手盆500×450×800中800推断为台面高度。",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      },
+      {
+        "statement": "表中“摄像监控头3个”与说明中“需设置监控及拾音设备”的监控要求相对应，推断摄像监控头承担交接过程的影像记录功能。",
+        "evidence_ids": [
+          "0090-0005",
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "诊桌3张、座椅2把的配置推断用于医生与患儿家属面对面交接、询问信息的布置方式，具体布局需结合平面图确认。",
+        "evidence_ids": [
+          "0090-0005",
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "本表属设计图集推荐性装备配置清单（经验指标），非强制性规范条文。",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格栏单位未在表中标注，mm为推断值。",
+        "cell": "规格列全部单元格",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      },
+      {
+        "statement": "说明文字要求设置“患儿保温设备”和“拾音设备”，但本装备清单未列出对应条目，属图文覆盖范围差异，无法确认其是否另表列出。",
+        "cell": "设备组",
+        "evidence_ids": [
+          "0090-0005",
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "家具组5行、设备组1行空白行的用途不明，可能为预留增补项，无法确认。",
+        "cell": "家具组第5—9行、设备组第4行",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      },
+      {
+        "statement": "“医疗带”的具体型式（气体终端配置等）未在表中说明。",
+        "cell": "设备—医疗带—规格",
+        "evidence_ids": [
+          "0090-0005"
+        ]
+      },
+      {
+        "statement": "表格自身无表题与编号，房间名称“34. 接婴室”来自邻页标题文字。",
+        "cell": null,
+        "evidence_ids": [
+          "0089-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第90页“34. 接婴室”的装备清单表，表头为装备清单（含类别与名称两列）、数量、规格、备注，左侧类别合并为“家具”“设备”两组。家具配置：诊桌3张（700×1200，尺寸根据产品型号）、座椅2把（526×526，带靠背、可升降、可移动）、洗手盆1个（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、垃圾桶1个（直径300）；设备配置：摄像监控头3个（尺寸根据产品型号）、工作站1套（600×500×950，包括显示器、主机、打印机）、医疗带1条（尺寸根据产品型号）。家具组另有5行、设备组另有1行空白预留行。据邻页说明，接婴室用于新生儿病房及NICU重症监护室的患儿接收，是家属与医生交接、询问患儿信息的房间，房间内需设置患儿保温设备、监控及拾音设备；保温与拾音设备未出现在本清单中。规格单位表内未标注，推断为毫米；摄像监控头与说明中监控要求的对应关系为推断。本表可作为接婴室家具设备配置、选型与室内布置的设计参考。"
+  }
+}

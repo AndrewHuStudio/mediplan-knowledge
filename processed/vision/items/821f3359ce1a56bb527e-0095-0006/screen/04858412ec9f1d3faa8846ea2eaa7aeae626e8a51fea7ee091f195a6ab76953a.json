@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "04858412ec9f1d3faa8846ea2eaa7aeae626e8a51fea7ee091f195a6ab76953a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0095-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "title": "个人心理治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0095-0006",
+      "page": 95,
+      "bbox": [
+        0.154,
+        0.314,
+        0.799,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0095-0006.png",
+        "dpi": 216,
+        "width": 1148,
+        "height": 1188,
+        "sha256": "dc55e376d95f033ee95a58a63bb341a77537052afbc1e58455c45ac3cd8f2928"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0095.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3e01099dbfe763af4866ae67efccff8293f89f2b4f86db83e40bc190d9578534"
+      },
+      "captions": [
+        "个人心理治疗室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0095-0005",
+      "page": 95,
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心理治疗室应设置在安静、减少周边环境干扰的位置，远离门诊人群密集的区域，形成一种安全、温馨的氛围，有助于患者心态的调整及保护患者隐私。房间有一定的隔声要求，室内要整洁，光线要柔和。室内色调不宜大红大紫，应减少视觉刺激。房间装修应尽可能减少硬线条和棱角，可选用舒适沙发。"
+    },
+    {
+      "id": "0095-0003",
+      "page": 95,
+      "unit_id": "b639aa8bbb937bbffb2215a3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "37. 个人心理治疗室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "个人心理治疗室平面布局图标注3000×4100、12㎡、门宽900及医患座位、沙发、洗手盆、预留距地300等布置，是核心功能房间详图，需高清提取标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fe1ad02c09de4db98df098bee3b61bc3",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

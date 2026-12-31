@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "3ed2cdc1447bbe5ef48034eb952ec208c75caee629b97b9b0846f40e815aa8a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0194-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "title": "大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0194-0003",
+      "page": 194,
+      "bbox": [
+        0.047,
+        0.392,
+        0.953,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0194-0003.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 715,
+        "sha256": "81fc75bc5a05870d082864edcb8b949537dceb2ec97f65fd61155735600091bb"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0194.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "28ddde145a4c9ad177675cda0e652e5c6a9620e016e955865d66a952e9885539"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0194-0002",
+      "page": 194,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.448,
+        0.363,
+        0.493,
+        0.376
+      ],
+      "origin": "source_transcription",
+      "text": "总平面"
+    },
+    {
+      "id": "0194-0010",
+      "page": 194,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.659,
+        0.704,
+        0.955,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "20世纪六七十年代，西欧和美国经历了几十年来空前的经济与人口增长，建立了许多医院。它们不仅数量增多，规模也在扩大，尤其是大学医院。大学医院逐渐发展为庞大的综合医院，为给新设施配备专业人员，医生的需求量不断增长。随着医学专科化发展，医院需要的空间也在扩大。以杜塞尔多夫大学医院为例:它坐落在城市郊区广阔的土地上，由多栋独立大型建筑组成，连接这些建筑的街道网络不"
+    },
+    {
+      "id": "0194-0004",
+      "page": 194,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.046,
+        0.713,
+        0.291,
+        0.781
+      ],
+      "origin": "source_transcription",
+      "text": "杜塞尔多夫大学医院外科医疗中心  \nCenter for Surgical Medicine, University Hospital Düsseldorf  \n德国杜塞尔多夫"
+    },
+    {
+      "id": "0194-0005",
+      "page": 194,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.352,
+        0.716,
+        0.608,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Heinle, Wischer und Partner"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "院区建筑外观与步道照片，未表达可读的流线结构或设施布置，属普通实景外观。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

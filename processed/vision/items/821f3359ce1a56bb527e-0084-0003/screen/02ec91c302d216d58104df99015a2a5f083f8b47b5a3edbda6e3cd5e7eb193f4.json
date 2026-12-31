@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "02ec91c302d216d58104df99015a2a5f083f8b47b5a3edbda6e3cd5e7eb193f4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:01+00:00",
+  "id": "821f3359ce1a56bb527e-0084-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "7bea775641448374cd3e41f3",
+      "title": "处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0084-0003",
+      "page": 84,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0084-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "ddaae46234932713ab40ba4b2671009db34743dd5cc49de3570673260d50613d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0084.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ab35c48197322c7357b8a23968521db6a0ae258e409a459ed71bc9e6c810545e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0083-0005",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.204,
+        0.23,
+        0.785,
+        0.262
+      ],
+      "origin": "source_transcription",
+      "text": "说明:处置室为进行垃圾处理、治疗车消毒的房间，也用于污染治疗操作。房间内应采取一定的消毒措施。"
+    },
+    {
+      "id": "0083-0003",
+      "page": 83,
+      "unit_id": "7bea775641448374cd3e41f3",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "31. 处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "与S04同类的分类编码标签表，仅重复房间名称与编码，不含设计参数。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/499801ca237a4a8590a4f4ea95a9bd53",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

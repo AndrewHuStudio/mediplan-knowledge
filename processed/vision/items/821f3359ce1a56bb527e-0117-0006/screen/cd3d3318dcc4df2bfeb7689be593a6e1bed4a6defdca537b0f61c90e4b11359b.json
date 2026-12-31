@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "cd3d3318dcc4df2bfeb7689be593a6e1bed4a6defdca537b0f61c90e4b11359b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:40+00:00",
+  "id": "821f3359ce1a56bb527e-0117-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "title": "儿童视听感统训练室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0117-0006",
+      "page": 117,
+      "bbox": [
+        0.156,
+        0.315,
+        0.744,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0117-0006.png",
+        "dpi": 216,
+        "width": 1046,
+        "height": 1184,
+        "sha256": "233c79e37cc7a77a51643a381ccc72fad8d386a88ea5c68d3297fa783576e73d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0117.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c31cd6aab9f8a2129b981a4214716438bca8a49d3bbfcf15cdaf9241d03f074e"
+      },
+      "captions": [
+        "儿童视听感统训练室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 T电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0117-0005",
+      "page": 117,
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童视听感统训练室内进行的是针对儿童大脑神经中枢指挥系统的训练。通过对视觉、听觉等的刺激，有层次、循序渐进的训练，为儿童建立有序、有层次的大脑神经中枢指挥系统。"
+    },
+    {
+      "id": "0117-0003",
+      "page": 117,
+      "unit_id": "8285b6a8a4e30acd0e8e66a8",
+      "bbox": [
+        0.149,
+        0.122,
+        0.353,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "48. 儿童视听感统训练室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "儿童视听感统训练室平面布局图，标注2700×5000尺寸、统合训练/控制分区、观察窗及显示器音箱工作站布置，属功能详图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/796a536404b84f739a812a748caab104",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

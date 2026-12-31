@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "signature": "861b352dfaa2e46d835900eb3aa9853765d582cbe6a32e55546035b9140fac41",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:58:11+00:00",
+  "id": "4de68d24a8376caebcfb-0111-0006",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0111-0006",
+      "page": 111,
+      "bbox": [
+        0.14,
+        0.819,
+        0.842,
+        0.88
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0111-0006.png",
+        "dpi": 144,
+        "width": 837,
+        "height": 103,
+        "sha256": "49682c0e8176564714f4b006ae78f78f3d59a9fc9ca6f8fcf8c4088675a3d176"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0111.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "ffb01fb6351a64e4b0d893003fa680fdea994c54cbcba3890c0934cb0d620323"
+      },
+      "captions": [
+        "表 1C 各科住院床位数占医院总床位数比例"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0112-0001",
+      "page": 112,
+      "bbox": [
+        0.162,
+        0.139,
+        0.862,
+        0.401
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0112-0001.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 442,
+        "sha256": "7d4a6a90b83dc6509d0dd932b6ec17650e418c4232222d8b5fe520719788077a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0112.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "172c7fcc2f87850f3b7c8412f89b1a5ac670fe308839d6cc0fa1e979d759bba4"
+      },
+      "captions": [
+        "续表1C"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0111-0005",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.138,
+        0.744,
+        0.844,
+        0.792
+      ],
+      "origin": "source_transcription",
+      "text": "分科住院床位数:依据获批核定的医院床位数按各科实测床位比例,或参见表1C的各科床位占比参考值设置各分科床位数。"
+    },
+    {
+      "id": "0111-0004",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.189,
+        0.717,
+        0.495,
+        0.738
+      ],
+      "origin": "source_transcription",
+      "text": "(2)住院诊疗量参数参考值。"
+    },
+    {
+      "id": "0111-0001",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.191,
+        0.119,
+        0.553,
+        0.14
+      ],
+      "origin": "source_transcription",
+      "text": "诊室间数采用表1A的步骤测算。"
+    },
+    {
+      "id": "0112-0002",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.161,
+        0.41,
+        0.866,
+        0.486
+      ],
+      "origin": "source_transcription",
+      "text": "每护理单元床位数不宜超过 50 床, 每护理单元床均综合建筑面积可按  $40 \\, m^{2}/床 \\sim 50 \\, m^{2}/床$  测算, 宜确定每护理单元学科设置和诊疗科目。"
+    },
+    {
+      "id": "0112-0003",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.212,
+        0.492,
+        0.544,
+        0.513
+      ],
+      "origin": "source_transcription",
+      "text": "(3)放射科诊疗量参数参考值。"
+    },
+    {
+      "id": "0112-0004",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.209,
+        0.519,
+        0.73,
+        0.54
+      ],
+      "origin": "source_transcription",
+      "text": "放射科诊疗量参数有统计数据时可按下式测算:"
+    },
+    {
+      "id": "0112-0006",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.213,
+        0.6,
+        0.712,
+        0.621
+      ],
+      "origin": "source_transcription",
+      "text": "单项设备为 CT、MRI、DR 等某一种影像设备；"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": true,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 科别 | 占医院总床位比例(%) |\n| --- | --- |\n| 内科 | 30 |",
+    "linked_pages": 2
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "跨页表1C给出各科住院床位占总床位比例，是住院部规模与分科床位配置的关键指标；现有转录仅含内科一行，续表外科、妇科等数据缺失，需高清提取完整两页。",
+  "model": "qwen4-max",
+  "receipt": "receipts/2ac1b58a33c14cbea8e57faad5df4d0f/2621e58fbce84c329ca06603083c0fc8",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

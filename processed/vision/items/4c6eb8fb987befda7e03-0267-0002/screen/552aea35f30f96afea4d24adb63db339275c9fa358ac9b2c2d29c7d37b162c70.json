@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "552aea35f30f96afea4d24adb63db339275c9fa358ac9b2c2d29c7d37b162c70",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0267-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0267-0002",
+      "page": 267,
+      "bbox": [
+        0.096,
+        0.311,
+        0.657,
+        0.472
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0267-0002.png",
+        "dpi": 216,
+        "width": 1003,
+        "height": 408,
+        "sha256": "70948839a8e9e1d7468660220292880b4da617e15701153eff93e42c8d206514"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0267.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "95c4b4c4261e87be26d1392ddd1e355c22d457527362ec8539f5502a55616ee2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "横剖面揭示庭院、露台、攀岩墙与绿化在剖面上的层叠组织，需高清核对空间与构件关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

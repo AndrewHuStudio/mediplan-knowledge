@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "5d6d34d3f250bfffdc59afb68639aec3bc48c4d7fd2b8d94d9df73d1b558bb92",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0267-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0267-0001",
+      "page": 267,
+      "bbox": [
+        0.072,
+        0.099,
+        0.945,
+        0.256
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0267-0001.png",
+        "dpi": 216,
+        "width": 1560,
+        "height": 397,
+        "sha256": "f2194737586220504bdd82a71b90dae39a39d3e1aeedb44fde8e2b189afa724e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0267.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "95c4b4c4261e87be26d1392ddd1e355c22d457527362ec8539f5502a55616ee2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "纵长剖面显示两层功能分布、屋顶下活动空间与庭院关系，属空间组织与层高关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

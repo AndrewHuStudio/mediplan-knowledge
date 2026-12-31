@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "signature": "4ed06946bfc9066be8f410f4e58a2eb5c7a26cfdce5a578c72b1f81443099153",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:17:25+00:00",
+  "id": "821f3359ce1a56bb527e-0166-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "title": "储镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0166-0006",
+      "page": 166,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0166-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "9894ba2e0fa91191d7baa21d94f9ad1e4cf54da92c4ca15e4c38f0b165044267"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0166.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "314c025315801b180e76190b09c2a640435dc076a6434db904bd6043b676ba79"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0165-0005",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.766,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:内镜储镜室用于存放内镜。内部设置清洁储镜柜，应邻近内镜洗消室设置。"
+    },
+    {
+      "id": "0165-0003",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.151,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "70. 储镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "af6a4bfd5e2b28e260a95b7f94a7414cee30784e5d071051f39b32ca1c9a8883",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b13f235aea224c719549337e2f87b27a",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "储镜室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出内镜储镜室的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括数量、规格及备注，用于指导该功能房间的机电设计与设备配置。",
+    "applicability": "适用于医疗建筑内镜中心的储镜室（内镜存放房间），配合第165页“70. 储镜室”房间说明使用；表中“—”表示该项无要求或不适用。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span_columns": 2,
+        "note": "该表头下分为左侧专业分类列（医疗气体/弱电/强电/给排水/暖通，纵向合并单元格）与右侧具体项目列"
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span_columns": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "3",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "specification": "安装混水器",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "merge_note": "该行“数量”与“规格”两列合并为一个单元格，数值30～60居中填写"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": null,
+        "merge_note": "该行“数量”与“规格”两列合并为一个单元格，数值18～26居中填写"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": "—",
+        "specification": "—",
+        "remark": "房间设置消毒措施"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "电插座数量",
+        "unit": "个（表中仅记数值3）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为完整的机电要求表，未见续表标签；与第165页储镜室房间说明及详图配套。"
+    },
+    "design_knowledge": [
+      "储镜室不要求设置氧气、负压、正压等医疗气体终端（均为“—”）。",
+      "弱电要求设置网络接口（规格RJ45）与电话接口（规格RJ11，备注“或综合布线”），数量栏为“—”；电视接口、呼叫接口无要求。",
+      "照明要求：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座数量为3个，规格220 V、50 Hz，备注为五孔插座。",
+      "接地项无特别要求（“—”）。",
+      "给排水要求上下水并“安装混水器”；地漏无要求（“—”）。",
+      "暖通环境要求：相对湿度30～60%，温度18～26℃。",
+      "净化项规格为“—”，但备注要求“房间设置消毒措施”。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为第165页“70. 储镜室”房间的配套机电装备清单，适用于内镜中心储镜室。",
+        "evidence_ids": [
+          "0165-0003",
+          "0165-0005",
+          "0166-0006"
+        ],
+        "basis": "正文标题与说明明确房间为内镜储镜室，本页表格为该房间详图系列的机电要求表，且units目录标注房间为储镜室。"
+      },
+      {
+        "statement": "储镜室虽无净化级别要求，但需通过消毒措施保障内镜存放的卫生环境，与内镜洗消流程相邻布置。",
+        "evidence_ids": [
+          "0166-0006",
+          "0165-0005"
+        ],
+        "basis": "表中净化备注“房间设置消毒措施”，正文说明“应邻近内镜洗消室设置”。"
+      },
+      {
+        "statement": "表中“—”可理解为该项不作要求或不配置，而非数据缺失。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "basis": "同类装备清单表格惯例以“—”表示无要求；医疗气体、电视/呼叫接口、地漏等均统一填“—”。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”行括号内字符图面显示为“0”，按医疗气体惯例应为字母O（Oxygen），无法完全确认原始字形。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.11,
+          0.11,
+          0.24,
+          0.17
+        ]
+      },
+      {
+        "statement": "网络接口、电话接口、上下水等行数量栏为“—”，具体接口/配水点数量未在本表给出，需结合详图或其他资料确认。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.24,
+          0.29,
+          0.31,
+          0.42
+        ]
+      },
+      {
+        "statement": "表格自身无表题与编号，表名“储镜室机电要求表”依据所属房间单元命名，非图面原文。",
+        "evidence_ids": [
+          "0166-0006",
+          "0165-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共四列：机电要求（含左侧专业分类子列）、数量、规格、备注；左侧分类列为纵向合并单元格，依次为医疗气体、弱电、强电、给排水、暖通。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注为空。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.0,
+          0.11,
+          1.0,
+          0.29
+        ]
+      },
+      {
+        "statement": "弱电分类下四行：网络接口（数量—，规格RJ45）、电话接口（数量—，规格RJ11，备注“或综合布线”）、电视接口（—/—）、呼叫接口（—/—）。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.0,
+          0.29,
+          1.0,
+          0.52
+        ]
+      },
+      {
+        "statement": "强电分类下三行：照明（数量—，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”）、电插座（数量3，规格“220 V，50 Hz”，备注“五孔”）、接地（—/—）。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.0,
+          0.52,
+          1.0,
+          0.7
+        ]
+      },
+      {
+        "statement": "给排水分类下两行：上下水（数量—，规格“安装混水器”）、地漏（数量—，规格—）。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.0,
+          0.7,
+          1.0,
+          0.81
+        ]
+      },
+      {
+        "statement": "暖通分类下三行：湿度/%（数量与规格列合并，值30～60）、温度/℃（数量与规格列合并，值18～26）、净化（数量—，规格—，备注“房间设置消毒措施”）。",
+        "evidence_ids": [
+          "0166-0006"
+        ],
+        "region": [
+          0.0,
+          0.81,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "内镜储镜室用于存放内镜，内部设置清洁储镜柜，应邻近内镜洗消室设置。",
+        "evidence_ids": [
+          "0165-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“70. 储镜室”。",
+        "evidence_ids": [
+          "0165-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑内镜中心“储镜室”（图册第70号房间，第166页）的机电要求表，按医疗气体、弱电、强电、给排水、暖通五个专业列出数量、规格与备注。医疗气体（氧气O、负压V、正压A）均无要求；弱电设网络接口（RJ45）与电话接口（RJ11，或综合布线），电视与呼叫接口无要求；强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80，配3个220 V/50 Hz五孔电插座，接地无特别要求；给排水要求上下水并安装混水器，地漏无要求；暖通要求相对湿度30～60%、温度18～26℃，净化无级别要求但备注“房间设置消毒措施”。结合第165页正文，储镜室用于存放内镜，内设清洁储镜柜，应邻近内镜洗消室设置（正文原文要求）。推断：本表为该房间详图的配套装备清单，“—”表示该项无要求；储镜室以消毒措施而非净化级别保障存放环境卫生。表中未给出房间面积与尺寸，接口具体数量亦未明确，需另查详图。"
+  }
+}

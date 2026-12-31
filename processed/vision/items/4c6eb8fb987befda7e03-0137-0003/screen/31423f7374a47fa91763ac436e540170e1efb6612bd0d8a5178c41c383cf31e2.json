@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "signature": "31423f7374a47fa91763ac436e540170e1efb6612bd0d8a5178c41c383cf31e2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:06+00:00",
+  "id": "4c6eb8fb987befda7e03-0137-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0137-0003",
+      "page": 137,
+      "bbox": [
+        0.058,
+        0.404,
+        0.351,
+        0.549
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0137-0003.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 367,
+        "sha256": "43ce93e5bd2847e728edc8d8ffb7418732f2c61ff1273eb2fc9814996d66afbc"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0137.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a36b2909e603e6c0756435baf0f1c6a155208f7d5bd3b9446f99d413423486ea"
+      },
+      "captions": [
+        "检查室 | 三层走廊"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0137-0005",
+      "page": 137,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.056,
+        0.714,
+        0.354,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "使在它现在所处的位置，也势必会忽略其物理环境:它与法国交界、邻近高速公路网络、设有商业园区和后勤设施，以及一个类似公园的景观环境。认识到大型建筑应该设计为统一、内向的综合体后，埃伯尔（如愿）赢得1999年的建筑设计竞赛。他选择用一个宏伟的建筑形象打造城市的地标，并将该过程分为两个阶段进行。汤姆·库特耐特协助确定医疗功能分布及其空间关系，该布局包括从容纳医技部的中央部分向"
+    },
+    {
+      "id": "0137-0006",
+      "page": 137,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.363,
+        0.714,
+        0.66,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "外呈扇形散开的四个体量，四个外翼与中央部分分别围合一个庭院。该医院入口朝南并位于两翼之间；它连接一个2层高的大厅，并作为建筑的中央交通枢纽。由于中央走廊包含医技部，人们进入建筑只能绕道而行。主要的交通空间呈细长状，大部分走廊位于两侧的中心。室内公共空间满足自然采光，它们面向庭院或景观。与大家期待中的类似Groeninge这类大型医院不同，这所医院内的商店和餐厅等公共空间被限"
+    },
+    {
+      "id": "0137-0007",
+      "page": 137,
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "bbox": [
+        0.67,
+        0.714,
+        0.967,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "制在一定范围内运营。除此之外，这家医院最重要的特点是:它是一个冥想空间，在一定程度上令人回想起中世纪修道院及其封闭的修道院花园。建筑设计最突出的方面是，立面使用统一的承重混凝土构件，避免室内存在过多直射光。因此，该医院给人以庞大的混凝土雕塑的整体印象，但从外部又难以解读其内部的功能布局。2012—2017年，该医院第二期工程新增77663平方米面积以及675张床位。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "检查室实景显示吊式检查灯、诊床与外窗采光配置，画面清晰但无尺寸标注，二次识别增益有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c744c4e3a6c6413bb6d1f1c7609a6bcc",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

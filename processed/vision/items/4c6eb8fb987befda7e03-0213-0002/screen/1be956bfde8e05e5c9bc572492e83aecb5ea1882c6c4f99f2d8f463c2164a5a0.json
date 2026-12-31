@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "1be956bfde8e05e5c9bc572492e83aecb5ea1882c6c4f99f2d8f463c2164a5a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0213-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "4f4310d2ef0d429b3ac3dc84",
+      "title": "伊拉斯谟医学中心医院和教育中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0213-0002",
+      "page": 213,
+      "bbox": [
+        0.057,
+        0.404,
+        0.346,
+        0.871
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0213-0002.png",
+        "dpi": 216,
+        "width": 517,
+        "height": 1180,
+        "sha256": "2da19d08c368772f422291deebf8081b7f2dcade4be710d87c19d5aa06f83c44"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0213.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6a8964cc07fa7bcc4fa4c0039f44ed6d6ff84cf788c43bc1a4ede0c38d70a81b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "图书馆格子天花板与三角形采光洞口实景，直接对应正文所述屋顶网格四等分与柔和采光策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

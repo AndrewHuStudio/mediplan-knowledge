@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "cc44a07bda0faac1a5bb9f2c559fcc053d345c28cfa38e14d9548368f97e478d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0032-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "12e06efcd63a6121121865b2",
+      "title": "肛肠科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0032-0006",
+      "page": 32,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0032-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "2e8b84ef4d772027574e0096c97421a6d4fa1af26d5009fa9d8c47cc3295416c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0032.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "45bcae47da0fd5d252a9921274e2e716d9e04aba585ba573443e0e4aeb95f159"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0031-0005",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:肛肠科诊室是肛肠科专用的医疗功能用房，兼顾诊查、治疗功能。肛肠科疾病主要指消化道末端所发生的疾病，包含便秘、肛裂、肛瘘、混合痔、内痔、外痔等。在房间内，患者需脱裤检查，对房间隐私、排风除异味有要求。"
+    },
+    {
+      "id": "0031-0003",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.15,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "5. 肛肠科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表含插座7、照度300lx、色温显色指标、给排水与温湿度18~26℃、优先自然通风（关联除异味需求），复杂表头需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c9dcfa293e040f09d6178981c3bd192",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

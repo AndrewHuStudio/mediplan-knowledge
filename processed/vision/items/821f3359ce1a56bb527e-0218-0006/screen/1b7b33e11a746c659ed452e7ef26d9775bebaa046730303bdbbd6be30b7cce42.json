@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "1b7b33e11a746c659ed452e7ef26d9775bebaa046730303bdbbd6be30b7cce42",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:00+00:00",
+  "id": "821f3359ce1a56bb527e-0218-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "6495fcef30d006f4ec427887",
+      "title": "中药发药单元",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0218-0006",
+      "page": 218,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0218-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "8575ac5f59cd92228f1246b41f9bbe2b90660e4360f0daf0f0e1c75bbc38c677"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0218.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "95da557690f1329b41449f9f139f1808228093a17b65aa37c2cb42c4d81745b5"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0217-0005",
+      "page": 217,
+      "unit_id": "6495fcef30d006f4ec427887",
+      "bbox": [
+        0.205,
+        0.23,
+        0.796,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中药房前台窗口收方、发药，后台摆药、配药、存药。存放药品的空间需控制温湿度，保证药品存放条件。抓药区设中药料斗、药柜，应按照中医药的药性、类别分类摆设。还需另设中药二级库房、制作、加工的区域作为功能辅助。若有条件，可增设临床药师咨询窗口，对用药方法提供咨询服务。"
+    },
+    {
+      "id": "0217-0003",
+      "page": 217,
+      "unit_id": "6495fcef30d006f4ec427887",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "95. 中药发药单元"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表含照度300lx、色温、插座数量、温湿度45~60%等关键指标，合并表头结构复杂，需高清复核数值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9b36785064e048dfa62346d55dd6bcf0",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

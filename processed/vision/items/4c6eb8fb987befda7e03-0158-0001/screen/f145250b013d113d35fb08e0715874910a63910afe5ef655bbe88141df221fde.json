@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "f145250b013d113d35fb08e0715874910a63910afe5ef655bbe88141df221fde",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0158-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0158-0001",
+      "page": 158,
+      "bbox": [
+        0.036,
+        0.074,
+        0.936,
+        0.196
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0158-0001.png",
+        "dpi": 216,
+        "width": 1608,
+        "height": 310,
+        "sha256": "7cb12fba7ee563e0986ae6039e713aaf72489fa99d6bfdcbb467b0a91c966d4f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0158.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6eb1883bff02a55804aa152ea2164f2ada80fcc3f1b4734920a626323e2eb455"
+      },
+      "captions": [
+        "纵剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0158-0008",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.652,
+        0.703,
+        0.949,
+        0.862
+      ],
+      "origin": "source_transcription",
+      "text": "这所了不起的医院以截然不同的文化取代之前的两所医院——一所由天主教信徒建造，另一所由新教徒建造。新医院其中一个目标是在工作人员中培养社区精神。考虑合并这两家医院之前，荷兰的医疗建筑仍然由少数几家公司主导，它们按照国家规划局的规定建造了一些没有特色的建筑。"
+    },
+    {
+      "id": "0158-0004",
+      "page": 158,
+      "unit_id": "0d7a03038b49f4fb5382101e",
+      "bbox": [
+        0.04,
+        0.714,
+        0.156,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "米安德医疗中心"
+    },
+    {
+      "id": "0158-0005",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.041,
+        0.733,
+        0.237,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "Meander Medisch Centrum"
+    },
+    {
+      "id": "0158-0006",
+      "page": 158,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.041,
+        0.75,
+        0.134,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿默斯福特"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "米安德医疗中心纵剖面表达裙房与塔楼竖向关系及中庭空间，属关键剖面图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

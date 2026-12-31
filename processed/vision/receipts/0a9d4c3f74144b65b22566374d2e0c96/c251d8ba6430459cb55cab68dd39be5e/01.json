@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:20.200072+00:00",
+    "elapsed_s": 29.886,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-c553af30-83aa-9420-a1d7-bf18453b9e0d",
+    "usage": {
+      "prompt_tokens": 10110,
+      "total_tokens": 11672,
+      "completion_tokens": 1562,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 3033,
+        "text_tokens": 7077
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 327
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611481915474431396e93ae3APpa6tVl",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c251d8ba6430459cb55cab68dd39be5e",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-c553af30-83aa-9420-a1d7-bf18453b9e0d\",\"object\":\"chat.completion\",\"created\":1796557708,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to judge each of 18 items. Room detail book. Header tables (空间类别/房间编码) are small metadata tables — B or C? They carry room code and category — modest value. Policy: 相同房间信息卡若已有完整文字可跳过. Header tables with merged cells, simple content, readable thumbnail. Could grade B skip since complete transcription matches thumbnail and minimal info. But merged true... rule: 带合并单元格...且有专业内容的表格应进入enhance. Header table has merged cells but content trivial (room name, code, category) — low professional content. I'd give B skip with reason: 表头仅含房间名称编码与空间类别，缩略图清晰可读，无复杂专业内容.\\n\\nActually grade could be C? It has room code which is useful identifier but not design info. B skip is reasonable.\\n\\nDrawings S02, S08, S14: A enhance.\\n\\n建筑要求 tables S04, S10, S16: A (dimensions, constraints) enhance. Merged cells, key指标. Yes A enhance.\\n\\n装备清单 S05, S11, S17: A enhance.\\n\\n机电要求 S06, S12, S18: A enhance.\\n\\nHeaders: S01, S03, S07, S09, S13, S15: B skip.\\n\\nNote S01 shows 医疗设备 as category vs S03 加工实验 — inconsistency but not our concern; still skip. Fine.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"表头卡仅含空间类别、房间名称与编码R4020801，缩略图文字清晰且与正文房间标题一致，无尺寸或装备等专业内容需复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"二氧化碳培养室平面详图，标注2700×5000、13㎡、培养箱与工作站布置、插座距地300、传递窗及Ⅱ级洁净要求，需高清提取尺寸与设备定位。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为房间信息卡表头（加工实验/装备及环境、编码R4020801），缩略图可完整辨读，无实质设计参数。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出净尺寸2700×5000、13㎡、净高≥2.6m及装修、非透视窗U形把手、落地窗安全栏杆等约束，含合并单元格需高清复核。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单含家具设备数量与规格（CO₂培养箱4台787×647×889、水套75.5L、Ⅰ级洁净等关键指标），合并表头复杂，需高清提取。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表载明照度300lx、色温3300~5300K、插座6个、湿度40~45%、冬夏温度及Ⅱ级洁净等多专业设计指标，需高清逐项核对。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"细胞培养室表头卡，仅空间类别与编码R4020807，缩略图清晰完整，无设计参数。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"细胞培养室三间套平面（培养室15㎡、灭菌间6㎡、缓冲间4㎡），含5200×5000尺寸、超净工作台/培养箱布置、传递窗与机械排风要求，属核心功能拓扑与流线证据。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"房间信息卡表头，内容与缩略图一致且仅为类别与编码，无实质设计信息。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出5200×5000、25㎡、净高≥2.6m及洁净顶棚材料等约束，合并单元格表需高清复核。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单列出超净工作台2、培养箱3、显微镜2、灭菌锅1等数量与规格，是工艺配置关键依据，需高清提取合并表头行。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求含照度500lx、插座19个、湿度30~65%、机械排风高空排放与补风量>80%排风量等设计约束，需高清逐项核对。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"病房配剂室表头卡，仅类别与编码R4040105，缩略图可辨且无尺寸装备内容。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"三间套平面（配剂区17㎡、处置区6㎡、库房5㎡）标注7300×3800、配剂台/治疗车/抢救车预留位与洁污分区流线，属核心工艺布置图。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"信息卡表头，内容简单且与缩略图一致，无专业设计参数需二次识别。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表给出7300×3800、28㎡、净高≥2.6m及吸声顶棚、易清洁墙地面等约束，需高清复核合并单元格。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单含配剂台2、储物柜3、治疗车/药品车/抢救车及洗手盆500×450×800等配置数量规格，是装备布置关键依据。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表含照度300lx、插座11个、上下水2处、湿度40~65%及负压需净化排风等约束，合并表头需高清提取核对。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10110,\"total_tokens\":11672,\"completion_tokens\":1562,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":3033,\"text_tokens\":7077},\"completion_tokens_details\":{\"reasoning_tokens\":327}}}",
+  "prompt_hash": "1148b523f171aa4dcab9eac37a5ef0f5b9010343683e1f4b4ef3860be680be77",
+  "request_model": "qwen4-max"
+}

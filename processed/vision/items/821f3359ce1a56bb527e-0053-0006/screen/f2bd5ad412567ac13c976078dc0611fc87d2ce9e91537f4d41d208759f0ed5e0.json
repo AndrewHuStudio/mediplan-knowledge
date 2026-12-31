@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "f2bd5ad412567ac13c976078dc0611fc87d2ce9e91537f4d41d208759f0ed5e0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:05+00:00",
+  "id": "821f3359ce1a56bb527e-0053-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "title": "体格发育监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0053-0006",
+      "page": 53,
+      "bbox": [
+        0.154,
+        0.314,
+        0.744,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0053-0006.png",
+        "dpi": 216,
+        "width": 1050,
+        "height": 1188,
+        "sha256": "b117653d8b351789e3e498f459af294dfa0ef6cb5d526d9b07afe832fe1cc452"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0053.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "15312c2e5d3106ee5c6ba510cc0ffc22af4ae81909e40a90361d27eb7c9c0633"
+      },
+      "captions": [
+        "体格发育监测室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0053-0005",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.204,
+        0.23,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:体格发育监测室是为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的功能用房。"
+    },
+    {
+      "id": "0053-0003",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "16. 体格发育监测室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "体格发育监测室平面详图，4700×5400、25㎡，含行为测试区、心理测评系统、沙盘、儿童桌椅及隔帘分区与1533/1000等尺寸，需高清提取布局与标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d9da30286d3b43db8a8e0d6f1e9b0d68",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

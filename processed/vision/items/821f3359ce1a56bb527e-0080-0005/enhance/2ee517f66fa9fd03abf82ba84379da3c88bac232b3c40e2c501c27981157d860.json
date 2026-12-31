@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "signature": "2ee517f66fa9fd03abf82ba84379da3c88bac232b3c40e2c501c27981157d860",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:01:02+00:00",
+  "id": "821f3359ce1a56bb527e-0080-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "title": "小型哺乳室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0080-0005",
+      "page": 80,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0080-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "da1213b2ba30c5b56fffa39b26cb9588185bb39919b978621d340cbd86012949"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0080.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7407661602b8884d687e2ace3afffa1dcf2c385bbca3e1f3450e1f6df11e2b7e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0079-0005",
+      "page": 79,
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:哺乳室是为母亲给婴儿哺乳、换尿布及临时休息提供的房间。相对较安静，布置温馨。应遵循以人为本的原则，色彩设计应与环境协调，宜采用温馨柔和的色彩。哺乳室应设置哺乳区、婴儿护理区，多人间宜单独设置哺乳小间。"
+    },
+    {
+      "id": "0079-0003",
+      "page": 79,
+      "unit_id": "17ba4a08b9ffd580cb9ee3e3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "29. 小型哺乳室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e2e639de471681e4535546cff3f2ae5b3d280974c273585eac47ad703a66ed9c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/2756d93982a6456aac277687eefce88d",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "装备清单（小型哺乳室）",
+    "table_number": null,
+    "table_purpose": "列出小型哺乳室应配置的家具与设备名称、数量、规格及备注要求，作为该功能房间装备配置与采购、设计的依据。",
+    "applicability": "适用于医疗建筑中的小型哺乳室（资料中房间编号 29）；表内数量按单间配置计，规格标注“—”者未给出具体尺寸，部分家具尺寸需根据所选产品型号确定。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "label": "装备清单",
+          "colspan": 2,
+          "children": [
+            {
+              "level": 2,
+              "label": "（类别列，无表头文字）",
+              "values": [
+                "家具",
+                "设备"
+              ]
+            },
+            {
+              "level": 2,
+              "label": "（装备名称列，无表头文字）"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "label": "数量"
+        },
+        {
+          "level": 1,
+          "label": "规格"
+        },
+        {
+          "level": 1,
+          "label": "备注"
+        }
+      ],
+      "merged_cells": [
+        "表头“装备清单”横跨类别列与装备名称列",
+        "类别“家具”纵向合并，覆盖座椅、婴儿护理台、婴儿安全椅、垃圾桶、洗手盆、边台及其后 4 行空白行",
+        "类别“设备”纵向合并，覆盖表末 3 行空白行"
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "row_index": 2,
+        "category": "家具",
+        "item": "婴儿护理台",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "壁挂折叠式"
+      },
+      {
+        "row_index": 3,
+        "category": "家具",
+        "item": "婴儿安全椅",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "row_index": 4,
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "row_index": 5,
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "row_index": 6,
+        "category": "家具",
+        "item": "边台",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "row_index": 7,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白（预留行）"
+      },
+      {
+        "row_index": 8,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白（预留行）"
+      },
+      {
+        "row_index": 9,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白（预留行）"
+      },
+      {
+        "row_index": 10,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白（预留行）"
+      },
+      {
+        "row_index": 11,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白"
+      },
+      {
+        "row_index": 12,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白"
+      },
+      {
+        "row_index": 13,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "remark_state": "整行空白"
+      }
+    ],
+    "units": {
+      "数量": "件/台（表中仅记数字，未标单位）",
+      "规格": "未标注单位；垃圾桶规格 300 对应备注“直径”，按建筑装备表惯例推断为 mm",
+      "面积": null
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本页表格完整，未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "小型哺乳室家具基本配置为：座椅 1、婴儿护理台 1、婴儿安全椅 1、垃圾桶 1、洗手盆 1、边台 1，各配置数量均为 1。",
+      "婴儿护理台采用壁挂折叠式，可在有限空间内实现换尿布功能并节省占地。",
+      "婴儿安全椅与边台规格不固定，尺寸根据所选产品型号确定。",
+      "垃圾桶规格 300，备注为直径，即按圆形桶直径控制选型。",
+      "洗手盆位需配套防水板、纸巾盒、洗手液，镜子为可选项。",
+      "表中“设备”类别各行留空，说明该房间未列出固定医疗设备。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（横跨两列）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0080-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.41
+        ]
+      },
+      {
+        "statement": "类别列“家具”下依次为座椅、婴儿护理台、婴儿安全椅、垃圾桶、洗手盆、边台，数量列均为 1。",
+        "evidence_ids": [
+          "0080-0005"
+        ],
+        "region": [
+          0.212,
+          0.41,
+          0.55,
+          0.52
+        ]
+      },
+      {
+        "statement": "婴儿护理台行规格为“—”，备注为“壁挂折叠式”。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "婴儿安全椅行规格为“—”，备注为“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "垃圾桶行规格为“300”，备注为“直径”，数量为 1。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆行规格为“—”，备注为“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "边台行规格为“—”，备注为“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "座椅行备注单元格为空白，规格为“—”。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "“家具”类别在边台之后另有 4 行完全空白的预留行；表末“设备”类别所辖 3 行全部空白。",
+        "evidence_ids": [
+          "0080-0005"
+        ],
+        "region": [
+          0.212,
+          0.52,
+          0.816,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：哺乳室是为母亲给婴儿哺乳、换尿布及临时休息提供的房间；相对较安静，布置温馨；应遵循以人为本的原则，色彩设计应与环境协调，宜采用温馨柔和的色彩；哺乳室应设置哺乳区、婴儿护理区，多人间宜单独设置哺乳小间。",
+        "evidence_ids": [
+          "0079-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在资料中的条目名称与编号为“29. 小型哺乳室”。",
+        "evidence_ids": [
+          "0079-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“29. 小型哺乳室”的装备清单，表题由表头“装备清单”与相邻页房间条目名称组合而成。",
+        "evidence_ids": [
+          "0080-0005",
+          "0079-0003"
+        ]
+      },
+      {
+        "statement": "垃圾桶规格 300 的单位推断为毫米（mm），表中未直接标注单位，依据建筑装备清单直径标注惯例。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "表中“座椅”对应哺乳区、“婴儿护理台/婴儿安全椅/洗手盆”对应婴儿护理区，与正文“应设置哺乳区、婴儿护理区”的功能分区要求相呼应（功能归属为推断）。",
+        "evidence_ids": [
+          "0080-0005",
+          "0079-0005"
+        ]
+      },
+      {
+        "statement": "“设备”类别留空，推断该房间无固定医疗设备配置需求，以家具类配置为主。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列数值“300”未标注单位，mm 为推断，需核对原书说明确认。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "空白行数量（家具类 4 行、设备类 3 行）依图面网格线判读，可能因线条判读误差略有出入；空白行属预留还是漏印无法确认。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      },
+      {
+        "statement": "数量列单位（件/台/个）表中未标注；本表未给出房间面积与最小尺寸指标。",
+        "evidence_ids": [
+          "0080-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“29. 小型哺乳室”的装备清单（表题由表头“装备清单”与相邻页房间名称组合推断）。表头为装备清单（含类别列与名称列）、数量、规格、备注。家具类配置：座椅 1（规格—，备注空白）、婴儿护理台 1（规格—，壁挂折叠式）、婴儿安全椅 1（规格—，尺寸根据产品型号）、垃圾桶 1（规格 300，备注直径，单位推断为 mm）、洗手盆 1（规格—，配套防水板、纸巾盒、洗手液、镜子（可选））、边台 1（规格—，尺寸根据产品型号）；家具类之后有 4 行空白预留行，表末“设备”类别 3 行全部空白，推断该房间无固定医疗设备。关联正文说明：哺乳室为母亲哺乳、换尿布及临时休息使用，环境应相对安静、布置温馨，应遵循以人为本原则，色彩设计应与环境协调，宜采用温馨柔和色彩；哺乳室应设置哺乳区、婴儿护理区，多人间宜单独设置哺乳小间。表中未提供房间面积与尺寸指标，规格单位与空白行性质属不确定项。"
+  }
+}

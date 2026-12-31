@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "signature": "5d53b8857454d638dfad846db262a7397f85c3f24c4ea8c1b73290f828ca9218",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:58:11+00:00",
+  "id": "4de68d24a8376caebcfb-0164-0004",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "7d4a819d0c0f72087b6118d9",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "9e224837ac5173ff7ccaaa6f",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "086310cfb7512d01e042a5ac",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "ff853c283f84df53e58267d2",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "4cc11ed15f10737b52f1e8ab",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0164-0004",
+      "page": 164,
+      "bbox": [
+        0.168,
+        0.492,
+        0.868,
+        0.881
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0164-0004.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 656,
+        "sha256": "5093650f82ea9e0bc27e4cf7aa3d1130f56625ca4d222aa89ea8b063ffbd8816"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0164.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "068cb3e8ee9f24c8ddea87a4e6690a2ea06eeb1cfce0d9d46a854aa77588e9ee"
+      },
+      "captions": [
+        "表 5 信息点布置"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0165-0001",
+      "page": 165,
+      "bbox": [
+        0.146,
+        0.141,
+        0.849,
+        0.882
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0165-0001.png",
+        "dpi": 144,
+        "width": 838,
+        "height": 1249,
+        "sha256": "ca34c2706158388922078913892ac3e6411eaae3cda640b3c6ac43c9e3ba003f"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0165.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "6baad09e639980404c6189ba7a46b15c3a972341fe40a2de6da490969a84f31b"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0166-0001",
+      "page": 166,
+      "bbox": [
+        0.16,
+        0.139,
+        0.86,
+        0.876
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0166-0001.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 1241,
+        "sha256": "18211bbba10b214f734ae309401a951e5a141d4e950893237c3c61a4d38e5587"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0166.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "0c2b7722666895133dd495f2d147df9f21c435135180e5b1d66e2645ed4b138e"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0167-0001",
+      "page": 167,
+      "bbox": [
+        0.146,
+        0.142,
+        0.849,
+        0.879
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0167-0001.png",
+        "dpi": 144,
+        "width": 838,
+        "height": 1242,
+        "sha256": "1befa99c15c2138ffd70f4df9a2e7ebb4524e078c53ee70c068d9cb8d68b1eef"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0167.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "a6f4e811a7d7546e71bbef252c9454eaa0d5e0d21318228754b62e995e334bae"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0168-0001",
+      "page": 168,
+      "bbox": [
+        0.16,
+        0.141,
+        0.86,
+        0.877
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0168-0001.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 1240,
+        "sha256": "e074f393ec50146258a6e23a3f3ff9610bc37a05f71cb57a3a9375ab9c45cadd"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0168.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "fbec52ca25352c999bab1b544d0f7055e10a1e1c0c221dacd2fee927db2f6609"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0169-0001",
+      "page": 169,
+      "bbox": [
+        0.137,
+        0.139,
+        0.838,
+        0.877
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0169-0001.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 1243,
+        "sha256": "4ec92146d15a269f3c9a5d28b48272a37c9fac31fd1dfdcc65c6a0d076aef70f"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0169.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "85fff392be3e5b7605fb9ed124a18b84ba8f0eaf09ac90783be6fbc5fcaa1718"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0164-0003",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.215,
+        0.441,
+        0.652,
+        0.462
+      ],
+      "origin": "source_transcription",
+      "text": "信息点的确定可参见信息点布置(表 5)。"
+    },
+    {
+      "id": "0164-0002",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.164,
+        0.334,
+        0.872,
+        0.436
+      ],
+      "origin": "source_transcription",
+      "text": "9.2.4 本条对信息插座的安装作了灵活的考虑,标准一般要求是按照距地300mm设置,然而在医院中有许多特殊的设备、工作台面和医疗带,需要就近安装信息插座,以减少线缆接插的凌乱而影响工作,当信息插座安装在工作台上时,宜在其上方100mm处。"
+    },
+    {
+      "id": "0164-0001",
+      "page": 164,
+      "unit_id": "61b31ef0e6fb60d8071d6a53",
+      "bbox": [
+        0.164,
+        0.121,
+        0.87,
+        0.33
+      ],
+      "origin": "source_transcription",
+      "text": "宽、节能、环保的优势，运维水平较高的医院可以考虑采用此技术。医院内部使用的专用网采用冗余配置的设置，可提高网络的可靠性和安全性。设备网承载视频监控系统、出入口控制系统、停车场管理系统、建筑设备监控系统、建筑能效监管系统、医用气体监测系统、智能照明控制系统、变配电监控等。目前 WiFi、物联网、5G 医疗专网等无线网技术发展较快，各种应用也层出不穷，应根据各医院自身的各类移动应用需要，在医院独立部署或融合部署 WiFi、物联网、5G 医疗专网等不同类型的无线网络。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null,
+    "linked_pages": 6
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表5按部门与医疗场所给出信息点基本/一般/扩大需求，是弱电点位设计的量化依据；跨6页且含纵向合并单元格、无转录，需逐页高清提取核对。",
+  "model": "qwen4-max",
+  "receipt": "receipts/2ac1b58a33c14cbea8e57faad5df4d0f/2621e58fbce84c329ca06603083c0fc8",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

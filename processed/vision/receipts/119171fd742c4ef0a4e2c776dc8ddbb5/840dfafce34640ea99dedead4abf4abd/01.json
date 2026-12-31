@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:44:05.455575+00:00",
+    "elapsed_s": 10.189,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-b305e609-33d3-9bbc-a35a-bc2554fbb2ac",
+    "usage": {
+      "prompt_tokens": 3888,
+      "total_tokens": 4271,
+      "completion_tokens": 383,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 1625,
+        "text_tokens": 2263
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611440328913118496e93ae3zvhbZOpQ",
+    "request": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/840dfafce34640ea99dedead4abf4abd",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-b305e609-33d3-9bbc-a35a-bc2554fbb2ac\",\"object\":\"chat.completion\",\"created\":1796557445,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"All five are A-grade room detail plans / equipment tables. S02 merged table → enhance. Others drawings → enhance.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"单人诊室（独立卫生间）功能房间详图，标注4050×5500总尺寸、分区面积（检查区13.5㎡、等候区6㎡、卫生间2㎡）及家具设备与安装高度，属核心设计证据，需高清提取标注。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"该房型家具与设备装备清单，含数量、规格尺寸及备注等关键指标；表头与左侧分类为合并单元格且未与页面核对，需高清复核转录。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"急诊诊室（双入口）平面详图，给出3300×4500尺寸、15㎡面积、1500回转空间及医患双入口流线与设备定位，直接支撑设计约束，需高清识别。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"儿科诊室（小儿）平面详图，含4100×3800尺寸、16㎡面积、软包台面与家属位、帘轨等布置细节，为功能房间关键图纸，宜高清提取。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"骨髓移植层流病房平面详图，标注洁污分区（洁净病房10㎡、护理区12㎡、卫生间5㎡）、正压I级洁净、水平层流机组出风方向及医护/污物双廊流线，属高价值工艺与尺寸证据。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":3888,\"total_tokens\":4271,\"completion_tokens\":383,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":1625,\"text_tokens\":2263},\"completion_tokens_details\":{\"reasoning_tokens\":25}}}",
+  "prompt_hash": "632b972029fbc7af6c4b840041c987c01407ee6e61db91864cb1b5794f6ce0b8",
+  "request_model": "qwen4-max"
+}

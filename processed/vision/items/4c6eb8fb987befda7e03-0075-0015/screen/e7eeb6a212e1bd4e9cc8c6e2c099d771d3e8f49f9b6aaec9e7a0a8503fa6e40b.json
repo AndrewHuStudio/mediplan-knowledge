@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "e7eeb6a212e1bd4e9cc8c6e2c099d771d3e8f49f9b6aaec9e7a0a8503fa6e40b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0075-0015",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "255b7f5f4583d2a66acf06d8",
+      "title": "D. 多功能门诊部",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0075-0015",
+      "page": 75,
+      "bbox": [
+        0.364,
+        0.627,
+        0.808,
+        0.916
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0075-0015.png",
+        "dpi": 216,
+        "width": 793,
+        "height": 731,
+        "sha256": "e468e4774c4d81411e71d88a46117771aa3bb74efd1f01743897640e11739426"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0075.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a230658dcc284515907e1e66ee1ff74ea0b81dff4d6176db33b555807467be51"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0075-0008",
+      "page": 75,
+      "unit_id": "b1f1e1e976b503f7b3028990",
+      "bbox": [
+        0.054,
+        0.696,
+        0.348,
+        0.739
+      ],
+      "origin": "source_transcription",
+      "text": "咨询与检查室兼作医学专家的研究区域，使其和相邻的检查区域在专家会诊时间以外不能被其他科室使用。"
+    },
+    {
+      "id": "0075-0010",
+      "page": 75,
+      "unit_id": "64f7c6fbdc1156b160ca8428",
+      "bbox": [
+        0.054,
+        0.756,
+        0.348,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "将检查区域与医学专家的研究区域分开，可以更有效地使用咨询与检查室。"
+    },
+    {
+      "id": "0075-0012",
+      "page": 75,
+      "unit_id": "8698f45c02ac62021f8ebf39",
+      "bbox": [
+        0.054,
+        0.8,
+        0.348,
+        0.856
+      ],
+      "origin": "source_transcription",
+      "text": "存档和后台功能位于前台区域之外（咨询室、接待处、等候区）；医疗专家及助手使用灵活的共享工作区，可以更好地利用和协调前台与后台办公设施。"
+    },
+    {
+      "id": "0075-0014",
+      "page": 75,
+      "unit_id": "255b7f5f4583d2a66acf06d8",
+      "bbox": [
+        0.054,
+        0.873,
+        0.348,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "随着电子病历和集中式数字预约安排系统的出现，医院不再需要纸质病历记录档案；该模式促进了跨学科协作和工作空间的灵活性。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "C、D模式的功能分区拓扑详图，标注后台档案、多功能接待台与集中候诊区关系，小字需高清提取核对。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

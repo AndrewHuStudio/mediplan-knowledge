@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "518b1e551ce6e384ac7f0765547514d2e8e541b1ef04a7bd75a9ae3068340fbb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0058-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "title": "步态功能评估室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0058-0003",
+      "page": 58,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0058-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "a33f1238eee649751b684078b3ceb1c4da897f39774defa2eab04ee657f029ed"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0058.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f9c4180bd8cf3f6f605873462d58951cf810125e42bd71c372f4d581b786f699"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0057-0005",
+      "page": 57,
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:主要用于检测神经中枢指导身体四肢运动的情况，患者在步态运动的区域运动时，通过计算机采集一系列数据，并以此作为评估依据。"
+    },
+    {
+      "id": "0057-0003",
+      "page": 57,
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "18. 步态功能评估室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "仅为房间信息卡表头（空间类别、房间名称、编码R1020703），缩略图文字清晰且与转录一致，无额外尺寸或布置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a17d80cc8f254144adbdb5126fc2f691",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

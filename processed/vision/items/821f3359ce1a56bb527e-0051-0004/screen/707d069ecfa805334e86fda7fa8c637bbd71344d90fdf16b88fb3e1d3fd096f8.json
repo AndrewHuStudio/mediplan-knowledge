@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "707d069ecfa805334e86fda7fa8c637bbd71344d90fdf16b88fb3e1d3fd096f8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:08+00:00",
+  "id": "821f3359ce1a56bb527e-0051-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4e624239302b2553923cb2e5",
+      "title": "儿童体质监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0051-0004",
+      "page": 51,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0051-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "3053c4a450a7c7f1762715e5fed43e6de73ecf84577ee4ce4c3a8334dc202800"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0051.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "149fb7990d71ee539f9b69005f77351afdd08593fccab8f0c7a7f7e4072fe183"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0051-0005",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童体质监测室是儿科门诊对儿童体质进行监测的场所，主要测试指标包括身高、体重等身体形态指标，以及速度灵敏素质、力量素质、柔韧素质、平衡能力等身体素质指标。通过检测，监测中心可以基本了解孩子在体质方面存在什么问题，可根据孩子体质检测结果，给出有针对性的体育锻炼方案。"
+    },
+    {
+      "id": "0051-0003",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "15. 儿童体质监测室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "儿童体质监测室表头卡，仅空间类别、房间名称与编码R1020509，无尺寸、布局或装备数据，文字与图像可对上。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/171952fbdb6047f1bfb572f3e0034e99",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

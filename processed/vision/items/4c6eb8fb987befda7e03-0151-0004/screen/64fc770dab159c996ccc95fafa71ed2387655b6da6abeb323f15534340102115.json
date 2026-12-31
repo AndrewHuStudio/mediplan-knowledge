@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "64fc770dab159c996ccc95fafa71ed2387655b6da6abeb323f15534340102115",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0151-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d2c38864b7d6f24cc22edb15",
+      "title": "三层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0151-0004",
+      "page": 151,
+      "bbox": [
+        0.099,
+        0.532,
+        0.899,
+        0.919
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0151-0004.png",
+        "dpi": 216,
+        "width": 1430,
+        "height": 979,
+        "sha256": "2262aaaf41784a7717c7ee6f3ea4cd382eaf855290128ef310e89cfb5d09c10c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0151.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "5c780919aba0549865c313cbe202761310ae58340f4bbc716051809a1196a51f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0151-0005",
+      "page": 151,
+      "unit_id": "198a47c89509cd7827a50a8d",
+      "bbox": [
+        0.823,
+        0.529,
+        0.88,
+        0.542
+      ],
+      "origin": "source_transcription",
+      "text": "二层平面"
+    },
+    {
+      "id": "0151-0002",
+      "page": 151,
+      "unit_id": "d2c38864b7d6f24cc22edb15",
+      "bbox": [
+        0.82,
+        0.083,
+        0.879,
+        0.096
+      ],
+      "origin": "source_transcription",
+      "text": "三层平面"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面附11项科室图例（骨科、康复、手术/整形、口腔等）及比例尺，是功能分区关键依据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

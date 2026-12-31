@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "81b415c53e7b031fc72b77ecbcfeba6af738ced636dbd7e235f6699a156992a8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "821f3359ce1a56bb527e-0201-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "title": "医护休息室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0201-0006",
+      "page": 201,
+      "bbox": [
+        0.154,
+        0.314,
+        0.8,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0201-0006.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1186,
+        "sha256": "159c142ecff784482874e9abdbab800843a2a6283ce24b0d7f58df6ee91a1802"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0201.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5c95ade0eb16a59d9d7622064cf66c99e70ca07a6636adc621aefb0b8beec098"
+      },
+      "captions": [
+        "医护休息室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0201-0005",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.205,
+        0.23,
+        0.792,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:医护休息室是医护人员休息的区域，可在此房间休息、用餐、饮茶。房间内设置微波炉、冰箱，若有条件，可设置饮水机、咖啡机、制冰机等设备，并预留工作人员水杯、餐具存放位置。"
+    },
+    {
+      "id": "0201-0003",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "87. 医护休息室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "医护休息室平面图，3500×3500、12㎡，标注餐桌餐椅、储物柜、边台、微波炉、水池、冰箱及工作站预留、距地900/300点位与可选饮水/咖啡机，功能布局与尺寸证据充分，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0aa80650bac047af9c743f63b1027548",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

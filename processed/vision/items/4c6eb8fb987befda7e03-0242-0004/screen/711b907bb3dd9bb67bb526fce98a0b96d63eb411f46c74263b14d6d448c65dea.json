@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "711b907bb3dd9bb67bb526fce98a0b96d63eb411f46c74263b14d6d448c65dea",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:26+00:00",
+  "id": "4c6eb8fb987befda7e03-0242-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0242-0004",
+      "page": 242,
+      "bbox": [
+        0.652,
+        0.539,
+        0.945,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0242-0004.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 344,
+        "sha256": "ffcbce3e1df4be93351cf165aed3da15997c5879c2da9c88bfabfa0399972216"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0242.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9351dce9b11d05438ab39fa2b12a013c4363c9c7584ba88903f850d930831507"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "维拉维尔德外立面照片仅表现玻璃与聚碳酸酯板外观，属普通 exterior 实景。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fea68d69453b4f788da063b106a5b39e",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

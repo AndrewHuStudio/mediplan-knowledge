@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "c89ba00a8e4fb2c435d4496fe8b99c1197f8bc49084b0859613f337bf6060ecb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0254-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "eddbf673fda11a6295cb2a4f",
+      "title": "康复和支持诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0254-0001",
+      "page": 254,
+      "bbox": [
+        0.03,
+        0.064,
+        0.424,
+        0.292
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0254-0001.png",
+        "dpi": 216,
+        "width": 705,
+        "height": 577,
+        "sha256": "e67b30b4b3218efce89ffd1ffe5d1d1c00610b74f3042e1983ec5acb8e67a004"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0254.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "fa7f441c5f0518e0fe95677c0021feb2aac17eaaea930113dccef773d6986b54"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0254-0005",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.034,
+        0.716,
+        0.149,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "西伦敦麦琪中心"
+    },
+    {
+      "id": "0254-0007",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.34,
+        0.719,
+        0.621,
+        0.734
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Rogers Stirk Harbour + Partners"
+    },
+    {
+      "id": "0254-0006",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.034,
+        0.735,
+        0.252,
+        0.765
+      ],
+      "origin": "source_transcription",
+      "text": "Maggie's Centre West London  \n英国伦敦"
+    },
+    {
+      "id": "0254-0008",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.341,
+        0.751,
+        0.464,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 麦琪中心"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "麦琪西伦敦中心一层平面，含中心厨房、周边房间与庭院、停车关系，是功能组织核心图纸，需高清识别房间分隔。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

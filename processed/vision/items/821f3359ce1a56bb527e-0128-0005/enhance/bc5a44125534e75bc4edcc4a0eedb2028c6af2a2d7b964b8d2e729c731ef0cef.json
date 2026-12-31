@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "signature": "bc5a44125534e75bc4edcc4a0eedb2028c6af2a2d7b964b8d2e729c731ef0cef",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:09:45+00:00",
+  "id": "821f3359ce1a56bb527e-0128-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "title": "VIP 超声检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0128-0005",
+      "page": 128,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0128-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "0dcc1607d94337dfda4a3b4bc72139705f5e9fd9a22d7756e674d352cd9905dc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0128.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8018ed448cb264d084c031f6286a115564b5a5173b6c5ec34d17840827c75c36"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0127-0004",
+      "page": 127,
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.8,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:超声检查室是利用超声设备进行检查的医疗功能房间。患者应就近上检查床，医生右手位操作超声检查仪对患者进行检查。超声设备对电源有特殊要求，建议使用纯净电源。由于病人检查时可能需要脱去衣服，因此需要考虑保护病人隐私的设施。VIP检查室专门设置单独等候区，方便患者或家属休息、等候。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "17f0641c93783b23faacafa411cc8119b72d4677cf6ad1c72d03d072dd6b8eba",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1ebb157c7a0d4ea59268d95ac9243657",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "VIP 超声检查室装备清单",
+    "table_number": null,
+    "table_purpose": "列出 VIP 超声检查室内家具与医疗设备的名称、数量、规格尺寸及配置备注，用于房间装备配置与平面布置设计。",
+    "applicability": "适用于医疗建筑中 VIP 超声检查室（设单独等候区的超声检查功能房间）的装备配置；规格尺寸需结合具体产品型号确定。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "colspan": 2,
+        "children": [
+          {
+            "level": 2,
+            "text": "（分类列，无表头文字）",
+            "values": [
+              "家具",
+              "设备"
+            ]
+          },
+          {
+            "level": 2,
+            "text": "（装备名称列，无表头文字）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量",
+        "colspan": 1
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "colspan": 1
+      },
+      {
+        "level": 1,
+        "text": "备注",
+        "colspan": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "specification": "700×1400",
+        "remark": "宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "超声检查床",
+        "quantity": "1",
+        "specification": "1850×600",
+        "remark": "宜安装一次性床垫卷筒纸"
+      },
+      {
+        "category": "家具",
+        "item": "脚凳",
+        "quantity": "1",
+        "specification": "400×280×120",
+        "remark": "不锈钢脚踏凳"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "2",
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "2",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动"
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "直线形"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "1",
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "双人沙发",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "含茶几"
+      },
+      {
+        "category": "家具",
+        "item": "饮水机",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "超声设备",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      }
+    ],
+    "units": {
+      "quantity": "件/台（表中未标注单位，按数量计）",
+      "specification": "表中未标注单位；按医疗建筑家具设备惯例推断为 mm（长×宽 或 长×宽×高，圆形物件为直径）",
+      "note": "单位 mm 为推断，原表未明示"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "表结构标记 continuation=false，本页为完整单表"
+    },
+    "design_knowledge": [
+      "VIP 超声检查室装备分为“家具”（11 项）与“设备”（2 项）两大类。",
+      "核心检查家具为超声检查床 1850×600，宜安装一次性床垫卷筒纸；配套脚凳 400×280×120（不锈钢脚踏凳）便于患者上下床。",
+      "诊桌 700×1400 宜圆角，诊椅 2 把（526×526，带靠背、可升降、可移动），满足医生与患者/家属就座。",
+      "隐私与更衣配套：衣架 2 个、帘轨 2 条（直线形），对应正文关于保护病人隐私的要求。",
+      "洗手盆 500×450×800 配防水板、纸巾盒、洗手液，镜子为可选项。",
+      "VIP 等候配套：双人沙发 1（含茶几）、饮水机 1、圆凳 1（直径 380）、垃圾桶 2（直径 300）。",
+      "设备侧配置工作站 1（600×500×950，含显示器、主机、打印机）与超声设备 1（尺寸根据产品型号）。",
+      "衣架、帘轨、双人沙发、饮水机、超声设备的规格栏为“—”，其中衣架与超声设备明确“尺寸根据产品型号”。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值单位为毫米（mm），三维数值按长×宽×高理解，垃圾桶 300 与圆凳 380 为直径。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "basis": "表中未标单位，依据医疗家具设备常用尺寸量级及备注“直径”推断。"
+      },
+      {
+        "statement": "本表为“VIP 超声检查室”的装备清单。",
+        "evidence_ids": [
+          "0128-0005",
+          "0127-0004"
+        ],
+        "basis": "表内图像无表题，依据单元标题“VIP 超声检查室”及第 127 页说明中 VIP 检查室设置单独等候区的描述对应。"
+      },
+      {
+        "statement": "双人沙发（含茶几）、饮水机、圆凳对应 VIP 检查室的单独等候区配置；衣架与直线形帘轨对应更衣与隐私遮挡设施。",
+        "evidence_ids": [
+          "0128-0005",
+          "0127-0004"
+        ],
+        "basis": "正文说明 VIP 检查室设单独等候区并需保护隐私设施，与表中家具项对应；表内未标注分区位置。"
+      },
+      {
+        "statement": "超声设备与工作站需按正文要求考虑纯净电源及医生右手位操作布局。",
+        "evidence_ids": [
+          "0127-0004"
+        ],
+        "basis": "正文说明超声设备对电源有特殊要求、建议使用纯净电源，医生右手位操作；表内未列电源参数。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中标注，mm 为推断值。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "cell": "规格列全部单元格"
+      },
+      {
+        "statement": "“饮水机”行备注栏为空白，无配置说明。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "cell": "家具-饮水机-备注"
+      },
+      {
+        "statement": "诊桌 700×1400、超声检查床 1850×600、诊椅 526×526 未注明是否含高度，二维数值方向（宽×长或长×宽）无法确认。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "cell": "诊桌/超声检查床/诊椅-规格"
+      },
+      {
+        "statement": "表题与表编号在图像中未出现，表名依据单元标题补全。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "cell": "表格标题区"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四栏：装备清单（跨分类与名称两列）、数量、规格、备注；分类列纵向合并为“家具”和“设备”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "statement": "家具-诊桌：数量 1，规格 700×1400，备注“宜圆角”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.425
+        ]
+      },
+      {
+        "statement": "家具-超声检查床：数量 1，规格 1850×600，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.425,
+          0.816,
+          0.45
+        ]
+      },
+      {
+        "statement": "家具-脚凳：数量 1，规格 400×280×120，备注“不锈钢脚踏凳”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.45,
+          0.816,
+          0.47
+        ]
+      },
+      {
+        "statement": "家具-垃圾桶：数量 2，规格 300，备注“直径”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.47,
+          0.816,
+          0.49
+        ]
+      },
+      {
+        "statement": "家具-诊椅：数量 2，规格 526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.49,
+          0.816,
+          0.505
+        ]
+      },
+      {
+        "statement": "家具-衣架：数量 2，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.505,
+          0.816,
+          0.52
+        ]
+      },
+      {
+        "statement": "家具-帘轨：数量 2，规格“—”，备注“直线形”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.52,
+          0.816,
+          0.535
+        ]
+      },
+      {
+        "statement": "家具-洗手盆：数量 1，规格 500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.535,
+          0.816,
+          0.55
+        ]
+      },
+      {
+        "statement": "家具-圆凳：数量 1，规格 380，备注“直径”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.55,
+          0.816,
+          0.562
+        ]
+      },
+      {
+        "statement": "家具-双人沙发：数量 1，规格“—”，备注“含茶几”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.562,
+          0.816,
+          0.572
+        ]
+      },
+      {
+        "statement": "家具-饮水机：数量 1，规格“—”，备注栏空白。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.572,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "设备-工作站：数量 1，规格 600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.583,
+          0.816,
+          0.6
+        ]
+      },
+      {
+        "statement": "设备-超声设备：数量 1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0128-0005"
+        ],
+        "region": [
+          0.212,
+          0.6,
+          0.816,
+          0.62
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "超声检查室是利用超声设备进行检查的医疗功能房间。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "患者应就近上检查床，医生右手位操作超声检查仪对患者进行检查。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "超声设备对电源有特殊要求，建议使用纯净电源。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "由于病人检查时可能需要脱去衣服，因此需要考虑保护病人隐私的设施。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "VIP 检查室专门设置单独等候区，方便患者或家属休息、等候。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为 VIP 超声检查室的装备清单（表题依据单元标题推断，图中无表号），分“家具”和“设备”两类共 13 项。家具包括：诊桌 1（700×1400，宜圆角）、超声检查床 1（1850×600，宜安装一次性床垫卷筒纸）、脚凳 1（400×280×120，不锈钢脚踏凳）、垃圾桶 2（直径 300）、诊椅 2（526×526，带靠背、可升降、可移动）、衣架 2（尺寸根据产品型号）、帘轨 2（直线形）、洗手盆 1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、圆凳 1（直径 380）、双人沙发 1（含茶几）、饮水机 1（备注空白）。设备包括：工作站 1（600×500×950，含显示器、主机、打印机）、超声设备 1（尺寸根据产品型号）。规格单位推断为 mm。结合第 127 页说明：患者应就近上检查床、医生右手位操作，超声设备建议使用纯净电源，需设置保护隐私设施，VIP 检查室设单独等候区；据此推断沙发、茶几、饮水机、圆凳服务于等候区，衣架与帘轨服务于更衣隐私遮挡（此为推断，表内未标注分区）。该表可作为 VIP 超声检查室家具设备配置与面积估算的设计参考。"
+  }
+}

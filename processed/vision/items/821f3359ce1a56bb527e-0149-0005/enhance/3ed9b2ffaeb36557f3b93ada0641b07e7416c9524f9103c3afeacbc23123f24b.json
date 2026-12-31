@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "signature": "3ed9b2ffaeb36557f3b93ada0641b07e7416c9524f9103c3afeacbc23123f24b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:13:52+00:00",
+  "id": "821f3359ce1a56bb527e-0149-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "title": "MRI-GRT（8 MV 直线加速器）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0149-0005",
+      "page": 149,
+      "bbox": [
+        0.188,
+        0.543,
+        0.793,
+        0.648
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0149-0005.png",
+        "dpi": 216,
+        "width": 1076,
+        "height": 261,
+        "sha256": "14c7d0a67180eafc56dc7e34d91e5561434ee90b6bef82b2cd5c07f10f0ce0a0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0149.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a72cfe8c1853416a043640031e7841967f2053548583ae2e53a86d4c34fd4a3c"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8df616cf3777941cba48dbc40b56dcc6ad6f6e9712181719209d1bcbff78668b",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b463ed4edc5c4e6ba4266a5afeb18c68",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "运输要求与技术指标表（MRI-GRT，8 MV 直线加速器）",
+    "table_number": null,
+    "table_purpose": "给出该医疗设备房间（MRI-GRT，参考设备为 8 MV 直线加速器）设备运输通道与最大运输设备的技术指标，用于校核设备进场运输路径的通道尺寸、回转半径及单件设备尺寸与质量。",
+    "applicability": "适用于以 8 MV 直线加速器为参考设备参数的医疗设备房间设备运输设计；表中补充说明明确“参考设备参数为 8 MV 直线加速器”，更换设备型号时指标需另行核算。",
+    "headers": {
+      "level_1": [
+        {
+          "text": "运输要求",
+          "span_columns": 1,
+          "region": "表头左列"
+        },
+        {
+          "text": "技术指标",
+          "span_columns": 2,
+          "region": "表头右侧，合并覆盖指标名称列与数值列"
+        }
+      ],
+      "level_2": [
+        {
+          "text": "（指标名称列，无独立表头文字）",
+          "parent": "技术指标"
+        },
+        {
+          "text": "（指标数值列，无独立表头文字）",
+          "parent": "技术指标"
+        }
+      ],
+      "notes": "表头为两级：左列“运输要求”为行分类；右侧“技术指标”合并覆盖“指标名称”和“指标数值”两个子列，子列本身无表头文字。"
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "通道尺寸",
+        "category_rowspan": 2,
+        "indicator": "通道尺寸(高×宽)标准",
+        "value": "2550×1200",
+        "unit": null,
+        "unit_note": "原表未标注单位"
+      },
+      {
+        "row_index": 2,
+        "category": "通道尺寸",
+        "category_rowspan": 2,
+        "indicator": "回转半径",
+        "value": "2100",
+        "unit": null,
+        "unit_note": "原表未标注单位"
+      },
+      {
+        "row_index": 3,
+        "category": "最大运输设备",
+        "category_rowspan": 2,
+        "indicator": "单件最大尺寸",
+        "value": "1100×2100×2050",
+        "unit": null,
+        "unit_note": "原表未标注单位，未标注长宽高对应顺序"
+      },
+      {
+        "row_index": 4,
+        "category": "最大运输设备",
+        "category_rowspan": 2,
+        "indicator": "单件最大质量",
+        "value": "6171",
+        "unit": "kg",
+        "unit_note": "原表在数值后标注 kg"
+      },
+      {
+        "row_index": 5,
+        "category": "补充说明",
+        "category_rowspan": 1,
+        "indicator": null,
+        "value": "参考设备参数为 8 MV 直线加速器",
+        "unit": null,
+        "merged_note": "该行“技术指标”两个子列合并为一格，填写说明文字"
+      }
+    ],
+    "units": [
+      {
+        "indicator": "单件最大质量",
+        "unit": "kg",
+        "source": "表内原始标注"
+      },
+      {
+        "indicator": "通道尺寸(高×宽)标准",
+        "unit": null,
+        "source": "表内未标注"
+      },
+      {
+        "indicator": "回转半径",
+        "unit": null,
+        "source": "表内未标注"
+      },
+      {
+        "indicator": "单件最大尺寸",
+        "unit": null,
+        "source": "表内未标注"
+      }
+    ],
+    "footnotes": [
+      {
+        "text": "参考设备参数为 8 MV 直线加速器",
+        "location": "表内末行“补充说明”",
+        "type": "表内补充说明行"
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "table_structure.continuation 为 false，图面未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "设备运输通道需同时满足通道净尺寸（高×宽）标准 2550×1200 与回转半径 2100 两项要求，通道校核不能只看断面尺寸。",
+      "最大运输设备控制指标为单件最大尺寸 1100×2100×2050 与单件最大质量 6171 kg，可用于门洞、通道、吊装口及楼板/结构承载与运输工具选型的校核。",
+      "本表指标以 8 MV 直线加速器为参考设备，属设备厂家参数导向的运输要求，非通用规范限值。",
+      "房间信息卡命名为“MRI-GRT（8 MV 直线加速器）”，而表内参考设备为 8 MV 直线加速器，运输设计应以表内参考设备为准。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中未标注单位的长度类数值（2550×1200、2100、1100×2100×2050）按建筑设备运输表惯例推断为毫米（mm）。",
+        "basis": "数值量级与通道高宽、回转半径、设备外形的常规毫米表达一致；表内仅质量明确标注 kg。",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“单件最大尺寸 1100×2100×2050”推断为设备包装/运输状态下的外形三维尺寸，需与通道高 2550、宽 1200 配合校核（宽向 1100 < 1200，高向 2050 或 2100 < 2550）。",
+        "basis": "通道尺寸行明确标注“高×宽”，设备尺寸行未标注轴向顺序，按数值大小与通道限值比较得出可通过性判断。",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "本表属设备运输路径要求，而非房间使用面积或室内净尺寸要求。",
+        "basis": "行分类为“通道尺寸”“最大运输设备”，表头为“运输要求”。",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "长度类指标单位未在表内标注，mm 为推断值，无法从图面确认。",
+        "cell": "通道尺寸(高×宽)标准=2550×1200；回转半径=2100；单件最大尺寸=1100×2100×2050",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“单件最大尺寸 1100×2100×2050”未标注长/宽/高对应顺序，无法确认各轴向归属。",
+        "cell": "最大运输设备 / 单件最大尺寸",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "房间名称“MRI-GRT”与表内参考设备“8 MV 直线加速器”是否为同一设备系统的命名（MRI 与直线加速器组合命名）无法确认，可能为图册编码习惯。",
+        "cell": "单件标题与补充说明行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "无关联正文（associated_text 为空），无法确认指标是“应/宜”类约束还是厂家推荐值，亦无法确认表格编号与正式表题。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列文字为“运输要求”，右侧合并表头文字为“技术指标”，覆盖两个子列。",
+        "region": "表格首行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“通道尺寸”行分类纵向合并两行，对应指标“通道尺寸(高×宽)标准”值为“2550×1200”。",
+        "region": "第2行，左列合并格与右侧数值格",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“通道尺寸”分类第二行指标为“回转半径”，值为“2100”。",
+        "region": "第3行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“最大运输设备”行分类纵向合并两行，第一行指标“单件最大尺寸”值为“1100×2100×2050”。",
+        "region": "第4行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "“最大运输设备”分类第二行指标“单件最大质量”值为“6171 kg”，单位 kg 在表内明确标注。",
+        "region": "第5行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "末行左列为“补充说明”，右侧两子列合并，文字为“参考设备参数为 8 MV 直线加速器”。",
+        "region": "表格末行",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      },
+      {
+        "statement": "表内除质量外，其余数值均未附单位符号；未见“应”“不应”“宜”“不宜”等约束性措辞。",
+        "region": "全表",
+        "evidence_ids": [
+          "0149-0005"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本表为医疗设备房间信息卡“MRI-GRT（8 MV 直线加速器）”中的运输要求表，采用两级表头：左列“运输要求”为行分类，右侧“技术指标”合并覆盖指标名称与数值两个子列。表内数据为：通道尺寸类——通道尺寸(高×宽)标准 2550×1200、回转半径 2100；最大运输设备类——单件最大尺寸 1100×2100×2050、单件最大质量 6171 kg（kg 为表内唯一明确标注的单位）；末行“补充说明”合并单元格注明“参考设备参数为 8 MV 直线加速器”。表内无表格编号、无表注脚注、无续表标签，无关联正文。设计参考价值在于：设备进场运输路径需同时满足通道高宽断面与回转半径要求，并以单件最大尺寸和 6171 kg 单件质量校核门洞、吊装口、运输工具及结构承载。以下为推断而非图面事实：未标注单位的长度数值按惯例推断为 mm；单件最大尺寸的三个数值推断为运输状态外形尺寸，其轴向顺序表内未注明；本表属运输路径要求而非房间净尺寸或面积指标。房间命名“MRI-GRT”与参考设备“8 MV 直线加速器”的对应关系、以及指标的规范约束等级均无法确认。"
+  }
+}

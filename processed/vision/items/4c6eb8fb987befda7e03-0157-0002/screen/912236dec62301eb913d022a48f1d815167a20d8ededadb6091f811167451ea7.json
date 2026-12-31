@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "912236dec62301eb913d022a48f1d815167a20d8ededadb6091f811167451ea7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0157-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0157-0002",
+      "page": 157,
+      "bbox": [
+        0.475,
+        0.309,
+        0.927,
+        0.591
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0157-0002.png",
+        "dpi": 216,
+        "width": 808,
+        "height": 713,
+        "sha256": "b75150a0bea1a90c030b4c2212f34b91812e2fdad967a30a45367921f042fa6e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0157.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "68069078780a74e3be1fd81faa10d49f832d01a9aa66efedf627dc72f3567b1a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带病房、诊断放射、外科急诊后勤、门诊康复、停车场标注的功能分区轴测，直接表达功能拓扑。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

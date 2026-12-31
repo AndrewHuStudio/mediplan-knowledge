@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "e04305812c5389f94c6cce8bb5e8a088b5fdfc1bf35001e6274c2fc055d55cae",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0133-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f09be929488508bbd53abcb9",
+      "title": "维伦纽夫·德阿斯克私立医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0133-0004",
+      "page": 133,
+      "bbox": [
+        0.073,
+        0.784,
+        0.95,
+        0.892
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0133-0004.png",
+        "dpi": 216,
+        "width": 1567,
+        "height": 273,
+        "sha256": "3fd67dffbe2697b92d25e416be832f64b471195bc57e0ef75340bfb0fe63c179"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0133.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "650f7d8f3b37a6abaf274bdab5955981285ca5b5f33f5a80b17cf73acb89f7b3"
+      },
+      "captions": [
+        "横剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "横剖面显示两层玻璃画廊、通高入口与后侧医技体量的层高关系，可补充竖向空间组织，需高清读取标高与剖切位置。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/07b81a2850e346abb2da3ed36cbc9cb6",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

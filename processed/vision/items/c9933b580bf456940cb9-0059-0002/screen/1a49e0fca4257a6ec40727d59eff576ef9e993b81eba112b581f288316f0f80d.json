@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "1a49e0fca4257a6ec40727d59eff576ef9e993b81eba112b581f288316f0f80d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "c9933b580bf456940cb9-0059-0002",
+  "source": {
+    "path": "guidelines/建筑防火通用规范.pdf",
+    "document_id": "c9933b580bf456940cb9",
+    "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+    "foundation_build": "814f72e16429-e8ca8b00389c",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "54c3a4cf27defbcfd4aa88f0",
+      "title": "10.1.5",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0059-0002",
+      "page": 59,
+      "bbox": [
+        0.135,
+        0.21,
+        0.88,
+        0.654
+      ],
+      "crop": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/0059-0002.png",
+        "dpi": 144,
+        "width": 2464,
+        "height": 2130,
+        "sha256": "63f4242e0b9c4931e921ac170649cddcd52778fa61edce9684e62428a49c54b1"
+      },
+      "page_image": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/page-0059.png",
+        "dpi": 144,
+        "width": 3306,
+        "height": 4794,
+        "sha256": "8a9d42be024fe6d50bc92548b0b013dcb3fd3111eaca86b9cf277dd136161df2"
+      },
+      "captions": [
+        "表 10.1.5 不同建筑的设计火灾延续时间"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0059-0001",
+      "page": 59,
+      "unit_id": "54c3a4cf27defbcfd4aa88f0",
+      "bbox": [
+        0.133,
+        0.107,
+        0.883,
+        0.183
+      ],
+      "origin": "source_transcription",
+      "text": "和容量,应能满足该建筑火灾延续时间内消防用电设备的持续用电要求。不同建筑的设计火灾延续时间不应小于表 10.1.5 的规定。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表10.1.5规定各类建筑设计火灾延续时间，影响消防用电与水池容量；存在跨行合并的建筑类别列且无转录，应高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

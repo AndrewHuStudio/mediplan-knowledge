@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "23c06372de83bd459f6d5f237a00333ea0aa971585dd28763d1aaebdff4a42f1",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0171-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0171-0004",
+      "page": 171,
+      "bbox": [
+        0.519,
+        0.404,
+        0.964,
+        0.684
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0171-0004.png",
+        "dpi": 216,
+        "width": 796,
+        "height": 708,
+        "sha256": "a70da486af392f2853ae5a79ecbd98a484dbb0ee6173008a745d433de6ec6368"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0171.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c55e5c8b4c4204f4a24112c998dafea9c3ddb764533ab8732d38b196c23b6ba4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0171-0007",
+      "page": 171,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.671,
+        0.714,
+        0.967,
+        0.873
+      ],
+      "origin": "source_transcription",
+      "text": "为三层的露台花园创造了覆盖彩色玻璃的圆锥体雕塑，作为新生儿重症监护室的天窗。另一个关键的设计目标是采用柔软、弯曲的形状，使医院产生一种有机的感觉。玻璃面板、藤架结构、植物和铺装材料的选择创造出恢复性环境。露台花园为儿童和来访者提供游玩、社交与冥想的场所。"
+    },
+    {
+      "id": "0171-0006",
+      "page": 171,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.364,
+        0.735,
+        0.661,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "色彩的丰富使用借鉴了地区景观，用于识别建筑的特定部分:柔软的俄勒冈海岸配色代表新生儿重症监护室，门诊肿瘤楼层使用来自喀斯喀特山脉（Cascade Range）的配色，明亮的橙红沙漠配色代表急诊部与日间手术室。此外，在顶棚、地板、门和墙端使用了竹子，为这个主题的多样性增添自然的色调背景。艺术家费尔南达·达戈斯蒂诺（Fernanda D'agostino）"
+    },
+    {
+      "id": "0171-0005",
+      "page": 171,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.365,
+        0.714,
+        0.49,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "视线水平处展示。"
+    },
+    {
+      "id": "0171-0003",
+      "page": 171,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.057,
+        0.714,
+        0.355,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "制定出一套“指导原则”。其中一个是艺术的使用，艺术品是导视系统的重要组成部分，它不仅是装饰，也能为游客和病人指明方向。有充足的科学数据证明，自然图像对儿童有极强的吸引力。医院采用俄勒冈州和华盛顿州西南部景观的图像，将该地区的自然栖息地与建筑内部联系起来。医院每层都有特定的动物形象提供定位信息:鹿、狐狸、熊、蜂鸟等，它们被刻在定制的艺术玻璃上，在护士站与幼儿"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "走廊树形装置与艺术墙面实景，说明有机曲线与艺术导视意向，但无可量化布置信息，装饰性成分较高。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

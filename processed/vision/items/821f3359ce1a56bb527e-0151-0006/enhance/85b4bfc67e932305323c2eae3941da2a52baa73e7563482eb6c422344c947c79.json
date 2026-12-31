@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "signature": "85b4bfc67e932305323c2eae3941da2a52baa73e7563482eb6c422344c947c79",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:14:22+00:00",
+  "id": "821f3359ce1a56bb527e-0151-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "title": "后装治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0151-0006",
+      "page": 151,
+      "bbox": [
+        0.189,
+        0.594,
+        0.791,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0151-0006.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 620,
+        "sha256": "21cce98be28a439801fdf6bc267bcaeb534b2c1801804c46b9ec606203f54b64"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0151.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "eaf19dd905ec5804674c280192e75bf3555369088ea61da4fe8c07eb9acda3d1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0150-0005",
+      "page": 150,
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.317
+      ],
+      "origin": "source_transcription",
+      "text": "说明:铜-252中子后装治疗室是利用铜-252中子治疗机对肿瘤患者进行近距离放射治疗的场所，适用于治疗宫颈癌、子宫内膜癌、阴道及宫颈黑色素瘤、子宫肉瘤、阴道癌，食管癌、直肠癌、肛管癌，口腔涎腺肿瘤、鼻咽癌、口腔癌、喉癌、扁桃体癌及其他肿瘤如皮肤癌、软组织肿瘤、黑色素瘤等。此设备又称“中子刀”，其放射源为252Cf中子源（Californium 铜-252），半衰期为2.645年。此房间仅作为后装治疗房间，施源器置入、定位等均在专用房间完成。"
+    },
+    {
+      "id": "0150-0003",
+      "page": 150,
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "bbox": [
+        0.174,
+        0.122,
+        0.303,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "63. 后装治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "175ae32e7fa5d30a30a2dd8dfecbc9e0cfdf9fb28d5f08d373ae3446e4d9ed9d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/35db689fe3aa499daa7d17da12eff535",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "后装治疗室机电要求表（表题未在图面出现，据所属房间信息卡命名）",
+    "table_number": null,
+    "table_purpose": "列出后装治疗室（锎-252中子后装治疗/“中子刀”机房）所需的医疗气体、弱电、强电、给排水、暖通各专业的机电配置项目、数量、规格及备注要求，用于房间装备与机电设计核对。",
+    "applicability": "适用于医疗功能房间“63. 后装治疗室”（中子后装治疗室）的机电配置；该房间仅作后装治疗使用，施源器置入、定位等在专用房间完成（据关联正文说明）。表中“—”表示该项不作数量/规格要求或未设置。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "spans_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "专业分类（医疗气体／弱电／强电／给排水／暖通，竖向合并单元格）"
+          },
+          {
+            "level": 2,
+            "label": "具体机电项目（氧气(O)、负压(V)、正压(A)、网络接口、电话接口、电视接口、呼叫接口、照明、电插座、接地、上下水、地漏、湿度/%、温度/℃、净化）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "6",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "merged_note": "规格内容横向贯通“规格”与“备注”两列",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "14",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "merged_note": "数值“30～60”横向合并“数量”与“规格”两列",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": null,
+        "merged_note": "数值“18～26”横向合并“数量”与“规格”两列",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": "需采用一定的消毒方式",
+        "merged_note": "“—”横向合并“数量”与“规格”两列",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": "个/处（表中未标注单位，按接口、终端数量计）",
+        "status": "表中未显式给出单位"
+      },
+      {
+        "field": "照明照度",
+        "unit": "lx"
+      },
+      {
+        "field": "照明色温",
+        "unit": "K"
+      },
+      {
+        "field": "显色指数",
+        "unit": "无量纲（Ra）"
+      },
+      {
+        "field": "电插座电压/频率",
+        "unit": "V / Hz"
+      },
+      {
+        "field": "湿度",
+        "unit": "%"
+      },
+      {
+        "field": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图面为完整单页表格，无“续表”标签；所属房间说明文字位于第150页。"
+    },
+    "design_knowledge": [
+      "后装治疗室按医疗气体、弱电、强电、给排水、暖通五个专业分列机电配置，形成房间级机电装备清单。",
+      "医疗气体配置氧气(O)、负压(V)、正压(A)各1处，规格栏均为“—”。",
+      "弱电以网络接口为主（6个RJ45），电话接口1个RJ11并可由综合布线替代；电视接口、呼叫接口均为“—”。",
+      "照明质量要求：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电插座14个，220 V、50 Hz，五孔形式；接地项数量与规格为“—”。",
+      "给排水设1处上下水，安装混水器，用于洗手盆；不设地漏（“—”）。",
+      "暖通环境控制：相对湿度30%～60%，温度18～26℃；净化栏为“—”，但备注要求“需采用一定的消毒方式”。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“63. 后装治疗室”房间信息卡的机电要求部分，表格本体未印表题，标题依据同房间正文标题与说明推定。",
+        "evidence_ids": [
+          "0151-0006",
+          "0150-0003",
+          "0150-0005"
+        ]
+      },
+      {
+        "statement": "“净化”规格为“—”而备注要求消毒方式，可理解为该房间不设定洁净度等级，但需通过空气/表面消毒等措施控制卫生条件（推断，非表内明示等级要求）。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "不设地漏、仅设洗手盆上下水，与该房间仅完成后装治疗、不进行施源器置入定位等湿作业的功能定位相吻合（推断）。",
+        "evidence_ids": [
+          "0151-0006",
+          "0150-0005"
+        ]
+      },
+      {
+        "statement": "氧气、负压、正压各1处，推断为治疗床旁患者急救与吸引用气体终端配置，具体点位需结合平面图确认（表内未给定位信息）。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "关联正文将放射源写为“铜-252中子源（Californium 铜-252）”，而元素符号252Cf与英文Californium对应中文“锎”，正文中文名称疑为识别/排版误差，本表未涉及该名称，按原文保留不作改写。",
+        "evidence_ids": [
+          "0150-0005"
+        ]
+      },
+      {
+        "statement": "“数量”列未在表头标注计量单位（个/处/套），单位属推断。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体、弱电、强电、给排水各行“备注”单元格为空白，非“—”，其含义（无要求或未填写）无法确认。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "表格未见编号与表注，页内是否存在被裁切的续表或上文表头无法确认。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共4列：机电要求（下分专业分类与具体项目两列）、数量、规格、备注。",
+        "region": [
+          0.189,
+          0.594,
+          0.791,
+          0.63
+        ],
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O) 数量1、规格“—”；负压(V) 数量1、规格“—”；正压(A) 数量1、规格“—”，备注列均空白。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口数量6、规格RJ45；电话接口数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格栏贯通备注列写明“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量14，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格均为“—”。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量1，规格“安装混水器”，备注“洗手盆”；地漏行数量与规格均为“—”。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：数值“30～60”合并数量与规格列；温度/℃：数值“18～26”合并数量与规格列。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化：数量与规格合并单元格内为“—”，备注“需采用一定的消毒方式”。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      },
+      {
+        "statement": "专业分类列“医疗气体”“弱电”“强电”“给排水”“暖通”为竖向合并单元格，分别对应3、4、3、2、3个项目行。",
+        "evidence_ids": [
+          "0151-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：该房间利用中子治疗机对肿瘤患者进行近距离放射治疗，适用于宫颈癌、子宫内膜癌、阴道及宫颈黑色素瘤、子宫肉瘤、阴道癌，食管癌、直肠癌、肛管癌，口腔涎腺肿瘤、鼻咽癌、口腔癌、喉癌、扁桃体癌及其他肿瘤如皮肤癌、软组织肿瘤、黑色素瘤等。",
+        "evidence_ids": [
+          "0150-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：此设备又称“中子刀”，放射源为252Cf中子源（Californium），半衰期为2.645年（原文中文写作“铜-252”）。",
+        "evidence_ids": [
+          "0150-0005"
+        ]
+      },
+      {
+        "statement": "正文说明：此房间仅作为后装治疗房间，施源器置入、定位等均在专用房间完成。",
+        "evidence_ids": [
+          "0150-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第151页“63. 后装治疗室”（中子后装治疗、俗称“中子刀”机房）的机电要求表，表题与编号未在图面出现（标题为据房间信息卡推定）。表头为“机电要求（专业分类＋具体项目）／数量／规格／备注”，按医疗气体、弱电、强电、给排水、暖通五类共15项列出配置：医疗气体氧气(O)、负压(V)、正压(A)各1处，规格均为“—”；弱电网络接口6个RJ45、电话接口1个RJ11（备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明数量“—”，规格要求照度300 lx、色温3300～5300 K、显色指数不低于80，电插座14个、220 V/50 Hz、五孔，接地为“—”；给排水上下水1处、安装混水器、备注洗手盆，地漏为“—”；暖通湿度30%～60%、温度18～26℃，净化规格为“—”但备注“需采用一定的消毒方式”。表中“—”与空白单元格含义不同，空白备注不做补全。关联正文限定该房间仅用于后装治疗，施源器置入与定位在专用房间完成，放射源为252Cf（Californium，正文中文误写为“铜-252”，已记入疑点），半衰期2.645年。推断部分：不设洁净等级但需消毒措施、不设地漏与仅设洗手盆的功能定位相符、气体终端为床旁急救与吸引用途，均属解释性推断而非表内明示。"
+  }
+}

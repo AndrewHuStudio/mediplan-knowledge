@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "4c0bf6aef0299a78d57ab7d7c9d0ef2fdf893cf9acc21910c22373725b6570bd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:19+00:00",
+  "id": "821f3359ce1a56bb527e-0166-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "title": "储镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0166-0004",
+      "page": 166,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0166-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "9225d0b3b2aef3448baa595ab62c658cef8adb24c5996268ba88640e867aeec3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0166.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "314c025315801b180e76190b09c2a640435dc076a6434db904bd6043b676ba79"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0165-0005",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.766,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:内镜储镜室用于存放内镜。内部设置清洁储镜柜，应邻近内镜洗消室设置。"
+    },
+    {
+      "id": "0165-0003",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.151,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "70. 储镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表含净尺寸、面积高度、装修吸声与清洁要求等设计约束，合并单元格需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4d2003aa69904905a868929761b3eb19",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

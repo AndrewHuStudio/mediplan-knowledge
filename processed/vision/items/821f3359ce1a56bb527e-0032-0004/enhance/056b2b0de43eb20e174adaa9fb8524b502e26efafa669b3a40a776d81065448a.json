@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "signature": "056b2b0de43eb20e174adaa9fb8524b502e26efafa669b3a40a776d81065448a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:57:25+00:00",
+  "id": "821f3359ce1a56bb527e-0032-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "12e06efcd63a6121121865b2",
+      "title": "肛肠科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0032-0004",
+      "page": 32,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0032-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "4a7ff18ff43ce36db943a9ea40ab3d98b08138fc76bcf598cf93d998be45d12c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0032.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "45bcae47da0fd5d252a9921274e2e716d9e04aba585ba573443e0e4aeb95f159"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0031-0005",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:肛肠科诊室是肛肠科专用的医疗功能用房，兼顾诊查、治疗功能。肛肠科疾病主要指消化道末端所发生的疾病，包含便秘、肛裂、肛瘘、混合痔、内痔、外痔等。在房间内，患者需脱裤检查，对房间隐私、排风除异味有要求。"
+    },
+    {
+      "id": "0031-0003",
+      "page": 31,
+      "unit_id": "12e06efcd63a6121121865b2",
+      "bbox": [
+        0.15,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "5. 肛肠科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "20b6b97f29a50755dc76faacfc19cb663de030651819bca8c676f43308d66a37",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/ed36c1883d15480083bb917123a6eebd",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照的形式，规定肛肠科诊室在净尺寸、装修、门窗、安全私密方面的建筑设计要求，供功能房间设计与校核使用。",
+    "applicability": "适用于医疗建筑中肛肠科专用诊室（兼顾诊查、治疗功能）的建筑设计；表中要求为该功能房间的专项要求，正文另提出隐私与排风除异味需求。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，单行表头",
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列（右侧整幅），单行表头，下方按建筑要求分项列出具体规格",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "merged_category_cell": true,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "spec_raw": "开间×进深:3500×6500",
+            "item": "开间×进深",
+            "value": "3500×6500",
+            "unit": null,
+            "unit_note": "图面未标注单位",
+            "constraint": null
+          },
+          {
+            "sub_index": 2,
+            "spec_raw": "面积:22 m²，高度:不小于2.6 m",
+            "items": [
+              {
+                "item": "面积",
+                "value": "22",
+                "unit": "m²",
+                "constraint": null
+              },
+              {
+                "item": "高度",
+                "value": "2.6",
+                "unit": "m",
+                "constraint": "不小于"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "merged_category_cell": true,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "spec_raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "item": "墙地面材料",
+            "value": "便于清扫、擦洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "sub_index": 2,
+            "spec_raw": "顶棚应采用吸声材料",
+            "item": "顶棚",
+            "value": "采用吸声材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "merged_category_cell": false,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "spec_raw": "—",
+            "item": "门窗",
+            "value": "—",
+            "unit": null,
+            "constraint": null,
+            "note": "规格栏为破折号，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "merged_category_cell": false,
+        "sub_rows": [
+          {
+            "sub_index": 1,
+            "spec_raw": "需设置隔帘保护患者隐私",
+            "item": "隔帘",
+            "value": "设置隔帘保护患者隐私",
+            "constraint": "需"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "面积",
+        "unit": "m²",
+        "source": "图面标注"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "source": "图面标注"
+      },
+      {
+        "item": "开间×进深",
+        "unit": null,
+        "source": "图面未标注单位"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "请求标注 continuation=false，图面未见“续表”标签；表格末行“安全私密”完整可读。"
+    },
+    "design_knowledge": [
+      "肛肠科诊室净尺寸控制指标：开间×进深 3500×6500，面积 22 m²，净高不小于 2.6 m。",
+      "装修要求：墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "门窗一栏在本表中以“—”表示，未列出专项规格要求。",
+      "正文补充：肛肠科诊室兼顾诊查与治疗，患者需脱裤检查，对房间隐私和排风除异味有要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”，右列标题居中于右侧整幅宽度。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.263
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”为跨两子行的合并单元格，对应两条规格记录。",
+        "region": [
+          0.212,
+          0.263,
+          0.816,
+          0.303
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸第1子行规格为“开间×进深:3500×6500”，数值后未标注单位。",
+        "region": [
+          0.28,
+          0.263,
+          0.816,
+          0.283
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "净尺寸第2子行规格为“面积:22 m²，高度:不小于2.6 m”，面积单位 m²、高度单位 m，高度带“不小于”限定。",
+        "region": [
+          0.28,
+          0.283,
+          0.816,
+          0.303
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“装修”为跨两子行的合并单元格，对应两条规格记录。",
+        "region": [
+          0.212,
+          0.303,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "装修第1子行规格原文为“墙地面材料应便于清扫、擦洗，不污染环境”，使用“应”的约束表述。",
+        "region": [
+          0.28,
+          0.303,
+          0.816,
+          0.32
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "装修第2子行规格原文为“顶棚应采用吸声材料”，使用“应”的约束表述。",
+        "region": [
+          0.28,
+          0.32,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行的规格栏内容为“—”，无具体数值或文字要求。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格原文为“需设置隔帘保护患者隐私”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文以“5. 肛肠科诊室”作为该功能房间的章节标题。",
+        "evidence_ids": [
+          "0031-0003"
+        ]
+      },
+      {
+        "statement": "说明指出：肛肠科诊室是肛肠科专用的医疗功能用房，兼顾诊查、治疗功能。",
+        "evidence_ids": [
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "说明指出：肛肠科疾病主要指消化道末端所发生的疾病，包含便秘、肛裂、肛瘘、混合痔、内痔、外痔等。",
+        "evidence_ids": [
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "说明指出：在房间内患者需脱裤检查，对房间隐私、排风除异味有要求。",
+        "evidence_ids": [
+          "0031-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“肛肠科诊室”的建筑要求表：图面无表题，依据所属单元标题与同章节正文说明归属该房间。",
+        "evidence_ids": [
+          "0032-0004",
+          "0031-0003",
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "“开间×进深:3500×6500”未注单位，按建筑制图惯例推断为毫米（即 3.5 m×6.5 m）。",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "若尺寸按毫米理解，3.5 m×6.5 m 的几何面积为 22.75 m²，表中“面积:22 m²”应为取整或按净使用面积计量的近似值，二者略有差异。",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "表中“需设置隔帘保护患者隐私”与正文“患者需脱裤检查、对房间隐私有要求”相互对应，隔帘为该房间隐私保障的具体建筑措施。",
+        "evidence_ids": [
+          "0032-0004",
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的要求，推断与诊查过程中的言语私密性（降低声音外传）需求相关，图面未直接说明理由。",
+        "evidence_ids": [
+          "0032-0004",
+          "0031-0005"
+        ]
+      },
+      {
+        "statement": "“门窗”栏的“—”推断为该表未对门窗提出专项规格要求，而非门窗可省略。",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "正文提出的排风除异味要求未在本建筑要求表中列出，推断需由暖通专业另行落实。",
+        "evidence_ids": [
+          "0031-0005",
+          "0032-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:3500×6500”单元格未标注长度单位，毫米为推断而非图面标注。",
+        "cell": "净尺寸 / 第1子行 规格",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "表中面积 22 m² 与按 3500×6500 推算的 22.75 m² 不一致，无法确认是取整、扣减墙体抹灰还是另有计量口径。",
+        "cell": "净尺寸 / 第2子行 面积",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未明确指净高还是层高，图面无进一步限定。",
+        "cell": "净尺寸 / 第2子行 高度",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”规格栏“—”的确切含义（无特殊要求／本表不涉及／待定）无法确认。",
+        "cell": "门窗 / 规格",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      },
+      {
+        "statement": "图面未出现表题与表号，亦未见表注；表格名称与编号无法从证据确认。",
+        "evidence_ids": [
+          "0032-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“肛肠科诊室”的建筑要求表（表题、表号未在图面出现，房间归属为据章节标题与正文说明的推断）。表头分“建筑要求”与“规格”两列，左列按净尺寸、装修、门窗、安全私密分项，其中净尺寸与装修为跨两子行的合并单元格。净尺寸要求：开间×进深 3500×6500（图面未注单位，推断为毫米），面积 22 m²，高度不小于 2.6 m（未明确净高或层高）。装修要求：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗规格栏为“—”，未给出具体要求。安全私密要求：需设置隔帘保护患者隐私。关联正文说明该房间为肛肠科专用医疗功能用房，兼顾诊查与治疗，诊治便秘、肛裂、肛瘘、混合痔、内痔、外痔等消化道末端疾病，患者需脱裤检查，对房间隐私与排风除异味有要求；隔帘与隐私需求的对应关系、吸声顶棚与言语私密性的关联、以及排风要求需由暖通专业落实，均为推断。表中面积 22 m² 与尺寸推算值 22.75 m² 的差异、尺寸单位、高度口径及“—”的含义列为待确认项。"
+  }
+}

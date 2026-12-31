@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "6338c48c5e77736b9780d3c7bbe6f2a7dcbf9ca1ab3493e4815f3b743bb01d59",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0175-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0175-0007",
+      "page": 175,
+      "bbox": [
+        0.669,
+        0.405,
+        0.962,
+        0.641
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0175-0007.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 597,
+        "sha256": "b19b7c7acc7f76e806ac3e1304a9378eb928d3dea1e62e2d21d713ca46f7bafb"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0175.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "284d028a8f4feed4579db23b716312fbddcac17b1f408788ffeae6af21c4c707"
+      },
+      "captions": [
+        "通往停车场的外景 | 从湖畔看向建筑 | 扩建部分立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0175-0008",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.668,
+        0.715,
+        0.964,
+        0.895
+      ],
+      "origin": "source_transcription",
+      "text": "通过与用户群体（包括儿童）进行沟通，得到关于他们如何体验医院空间的宝贵信息。MVSA邀请体验设计机构为儿童医院创建一条“动感”故事线，使用数字屏幕与儿童进行互动。五个可爱的角色——Hugg、Happy、Fold、C-bot和Fizzle——以独特的动画形式投影在墙壁上，出现在孩子们身边，陪他们“冒险”和开怀大笑。"
+    },
+    {
+      "id": "0175-0006",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.361,
+        0.736,
+        0.659,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "儿童医院与周围花园紧密联系，可直接进入。花园由Karres+Brands建筑事务所设计，大部分是盆栽植物，在视觉上与室内丰富的绿色植物相连。研究表明，孩子们的父母喜爱公园的景色，而孩子们更喜欢看大街与广场上的行人。还有研究表明，儿童友好的环境可以分散孩子的注意力，减少焦虑与疼痛感，有助于创造更积极的就医体验。"
+    },
+    {
+      "id": "0175-0009",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.701,
+        0.9,
+        0.964,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "新建筑三个相连的体量分布着丰富的"
+    },
+    {
+      "id": "0175-0005",
+      "page": 175,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.362,
+        0.715,
+        0.454,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "的原则组织。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "扩建部分立面外景照片，属普通外观表现，无设计尺寸或功能信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

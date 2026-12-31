@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "signature": "b9251e232a1ab0fc0a55e008f948c861fc93b89c9da4a484da2e789748a46ccb",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:55:52+00:00",
+  "id": "821f3359ce1a56bb527e-0052-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4e624239302b2553923cb2e5",
+      "title": "儿童体质监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0052-0005",
+      "page": 52,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0052-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a57006bbaf4b0de44376a3d5298bb132c2aa805e96d2e0ce007798ced5ef99b2"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0052.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "fbde724bddd619b7c637fc9929bbeaa065f5c533057bf383bf7757d826bc543e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0051-0005",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童体质监测室是儿科门诊对儿童体质进行监测的场所，主要测试指标包括身高、体重等身体形态指标，以及速度灵敏素质、力量素质、柔韧素质、平衡能力等身体素质指标。通过检测，监测中心可以基本了解孩子在体质方面存在什么问题，可根据孩子体质检测结果，给出有针对性的体育锻炼方案。"
+    },
+    {
+      "id": "0051-0003",
+      "page": 51,
+      "unit_id": "4e624239302b2553923cb2e5",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "15. 儿童体质监测室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "9a3153c6ad887f3006af24681b5c194f19673f087eeb4439027eb0fd9604c892",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c0c67cc3b0a24a3599f3e47ad6d20d8f",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童体质监测室装备清单",
+    "table_number": null,
+    "table_purpose": "列出儿童体质监测室所需家具与设备的名称、数量、规格尺寸及备注要求，作为该功能房间装备配置与空间尺寸校核的依据。",
+    "applicability": "适用于儿科门诊中用于儿童体质监测（身高、体重等身体形态指标及速度灵敏、力量、柔韧、平衡等身体素质指标测试）的功能房间；规格为参考产品尺寸，部分设备尺寸需根据实际产品型号确定。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "text": "（类别列，无表头文字，内容为“家具”“设备”）"
+          },
+          {
+            "level": 2,
+            "text": "（装备名称列，无表头文字）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量"
+      },
+      {
+        "level": 1,
+        "text": "规格"
+      },
+      {
+        "level": 1,
+        "text": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "办公桌",
+        "quantity": "2",
+        "specification": "1200×700×760",
+        "remark": "L形桌，宜圆角"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "871×485×665",
+        "remark": "立柱洗手盆"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "2",
+        "specification": "526×526",
+        "remark": "带靠背，可调节"
+      },
+      {
+        "category": "家具",
+        "item": "储物柜",
+        "quantity": "2",
+        "specification": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "2",
+        "specification": "380",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "note": "空白行（家具类别下第一空行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "note": "空白行（家具类别下第二空行）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机"
+      },
+      {
+        "category": "设备",
+        "item": "平衡木",
+        "quantity": "2",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "测试仪",
+        "quantity": "3",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "身高体重秤",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "地垫",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      }
+    ],
+    "units": {
+      "quantity": "件/台（表中未标注单位，按数量计）",
+      "specification": "表中未标注单位；三向数值按长×宽×高（mm）理解，单值项为直径（mm）——单位为推断",
+      "note": "原表规格列与备注列均未书写单位符号"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "表格底部“地垫”行下方紧贴图像边界，未见续表标签；是否存在续表无法确认。"
+    },
+    "design_knowledge": [
+      "儿童体质监测室装备分为“家具”和“设备”两大类，家具6项、设备5项，另留2个空白行备用。",
+      "家具配置：办公桌2（1200×700×760，L形桌，宜圆角）、立柱洗手盆1（871×485×665）、垃圾桶1（直径300）、座椅2（526×526，带靠背、可调节）、储物柜2（900×450×1850）、圆凳2（直径380）。",
+      "设备配置：工作站1（600×500×950，包括显示器、主机、打印机）、平衡木2、测试仪3、身高体重秤1、地垫1；后四项规格为“—”，备注均为“尺寸根据产品型号”。",
+      "办公桌备注保留“宜圆角”的推荐性措辞，体现儿童使用安全的圆角要求。",
+      "座椅要求“带靠背，可调节”，适应不同年龄段儿童体格差异。",
+      "平衡木、测试仪、身高体重秤、地垫对应正文所述平衡能力、身体素质及身高体重等形态指标的测试功能。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格列三向数值（如1200×700×760）应为长×宽×高，单位为毫米（mm）；单值300、380为直径（mm）。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "basis": "备注列对单值项注明“直径”，三向数值符合家具常用mm尺度；表中未直接标注单位。"
+      },
+      {
+        "statement": "本表为“15. 儿童体质监测室”房间的装备清单，与第51页房间说明配套使用。",
+        "evidence_ids": [
+          "0051-0003",
+          "0051-0005",
+          "0052-0005"
+        ],
+        "basis": "同一unit_id（儿童体质监测室）下第51页为房间说明、第52页为装备清单表。"
+      },
+      {
+        "statement": "测试仪3台、平衡木2件可能用于并行开展多项身体素质测试，提高监测效率；地垫用于测试区安全防护。",
+        "evidence_ids": [
+          "0052-0005",
+          "0051-0005"
+        ],
+        "basis": "正文列出速度灵敏、力量、柔韧、平衡等多项素质指标，表中配置多台测试仪与平衡木、地垫。"
+      },
+      {
+        "statement": "工作站含显示器、主机、打印机，推断用于录入体质检测结果并输出针对性体育锻炼方案。",
+        "evidence_ids": [
+          "0052-0005",
+          "0051-0005"
+        ],
+        "basis": "正文说明监测中心根据检测结果给出体育锻炼方案，表中工作站备注包含打印输出设备。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未在表中标注，mm为推断，需与原书凡例核对。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "cell": "规格列全部单元格"
+      },
+      {
+        "statement": "家具类别下两行完全空白，无法确认是预留行还是排版留白。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "cell": "家具类第7、8行（名称/数量/规格/备注均为空）"
+      },
+      {
+        "statement": "表格是否在下一页续表无法确认，图像底边紧接“地垫”行。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "cell": "表格末行"
+      },
+      {
+        "statement": "“装备清单”表头下两个子列无独立表头文字，类别列与名称列的划分为按内容推断。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "cell": "表头第一列"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：装备清单（跨两子列）、数量、规格、备注；左侧子列按“家具”“设备”竖向合并分类。",
+        "evidence_ids": [
+          "0052-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具—办公桌：数量2，规格1200×700×760，备注“L形桌，宜圆角”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具—洗手盆：数量1，规格871×485×665，备注“立柱洗手盆”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具—垃圾桶：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具—座椅：数量2，规格526×526，备注“带靠背，可调节”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具—储物柜：数量2，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具—圆凳：数量2，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "家具类别下有两行名称、数量、规格、备注均为空白的行。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "设备—工作站：数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "设备—平衡木：数量2，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "设备—测试仪：数量3，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "设备—身高体重秤：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      },
+      {
+        "statement": "设备—地垫：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0052-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "儿童体质监测室是儿科门诊对儿童体质进行监测的场所，主要测试指标包括身高、体重等身体形态指标，以及速度灵敏素质、力量素质、柔韧素质、平衡能力等身体素质指标。",
+        "evidence_ids": [
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "通过检测，监测中心可以基本了解孩子在体质方面存在什么问题，可根据孩子体质检测结果，给出有针对性的体育锻炼方案。",
+        "evidence_ids": [
+          "0051-0005"
+        ]
+      },
+      {
+        "statement": "该房间在资料中编号为“15. 儿童体质监测室”。",
+        "evidence_ids": [
+          "0051-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第52页“儿童体质监测室”（房间编号15）的装备清单，表头为装备清单（含类别与名称两子列）、数量、规格、备注，左侧按“家具”“设备”竖向合并分类。家具类：办公桌2件（1200×700×760，L形桌，宜圆角）、立柱洗手盆1件（871×485×665）、垃圾桶1个（直径300）、座椅2把（526×526，带靠背、可调节）、储物柜2个（900×450×1850，尺寸根据产品型号）、圆凳2个（直径380），另有两行空白。设备类：工作站1台（600×500×950，包括显示器、主机、打印机）、平衡木2件、测试仪3台、身高体重秤1台、地垫1件，后四项规格为“—”，均注明尺寸根据产品型号。规格单位表中未标注，毫米为推断。据第51页说明，该室用于儿科门诊儿童体质监测，测试身高体重等形态指标及速度灵敏、力量、柔韧、平衡等素质指标，并据结果给出针对性体育锻炼方案；据此推断工作站用于结果录入与报告打印，平衡木、测试仪、身高体重秤、地垫分别对应各项测试及安全防护（此为推断）。设计时应注意办公桌“宜圆角”的儿童安全要求、座椅可调节以适应不同年龄儿童，以及未定尺寸设备需按选定产品型号复核房间面积与布局。"
+  }
+}

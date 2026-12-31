@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "signature": "13c3d247e58c3ed75750d559750eb07655780e95b61610a7c916e5ad312f2b07",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:25+00:00",
+  "id": "821f3359ce1a56bb527e-0155-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "041b684076db13c6ef71cce6",
+      "title": "CT 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0155-0003",
+      "page": 155,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0155-0003.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "e6ec96064e1eab924578256d805ec26480e5df4d109762a893128fd509e2165f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0155.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c9fdc689b06b1abac3cf0662e5bc9cf3a877d10d0f5ae1a4eeabb2f440c0c35a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0154-0004",
+      "page": 154,
+      "unit_id": "041b684076db13c6ef71cce6",
+      "bbox": [
+        0.229,
+        0.23,
+        0.816,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:电子计算机断层扫描是利用X射线源围绕病人迅速旋转扫描得到数字图像的检查方法。房间布置中需考虑到设备的尺度、患者摆位，应能够通过控制室观察窗清晰地观察到正在接受检查的患者。房间的射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "与前页重复的CT室装备及环境卡表头，仅类别与编码，无尺寸或配置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/1cb0bb3ae38f406a859f5a22d3d5a742",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

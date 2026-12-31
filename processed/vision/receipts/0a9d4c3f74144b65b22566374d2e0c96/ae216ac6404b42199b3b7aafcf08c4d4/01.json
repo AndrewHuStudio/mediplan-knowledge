@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:07.926164+00:00",
+    "elapsed_s": 24.502,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-7d47462c-d686-94c2-8a80-6d69cc6ba942",
+    "usage": {
+      "prompt_tokens": 9746,
+      "total_tokens": 10918,
+      "completion_tokens": 1172,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3003,
+        "text_tokens": 6743
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 329
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611480716321558296e93ae3zjOtHwyB",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/ae216ac6404b42199b3b7aafcf08c4d4",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-7d47462c-d686-94c2-8a80-6d69cc6ba942\",\"object\":\"chat.completion\",\"created\":1796557694,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Equipment list table for sperm processing room, merged cells, detailed dimensions and equipment specs — A, enhance.\\nS02: Mechanical/electrical requirements table, key indicators (illumination 100lx, IV级洁净) — A, enhance.\\nS03: Header card table (space category/room code) — minimal info, C skip.\\nS04: Floor plan with dimensions — A enhance.\\nS05: header card — C skip.\\nS06: 建筑要求 table with net dimensions 2000×3000, area 6m², height — A enhance (merged cells). Could be B but it's key design constraints — A enhance.\\nS07: equipment list — A enhance.\\nS08: MEP requirements — A enhance.\\nS09: header card — C skip.\\nS10: electrophoresis room plan — A enhance.\\nS11: header — C skip.\\nS12: building requirements table — A enhance.\\nS13: equipment list — A enhance.\\nS14: MEP — A enhance.\\nS15: header — C skip.\\nS16: PCR lab plan with zoning/flow — A enhance.\\nS17: legend — B? Legend explains symbols; auxiliary. B skip (simple legend, text already transcribed in footnotes). Grade B, action skip with reason simple legend fully transcribed.\\nS18: header — C skip.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"精子处理室装备清单，含家具设备数量、规格尺寸及功率/洁净等级备注，合并单元格分类表头需高清复核。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表载照度100lx、色温、显色指数、温湿度及Ⅳ级洁净用房等关键设计约束，合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为空间类别/房间名称编码表头卡，无尺寸、设备或布局等实质设计信息。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"血气分析实验室平面布局图，标注2000×3000开间进深、6㎡、门宽800及各设备安装高度，需高清提取尺寸与布置。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，仅房间名称与编码，无设计参数。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出净尺寸2000×3000、面积6㎡、净高不小于2.6m及装修吸声要求，属关键设计约束。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单含边台吊柜、水槽、血气分析仪等规格尺寸与数量，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度500lx、插座数量、温湿度及机械排风与消毒要求，为关键指标表。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"空间及行为页表头卡，仅房间名称与编码，无实质设计信息。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"电泳室平面图标注3500×5000、17.5㎡、门宽900及通风柜、电泳仪、洗眼器等布置与插座高度，需高清提取。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，无尺寸或设备信息。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3500×5000净尺寸、17.5㎡、净高不小于2.6m及装修要求，属关键约束。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"电泳室装备清单含通风柜、电泳仪3台、洗眼器等数量规格，合并表头需高清复核。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度500lx、15个插座、湿度30~65、新风量及排风达标排放要求，为关键指标表。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"PCR实验室表头卡仅房间名称与编码，无设计信息。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"PCR实验室平面含试剂准备、样本制备、扩增、分析四区分区面积、缓冲间、内走廊及气流方向与总尺寸15150×8600，功能拓扑价值高。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"图例仅为符号说明，内容简单且已在脚注完整转录，可辅助读图但无需再识别。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，仅房间名称与编码，无实质设计参数。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9746,\"total_tokens\":10918,\"completion_tokens\":1172,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":3003,\"text_tokens\":6743},\"completion_tokens_details\":{\"reasoning_tokens\":329}}}",
+  "prompt_hash": "f3bec09a9760dd76b4033228e59ac85387d52477100bf782c9bb63cdd843edf3",
+  "request_model": "qwen4-max"
+}

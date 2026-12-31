@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "signature": "57da5129999e59e7cc2059c96aa604f68269031c5081fa6ce971da5655ba5019",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:08:33+00:00",
+  "id": "821f3359ce1a56bb527e-0122-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "title": "眼科配镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0122-0005",
+      "page": 122,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0122-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "acd99c307f92d4e73680ea7c995501dd316ac50ca4667619d8a3a163b0867fb0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0122.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9cadd5491a1034c51011370a3ae173bbb637f293d48c78195d8e55d2cdaa2f22"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0121-0005",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.204,
+        0.231,
+        0.706,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。"
+    },
+    {
+      "id": "0121-0003",
+      "page": 121,
+      "unit_id": "cc7e0cf58c6724a0ee0202b0",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "50. 眼科配镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2b4a727026b94775919b02a6dd801b4dba5a27e58193c50cf73ec282b1e58bf0",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7ad3fbd6de0242fe9d7424689b113815",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "眼科配镜室装备清单（家具、设备）",
+    "table_number": null,
+    "table_purpose": "列出眼科配镜室所需家具与医疗设备的名称、数量、规格尺寸及配置备注，作为该功能房间装备配置与空间尺寸校核的依据。",
+    "applicability": "适用于眼科验光配镜功能房间（眼科配镜室）的装备配置；表中规格为产品外形尺寸参考值，部分条目尺寸需根据所选产品型号确定。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "text": "（分类，合并单元格：家具／设备）"
+          },
+          {
+            "level": 2,
+            "text": "（装备名称，无独立表头文字）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "text": "数量"
+      },
+      {
+        "level": 1,
+        "text": "规格"
+      },
+      {
+        "level": 1,
+        "text": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "诊桌",
+        "quantity": "1",
+        "specification": "700×1400",
+        "remark": "宜圆角",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "诊椅",
+        "quantity": "2",
+        "specification": "526×526",
+        "remark": "带靠背，可升降，可移动",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "圆凳",
+        "quantity": "2",
+        "specification": "380",
+        "remark": "直径",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "300",
+        "remark": "直径",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "镜子",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "note": "家具分类下保留两行空白行（未填写内容）",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "600×500×950",
+        "remark": "包括显示器、主机、打印机",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "视力表",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "验光仪",
+        "quantity": "1",
+        "specification": "480×495×720",
+        "remark": "功率80W，质量23kg",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "配镜箱",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      }
+    ],
+    "units": {
+      "规格尺寸": "表中未标注单位；按医疗家具设备详图惯例推断为 mm（毫米）",
+      "功率": "W",
+      "质量": "kg",
+      "数量": "件／台（表中仅给数值，未标单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "图面未见“续表”标签；家具分类末尾留有两行空白行，可能为预留填写行。"
+    },
+    "design_knowledge": [
+      "眼科配镜室装备分为“家具”和“设备”两大类，家具7项（诊桌、诊椅、圆凳、洗手盆、垃圾桶、衣架、镜子），设备4项（工作站、视力表、验光仪、配镜箱）。",
+      "诊桌规格700×1400，备注“宜圆角”，属推荐性表述，检查者与被检者对坐布局需预留桌两侧座位空间。",
+      "诊椅2把（526×526）要求带靠背、可升降、可移动；另配圆凳2个（直径380），说明房间内按多人同时使用考虑 seating。",
+      "洗手盆500×450×800，并配套防水板、纸巾盒、洗手液，镜子为可选项，提示墙面需做防水处理并预留上下水。",
+      "工作站600×500×950含显示器、主机、打印机，需预留电源与网络接口及台面操作空间。",
+      "验光仪480×495×720，功率80W、质量23kg，需专用台面承重与电源插座。",
+      "衣架、镜子、视力表、配镜箱规格栏为“—”，尺寸根据产品型号确定，设计时应按选定产品复核占位。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“眼科配镜室”房间的装备清单，表题未在图面出现，依据同单元正文标题“50. 眼科配镜室”及说明推定。",
+        "evidence_ids": [
+          "0121-0003",
+          "0121-0005",
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "规格栏数值单位推断为毫米（mm），因表内未标注单位，且数值量级与家具设备外形尺寸相符。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆备注中的“防水板”提示洗面区墙面需防水构造，洗手盆规格800为台面高度方向尺寸（推断为长×宽×高）。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "诊桌“宜圆角”为推荐性设计措辞，非强制要求，目的是减少磕碰风险。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未在图面显示表题与表号，表名依据正文推定。",
+        "cell": "表题／表号",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "规格栏尺寸单位未标注，mm 为推断值。",
+        "cell": "规格列全部单元格",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具分类下最后两行为空白，无法确认是预留行还是被裁切内容。",
+        "cell": "家具分类末两行（名称／数量／规格／备注）",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "圆凳、垃圾桶规格仅给单一数值380、300，备注为“直径”，其高度未给出。",
+        "cell": "圆凳—规格；垃圾桶—规格",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，其中“装备清单”跨两列，左列为竖向合并的分类单元格“家具”“设备”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—诊桌：数量1，规格700×1400，备注“宜圆角”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—诊椅：数量2，规格526×526，备注“带靠背，可升降，可移动”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—圆凳：数量2，规格380，备注“直径”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—洗手盆：数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—垃圾桶：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—衣架：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具—镜子：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "设备—工作站：数量1，规格600×500×950，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "设备—视力表：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "设备—验光仪：数量1，规格480×495×720，备注“功率80W，质量23kg”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "设备—配镜箱：数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      },
+      {
+        "statement": "家具分类合并单元格范围内，在“镜子”行之后另有两行完全空白的表格行。",
+        "evidence_ids": [
+          "0122-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：配镜室用于眼科验光配镜，主要用于自动验光、手动验光配镜等。",
+        "evidence_ids": [
+          "0121-0005"
+        ]
+      },
+      {
+        "statement": "正文条目编号与名称为“50. 眼科配镜室”。",
+        "evidence_ids": [
+          "0121-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第122页“眼科配镜室”的装备清单（表题与表号未在图面出现，依据第121页正文“50. 眼科配镜室”及其说明推定）。表头为装备清单（含竖向合并的“家具”“设备”分类列与名称列）、数量、规格、备注。家具类：诊桌1（700×1400，宜圆角）、诊椅2（526×526，带靠背、可升降、可移动）、圆凳2（380，直径）、洗手盆1（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）、垃圾桶1（300，直径）、衣架1与镜子1（规格“—”，尺寸根据产品型号），其后有两行空白行。设备类：工作站1（600×500×950，包括显示器、主机、打印机）、视力表1（尺寸根据产品型号）、验光仪1（480×495×720，功率80W，质量23kg）、配镜箱1（尺寸根据产品型号）。表中未标尺寸单位，推断为mm；“宜圆角”为推荐性措辞。正文说明该房间用于眼科自动验光与手动验光配镜。设计参考：需按诊桌两侧 seating、洗手盆区防水与上下水、工作站与验光仪的电源及台面承重条件布置，未定规格产品应按选型复核占位。"
+  }
+}

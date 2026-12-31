@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "signature": "a20e4935a993d24758fcbb90d0e7f4aab06db6471574938c988761fa1c92cf12",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:18:52+00:00",
+  "id": "821f3359ce1a56bb527e-0175-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e359817859dd0baee0cf481c",
+      "title": "精子处理室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0175-0004",
+      "page": 175,
+      "bbox": [
+        0.189,
+        0.233,
+        0.791,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0175-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 288,
+        "sha256": "b048b36ec3624dbb308a3bdd8a21f4e1e846047b8ee33f962afae4e1aa8033da"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0175.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1cb24e49ab2d08e51bfc89e0f485dc1fa95118b12d7c24e2fec579f4394e3174"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0174-0005",
+      "page": 174,
+      "unit_id": "e359817859dd0baee0cf481c",
+      "bbox": [
+        0.2,
+        0.231,
+        0.789,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:精子处理室是用于取精后的处理除杂、筛选及实验诊断的房间。房间是生殖医学中心的实验用房，与取精室相邻设置，其间设置互锁传递窗。房间灯光需特殊设计，亮度需可调节，精子对光线敏感，强光易造成精子死亡。"
+    },
+    {
+      "id": "0174-0003",
+      "page": 174,
+      "unit_id": "e359817859dd0baee0cf481c",
+      "bbox": [
+        0.151,
+        0.123,
+        0.277,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "74. 精子处理室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "7a51ce510a4990e816d3f61a10f21d9bbbd8ccd1c29f81135d45e2852c48ccf8",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/07be38acbeff4ce8925664f37b18b869",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "精子处理室建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "规定生殖医学中心精子处理室的净尺寸、面积、高度以及装修、门窗、安全私密等建筑要求，作为该功能房间的建筑设计与装修依据。",
+    "applicability": {
+      "room": "精子处理室",
+      "department": "生殖医学中心实验用房",
+      "conditions": [
+        "用于取精后的处理除杂、筛选及实验诊断",
+        "与取精室相邻设置，其间设置互锁传递窗",
+        "房间灯光需特殊设计且亮度可调，精子对光线敏感",
+        "外窗应设置遮光帘，避免阳光照射",
+        "若为落地窗，应设置安全栏杆保护医患安全"
+      ],
+      "source_unit": "74. 精子处理室（精子处理室功能房间详图）"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1,
+            "note": "第二列表头“规格”横向贯通该列全部内容区"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "R1",
+        "category": "净尺寸",
+        "category_row_span": 2,
+        "cells": [
+          {
+            "label": "开间×进深",
+            "value": "2700×5000",
+            "unit": "mm（表中未标注单位，按建筑制图惯例为毫米）",
+            "raw_text": "开间×进深:2700×5000"
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "category": "净尺寸（与上一行合并）",
+        "category_row_span": 0,
+        "cells": [
+          {
+            "label": "面积",
+            "value": "13.5",
+            "unit": "m²",
+            "raw_text": "面积:13.5 m²"
+          },
+          {
+            "label": "高度",
+            "value": "不小于2.6",
+            "unit": "m",
+            "constraint": "不小于（下限值）",
+            "raw_text": "高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "category": "装修",
+        "category_row_span": 2,
+        "cells": [
+          {
+            "label": "墙地面材料",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "category": "装修（与上一行合并）",
+        "category_row_span": 0,
+        "cells": [
+          {
+            "label": "房间灯光",
+            "value": "房间灯光需特殊设计，强光易造成精子死亡，灯光亮度需可调",
+            "constraint": "需（特殊设计、亮度可调）",
+            "raw_text": "房间灯光需特殊设计，强光易造成精子死亡，灯光亮度需可调"
+          }
+        ]
+      },
+      {
+        "row_id": "R5",
+        "category": "门窗",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "label": "外窗",
+            "value": "外窗应设置遮光帘，避免阳光照射",
+            "constraint": "应",
+            "raw_text": "外窗应设置遮光帘，避免阳光照射"
+          }
+        ]
+      },
+      {
+        "row_id": "R6",
+        "category": "安全私密",
+        "category_row_span": 1,
+        "cells": [
+          {
+            "label": "落地窗安全措施",
+            "value": "房间如果为落地窗，应设置安全栏杆保护医患安全",
+            "constraint": "如果为落地窗（条件适用）+应",
+            "raw_text": "房间如果为落地窗，应设置安全栏杆保护医患安全"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm",
+        "note": "原表未书写单位，按建筑净尺寸标注惯例理解为毫米"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本页表格为“建筑要求—规格”单表，未见续表标签"
+    },
+    "design_knowledge": [
+      "精子处理室推荐净开间×进深为2700mm×5000mm，对应净面积13.5 m²，净高不小于2.6 m。",
+      "该房间属生殖医学中心实验用房，功能为取精后的处理除杂、筛选及实验诊断，需与取精室相邻并通过互锁传递窗联系。",
+      "装修需满足易清扫、易擦洗、不污染环境的洁净实验环境要求。",
+      "照明为关键控制项：精子对光敏感，强光可致精子死亡，故灯光需特殊设计并可调亮度。",
+      "外窗应设遮光帘避免阳光直射；采用落地窗时应加设安全栏杆以保护医患安全与私密。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”和“规格”，“规格”列横向覆盖右侧全部内容。",
+        "region": [
+          0.189,
+          0.233,
+          0.791,
+          0.26
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并两行）对应内容为“开间×进深:2700×5000”。",
+        "region": [
+          0.189,
+          0.255,
+          0.791,
+          0.29
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二子行为“面积:13.5 m²，高度:不小于2.6 m”。",
+        "region": [
+          0.189,
+          0.285,
+          0.791,
+          0.31
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并两行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.189,
+          0.305,
+          0.791,
+          0.325
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“装修”第二子行为“房间灯光需特殊设计，强光易造成精子死亡，灯光亮度需可调”。",
+        "region": [
+          0.189,
+          0.32,
+          0.791,
+          0.34
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为“外窗应设置遮光帘，避免阳光照射”。",
+        "region": [
+          0.189,
+          0.335,
+          0.791,
+          0.345
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为“房间如果为落地窗，应设置安全栏杆保护医患安全”。",
+        "region": [
+          0.189,
+          0.34,
+          0.791,
+          0.349
+        ],
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "精子处理室是用于取精后的处理除杂、筛选及实验诊断的房间。",
+        "evidence_ids": [
+          "0174-0005"
+        ]
+      },
+      {
+        "statement": "房间是生殖医学中心的实验用房，与取精室相邻设置，其间设置互锁传递窗。",
+        "evidence_ids": [
+          "0174-0005"
+        ]
+      },
+      {
+        "statement": "房间灯光需特殊设计，亮度需可调节，精子对光线敏感，强光易造成精子死亡。",
+        "evidence_ids": [
+          "0174-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“74. 精子处理室”。",
+        "evidence_ids": [
+          "0174-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深2700×5000的单位应为毫米，因2.7 m×5.0 m=13.5 m²与表中面积一致。",
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "13.5 m²为该房间净使用面积的推荐设计指标，而非强制性规范限值；2.6 m为净高下限。",
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "遮光帘、可调光照明与避免强光的要求共同指向控制光照以保护精子活性的实验工艺需求。",
+        "evidence_ids": [
+          "0175-0004",
+          "0174-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2700×5000”一行未标注单位，毫米为按惯例推断，非图面明示。",
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "“面积:13.5 m²”未说明是净面积还是建筑面积，按“净尺寸”归类推断为净面积。",
+        "evidence_ids": [
+          "0175-0004"
+        ]
+      },
+      {
+        "statement": "本页未见家具设备清单或平面详图对应内容，装备配置信息无法从该表确认。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“74. 精子处理室”的建筑要求与规格表，采用“建筑要求—规格”两列结构，其中“净尺寸”“装修”为纵向合并单元格。净尺寸要求开间×进深2700×5000（单位按惯例推断为mm），面积13.5 m²，高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，房间灯光需特殊设计、亮度需可调（因强光易造成精子死亡）；门窗要求外窗应设置遮光帘避免阳光照射；安全私密要求房间如果为落地窗，应设置安全栏杆保护医患安全。关联正文说明该房间用于取精后的处理除杂、筛选及实验诊断，属生殖医学中心实验用房，与取精室相邻并设互锁传递窗，精子对光线敏感。推断部分：尺寸单位为毫米（2.7×5.0=13.5 m²校核一致）、13.5 m²为净面积推荐指标、遮光与调光要求源于保护精子活性的工艺需求。表内未提供家具设备清单。"
+  }
+}

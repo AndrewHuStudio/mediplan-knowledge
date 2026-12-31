@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "signature": "8e8514b7a41ad31b64007f486b91c44ca2a6aac4d47c32ad7f4c5548a4d76dc6",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:47+00:00",
+  "id": "821f3359ce1a56bb527e-0138-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "title": "结肠水疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0138-0006",
+      "page": 138,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0138-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "f718a27f571b581d52ebfa90e4470b5bd4faa812c2ff62750445da73d9155386"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0138.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "59666312e9a3139167b52af6b9546995ccaf2c526729f9bf93f62d0a67b9e0aa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0137-0005",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结肠水疗室是通过水疗仪对患者进行治疗的场所。可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。"
+    },
+    {
+      "id": "0137-0003",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "58. 结肠水疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "2c97a25e37d79399030024aaea0b056347e97b7b1c775bcf3871a8946401dd72",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/e464b373f3394355a40f9d9a0c8d7252",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "结肠水疗室 机电要求表",
+    "table_number": null,
+    "table_purpose": "以机电专业分类（医疗气体、弱电、强电、给排水、暖通）列出结肠水疗室所需机电末端接口的数量、规格与备注，作为该功能房间机电设计与设备配置的指标依据。",
+    "applicability": {
+      "room": "结肠水疗室",
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "source": "books/医疗功能房间详图3.pdf",
+      "page": 138,
+      "conditions": "表格未标注面积、人数或床位数等适用前提；数量按单间结肠水疗室配置理解（见 inferences）。表中“—”表示该项无要求或不适用，空白备注单元格未填写内容。",
+      "scope_note": "本表仅为机电要求部分，房间平面尺寸、家具与设备布置需参见同单元其他图表（本次未提供）。"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "机电要求",
+              "colspan": 2,
+              "note": "该表头下分为“专业分类”列与“具体项目”列，分类列为纵向合并单元格"
+            },
+            {
+              "text": "数量",
+              "colspan": 1
+            },
+            {
+              "text": "规格",
+              "colspan": 1
+            },
+            {
+              "text": "备注",
+              "colspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "text": "（专业分类：医疗气体／弱电／强电／给排水／暖通）",
+              "parent": "机电要求"
+            },
+            {
+              "text": "（具体项目：氧气、负压、正压、网络接口等）",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        "“机电要求”跨两列",
+        "分类列“医疗气体”合并3行、“弱电”合并4行、“强电”合并3行、“给排水”合并2行、“暖通”合并3行",
+        "“照明”行的规格与备注两列合并为一格",
+        "“湿度/%”“温度/℃”“净化”三行的数量与规格列合并为一格"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "specification": "RJ45",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "remark_state": "规格与备注合并为一格，内容记于规格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "4",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "4",
+        "specification": "安装混水器",
+        "remark": "洗手盆、坐便、花洒、结肠治疗仪",
+        "remark_state": "有内容"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "2",
+        "specification": "—",
+        "remark": null,
+        "remark_state": "空白"
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～65",
+        "remark": null,
+        "remark_state": "备注空白；数值位于数量与规格合并格内",
+        "cell_note": "数量列与规格列合并，30～65 为合并格取值"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季:24～28；夏季:26～30",
+        "remark": "独立的机械排风系统，建议高空排放",
+        "remark_state": "有内容",
+        "cell_note": "数量列与规格列合并，温度取值位于合并格内"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "remark_state": "备注空白；“—”位于数量与规格合并格内"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量",
+        "unit": "表中未标注计量单位（接口／插座／点位个数）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "本页表格未见“续表”标签；表结构标记 continuation=false。"
+    },
+    "design_knowledge": [
+      "结肠水疗室不配置氧气、负压、正压等医疗气体末端（均为“—”）。",
+      "弱电按需设置：网络接口规格 RJ45、电话接口规格 RJ11（备注“或综合布线”），呼叫接口数量为 1。",
+      "照明指标：照度 300 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "电插座 4 个，220 V、50 Hz，五孔形式。",
+      "上下水 4 处并安装混水器，服务对象为洗手盆、坐便、花洒、结肠治疗仪；地漏 2 个。",
+      "室内湿度 30～65%，温度冬季 24～28 ℃、夏季 26～30 ℃；设独立的机械排风系统，建议高空排放；净化要求为“—”。"
+    ],
+    "inferences": [
+      {
+        "statement": "“上下水”数量 4 与备注列出的洗手盆、坐便、花洒、结肠治疗仪四项一一对应，可理解为每处用水点对应一组给排水接口。",
+        "evidence_ids": [
+          "0138-0006"
+        ],
+        "basis": "同行数量值与备注枚举项数量一致"
+      },
+      {
+        "statement": "备注要求“独立的机械排风系统，建议高空排放”，推断该房间存在异味／污物气体控制需求，排风不宜与其他房间合用系统。",
+        "evidence_ids": [
+          "0138-0006",
+          "0137-0005"
+        ],
+        "basis": "暖通备注 + 正文说明其为肠道治疗场所"
+      },
+      {
+        "statement": "设置花洒与坐便给排水点，推断房间内需附设患者用卫生间及治疗后清洁淋浴设施。",
+        "evidence_ids": [
+          "0138-0006"
+        ],
+        "basis": "给排水备注枚举“坐便、花洒”"
+      },
+      {
+        "statement": "呼叫接口数量为 1，推断按单个治疗位（1 台结肠治疗仪／1 名患者）配置呼叫点。",
+        "evidence_ids": [
+          "0138-0006"
+        ],
+        "basis": "呼叫接口数量=1，且给排水备注仅列 1 台结肠治疗仪"
+      },
+      {
+        "statement": "表中“—”推断为该项不作要求或不设置，而非数据缺失。",
+        "evidence_ids": [
+          "0138-0006"
+        ],
+        "basis": "同类房间详图机电表通用表达习惯，属经验性推断"
+      },
+      {
+        "statement": "“建议高空排放”属推荐性做法（“建议”），非强制条文；其余数值为设计配置指标。",
+        "evidence_ids": [
+          "0138-0006"
+        ],
+        "basis": "原始措辞为“建议”"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气行括号内字符图面形似数字“0”，按医疗气体惯例应为字母“O”，原字符无法完全确认。",
+        "cell": "医疗气体 / 氧气(O) / 项目名",
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "湿度、温度、净化三行的数值位于“数量”与“规格”合并单元格内，无法确认其原表归属列，本次统一记入规格字段。",
+        "cell": "暖通 / 湿度/%、温度/℃、净化 / 数量·规格",
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "多行“备注”单元格为空白（氧气、负压、正压、网络接口、电视接口、呼叫接口、接地、地漏、湿度、净化），无法判断是“无备注”还是原表未填。",
+        "cell": "各行备注列",
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "本次提供的图像未包含表题与表编号，表格名称由所属房间标题推定。",
+        "cell": "表题区域",
+        "evidence_ids": [
+          "0138-0006",
+          "0137-0003"
+        ]
+      },
+      {
+        "statement": "“接地”行数量与规格均为“—”，是否意味着不要求等电位联结无法从本表确认。",
+        "cell": "强电 / 接地",
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”跨两列，下分专业分类列与具体项目列。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体分类下：氧气(O) 数量“—”、规格“—”；负压(V) 数量“—”、规格“—”；正压(A) 数量“—”、规格“—”，备注均空白。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "弱电分类下：网络接口 数量“—”、规格“RJ45”；电话接口 数量“—”、规格“RJ11”、备注“或综合布线”；电视接口 数量“—”、规格“—”；呼叫接口 数量“1”、规格“—”。",
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.755
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量“—”，规格与备注合并格内文字为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.212,
+          0.755,
+          0.816,
+          0.775
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量“4”，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.79
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地行：数量“—”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.802
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量“4”，规格“安装混水器”，备注“洗手盆、坐便、花洒、结肠治疗仪”。",
+        "region": [
+          0.212,
+          0.802,
+          0.816,
+          0.818
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏行：数量“2”，规格“—”，备注空白。",
+        "region": [
+          0.212,
+          0.818,
+          0.816,
+          0.828
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：数量与规格合并格取值“30～65”，备注空白。",
+        "region": [
+          0.212,
+          0.828,
+          0.816,
+          0.836
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：合并格取值“冬季:24～28；夏季:26～30”，备注“独立的机械排风系统，建议高空排放”。",
+        "region": [
+          0.212,
+          0.836,
+          0.816,
+          0.842
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化行：数量与规格合并格为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.842,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0138-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：结肠水疗室是通过水疗仪对患者进行治疗的场所，可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。",
+        "evidence_ids": [
+          "0137-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第138页“结肠水疗室”（编号58）的机电要求表，表头为机电要求（含专业分类与具体项目两级）、数量、规格、备注。医疗气体（氧气O、负压V、正压A）数量与规格均为“—”；弱电中网络接口规格RJ45、电话接口规格RJ11（备注“或综合布线”）、电视接口为“—”，呼叫接口数量1；强电中照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座4个（220 V、50 Hz、五孔），接地为“—”；给排水上下水4处并安装混水器，对应洗手盆、坐便、花洒、结肠治疗仪，地漏2个；暖通湿度30～65%，温度冬季24～28 ℃、夏季26～30 ℃，净化为“—”，并要求独立的机械排风系统、建议高空排放。正文说明该房间通过水疗仪治疗肠道疾病、改善便秘与腹泻、调节菌群、预防肠癌。以下为推断而非表内明文：4处上下水与四类用水洁具一一对应；设花洒与坐便说明房间内附设患者卫生间与淋浴；呼叫接口1个提示按单治疗位配置；独立排风与高空排放源于异味控制需求；“—”按惯例理解为不作要求。湿度、温度、净化三行数值位于数量与规格合并格内，列归属无法确认；氧气括号字符形似“0”，多行备注为空白，表题与表编号未在图面出现。"
+  }
+}

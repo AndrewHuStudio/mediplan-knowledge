@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "signature": "e146a36f747cd70fc02b7a00b1de418ddd5de627c62a0736ecbee98118fc213f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:20:02+00:00",
+  "id": "821f3359ce1a56bb527e-0178-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "title": "电泳室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0178-0006",
+      "page": 178,
+      "bbox": [
+        0.18,
+        0.314,
+        0.825,
+        0.818
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0178-0006.png",
+        "dpi": 216,
+        "width": 1148,
+        "height": 1248,
+        "sha256": "594aaef68764fa77a1585c2ae26ca348006e22209ec559e0f9bd9a11582d6a92"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0178.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "5c96344b945a72f03906d3cd826b247f6948720e2e7dbdc2d2ad476d2be63ed5"
+      },
+      "captions": [],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0178-0005",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.229,
+        0.231,
+        0.784,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。"
+    },
+    {
+      "id": "0178-0003",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.176,
+        0.123,
+        0.265,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "76. 电泳室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1ae6c2b4df2f2cce4e545469d89526c437d036ca483472b9eb7488652b7b1b54",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/89464b1c820b4aac879268dd0d9defdb",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

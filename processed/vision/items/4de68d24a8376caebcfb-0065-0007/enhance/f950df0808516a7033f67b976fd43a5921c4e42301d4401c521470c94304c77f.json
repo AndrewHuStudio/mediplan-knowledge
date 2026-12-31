@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "signature": "f950df0808516a7033f67b976fd43a5921c4e42301d4401c521470c94304c77f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:51:03+00:00",
+  "id": "4de68d24a8376caebcfb-0065-0007",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "34ad69ac80022ed146a1854c",
+      "title": "7.1.4",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0065-0007",
+      "page": 65,
+      "bbox": [
+        0.167,
+        0.517,
+        0.867,
+        0.748
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0065-0007.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 390,
+        "sha256": "f800b14f911c853179d395801b9780d50f7c52689f183ff5957de0f321ac0a3c"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0065.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "cd1954d854bc54c6370415e9aeffa6430c462a49d76d8c234e6a955bc915d87d"
+      },
+      "captions": [
+        "表 7.1.4 室内供暖计算温度"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0065-0006",
+      "page": 65,
+      "unit_id": "34ad69ac80022ed146a1854c",
+      "bbox": [
+        0.164,
+        0.467,
+        0.744,
+        0.488
+      ],
+      "origin": "source_transcription",
+      "text": "7.1.4 室内供暖计算温度可按表 7.1.4 的规定选取。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "acd760be686e483edde4e62b2393271b39d66593d7614c92fd15172ef50f7d53",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/df868c9f4a9646048845020f74467170",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "室内供暖计算温度",
+    "table_number": "表7.1.4",
+    "table_purpose": "规定综合医院各类用房室内供暖计算温度的选取范围，供供暖系统设计计算时确定室内设计温度。",
+    "applicability": "适用于综合医院建筑室内供暖设计；条文7.1.4规定室内供暖计算温度可按本表的规定选取（'可'，非强制）。表中按用房名称分类给出温度区间或下限值。",
+    "headers": [
+      {
+        "level": 1,
+        "columns": [
+          {
+            "name": "用房名称",
+            "span": 1
+          },
+          {
+            "name": "计算温度(℃)",
+            "span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "cells": {
+          "用房名称": "病房",
+          "计算温度(℃)": "20～24"
+        }
+      },
+      {
+        "row_index": 2,
+        "cells": {
+          "用房名称": "诊室、检查、治疗室",
+          "计算温度(℃)": "18～24"
+        }
+      },
+      {
+        "row_index": 3,
+        "cells": {
+          "用房名称": "患者浴室、盥洗室",
+          "计算温度(℃)": "22～26"
+        }
+      },
+      {
+        "row_index": 4,
+        "cells": {
+          "用房名称": "一般手术室、产房",
+          "计算温度(℃)": "20～24"
+        }
+      },
+      {
+        "row_index": 5,
+        "cells": {
+          "用房名称": "办公、活动用房",
+          "计算温度(℃)": "18～20"
+        }
+      },
+      {
+        "row_index": 6,
+        "cells": {
+          "用房名称": "人员不经常逗留的房间（如药品库）",
+          "计算温度(℃)": "≥10"
+        }
+      }
+    ],
+    "units": [
+      {
+        "column": "计算温度(℃)",
+        "unit": "℃",
+        "description": "室内供暖计算温度，以摄氏度表示；前五行为区间值，末行为下限值（≥）。"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "图面未见'续表'标签；末行'人员不经常逗留的房间（如药品库）'带下划线且位于图像底边，是否存在后续行无法从本页图像确认。"
+    },
+    "design_knowledge": [
+      "医院供暖设计温度按用房功能分级：患者浴室、盥洗室要求最高（22～26℃），因患者裸露身体、需防受凉。",
+      "病房及一般手术室、产房供暖计算温度为20～24℃。",
+      "诊室、检查、治疗室为18～24℃，区间较宽，可按具体检查治疗时患者衣着暴露程度取值。",
+      "办公、活动用房为18～20℃，低于患者用房。",
+      "人员不经常逗留的房间（如药品库）仅要求不低于10℃（≥10），为下限控制而非区间。",
+      "本表为'可按……选取'的推荐性取值依据，设计时可在区间内结合工艺与节能要求确定。"
+    ],
+    "inferences": [
+      {
+        "statement": "患者浴室、盥洗室温度区间（22～26℃）高于其他用房，推断其依据是患者使用时身体暴露、需较高室温防止受凉。",
+        "evidence_ids": [
+          "0065-0007"
+        ],
+        "region": [
+          0.167,
+          0.517,
+          0.867,
+          0.748
+        ]
+      },
+      {
+        "statement": "末行采用'≥10'而非区间，推断此类房间（如药品库）供暖以维持最低温度、保障储存条件与防冻为目的，人员舒适性非控制因素。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "条文措辞为'可按表7.1.4的规定选取'，推断本表属推荐性设计取值，允许在给定范围内由设计确定，非强制单值。",
+        "evidence_ids": [
+          "0065-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格末行位于图像下边缘且用房名称带下划线，无法确认本表是否在下一页存在续表或后续行。",
+        "evidence_ids": [
+          "0065-0007"
+        ],
+        "region": [
+          0.167,
+          0.7,
+          0.867,
+          0.748
+        ]
+      },
+      {
+        "statement": "第2行用房名称原文为'诊室、检查、治疗室'，其中'检查'是否省略'室'字（即'检查室'）按图面原样保留，未作补全。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头两列：左列'用房名称'，右列'计算温度(℃)'，单位摄氏度标注于表头。",
+        "evidence_ids": [
+          "0065-0007"
+        ],
+        "region": [
+          0.167,
+          0.517,
+          0.867,
+          0.56
+        ]
+      },
+      {
+        "statement": "第1行：病房，计算温度20～24℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "第2行：诊室、检查、治疗室，计算温度18～24℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "第3行：患者浴室、盥洗室，计算温度22～26℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "第4行：一般手术室、产房，计算温度20～24℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "第5行：办公、活动用房，计算温度18～20℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ]
+      },
+      {
+        "statement": "第6行：'人员不经常逗留的房间（如药品库）'（名称文字带下划线），计算温度≥10℃。",
+        "evidence_ids": [
+          "0065-0007"
+        ],
+        "region": [
+          0.167,
+          0.7,
+          0.867,
+          0.748
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "条文7.1.4：室内供暖计算温度可按表7.1.4的规定选取（措辞为'可'，属许可性/推荐性规定）。",
+        "evidence_ids": [
+          "0065-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "表7.1.4'室内供暖计算温度'出自《综合医院建筑设计标准》第7.1.4条（正文），条文规定室内供暖计算温度可按本表选取。表分两列：用房名称、计算温度(℃)。数据为：病房20～24℃；诊室、检查、治疗室18～24℃；患者浴室、盥洗室22～26℃；一般手术室、产房20～24℃；办公、活动用房18～20℃；人员不经常逗留的房间（如药品库）≥10℃。前五项为温度区间，末项为下限值。患者浴室、盥洗室取值最高，推断因患者身体暴露需防受凉；药品库等仅控最低温度，推断以储存与防冻为目的。本表为医院供暖系统设计确定各用房室内设计温度的推荐性依据。末行位于图像底边，是否有续表无法确认。"
+  }
+}

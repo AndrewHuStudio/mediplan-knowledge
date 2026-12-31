@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "955dc279d4e3c9431729cbc9973fbd1b81557e7acd0e06bf74228d9a65ae4835",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:50+00:00",
+  "id": "821f3359ce1a56bb527e-0188-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "91e7bced127ba9303182f290",
+      "title": "二氧化碳培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0188-0003",
+      "page": 188,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0188-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "6fd8a9f487891cda6ad68a7c8da1b499b78b4fbaa67326dc4fbd14da83a04c5a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0188.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "422fa0c865272db0ba0271cbf23953935972469c079c50ef335b18f68f3fc5e3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0187-0005",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。"
+    },
+    {
+      "id": "0187-0003",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "80. 二氧化碳培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "仅为房间信息卡表头（加工实验/装备及环境、编码R4020801），缩略图可完整辨读，无实质设计参数。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c251d8ba6430459cb55cab68dd39be5e",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

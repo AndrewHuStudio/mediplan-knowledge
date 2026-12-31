@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "5bb69aedae4f06ea86f6b3d7efb287639b2b45cd6c78a40e9ed5cc62486aa25a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:55+00:00",
+  "id": "821f3359ce1a56bb527e-0125-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "title": "阴道镜检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0125-0006",
+      "page": 125,
+      "bbox": [
+        0.156,
+        0.315,
+        0.752,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0125-0006.png",
+        "dpi": 216,
+        "width": 1060,
+        "height": 1184,
+        "sha256": "3dcba05dd59277e124f874c20a43c954298b9a117e7c42e55a905c3c1e9ea430"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0125.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "076dae41b949a368ee6633b0e058cc4351dce66231a88e9a0194fb1c7ab26cdd"
+      },
+      "captions": [
+        "阴道镜检查室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0125-0005",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.204,
+        0.231,
+        0.798,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:阴道镜(colposcope) 是一种妇科临床诊断仪器，是妇科内窥镜之一。适用于各种宫颈疾病及生殖器病变的诊断，也是男女性疾病早期诊断的重要手段。"
+    },
+    {
+      "id": "0125-0003",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "52. 阴道镜检查室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "阴道镜检查室平面布局详图，标注3000×(3800+2800)分区尺寸、检查区11㎡/接诊缓冲区8㎡及家具设备与电源高度，需高清提取尺寸与标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cf44dcbbaea740d5959386898ea31eab",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

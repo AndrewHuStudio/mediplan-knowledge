@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "59441816a0cda683832a037837980e749f2bd3b50c09403701125e37f1fc01cd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:55+00:00",
+  "id": "4c6eb8fb987befda7e03-0216-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "9b3e847248ce7becd25e4d97",
+      "title": "专科医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0216-0001",
+      "page": 216,
+      "bbox": [
+        0.039,
+        0.065,
+        0.56,
+        0.365
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0216-0001.png",
+        "dpi": 216,
+        "width": 932,
+        "height": 758,
+        "sha256": "3cba4a8acfebb980780a0a39fd408cc4528dfa3d10eebe7fe5d91af659992537"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0216.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c8800c9afc3b33b8a38def45285ad9ed88e9f6dad51606edf7a146610958c56a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0216-0002",
+      "page": 216,
+      "unit_id": "8e048200b4366b083eb82cf5",
+      "bbox": [
+        0.595,
+        0.066,
+        0.655,
+        0.08
+      ],
+      "origin": "source_transcription",
+      "text": "一层平面"
+    },
+    {
+      "id": "0216-0006",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.042,
+        0.714,
+        0.27,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "克利夫兰诊所卢鲁沃脑健康中心"
+    },
+    {
+      "id": "0216-0009",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.348,
+        0.718,
+        0.605,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 弗兰克·盖里（Frank Gehry）"
+    },
+    {
+      "id": "0216-0007",
+      "page": 216,
+      "unit_id": "672aa5fab5da3e83499f0d18",
+      "bbox": [
+        0.042,
+        0.734,
+        0.334,
+        0.766
+      ],
+      "origin": "source_transcription",
+      "text": "Cleveland Clinic Lou Ruvo Center for Brain Health"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "卢鲁沃脑健康中心一层平面，含编号功能簇与入口广场关系，是功能拓扑与空间组织核心图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/674d6f3995254512a94b48c356b147d3",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

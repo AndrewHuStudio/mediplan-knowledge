@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "225e09cf1854d0e8d485cd6701b576e5088b62927ded5cdb55639d2832ab48f2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:30+00:00",
+  "id": "821f3359ce1a56bb527e-0076-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "title": "患者活动室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0076-0003",
+      "page": 76,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0076-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "bef33660862ff84342f954b01a6ad88d4da1ced9980d44d9f13ae1c1173078d1"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0076.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f217caf5f5be62f60ddf9b2bb2e38bbbce10f5723ee06ef4d57bb47f4e3273cc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0075-0005",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.205,
+        0.23,
+        0.807,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:患者活动室是病房区患者活动、交流谈话、餐饮休息的场所。需设置活动区、营养站(餐饮)、报刊架、电视等家具设施。房间内设置长桌以满足餐饮、游戏、治疗功能，区域内需做无障碍设置。"
+    },
+    {
+      "id": "0075-0003",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "27. 患者活动室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "仅为空间类别与房间编码表头（一般诊疗/装备及环境，R1230103），信息量少且缩略图文字清晰可核对，无尺寸或工艺指标。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/bcfa5893a3e545ad92ee10f35c5eb644",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

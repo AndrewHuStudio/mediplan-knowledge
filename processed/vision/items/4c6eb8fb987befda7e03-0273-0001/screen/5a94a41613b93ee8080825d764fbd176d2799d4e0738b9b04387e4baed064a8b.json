@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "5a94a41613b93ee8080825d764fbd176d2799d4e0738b9b04387e4baed064a8b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0273-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "title": "赫罗特·克利门达尔康复中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0273-0001",
+      "page": 273,
+      "bbox": [
+        0.073,
+        0.069,
+        0.65,
+        0.324
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0273-0001.png",
+        "dpi": 216,
+        "width": 1031,
+        "height": 645,
+        "sha256": "9559f81335a205c4ea04a03c1d1aed5638a79424f3e1e41541ab16bd4c773248"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0273.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e1e293cdda01c3e3252f256c02bc900ad0d2d4e6a35846338a87ef2d4969dd62"
+      },
+      "captions": [
+        "三层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0273-0004",
+      "page": 273,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.052,
+        0.706,
+        0.349,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "部分。该建筑位于医学院，紧邻一座居民楼。该项目包括一个诊断中心、医疗水疗中心、健身和健康咨询中心、饮食和营养培训中心以及先进的器官存储和基因治疗中心。虽然拥有高度先进的研究专家和成像设备，但总体上Chaum给人的印象更像是一个豪华的健身俱乐部，而事实上它也是这样运作的:游客可以获得年度会员资格来使用它的服务。诊所的任务是通过预防措施帮助客户延缓衰老。现有建"
+    },
+    {
+      "id": "0273-0005",
+      "page": 273,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.359,
+        0.706,
+        0.655,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "筑的二层和三层用于Chaum的临床医生诊断检查:首先在半透明的圆形房间里开启谈话，然后，访客被分配到一个受蜂巢启发的私人“蜂巢单元”，在整个诊断过程中，他们都待在这个舒适的私人空间里。这些细胞从镶着木板的墙壁中脱颖而出，光滑的、有图案的面板标记着它们的外部，它们在地板上相互交错。中间的空间延续了弯曲的线条，这是设计的标志性特征。上面的休息区包含了健身俱乐部，"
+    },
+    {
+      "id": "0273-0006",
+      "page": 273,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.665,
+        0.706,
+        0.96,
+        0.824
+      ],
+      "origin": "source_transcription",
+      "text": "俱乐部以木制休息区和木镶板墙壁为特色，黑色天花板配以大的圆形灯，有着五星级酒店品质。拥有室内和室外游泳池的水疗中心是Chaum唯一不使用暖色材料的部分:这里的美学是圆滑的、现代的和时尚的。"
+    },
+    {
+      "id": "0273-0007",
+      "page": 273,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.666,
+        0.83,
+        0.962,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "中心的前厅由一个中庭连接，中庭被包裹在一个格子状的木制神龛中。每一个部分看起来干净整洁，却又温暖友好，使得建筑拥有一种有机的感觉。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "三层平面展示诊断单元、休息区与曲线交通组织，与正文蜂巢单元策略对应，需 enhance。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "signature": "03a75e0925db744f5dc3c1e90f5f17723ea02a7668cfba06916912a02a47348b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:13:32+00:00",
+  "id": "821f3359ce1a56bb527e-0148-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "title": "MRI-GRT（8 MV 直线加速器）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0004",
+      "page": 148,
+      "bbox": [
+        0.214,
+        0.232,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0148-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 293,
+        "sha256": "795894bc188014a9f18ae39925529f1ac1d443acec1f8a554b481d693b6a0d6f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0148.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "317fb203fe238dd271ffb9ac1004c707200dc6720f99aa932b67cef166b5a8fa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "da135f02e0fe851a9dcdc82abd95007b32cd5f826622ab90299af38b3955ece7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/dc8c26f033a44b449d95e08a6ea10dae",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_inferences_evidence",
+  "knowledge": null
+}

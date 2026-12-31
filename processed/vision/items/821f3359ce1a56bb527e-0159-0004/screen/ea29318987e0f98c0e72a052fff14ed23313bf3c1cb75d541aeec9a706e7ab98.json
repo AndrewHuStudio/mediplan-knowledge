@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "ea29318987e0f98c0e72a052fff14ed23313bf3c1cb75d541aeec9a706e7ab98",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:24+00:00",
+  "id": "821f3359ce1a56bb527e-0159-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "title": "耳鼻喉特需诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0159-0004",
+      "page": 159,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0159-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "ab6a2883a57601c33b5daa0b9d23687ee716ce1b3dff44784e1fb564552af039"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0159.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2b2bd1ab665ed7d146edecf180629efee5583cc33cee3f1fc1fcf8e67dc3b183"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0159-0005",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:耳鼻喉诊室是进行耳鼻喉专科诊疗的场所，医生一般需要借助耳鼻喉科专业检查台对患者进行检查和治疗，一般需要考虑专家、助手与患者的空间。房间应内预留内窥镜检查设备存放位。此室靠灯光和反光镜检查诊断，要避免阳光直射。"
+    },
+    {
+      "id": "0159-0003",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "67. 耳鼻喉特需诊室"
+    },
+    {
+      "id": "0159-0007",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.312,
+        0.849,
+        0.625,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "图例:电源插座 呼叫 电话 地漏"
+    },
+    {
+      "id": "0159-0008",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.361,
+        0.867,
+        0.622,
+        0.881
+      ],
+      "origin": "source_transcription",
+      "text": "感应龙头 T电视 观片灯 网络"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为房间标识表头（空间类别、房间名称、编码），房间名称已在正文出现，无实质尺寸或配置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9ee3a92e9a29442bba7af0aa2e084db0",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

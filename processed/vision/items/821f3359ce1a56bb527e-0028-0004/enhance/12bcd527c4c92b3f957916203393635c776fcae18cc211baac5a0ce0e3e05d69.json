@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "signature": "12bcd527c4c92b3f957916203393635c776fcae18cc211baac5a0ce0e3e05d69",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:56:27+00:00",
+  "id": "821f3359ce1a56bb527e-0028-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "title": "急诊诊室（含值班床）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0028-0004",
+      "page": 28,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0028-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "6707e4084669eda4395573be9a640f57fc11dd9e486aad03b36573203e5874c9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0028.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b148abea529711ce7e381af47aefe3a3bedb87dd29c5295197cd7633ce241ec8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0027-0005",
+      "page": 27,
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "bbox": [
+        0.205,
+        0.231,
+        0.791,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:急诊诊室是医生对急诊患者进行快速检查、诊断和紧急处理的场所。考虑到急诊快速检查的需求，诊床应靠近入口处，方便医生对患者进行快速检查及紧急情况处理。可设置医生休息床，满足项目需求。"
+    },
+    {
+      "id": "0027-0003",
+      "page": 27,
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "bbox": [
+        0.15,
+        0.122,
+        0.348,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "3. 急诊诊室（含值班床）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "82a9829a72eb938eac7e884779b18d21e48bc7fb8fd2f67a11366274a2a9861b",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/c8bbf66235ab4eae88d0a07b6f32c9ce",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "急诊诊室（含值班床）建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "规定急诊诊室（含值班床）的净尺寸、装修、门窗及安全私密等建筑要求及对应规格，作为该功能房间的设计依据。",
+    "applicability": "适用于急诊部中医生对急诊患者进行快速检查、诊断和紧急处理的急诊诊室，且为含医生值班（休息）床的配置情形；面积与尺寸指标针对开间×进深2900×5000的单间诊室。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，纵向表头列"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，覆盖全部要求内容"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged": true,
+        "merge_note": "“净尺寸”为左侧合并单元格，对应右侧两行内容",
+        "cells": [
+          {
+            "sub_row": 1,
+            "value": "开间×进深：2900×5000",
+            "unit": "mm（表中未标注单位，按建筑净尺寸惯例推断）",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          },
+          {
+            "sub_row": 2,
+            "value": "面积：15 m²，高度：不小于2.6 m",
+            "unit": "面积 m²；高度 m",
+            "constraint": "高度为“不小于2.6 m”的下限要求",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged": true,
+        "merge_note": "“装修”为左侧合并单元格，对应右侧两行内容",
+        "cells": [
+          {
+            "sub_row": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          },
+          {
+            "sub_row": 2,
+            "value": "顶棚应采用吸声材料",
+            "constraint": "应",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "value": "—",
+            "note": "以破折号表示，未提出具体门窗规格要求",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "value": "需设置隔帘保护患者隐私",
+            "constraint": "需",
+            "evidence_ids": [
+              "0028-0004"
+            ]
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm",
+        "status": "表中未显式标注，按数值量级推断为毫米"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "status": "表内明确标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "status": "表内明确标注"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "table_structure.continuation 为 false，未见续表标签；本表仅为“建筑要求”部分，房间家具设备等信息可能位于同页其他表格。"
+    },
+    "design_knowledge": [
+      "急诊诊室（含值班床）净开间×进深为2900×5000，面积15 m²，净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料，体现急诊诊室的清洁与声环境要求。",
+      "门窗一栏为“—”，本表未给出门窗专项规格。",
+      "需设置隔帘保护患者隐私，属安全私密要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "2900×5000的乘积为14.5 m²，表中标注面积15 m²，推断面积为按轴线或取整后的标称值，二者存在约0.5 m²差异。",
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深数值未标单位，按医疗建筑详图惯例推断为毫米（mm）。",
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "含值班床的急诊诊室在15 m²内需同时容纳诊床与医生休息床，结合诊床靠近入口的说明，推断房间呈狭长布局（进深5000大于开间2900），沿进深方向依次布置入口诊查区与值班休息区。",
+        "evidence_ids": [
+          "0028-0004",
+          "0027-0005"
+        ]
+      },
+      {
+        "statement": "隔帘要求推断用于诊床周边形成视觉遮挡，兼顾快速检查与隐私保护。",
+        "evidence_ids": [
+          "0028-0004",
+          "0027-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "左下角行标签显示为“安全私密”，图面该行文字似有截断，是否为“安全私密性”等更长表述无法完全确认。",
+        "cell": "第4行第1列（行标签）",
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深“2900×5000”未标注单位，mm为推断而非图面标注。",
+        "cell": "净尺寸第1子行",
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "门窗栏“—”的确切含义（无要求或不适用）无法从本表确认。",
+        "cell": "门窗行规格列",
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧合并单元格）对应两条规格：开间×进深：2900×5000；面积：15 m²，高度：不小于2.6 m。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧合并单元格）对应两条规格：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列内容为“—”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      },
+      {
+        "statement": "末行左标签为“安全私密”（似有截断），规格为“需设置隔帘保护患者隐私”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0028-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "急诊诊室是医生对急诊患者进行快速检查、诊断和紧急处理的场所。",
+        "evidence_ids": [
+          "0027-0005"
+        ]
+      },
+      {
+        "statement": "考虑到急诊快速检查的需求，诊床应靠近入口处，方便医生对患者进行快速检查及紧急情况处理。",
+        "evidence_ids": [
+          "0027-0005"
+        ]
+      },
+      {
+        "statement": "可设置医生休息床，满足项目需求（为“可”而非强制要求）。",
+        "evidence_ids": [
+          "0027-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“急诊诊室（含值班床）”的建筑要求表，两列结构（建筑要求／规格），含合并单元格。净尺寸：开间×进深2900×5000（单位mm为推断），面积15 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗栏为“—”，未给出专项要求；安全私密：需设置隔帘保护患者隐私。关联正文说明急诊诊室用于快速检查、诊断和紧急处理，诊床应靠近入口处，可设置医生休息床。推断：面积15 m²与2900×5000乘积14.5 m²略有差异，应为标称取整值；狭长平面沿进深方向布置入口诊查区与值班休息区，隔帘用于诊床周边隐私遮挡。行标签“安全私密”是否截断及“—”的确切含义待确认。"
+  }
+}

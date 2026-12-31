@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "signature": "285bc1db2d968ef266a8e3f194f37cc78a306e9c02a31bcd216eab96faecec9a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0145-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0145-0001",
+      "page": 145,
+      "bbox": [
+        0.141,
+        0.142,
+        0.846,
+        0.23
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0145-0001.png",
+        "dpi": 144,
+        "width": 841,
+        "height": 149,
+        "sha256": "cd5009fcc021e674b5b40995c1f55504a7da1caa35eb2af43f18d7771647fdbe"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0145.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "a88f76541dc3274504d96a3b3cfa2ab301d6fe228ed50189838f57f1575beba6"
+      },
+      "captions": [
+        "续表3",
+        "注:1 过滤器的分类依据 EN 779:2002 Particulate air filters for general ventilation-Determination of the filtration performance，在修订后的 EN 779:2012 Particulate air filters for general ventilation-Determination of the filtration performance 中 F5、F6 标记变更为 M5、M6；"
+      ],
+      "footnotes": [
+        "2 GF 气体过滤器(活性炭过滤器)和/或化学过滤器。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0145-0002",
+      "page": 145,
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "bbox": [
+        0.137,
+        0.357,
+        0.849,
+        0.621
+      ],
+      "origin": "source_transcription",
+      "text": "我国大气尘浓度比欧美国家高,本标准按室外空气质量等级区分新风处理设置等级更合理。依据现行国家标准《环境空气质量标准》GB 3095—2012,我国环境空气质量分为两级(表4)。GB 3095—2012规定环境空气功能区分为二类:一类区为自然保护区、风景名胜区和其他需要特殊保护的区域;二类区为居住区、商业交通居民混合区、文化区、工业区和农村地区。一类区适用一级浓度限值,二类区适用二级浓度限值,综合医院建筑设计参考的是二类区适用的二级浓度限值。本条规定当室外空气质量为二级标准时,采用粗效与中效过滤器两级过滤;当室外空气质量达不到二级标准时,再增加一道高中效过滤器。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "续表3的ODA3行含GF气体/化学过滤器组合并附EN779分级变更注释，与表3共同构成过滤器配置依据，需高清提取并与前页合并。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

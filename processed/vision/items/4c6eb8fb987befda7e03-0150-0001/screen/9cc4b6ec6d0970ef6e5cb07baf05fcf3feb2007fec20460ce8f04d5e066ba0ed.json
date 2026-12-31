@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "9cc4b6ec6d0970ef6e5cb07baf05fcf3feb2007fec20460ce8f04d5e066ba0ed",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0150-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "06e5616fc2b657b254ac5b5b",
+      "title": "首层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0150-0001",
+      "page": 150,
+      "bbox": [
+        0.042,
+        0.064,
+        0.95,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0150-0001.png",
+        "dpi": 216,
+        "width": 1622,
+        "height": 1544,
+        "sha256": "1fcc7d49a5024f874c7aed23423fc4f7330c43156f6a62c9f0633a345bb72305"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0150.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "7692f6ecfb8664b5e1f8837ae9f7111437f63bf3d76755fd7875f5526c51a25c"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0150-0002",
+      "page": 150,
+      "unit_id": "06e5616fc2b657b254ac5b5b",
+      "bbox": [
+        0.04,
+        0.702,
+        0.336,
+        0.8
+      ],
+      "origin": "source_transcription",
+      "text": "拉特（Koningstraat）衬砌墙略微向前移动，似乎在表达对游客的欢迎。圆角以及大量使用的玻璃更是凸显出这一形态。入口通向内部广场，宽敞走廊提供侧翼空间，如接待区以及餐厅的公共空间。"
+    },
+    {
+      "id": "0150-0004",
+      "page": 150,
+      "unit_id": "06e5616fc2b657b254ac5b5b",
+      "bbox": [
+        0.347,
+        0.702,
+        0.643,
+        0.78
+      ],
+      "origin": "source_transcription",
+      "text": "和艺术品作为正向刺激，更重要的是使用单人间为患者提供私密空间——这是在设计Twente光谱医院时就设立的一个主要目标。"
+    },
+    {
+      "id": "0150-0006",
+      "page": 150,
+      "unit_id": "06e5616fc2b657b254ac5b5b",
+      "bbox": [
+        0.655,
+        0.703,
+        0.95,
+        0.739
+      ],
+      "origin": "source_transcription",
+      "text": "Hans van Bentem以及Ram Katzir创作了位于中庭的画作。"
+    },
+    {
+      "id": "0150-0005",
+      "page": 150,
+      "unit_id": "06e5616fc2b657b254ac5b5b",
+      "bbox": [
+        0.347,
+        0.785,
+        0.645,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "明确区分功能区和主题集群为人们寻路提供便利，艺术品有助于患者和访客了解他们的具体位置。一张由Geert Mul设计、不断变化的动态大屏位于停车场——这是该建筑的亮点之一；此外，由Merijn Bolink、Maria Roosen、Karin van Dam、"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "病房视角与首层等候区组图，说明视线与正向刺激策略但无尺寸信息，作一般性参考即可。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "24ef40779e7cdfbfad2f334ee015149a565e108d0faf2920c5b30260bc328f51",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0148-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0003",
+      "page": 148,
+      "bbox": [
+        0.041,
+        0.393,
+        0.332,
+        0.562
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0148-0003.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 428,
+        "sha256": "8dea7254addd7277cc860532ed97a57e55f6da947214133596bdc69dad136349"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0148.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "99b702633629a4a63413309cc3b5020062459892a5a4222d6923a61098a336cb"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0148-0005",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.04,
+        0.715,
+        0.161,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "Twente光谱医院"
+    },
+    {
+      "id": "0148-0008",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.347,
+        0.717,
+        0.51,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师 IAA建筑事务所"
+    },
+    {
+      "id": "0148-0006",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.041,
+        0.734,
+        0.233,
+        0.748
+      ],
+      "origin": "source_transcription",
+      "text": "Medisch Spectrum Twente"
+    },
+    {
+      "id": "0148-0007",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.042,
+        0.751,
+        0.122,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰恩斯赫德"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "接待台普通室内实景，仅表现装修与灯具，无可提取的设计约束或空间组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "efe49c1c6b8d91c4412ff1067a32480de63f1797db42a3dd28192a3d828888b6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0230-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0230-0004",
+      "page": 230,
+      "bbox": [
+        0.342,
+        0.71,
+        0.637,
+        0.926
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0230-0004.png",
+        "dpi": 216,
+        "width": 528,
+        "height": 546,
+        "sha256": "c5eb2764c3c920c92907ad7c381b99575438e47eb3929de452610388b725bf84"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0230.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9d28801966ca5638a3e60772266db96486eb6174969f6b8f3ab3c2d43162489b"
+      },
+      "captions": [
+        "基因成像中心Institut Imagine法国巴黎"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0230-0005",
+      "page": 230,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.648,
+        0.706,
+        0.946,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "在蒙帕纳斯（Montparnasse）大道和Rue du Cherche-Midi街的拐角处，让·努维尔（Jean Nouvel）和伯纳德·瓦莱罗（Bernard Valero）设计了一个最先进的遗传成像中心。遗传性疾病能导致5000种严重疾病，仅在欧洲就影响了3500万人。基于与私营公司和慈善基金会合作，州、市、大学和医院联手创建了这个研究所。像为不同病人提供服务的高度专业化设施一样，该研究所建在医院附近，即内克尔儿童医院"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑设计 | 让·努维尔建筑事务所(Ateliers Jean Nouvel)和瓦莱罗·加丹建筑事务所(Valero Gadan Architectes) |\n| --- | --- |\n| 业主 | 基因成像中心巴黎AP-HP公共援助医院 |\n| 完成时间 | 2014年 |\n| 建筑面积 | 19000平方米 |\n| 床位数 | 400个工作间 250个座椅的报告厅 |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "项目概况简单表格，含面积19000㎡与400工作间等指标，完整转录与缩略图逐行一致，无合并单元格，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

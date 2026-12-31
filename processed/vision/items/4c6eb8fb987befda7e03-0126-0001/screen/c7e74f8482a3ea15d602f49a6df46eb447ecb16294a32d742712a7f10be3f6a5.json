@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "c7e74f8482a3ea15d602f49a6df46eb447ecb16294a32d742712a7f10be3f6a5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0126-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0126-0001",
+      "page": 126,
+      "bbox": [
+        0.038,
+        0.064,
+        0.486,
+        0.454
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0126-0001.png",
+        "dpi": 216,
+        "width": 801,
+        "height": 986,
+        "sha256": "ed9657bd7960fd88f6d5092efbd38238dcc710d60a30c4f0ae788c2da8deea69"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0126.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "cfa3cdd6d6eb268cc297e1e90e9ead23610f20c5949df9af000419c23c1e4f4d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0126-0004",
+      "page": 126,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.037,
+        0.704,
+        0.334,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "色、铁锈色混合而成的暖色调。最大化利用自然采光，同时尽可能使用自然材料装饰室内。四间手术室配备了最新技术，它们与传统手术室有所不同，内部具有自然采光。后勤布局以清晰简明的方式适应医院功能布局要求:入口直通中庭，中庭提供建筑各个部分的视觉联系。这使得寻路与标识系统显得有些多余，因此也无需设置长走廊。巴斯圆形医院的规模较小，布局清晰，流线简洁。酒店般的氛围意味着"
+    },
+    {
+      "id": "0126-0005",
+      "page": 126,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.344,
+        0.704,
+        0.638,
+        0.719
+      ],
+      "origin": "source_transcription",
+      "text": "未来医院由类似的小型高质量医院主导。"
+    },
+    {
+      "id": "0126-0006",
+      "page": 126,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.344,
+        0.724,
+        0.638,
+        0.759
+      ],
+      "origin": "source_transcription",
+      "text": "从长远来看，这些医院可能成为新的医疗网络节点。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "中庭室内实景说明酒店式氛围与天窗采光，但空间组织策略已由关联正文充分描述，照片无需再加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

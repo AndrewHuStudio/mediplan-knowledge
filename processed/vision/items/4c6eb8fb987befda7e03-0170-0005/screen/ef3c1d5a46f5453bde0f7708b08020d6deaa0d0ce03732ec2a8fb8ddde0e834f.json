@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "ef3c1d5a46f5453bde0f7708b08020d6deaa0d0ce03732ec2a8fb8ddde0e834f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0170-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0170-0005",
+      "page": 170,
+      "bbox": [
+        0.34,
+        0.392,
+        0.633,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0170-0005.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 710,
+        "sha256": "d205242c935d4ed43e5e6c4c8d1f4f8a88ccd6d944c0032be4d3bc0d975379d7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0170.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1877747ea0bc62adb0c9bcebee4e5ca3ef9e5b71ff9d59605ece4c4dad4dd8ad"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0170-0009",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.34,
+        0.716,
+        0.509,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 ZGF Architects"
+    },
+    {
+      "id": "0170-0014",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.646,
+        0.703,
+        0.942,
+        0.841
+      ],
+      "origin": "source_transcription",
+      "text": "艺术的运用是理解兰德尔儿童医院的关键。伊曼纽尔医疗中心（Emanuel Medical Center）的儿科服务以前分散在城市各处，现整合于一幢9层建筑。ZGF建筑事务所（Zimmer Gunsul Frasca，ZGF）从项目早期便参与其中，而且积极参与设计标准的制定。"
+    },
+    {
+      "id": "0170-0007",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.033,
+        0.713,
+        0.326,
+        0.764
+      ],
+      "origin": "source_transcription",
+      "text": "伊曼纽尔医疗中心的兰德尔儿童医院  \nandall Children's Hospital at Legacy Emanuel"
+    },
+    {
+      "id": "0170-0010",
+      "page": 170,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.341,
+        0.748,
+        0.504,
+        0.761
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Legacy Health"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "大堂艺术吊灯与接待台氛围照，以装饰效果为主，未提供可复核的空间组织或设施尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

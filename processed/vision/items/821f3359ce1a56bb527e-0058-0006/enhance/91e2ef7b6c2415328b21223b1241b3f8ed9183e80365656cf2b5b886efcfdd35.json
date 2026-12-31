@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "signature": "91e2ef7b6c2415328b21223b1241b3f8ed9183e80365656cf2b5b886efcfdd35",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:57:15+00:00",
+  "id": "821f3359ce1a56bb527e-0058-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "title": "步态功能评估室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0058-0006",
+      "page": 58,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0058-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "d2a62eaa95a0dbb39a2aa80e372579c002918a872f77b3bd014ba445aaf3a4f2"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0058.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f9c4180bd8cf3f6f605873462d58951cf810125e42bd71c372f4d581b786f699"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0057-0005",
+      "page": 57,
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:主要用于检测神经中枢指导身体四肢运动的情况，患者在步态运动的区域运动时，通过计算机采集一系列数据，并以此作为评估依据。"
+    },
+    {
+      "id": "0057-0003",
+      "page": 57,
+      "unit_id": "e24fc7395a2988aae66fffb7",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "18. 步态功能评估室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "94120fd8c25e759ba15cdb2e6cae1cc417162d9d21011087abb79bf16fdb7198",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/15d818c351934ee584964739c6fa02aa",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "步态功能评估室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出步态功能评估室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间装备与机电设计的配置依据。",
+    "applicability": "适用于康复/神经功能检测类建筑中的步态功能评估室（图册第18项功能房间）；表中数值为该房间的机电配置指标，非通用科室指标。",
+    "headers": {
+      "levels": 2,
+      "columns": [
+        {
+          "level1": "机电要求",
+          "level2": [
+            {
+              "name": "专业类别（合并单元格列，无独立表头文字）",
+              "span_rows": "按专业分组竖向合并"
+            },
+            {
+              "name": "具体项目（无独立表头文字）",
+              "span_rows": null
+            }
+          ]
+        },
+        {
+          "level1": "数量",
+          "level2": []
+        },
+        {
+          "level1": "规格",
+          "level2": []
+        },
+        {
+          "level1": "备注",
+          "level2": []
+        }
+      ],
+      "merged_cells": [
+        "“机电要求”表头横跨类别列与项目列",
+        "医疗气体（3行合并）、弱电（4行合并）、强电（3行合并）、给排水（2行合并）、暖通（3行合并）",
+        "暖通“湿度/%”“温度/℃”“净化”行的“数量”与“规格”两列横向合并为一个单元格"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "7",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60（数量与规格合并单元格）",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26（数量与规格合并单元格）",
+        "remark": "宜优先采用自然通风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—（数量与规格合并单元格）",
+        "remark": null
+      }
+    ],
+    "units": {
+      "数量": "个/处（表中未标注单位）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "图面未见续表标签，表格结构完整闭合。"
+    },
+    "design_knowledge": [
+      "步态功能评估室不设医疗气体（氧气、负压、正压均为“—”），亦不设呼叫接口与电视接口。",
+      "弱电配置为网络接口2个（RJ45）、电话接口1个（RJ11，可采用综合布线替代）。",
+      "照明质量要求：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电源插座7个，220 V/50 Hz，五孔形式。",
+      "给排水设1处上下水，配洗手盆并安装混水器；不设地漏。",
+      "室内环境控制：相对湿度30%～60%，温度18～26 ℃；宜优先采用自然通风；无净化要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "该房间按普通（非洁净）医疗用房设计，可依赖自然通风，机电配置以电气与信息化接口为主。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      },
+      {
+        "statement": "2个RJ45网络接口很可能用于步态数据采集计算机及评估工作站的联网，与正文所述“通过计算机采集一系列数据”的评估方式对应。",
+        "evidence_ids": [
+          "0058-0006",
+          "0057-0005"
+        ]
+      },
+      {
+        "statement": "7个五孔插座数量较多，推测用于步态采集设备、计算机、显示与打印等评估设备供电。",
+        "evidence_ids": [
+          "0058-0006",
+          "0057-0005"
+        ]
+      },
+      {
+        "statement": "上下水配混水器洗手盆，推测用于患者评估前后清洁及检查卫生需求，而非治疗性用水。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表号与表题，表名由所在功能房间（步态功能评估室）推定。",
+        "evidence_ids": [
+          "0058-0006",
+          "0057-0003"
+        ]
+      },
+      {
+        "statement": "“氧气(O)”中的字母原文即为“(O)”，是否为O₂的简写无法确认，按原样保留。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      },
+      {
+        "statement": "多数“备注”单元格为空白，按空值记录，不作补全。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行的“数量/规格”为合并单元格，无法区分数量与规格归属，湿度30～60、温度18～26按环境参数记录。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      },
+      {
+        "statement": "照明与接地行的“数量”为“—”，是否表示不限定数量或无该项要求，表中未说明。",
+        "evidence_ids": [
+          "0058-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”横跨类别列与项目列两列。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ]
+      },
+      {
+        "statement": "医疗气体组：氧气(O)、负压(V)、正压(A)三行的数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.7
+        ]
+      },
+      {
+        "statement": "弱电组网络接口：数量2，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.695,
+          0.816,
+          0.72
+        ]
+      },
+      {
+        "statement": "弱电组电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.715,
+          0.816,
+          0.74
+        ]
+      },
+      {
+        "statement": "弱电组电视接口、呼叫接口的数量与规格均为“—”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.735,
+          0.816,
+          0.775
+        ]
+      },
+      {
+        "statement": "强电组照明：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.775,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "强电组电插座：数量7，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.795,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "强电组接地：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.835
+        ]
+      },
+      {
+        "statement": "给排水组上下水：数量1，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.85
+        ]
+      },
+      {
+        "statement": "给排水组地漏：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.845,
+          0.816,
+          0.865
+        ]
+      },
+      {
+        "statement": "暖通组湿度/%行，数量与规格合并单元格内数值为“30～60”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.86,
+          0.816,
+          0.885
+        ]
+      },
+      {
+        "statement": "暖通组温度/℃行，合并单元格内数值为“18～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.88,
+          0.816,
+          0.905
+        ]
+      },
+      {
+        "statement": "暖通组净化行，数量与规格合并单元格为“—”，备注空白。",
+        "evidence_ids": [
+          "0058-0006"
+        ],
+        "region": [
+          0.212,
+          0.9,
+          0.816,
+          0.925
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:主要用于检测神经中枢指导身体四肢运动的情况，患者在步态运动的区域运动时，通过计算机采集一系列数据，并以此作为评估依据。",
+        "evidence_ids": [
+          "0057-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中第18项“步态功能评估室”的机电要求配置表，按医疗气体、弱电、强电、给排水、暖通五个专业列出项目、数量、规格与备注。医疗气体（氧气O、负压V、正压A）全部为“—”，即不配置；弱电设网络接口2个（RJ45）、电话接口1个（RJ11，备注“或综合布线”），电视接口与呼叫接口均为“—”；强电照明要求照度300 lx、色温3300～5300 K、显色指数不低于80，电插座7个（220 V、50 Hz、五孔），接地为“—”；给排水设上下水1处，安装混水器，备注洗手盆，不设地漏；暖通要求湿度30%～60%、温度18～26 ℃（该两行数量与规格为合并单元格），备注“宜优先采用自然通风”，净化为“—”。正文说明该房间用于检测神经中枢指导四肢运动的情况，患者在步态运动区域运动时由计算机采集数据作为评估依据。推断部分：该房间属非洁净普通医疗用房，网络接口与较多插座推测服务于步态数据采集计算机与评估设备，洗手盆推测用于评估前后清洁；表号与表题图面未显示，系依所在功能房间推定。"
+  }
+}

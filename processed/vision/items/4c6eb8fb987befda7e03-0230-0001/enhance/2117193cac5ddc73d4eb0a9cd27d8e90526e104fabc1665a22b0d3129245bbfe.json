@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "signature": "2117193cac5ddc73d4eb0a9cd27d8e90526e104fabc1665a22b0d3129245bbfe",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:46:04+00:00",
+  "id": "4c6eb8fb987befda7e03-0230-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0230-0001",
+      "page": 230,
+      "bbox": [
+        0.036,
+        0.066,
+        0.729,
+        0.36
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0230-0001.png",
+        "dpi": 216,
+        "width": 1238,
+        "height": 744,
+        "sha256": "beed62727b48891c56e315437da1de7017c47885cefb4a629b2282c4e3b925ed"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0230.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9d28801966ca5638a3e60772266db96486eb6174969f6b8f3ab3c2d43162489b"
+      },
+      "captions": [],
+      "footnotes": [
+        "一层平面:患者和员工通道及种植中庭"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0230-0005",
+      "page": 230,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.648,
+        0.706,
+        0.946,
+        0.907
+      ],
+      "origin": "source_transcription",
+      "text": "在蒙帕纳斯（Montparnasse）大道和Rue du Cherche-Midi街的拐角处，让·努维尔（Jean Nouvel）和伯纳德·瓦莱罗（Bernard Valero）设计了一个最先进的遗传成像中心。遗传性疾病能导致5000种严重疾病，仅在欧洲就影响了3500万人。基于与私营公司和慈善基金会合作，州、市、大学和医院联手创建了这个研究所。像为不同病人提供服务的高度专业化设施一样，该研究所建在医院附近，即内克尔儿童医院"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "301122d28e23d2c274632daf26cbfa630b09d38eae60dceabd32be4dd39ba87e",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/0c97ebc9b1ef401f85b9e9a392503068",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "missing_output_fields",
+  "knowledge": null
+}

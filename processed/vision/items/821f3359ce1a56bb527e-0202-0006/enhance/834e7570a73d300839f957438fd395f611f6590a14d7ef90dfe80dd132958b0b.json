@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "signature": "834e7570a73d300839f957438fd395f611f6590a14d7ef90dfe80dd132958b0b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:24:02+00:00",
+  "id": "821f3359ce1a56bb527e-0202-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "title": "医护休息室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0202-0006",
+      "page": 202,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0202-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "1a2b4e6e36778fa5de4f796932d38fdc845ed137a03f7bee67939db3ac28a01b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0202.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f8581af71e8d80d89f0c3a3b25c85149d8bc8299a04b6f403f7559942933a42f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0201-0005",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.205,
+        0.23,
+        0.792,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:医护休息室是医护人员休息的区域，可在此房间休息、用餐、饮茶。房间内设置微波炉、冰箱，若有条件，可设置饮水机、咖啡机、制冰机等设备，并预留工作人员水杯、餐具存放位置。"
+    },
+    {
+      "id": "0201-0003",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "87. 医护休息室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d66928688cddd22db8e6bf41a284767ea66d122e1118a21e6a4d6a735d2b064a",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1838acbdb2104dc8b618c2013db6e9a0",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "医护休息室机电要求表（表题未在图面显示，据所属房间条目推定）",
+    "table_number": null,
+    "table_purpose": "列出医护休息室所需的医疗气体、弱电、强电、给排水、暖通各专业的机电配置数量、规格及备注要求，作为该功能房间机电设计与设备配置的对照清单。",
+    "applicability": "适用于医疗建筑中医护人员休息室（可休息、用餐、饮茶）的机电专业配置；表内“—”表示该项不作要求或不设置。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "专业分类（医疗气体／弱电／强电／给排水／暖通，纵向合并单元格）"
+          },
+          {
+            "level": 2,
+            "label": "具体机电项目"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": "“医疗气体”纵向合并3行"
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "1",
+        "specification": "RJ45",
+        "remark": null,
+        "merged_cells": "“弱电”纵向合并4行"
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "merged_cells": null
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:200 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "merged_cells": "“强电”纵向合并3行"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "merged_cells": null
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆",
+        "merged_cells": "“给排水”纵向合并2行"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "merged_cells": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "merged_cells": "“暖通”纵向合并3行；本行“数量”与“规格”横向合并，值30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "冬季:20～24; 夏季:23～26",
+        "remark": "宜优先采用自然通风",
+        "merged_cells": "本行“数量”与“规格”横向合并"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "merged_cells": "本行“数量”与“规格”横向合并，值—"
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": "个／处（表头未标注单位，按接口、插座、上下水点位计）"
+      },
+      {
+        "field": "照明照度",
+        "unit": "lx"
+      },
+      {
+        "field": "照明色温",
+        "unit": "K"
+      },
+      {
+        "field": "显色指数",
+        "unit": "无量纲（Ra）"
+      },
+      {
+        "field": "电插座电压",
+        "unit": "V"
+      },
+      {
+        "field": "电插座频率",
+        "unit": "Hz"
+      },
+      {
+        "field": "湿度",
+        "unit": "%"
+      },
+      {
+        "field": "温度",
+        "unit": "℃"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面未见续表标签；表格下边线为本页截断处，是否存在后续行无法确认。"
+    },
+    "design_knowledge": [
+      "医护休息室不设置医疗气体终端：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”。",
+      "弱电配置为网络接口1个(RJ45)、电话接口1个(RJ11，备注“或综合布线”)、呼叫接口1个；电视接口为“—”。",
+      "照明指标：照度200 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座6个，220 V、50 Hz，备注为五孔插座。",
+      "给排水设上下水1处，安装混水器，备注洗手盆；地漏为“—”。",
+      "室内湿度控制范围30%～60%；温度冬季20～24 ℃、夏季23～26 ℃；备注“宜优先采用自然通风”；净化要求为“—”。",
+      "接地项在本表中为“—”，未提出专门要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“87. 医护休息室”功能房间的机电要求配套表格，表题与编号未在本页图面出现。",
+        "evidence_ids": [
+          "0201-0003",
+          "0201-0005",
+          "0202-0006"
+        ]
+      },
+      {
+        "statement": "6个五孔插座与正文所述微波炉、冰箱及可选饮水机、咖啡机、制冰机等电器用电需求相对应。",
+        "evidence_ids": [
+          "0202-0006",
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "上下水1处并安装混水器、备注洗手盆，可推断房间内设置带冷热水混合的洗手盆（兼作餐具清洗用水点）。",
+        "evidence_ids": [
+          "0202-0006",
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "“宜优先采用自然通风”属推荐性表述，说明该房间宜有可开启外窗，非强制机械通风或净化要求。",
+        "evidence_ids": [
+          "0202-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表题与表号，表格归属房间依据同单元条目“87. 医护休息室”推定。",
+        "evidence_ids": [
+          "0202-0006",
+          "0201-0003"
+        ],
+        "cell": "表格标题区（图面缺失）"
+      },
+      {
+        "statement": "“净化”行的“—”在图面为跨“数量/规格”的合并单元格，无法区分是数量为空还是规格为空。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "cell": "暖通—净化—数量/规格"
+      },
+      {
+        "statement": "表格底部边框处被页面裁切，无法确认“净化”之后是否还有其他行或表注。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "cell": "表格末行以下区域"
+      },
+      {
+        "statement": "“数量”列表头未标注计量单位，单位按点位数量理解。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "cell": "表头—数量"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（含分类与项目两个子列）、数量、规格、备注。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.632
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注空白。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.694
+        ]
+      },
+      {
+        "statement": "弱电—网络接口：数量1，规格RJ45。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.694,
+          0.816,
+          0.712
+        ]
+      },
+      {
+        "statement": "弱电—电话接口：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.712,
+          0.816,
+          0.731
+        ]
+      },
+      {
+        "statement": "弱电—电视接口：数量“—”，规格“—”；弱电—呼叫接口：数量1，规格“—”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.731,
+          0.816,
+          0.766
+        ]
+      },
+      {
+        "statement": "强电—照明：数量“—”，规格“照度:200 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.766,
+          0.816,
+          0.786
+        ]
+      },
+      {
+        "statement": "强电—电插座：数量6，规格“220 V，50 Hz”，备注“五孔”；强电—接地：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.786,
+          0.816,
+          0.822
+        ]
+      },
+      {
+        "statement": "给排水—上下水：数量1，规格“安装混水器”，备注“洗手盆”；给排水—地漏：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.822,
+          0.816,
+          0.856
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%：合并单元格值“30～60”；暖通—温度/℃：合并单元格值“冬季:20～24; 夏季:23～26”，备注“宜优先采用自然通风”；暖通—净化：合并单元格值“—”。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.856,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "“医疗气体”“弱电”“强电”“给排水”“暖通”为纵向合并的分类单元格，分别跨3、4、3、2、3行。",
+        "evidence_ids": [
+          "0202-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.28,
+          0.844
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:医护休息室是医护人员休息的区域，可在此房间休息、用餐、饮茶。房间内设置微波炉、冰箱，若有条件，可设置饮水机、咖啡机、制冰机等设备，并预留工作人员水杯、餐具存放位置。",
+        "evidence_ids": [
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名称与序号为“87. 医护休息室”。",
+        "evidence_ids": [
+          "0201-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“医护休息室”（图册条目87）的机电要求清单，采用“机电要求（分类＋项目）／数量／规格／备注”四列结构，分类列纵向合并，暖通三行的数量与规格列横向合并。表中医疗气体（氧气O、负压V、正压A）全部为“—”，即不设医用气体终端；弱电设网络接口1个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）、呼叫接口1个，电视接口为“—”；强电照明要求照度200 lx、色温3300～5300 K、显色指数不低于80，电插座6个（220 V、50 Hz，五孔），接地为“—”；给排水设上下水1处并安装混水器（备注洗手盆），地漏为“—”；暖通要求相对湿度30%～60%，温度冬季20～24 ℃、夏季23～26 ℃，备注“宜优先采用自然通风”，净化要求为“—”。正文说明该房间供医护休息、用餐、饮茶，设微波炉、冰箱，有条件可设饮水机、咖啡机、制冰机并预留水杯餐具存放位置。推断部分：表格归属房间依据同单元条目推定（图面无表题表号）；6个五孔插座与上述电器用电需求对应；上下水配混水器推断为带冷热水的洗手盆；“宜优先采用自然通风”为推荐性措辞，提示宜设可开启外窗。不确定项包括表题表号缺失、净化行合并单元格无法区分数量/规格、表格底部被裁切可能还有后续行、数量列未标单位。"
+  }
+}

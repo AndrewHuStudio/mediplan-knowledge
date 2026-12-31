@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "signature": "a8cc94b5e1f60a8723d2dfa5ed67268007b30dda8aa357d352cd41765f0c4849",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0035-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "01f52a0c3262397b5b7f2cdf",
+      "title": "医院建筑规划",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0035-0001",
+      "page": 35,
+      "bbox": [
+        0.08,
+        0.142,
+        0.932,
+        0.921
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0035-0001.png",
+        "dpi": 216,
+        "width": 1523,
+        "height": 1969,
+        "sha256": "ec3008ad0c83f52abdf0a831c0c4fb136c2305e5866999677ff7636d6f03f7c4"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0035.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2b0d44e71ec4157097a16f91ca91a783a8a34f29f727edfd8b5d9d588009652f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "部门—功能区对照表列出公共区、门诊部、医技诊疗设施区、普通与专科住院部的房间构成，是功能拓扑与配置依据；含合并单元格且未与页面核对，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

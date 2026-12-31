@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "signature": "256f76c3e470132b80bec3a33abfd6aa460bbe53924df0fe38cab7677becc865",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:15:53+00:00",
+  "id": "821f3359ce1a56bb527e-0160-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "title": "耳鼻喉特需诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0160-0004",
+      "page": 160,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0160-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "7851736ece902e9215eac7a408da90e0d3095c5a44e498c980061c0b42ed2a86"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0160.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "499a66be92f076a8990f95449da0696bc054e1c95c6db7c3bf0c581c13b26360"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0159-0005",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:耳鼻喉诊室是进行耳鼻喉专科诊疗的场所，医生一般需要借助耳鼻喉科专业检查台对患者进行检查和治疗，一般需要考虑专家、助手与患者的空间。房间应内预留内窥镜检查设备存放位。此室靠灯光和反光镜检查诊断，要避免阳光直射。"
+    },
+    {
+      "id": "0159-0003",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "67. 耳鼻喉特需诊室"
+    },
+    {
+      "id": "0159-0007",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.312,
+        0.849,
+        0.625,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "图例:电源插座 呼叫 电话 地漏"
+    },
+    {
+      "id": "0159-0008",
+      "page": 159,
+      "unit_id": "a2af181b61fa5315eb2cdee9",
+      "bbox": [
+        0.361,
+        0.867,
+        0.622,
+        0.881
+      ],
+      "origin": "source_transcription",
+      "text": "感应龙头 T电视 观片灯 网络"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f8e0fdc8e18f2bff6c9af4ab0376ce3e4413867623f1016894b7f4a8f883ff41",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/5333892b37a441fca6fcf1c7c294da19",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "耳鼻喉特需诊室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定耳鼻喉特需诊室的净尺寸（开间×进深、面积、净高）及装修、门窗、安全私密等建筑专业要求，供房间详图设计与核对使用。",
+    "applicability": "适用于医疗建筑中“67. 耳鼻喉特需诊室”功能房间（unit_id: a2af181b61fa5315eb2cdee9）的建筑设计；表中数值为该房间的建筑要求指标，门窗与安全私密两栏在原表中以“—”表示未作规定。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，表头单元格",
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，表头单元格",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r1",
+        "category": "净尺寸",
+        "category_cell_merged": true,
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "label": "开间×进深",
+            "value": "3000×4400",
+            "unit": "mm（表中未标注单位，按建筑尺寸惯例推断）",
+            "raw_text": "开间×进深:3000×4400"
+          },
+          {
+            "sub_row": 2,
+            "label": "面积",
+            "value": "13",
+            "unit": "m²",
+            "raw_text": "面积:13 m²，高度:不小于2.6 m",
+            "additional": {
+              "label": "高度",
+              "constraint": "不小于",
+              "value": "2.6",
+              "unit": "m"
+            }
+          }
+        ]
+      },
+      {
+        "row_id": "r2",
+        "category": "装修",
+        "category_cell_merged": true,
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "sub_row": 2,
+            "value": "顶棚应采用吸声材料",
+            "raw_text": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_id": "r3",
+        "category": "门窗",
+        "category_cell_merged": false,
+        "cells": [
+          {
+            "value": "—",
+            "status": "原表以短横线“—”填写，表示该项未列出具体要求"
+          }
+        ]
+      },
+      {
+        "row_id": "r4",
+        "category": "安全私密",
+        "category_cell_merged": false,
+        "cells": [
+          {
+            "value": "—",
+            "status": "原表以短横线“—”填写，表示该项未列出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm",
+        "note": "原表未写单位，按建筑详图尺寸标注惯例推断为毫米"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "note": "原表明确标注 m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "note": "原表明确标注 m，且为“不小于2.6 m”的下限要求"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "table_structure.continuation 为 false，本表为完整单页表格"
+    },
+    "design_knowledge": [
+      "耳鼻喉特需诊室净开间×进深为3000×4400（mm），面积指标13 m²，室内净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，属易清洁、耐消毒的医疗房间装修要求。",
+      "顶棚应采用吸声材料，用于控制诊室内噪声与混响，利于专科问诊与听力相关检查。",
+      "门窗、安全私密两项在本表中未给出具体规格（以“—”表示），需结合其他条文或房间详图确定。",
+      "结合房间说明：该诊室需容纳专家、助手与患者三方使用空间，并预留内窥镜检查设备存放位；诊断依靠灯光与反光镜，应避免阳光直射。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深3000×4400的单位为毫米（mm），据此计算净面积约为13.2 m²，与表中“13 m²”为取整后的面积指标一致。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”指房间室内净高下限，而非层高。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的要求与该诊室借助灯光、反光镜及专业检查台进行精细专科检查、需要安静环境的使用特点相呼应。",
+        "evidence_ids": [
+          "0160-0004",
+          "0159-0005"
+        ]
+      },
+      {
+        "statement": "本表属于第159页“67. 耳鼻喉特需诊室”房间信息卡的建筑要求部分，与第159页房间说明及图例配套使用。",
+        "evidence_ids": [
+          "0159-0003",
+          "0160-0004"
+        ]
+      },
+      {
+        "statement": "门窗栏为“—”，但房间说明要求避免阳光直射，推断外窗（若设置）需采取遮光措施，此点未在表中量化。",
+        "evidence_ids": [
+          "0160-0004",
+          "0159-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深“3000×4400”未标注单位，毫米为推断值，原表未明示。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”两栏均为“—”，无法确认是“无要求”还是“详见其他条款/图纸”。",
+        "cell": "门窗 / 规格；安全私密 / 规格",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "第159页图例文字“T电视”疑为“TV电视”的转写，符号与文字对应关系无法从本表确认。",
+        "cell": null,
+        "evidence_ids": [
+          "0159-0008"
+        ]
+      },
+      {
+        "statement": "本表无表题与表号，标题依据所属房间单元名称归纳，非图面原文。",
+        "cell": null,
+        "evidence_ids": [
+          "0160-0004",
+          "0159-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.262
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并2个子行）第1子行内容为“开间×进深:3000×4400”，未标单位。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.265,
+          0.816,
+          0.298
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第2子行内容为“面积:13 m²，高度:不小于2.6 m”，面积单位 m²，高度单位 m 并带“不小于”限定。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.298,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并2个子行）第1子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“装修”行第2子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.36
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列填写为“—”。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.36,
+          0.816,
+          0.378
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列填写为“—”。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.378,
+          0.816,
+          0.395
+        ]
+      },
+      {
+        "statement": "表格无表号、表题及表下附注，左侧“净尺寸”“装修”为跨两子行的合并单元格。",
+        "evidence_ids": [
+          "0160-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "房间名称为“67. 耳鼻喉特需诊室”。",
+        "evidence_ids": [
+          "0159-0003"
+        ]
+      },
+      {
+        "statement": "耳鼻喉诊室是进行耳鼻喉专科诊疗的场所，医生一般需要借助耳鼻喉科专业检查台对患者进行检查和治疗，一般需要考虑专家、助手与患者的空间。",
+        "evidence_ids": [
+          "0159-0005"
+        ]
+      },
+      {
+        "statement": "房间应内预留内窥镜检查设备存放位（原文措辞）。",
+        "evidence_ids": [
+          "0159-0005"
+        ]
+      },
+      {
+        "statement": "此室靠灯光和反光镜检查诊断，要避免阳光直射。",
+        "evidence_ids": [
+          "0159-0005"
+        ]
+      },
+      {
+        "statement": "图例列出电源插座、呼叫、电话、地漏。",
+        "evidence_ids": [
+          "0159-0007"
+        ]
+      },
+      {
+        "statement": "图例列出感应龙头、T电视（疑为TV电视）、观片灯、网络。",
+        "evidence_ids": [
+          "0159-0008"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第160页“耳鼻喉特需诊室”（第159页第67号房间）信息卡中的建筑要求表，采用“建筑要求—规格”两列结构，左侧“净尺寸”“装修”为跨两子行的合并单元格。净尺寸规定开间×进深3000×4400（单位未标注，推断为mm），面积13 m²，高度不小于2.6 m（推断为室内净高下限）；装修要求墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗与安全私密两栏均以“—”填写，未给出具体规格。配套正文说明该诊室用于耳鼻喉专科诊疗，需借助耳鼻喉科专业检查台，一般需考虑专家、助手与患者三方空间，应预留内窥镜检查设备存放位，并因依靠灯光与反光镜诊断而要避免阳光直射；图例含电源插座、呼叫、电话、地漏、感应龙头、电视、观片灯、网络。设计参考：约13 m²、3.0 m×4.4 m的矩形净空间、净高≥2.6 m、易清洁墙地面与吸声顶棚，可作为耳鼻喉特需诊室的建筑控制指标；其中尺寸单位、净高含义及遮光需求属推断，表中未直接标明。"
+  }
+}

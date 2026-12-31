@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "signature": "e34f8cef54b5bbd2e17b11e521eeb1209a66333ba1eed55cd79d0404cd22b398",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:39+00:00",
+  "id": "821f3359ce1a56bb527e-0090-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "title": "接婴室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0090-0004",
+      "page": 90,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0090-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "11385fd63e9ebd5d5392db77eb4cbe67f148743ae9f6d2a8109c9d3a2ece480d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0090.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bd2f6351f18e537f9af6a6350c3bffecdc58324698d881455d3bd5a2bb34d5b3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0089-0005",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.204,
+        0.231,
+        0.799,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。房间内需设置患儿保温设备、监控及拾音设备。"
+    },
+    {
+      "id": "0089-0003",
+      "page": 89,
+      "unit_id": "16435059c81aeb2d4b14a9ee",
+      "bbox": [
+        0.151,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "34. 接婴室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "0e56b07eaeff09a085b9f7c0825f202bb0fce97dc183e44a32306d4e290f48b5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c99e0362362e441aa19a3fcd5a885438",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "接婴室 建筑要求—规格表（表题未在图面标出，按表头内容归纳）",
+    "table_number": null,
+    "table_purpose": "规定接婴室的净尺寸、装修、门窗及安全私密等建筑要求与对应规格指标，供医疗功能房间设计选用。",
+    "applicability": {
+      "statement": "适用于新生儿病房及NICU重症监护室配套的接婴室，用于患儿接收、家属与医生交接及询问患儿信息。",
+      "evidence_ids": [
+        "0089-0005",
+        "0089-0003"
+      ],
+      "conditions": "房间内需设置患儿保温设备、监控及拾音设备（正文说明要求，非本表内容）。"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "column_index": 1,
+        "text": "建筑要求",
+        "span": "1列"
+      },
+      {
+        "level": 1,
+        "column_index": 2,
+        "text": "规格",
+        "span": "1列"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "row_label": "净尺寸",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "开间×进深:3000×4100",
+            "parameter": "开间×进深",
+            "value": "3000×4100",
+            "unit": "未标注（按建筑制图惯例推断为mm）",
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.233,
+              0.816,
+              0.29
+            ]
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "面积:12 m²，高度:不小于2.6 m",
+            "parameters": [
+              {
+                "parameter": "面积",
+                "value": "12",
+                "unit": "m²",
+                "qualifier": null
+              },
+              {
+                "parameter": "高度",
+                "value": "2.6",
+                "unit": "m",
+                "qualifier": "不小于"
+              }
+            ],
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.28,
+              0.816,
+              0.31
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "row_label": "装修",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint_wording": "应",
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.3,
+              0.816,
+              0.325
+            ]
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_text": "顶棚应采用吸声材料",
+            "constraint_wording": "应",
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.32,
+              0.816,
+              0.34
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "row_label": "门窗",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "门应设置非通视窗",
+            "constraint_wording": "应",
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.335,
+              0.816,
+              0.35
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "row_label": "安全私密",
+        "merged_label": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_text": "—",
+            "status": "以破折号占位，表示本表未提出具体规格要求",
+            "evidence_ids": [
+              "0090-0004"
+            ],
+            "region": [
+              0.212,
+              0.345,
+              0.816,
+              0.35
+            ]
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "parameter": "开间×进深",
+        "unit": "原表未注单位",
+        "note": "数值3000×4100，按同类详图惯例应为mm（推断）"
+      },
+      {
+        "parameter": "面积",
+        "unit": "m²"
+      },
+      {
+        "parameter": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "图面仅截取“建筑要求—规格”部分，未见续表标签；同页其他栏目（如装备清单）不在本次证据范围内。"
+    },
+    "design_knowledge": [
+      "接婴室净开间×进深为3000×4100（单位未标注），面积12 m²，高度不小于2.6 m。",
+      "接婴室墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "接婴室门应设置非通视窗。",
+      "本表“安全私密”一栏填“—”，未给出具体规格要求。",
+      "接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间；房间内需设置患儿保温设备、监控及拾音设备（正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，左列表头“建筑要求”，右列表头“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标签纵向合并两行，对应规格分别为“开间×进深:3000×4100”和“面积:12 m²，高度:不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行标签纵向合并两行，对应规格为“墙地面材料应便于清扫、擦洗，不污染环境”与“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非通视窗”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格单元格内容为“—”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "面积数值原文带单位m²，高度数值原文带单位m并冠以“不小于”；开间×进深数值3000×4100后未标注单位。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:接婴室用于新生儿病房及NICU重症监护室的患儿接收，是患儿家属与医生交接、询问患儿信息的房间。",
+        "evidence_ids": [
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "房间内需设置患儿保温设备、监控及拾音设备。",
+        "evidence_ids": [
+          "0089-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表属于第89页“34. 接婴室”条目的建筑要求表，服务对象为接婴室。",
+        "basis": "第89页小节标题与说明文字均指向接婴室，第90页表格为其配套要求表。",
+        "evidence_ids": [
+          "0089-0003",
+          "0089-0005",
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深3000×4100的单位推断为mm（即3.0 m×4.1 m）。",
+        "basis": "表内面积以m²、高度以m标注，而3000×4100若为mm其乘积约12.3 m²，与表面积12 m²量级一致。",
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“门应设置非通视窗”推断为在满足观察需要的同时避免视线直接通透，以保护交接过程中的隐私。",
+        "basis": "条文措辞“非通视窗”与接婴室家属—医生交接的使用性质。",
+        "evidence_ids": [
+          "0090-0004",
+          "0089-0005"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的推断目的是控制室内噪声，配合监控及拾音设备的语音清晰度要求。",
+        "basis": "表内顶棚吸声要求与正文要求设置拾音设备。",
+        "evidence_ids": [
+          "0090-0004",
+          "0089-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深“3000×4100”未标注单位，mm为推断而非原表标注。",
+        "cell": "净尺寸 / 规格 第1子行",
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "按3000×4100（mm）计算面积约为12.3 m²，与表列“12 m²”存在约0.3 m²差异，疑为取整表述，原表未作说明。",
+        "cell": "净尺寸 / 规格 第1、2子行",
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未明确为净高或层高，原表未注明。",
+        "cell": "净尺寸 / 规格 第2子行",
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏为“—”，无法确认是无要求还是内容在其他栏目/页面另行表述。",
+        "cell": "安全私密 / 规格",
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      },
+      {
+        "statement": "图面无表号与表题，表名为按表头与所属房间归纳，非原文标注。",
+        "cell": null,
+        "evidence_ids": [
+          "0090-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图中“接婴室”（第89页第34项）的建筑要求—规格表，两列结构（建筑要求｜规格），含合并行标签。净尺寸：开间×进深3000×4100（原表未注单位，推断为mm），面积12 m²，高度不小于2.6 m（未注明净高或层高）；装修：墙地面材料应便于清扫、擦洗，不污染环境，顶棚应采用吸声材料；门窗：门应设置非通视窗；安全私密：填“—”，未给出具体要求。据第89页说明，接婴室用于新生儿病房及NICU重症监护室的患儿接收，是家属与医生交接、询问患儿信息的房间，室内需设置患儿保温设备、监控及拾音设备。推断内容：尺寸单位为mm、面积12 m²系3.0 m×4.1 m（约12.3 m²）取整、非通视窗兼顾观察与隐私、顶棚吸声利于噪声控制与拾音清晰度；上述均为解释性推断，不属原表标注。表号、表题及高度口径存在不确定性。"
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "signature": "74305238032d66c695c4cab2950256bb777019c5a375246a3170ff46c530c05c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:20:21+00:00",
+  "id": "821f3359ce1a56bb527e-0182-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "eb9705b3bd84681acff9003c",
+      "title": "PCR 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0182-0005",
+      "page": 182,
+      "bbox": [
+        0.214,
+        0.322,
+        0.816,
+        0.572
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0182-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 620,
+        "sha256": "c15d4a7f8ec253e4dfd6e7d03a9772b3a9088f68b6d17885bffb8f563875635c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0182.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "36bde2df82175b300a226a46f30a2339b3f0d4155f27b77d2610cbd8837dd81a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "321375553749b842a7f3741fab9fffea4ca38f40beb6e72d9b9126558a744833",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7fb1812caa08401da0d3a4c67f716990",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "PCR 实验室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出 PCR 实验室功能房间的机电（医疗气体、弱电、强电、给排水、暖通）配置项目、数量、规格及备注，作为该房间机电设计与装备配置的指标依据。",
+    "applicability": {
+      "scope": "catalog",
+      "unit_title": "PCR 实验室",
+      "unit_kind": "room",
+      "conditions": "适用于医疗建筑中 PCR 实验室功能房间的机电配置；表中净化项要求净化洁净度满足规范要求。",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 182
+    },
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "name": "专业类别（合并单元格，纵向跨多行）"
+          },
+          {
+            "level": 2,
+            "name": "机电项目"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "name": "数量",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "name": "规格",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "name": "备注",
+        "span_columns": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "category_rowspan": 3,
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "弱电",
+        "category_rowspan": 4,
+        "item": "网络接口",
+        "quantity": "18",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "4",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "强电",
+        "category_rowspan": 3,
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:500 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_merge": "该行“规格”与“备注”合并为一个单元格，内容横跨两列",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "77",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "给排水",
+        "category_rowspan": 2,
+        "item": "上下水",
+        "quantity": "9",
+        "specification": "安装混水器",
+        "remark": "洗手盆、紧急喷淋",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "暖通",
+        "category_rowspan": 3,
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～65",
+        "remark": null,
+        "cell_merge": "该行“数量”与“规格”合并为一个单元格，数值 30～65 居中横跨两列",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "21～26",
+        "remark": "净化洁净度满足规范要求",
+        "cell_merge": "该行“数量”与“规格”合并为一个单元格，数值 21～26 居中横跨两列",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "独立的机械排风系统（排风机与净化空调机组联动运行）",
+        "remark": null,
+        "cell_merge": "该行“数量”“规格”“备注”合并为一个单元格，文字横跨三列",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量（网络接口、电话接口、电插座、上下水、地漏）",
+        "unit": "表中未标注计量单位，按个数/处计（原文仅为数字）"
+      }
+    ],
+    "footnotes": [
+      {
+        "text": "或综合布线",
+        "attached_to": "弱电—电话接口—备注",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "text": "五孔",
+        "attached_to": "强电—电插座—备注",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "text": "洗手盆、紧急喷淋",
+        "attached_to": "给排水—上下水—备注",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "text": "净化洁净度满足规范要求",
+        "attached_to": "暖通—温度/℃行—备注列",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "text": "独立的机械排风系统（排风机与净化空调机组联动运行）",
+        "attached_to": "暖通—净化行（跨列合并单元格）",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      }
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "table_structure.continuation 标记为 false，图面未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "PCR 实验室不配置医疗气体终端：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”。",
+      "弱电配置网络接口 18 个（RJ45）、电话接口 4 个（RJ11，或采用综合布线）；电视接口与呼叫接口为“—”。",
+      "强电配置电插座 77 个，规格 220 V、50 Hz，备注为五孔；接地项数量与规格为“—”。",
+      "照明质量指标：照度 500 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "给排水设上下水 9 处，安装混水器，用途备注为洗手盆、紧急喷淋；地漏 1 个。",
+      "暖通环境控制：湿度 30～65%，温度 21～26℃；净化要求设独立的机械排风系统，排风机与净化空调机组联动运行；备注净化洁净度满足规范要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”（跨两列，下分专业类别列与项目列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.214,
+          0.322,
+          0.816,
+          0.36
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "“医疗气体”类别纵向合并 3 行，包含氧气(O)、负压(V)、正压(A)，其数量与规格单元格均填写“—”，备注列为空白。",
+        "region": [
+          0.214,
+          0.36,
+          0.816,
+          0.41
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "弱电—网络接口行：数量 18，规格 RJ45，备注空白。",
+        "region": [
+          0.214,
+          0.41,
+          0.816,
+          0.435
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口行：数量 4，规格 RJ11，备注“或综合布线”。",
+        "region": [
+          0.214,
+          0.435,
+          0.816,
+          0.455
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口两行的数量与规格均为“—”，备注空白。",
+        "region": [
+          0.214,
+          0.455,
+          0.816,
+          0.49
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量为“—”，规格与备注合并单元格内文字为“照度:500 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.214,
+          0.49,
+          0.816,
+          0.512
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量 77，规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.214,
+          0.512,
+          0.816,
+          0.532
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "强电—接地行：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.214,
+          0.532,
+          0.816,
+          0.55
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量 9，规格“安装混水器”，备注“洗手盆、紧急喷淋”。",
+        "region": [
+          0.214,
+          0.55,
+          0.816,
+          0.565
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "给排水—地漏行：数量 1，规格“—”，备注空白。",
+        "region": [
+          0.214,
+          0.565,
+          0.816,
+          0.578
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：数量与规格合并单元格内数值为“30～65”，备注空白。",
+        "region": [
+          0.214,
+          0.578,
+          0.816,
+          0.592
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：数量与规格合并单元格内数值为“21～26”，备注列文字为“净化洁净度满足规范要求”。",
+        "region": [
+          0.214,
+          0.592,
+          0.816,
+          0.606
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "暖通—净化行：数量、规格、备注三列合并，文字为“独立的机械排风系统（排风机与净化空调机组联动运行）”。",
+        "region": [
+          0.214,
+          0.606,
+          0.816,
+          0.62
+        ],
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "inferences": [
+      {
+        "statement": "表中“—”应理解为该房间不设置或不做要求的项目（如医疗气体终端、电视/呼叫接口、接地专项），而非数据缺失；依据为同类表格中以“—”统一占位、其余项目均给出具体数量与规格。",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "PCR 实验室对空气环境与污染控制要求较高：温湿度需控制在 30～65%、21～26℃，并设独立机械排风且与净化空调机组联动，推断其目的是维持洁净度与压力梯度、防止扩增产物气溶胶交叉污染。",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "上下水备注含“紧急喷淋”，推断该房间存在化学试剂接触风险，需设置应急冲洗设施；混水器用于提供可调温洗手用水。",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "电插座 77 个、网络接口 18 个的高配置量，推断对应 PCR 实验室多台面、多仪器（扩增仪、离心机、生物安全柜、计算机等）的用电与信息化需求，属房间级总量而非单一工作面指标。",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "本表为房间级机电装备清单，未给出房间面积与平面尺寸，不能据此推算单位面积用电负荷或插座密度。",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格正式名称与编号未在图面出现，标题依据 unit 信息“PCR 实验室”与本表机电内容拟定。",
+        "cell": "table_title / table_number",
+        "evidence_ids": []
+      },
+      {
+        "statement": "“净化洁净度满足规范要求”位于“温度/℃”行的备注列，但从语义看应属“净化”项的补充说明，其行归属存在歧义；原文未标明具体洁净度等级或规范条文号。",
+        "cell": "暖通—温度/℃—备注",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（个/处/组），9 处上下水与 77 个插座的具体计数口径无法从表中确认。",
+        "cell": "数量列（网络接口、电话接口、电插座、上下水、地漏）",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "“显色指数:不低于80”未注明为 Ra 或其他显色评价体系；色温 3300～5300 K 的范围限定条件（如按操作区/一般区区分）表中未说明。",
+        "cell": "强电—照明—规格",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "接地行数量与规格为“—”，但医疗实验室通常有等电位/接地要求，是否另有专项说明无法从本表确认。",
+        "cell": "强电—接地",
+        "evidence_ids": [
+          "0182-0005"
+        ]
+      },
+      {
+        "statement": "本页无关联正文（associated_text 为空），无法核对条文出处与适用限定条件。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表出自《医疗功能房间详图3》第182页，为 PCR 实验室的机电要求（装备）清单，表头为“机电要求（专业类别＋项目）／数量／规格／备注”，含多处纵向与横向合并单元格。医疗气体类的氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电设网络接口18个（RJ45）、电话接口4个（RJ11，备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明指标为照度500 lx、色温3300～5300 K、显色指数不低于80（规格与备注合并成一格），电插座77个、220 V／50 Hz、备注“五孔”，接地为“—”；给排水上下水9处、安装混水器、备注“洗手盆、紧急喷淋”，地漏1个；暖通湿度30～65%、温度21～26℃（数值均跨“数量／规格”合并格），备注“净化洁净度满足规范要求”，净化项跨列注明“独立的机械排风系统（排风机与净化空调机组联动运行）”。可提取的设计知识为 PCR 实验室的弱电点位数量、插座数量与规格、照明质量指标、给排水点位与混水器/紧急喷淋配置、温湿度控制区间及独立联动排风的净化通风要求。推断部分：表中“—”表示不设置该项；独立排风与净化空调联动、紧急喷淋配置分别指向气溶胶污染控制与化学试剂应急防护需求；高插座与网络点位量对应多仪器多台面布局。以上推断非表内明文。表名与编号、数量计量单位、洁净度等级及“净化洁净度满足规范要求”的行归属尚不能确认，且本表不含房间面积与尺寸信息。"
+  }
+}

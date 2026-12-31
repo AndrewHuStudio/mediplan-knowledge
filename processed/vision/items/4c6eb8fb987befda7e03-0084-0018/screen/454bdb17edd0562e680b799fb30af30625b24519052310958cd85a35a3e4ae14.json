@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "454bdb17edd0562e680b799fb30af30625b24519052310958cd85a35a3e4ae14",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0084-0018",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f0633d313511b21447bbda0d",
+      "title": "多床病房规划考虑因素",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0084-0018",
+      "page": 84,
+      "bbox": [
+        0.414,
+        0.642,
+        0.868,
+        0.905
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0084-0018.png",
+        "dpi": 216,
+        "width": 812,
+        "height": 665,
+        "sha256": "4e64910ed01db40dc2570ed2df0d8ffd339f082cfdbf918bb51c0e0c74da3777"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0084.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e27be487c6497945c46b5dd0ed062cb427117b44b27633f128aaece1f25fd507"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0084-0013",
+      "page": 84,
+      "unit_id": "f0633d313511b21447bbda0d",
+      "bbox": [
+        0.378,
+        0.621,
+        0.461,
+        0.635
+      ],
+      "origin": "source_transcription",
+      "text": "\\- 卫星药房"
+    },
+    {
+      "id": "0084-0012",
+      "page": 84,
+      "unit_id": "f0633d313511b21447bbda0d",
+      "bbox": [
+        0.425,
+        0.579,
+        0.945,
+        0.614
+      ],
+      "origin": "source_transcription",
+      "text": "\\- 位于主要病房或医院检查口的分散式工作站，可以在不进入病房的情况下拾取用过的床单"
+    },
+    {
+      "id": "0084-0011",
+      "page": 84,
+      "unit_id": "f0633d313511b21447bbda0d",
+      "bbox": [
+        0.411,
+        0.559,
+        0.556,
+        0.573
+      ],
+      "origin": "source_transcription",
+      "text": "\\- 使用过的床上用品"
+    },
+    {
+      "id": "0084-0014",
+      "page": 84,
+      "unit_id": "f0633d313511b21447bbda0d",
+      "bbox": [
+        0.039,
+        0.644,
+        0.334,
+        0.688
+      ],
+      "origin": "source_transcription",
+      "text": "住院病房典型的组成部分:入口区域（绿色）、病人区域（黄色）、医务人员区域（棕黄色）、病人浴室（蓝色）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "病房与卫生间相对位置平面组，标注0.9m/1.2m净距及护理动线箭头，属尺寸与布置约束图，需高清核读数值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

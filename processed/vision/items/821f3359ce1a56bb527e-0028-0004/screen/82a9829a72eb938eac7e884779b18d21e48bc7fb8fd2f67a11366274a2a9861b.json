@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "82a9829a72eb938eac7e884779b18d21e48bc7fb8fd2f67a11366274a2a9861b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0028-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "title": "急诊诊室（含值班床）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0028-0004",
+      "page": 28,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0028-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "6707e4084669eda4395573be9a640f57fc11dd9e486aad03b36573203e5874c9"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0028.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b148abea529711ce7e381af47aefe3a3bedb87dd29c5295197cd7633ce241ec8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0027-0005",
+      "page": 27,
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "bbox": [
+        0.205,
+        0.231,
+        0.791,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:急诊诊室是医生对急诊患者进行快速检查、诊断和紧急处理的场所。考虑到急诊快速检查的需求，诊床应靠近入口处，方便医生对患者进行快速检查及紧急情况处理。可设置医生休息床，满足项目需求。"
+    },
+    {
+      "id": "0027-0003",
+      "page": 27,
+      "unit_id": "8e0d5d64e72ebb21fd166480",
+      "bbox": [
+        0.15,
+        0.122,
+        0.348,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "3. 急诊诊室（含值班床）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表给出开间×进深2900×5000、面积15㎡、净高≥2.6m及装修、隔帘隐私等关键约束，含合并单元格需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c9dcfa293e040f09d6178981c3bd192",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

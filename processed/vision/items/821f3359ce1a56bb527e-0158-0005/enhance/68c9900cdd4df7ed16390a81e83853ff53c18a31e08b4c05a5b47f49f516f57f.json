@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "signature": "68c9900cdd4df7ed16390a81e83853ff53c18a31e08b4c05a5b47f49f516f57f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:15:35+00:00",
+  "id": "821f3359ce1a56bb527e-0158-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "title": "制水设备室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0158-0005",
+      "page": 158,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0158-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 546,
+        "sha256": "ec8cd9575f8ca2c371ee51781a51dc620451701b57909631c1446a2c1a9cdd8b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0158.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c5573cbbb50933eeada56a8ad9bf701738977d9523581418dc9ed596911d9281"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0157-0005",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.205,
+        0.23,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:制水设备室是用于制取医疗特殊用水的房间。房间宜设置在清洁区，避免污染。水处理设备应避免日光直射。设计中需考虑设备运行噪声对周围房间的影响。地面承重应符合结构要求。"
+    },
+    {
+      "id": "0157-0003",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "66. 制水设备室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d8740976c60a7c77b5e3e4b846f0f5cf67186c8523c29289a357f4ad2e994613",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/77a12983570840319d5df687a2ea17a3",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "制水设备室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出制水设备室（医疗特殊用水制取房间）内应配置的家具与设备及其数量、规格和备注参数，供房间装备配置与设备选型参考。",
+    "applicability": "适用于医疗建筑中制水设备室（第66项功能房间）的装备配置；关联说明要求房间宜设置在清洁区、水处理设备应避免日光直射，并需考虑设备运行噪声与地面承重。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "spans_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "（类别列，无表头文字）",
+            "note": "纵向合并单元格，取值为“家具”“设备”"
+          },
+          {
+            "level": 2,
+            "label": "（装备名称列，无表头文字）",
+            "note": "填写具体家具或设备名称"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "spans_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "spans_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "spans_columns": 1,
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "category_rowspan": 10,
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "row_status": "空白行（共10行，类别列合并为“家具”，其余单元格均为空）",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": "水处理设备",
+        "quantity": "1",
+        "specification": "1460×780×1780",
+        "remark": "质量600 kg，功率11 kW，产水量2000 L",
+        "row_status": "有数据",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": "纯水罐",
+        "quantity": "1",
+        "specification": "1200",
+        "remark": "直径",
+        "row_status": "有数据",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "row_status": "空白行（设备类别下第3行，名称、数量、规格、备注均为空）",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": "台/件（表中未标注单位，按计数理解）",
+        "stated_in_table": false
+      },
+      {
+        "field": "规格（水处理设备 1460×780×1780）",
+        "unit": "未标注（推测为 mm）",
+        "stated_in_table": false
+      },
+      {
+        "field": "规格（纯水罐 1200，备注“直径”）",
+        "unit": "未标注（推测为 mm）",
+        "stated_in_table": false
+      },
+      {
+        "field": "备注—质量",
+        "unit": "kg",
+        "stated_in_table": true
+      },
+      {
+        "field": "备注—功率",
+        "unit": "kW",
+        "stated_in_table": true
+      },
+      {
+        "field": "备注—产水量",
+        "unit": "L",
+        "stated_in_table": true
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "表结构标记 continuation=false，本页为完整单表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "制水设备室装备清单中“家具”类别为空，房间以工艺设备为主，不配置常规家具。",
+      "设备配置为水处理设备1台、纯水罐1台，构成“制水—储水”的基本装备组合。",
+      "水处理设备外形规格 1460×780×1780，备注质量600 kg、功率11 kW、产水量2000 L，可作为设备占地、荷载与电气容量核算依据。",
+      "纯水罐规格 1200，备注明确为“直径”，即该数值为罐体直径而非长宽高。",
+      "关联说明要求：房间宜设置在清洁区，避免污染；水处理设备应避免日光直射；设计中需考虑设备运行噪声对周围房间的影响；地面承重应符合结构要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "水处理设备备注中的600 kg 设备质量与说明中“地面承重应符合结构要求”相呼应，该房间楼板荷载需按设备集中荷载校核。",
+        "evidence_ids": [
+          "0158-0005",
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "规格栏 1460×780×1780 与纯水罐 1200 未标单位，按医疗装备清单惯例推断为毫米（mm）。",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "若规格按 mm 理解，水处理设备平面占地约 1.46 m×0.78 m≈1.14 m²，高约1.78 m；纯水罐直径1.2 m，圆形投影占地约1.13 m²，尚需另加检修与操作间距（表内未给出净距要求）。",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "11 kW 功率与600 kg 质量表明该设备为需专用电源与搬运/吊装通道的中型工艺设备，房间设计需预留设备进场与更换路径。",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "纯水罐与水处理设备并列为1台，推断该房间为单套制水系统的小型制水设备室，而非多机组集中水站。",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“家具”类别下10行全部空白，无法确认是原表预留空行还是漏排内容。",
+        "cell": "家具 / 全部10行的名称、数量、规格、备注",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "“设备”类别下第3行空白，未填写任何设备信息。",
+        "cell": "设备 / 第3行",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "规格栏数值未标注单位，mm 为推断而非原表标注。",
+        "cell": "水处理设备—规格；纯水罐—规格",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "产水量2000 L 未注明时间基准（如 L/h 或 L/d），无法确定产水能力口径。",
+        "cell": "水处理设备—备注（产水量2000 L）",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "纯水罐仅给出直径1200，未给出高度、容积、材质及质量，无法核算其满水荷载。",
+        "cell": "纯水罐—规格/备注",
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "本页未给出房间面积、净高、门窗尺寸及平面详图，装备清单不能替代房间尺寸指标。",
+        "cell": null,
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”“数量”“规格”“备注”，其中“装备清单”跨两列（类别列＋名称列），类别列与名称列本身无表头文字。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "第一大类为纵向合并单元格“家具”，覆盖10个数据行，该10行的名称、数量、规格、备注均为空白。",
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.523
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "第二大类为纵向合并单元格“设备”，覆盖3个数据行。",
+        "region": [
+          0.212,
+          0.523,
+          0.816,
+          0.582
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "设备行1：名称“水处理设备”，数量“1”，规格“1460×780×1780”，备注“质量600 kg，功率11 kW，产水量2000 L”。",
+        "region": [
+          0.25,
+          0.523,
+          0.816,
+          0.548
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "设备行2：名称“纯水罐”，数量“1”，规格“1200”，备注“直径”，表明1200为直径值。",
+        "region": [
+          0.25,
+          0.548,
+          0.816,
+          0.566
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "设备类别第3行为空白行，无任何填写内容。",
+        "region": [
+          0.25,
+          0.566,
+          0.816,
+          0.582
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      },
+      {
+        "statement": "表中明确出现的单位为 kg（质量）、kW（功率）、L（产水量）；规格列数值未附任何单位符号。",
+        "region": [
+          0.35,
+          0.523,
+          0.816,
+          0.566
+        ],
+        "evidence_ids": [
+          "0158-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：制水设备室是用于制取医疗特殊用水的房间；房间宜设置在清洁区，避免污染；水处理设备应避免日光直射；设计中需考虑设备运行噪声对周围房间的影响；地面承重应符合结构要求。",
+        "evidence_ids": [
+          "0157-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在目录中的条目为“66. 制水设备室”。",
+        "evidence_ids": [
+          "0157-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第158页“制水设备室”（目录第66项）的装备清单表，表头为装备清单（含类别列与名称列两级）、数量、规格、备注。表内“家具”类别合并10行且全部空白，表明该房间不列家具；“设备”类别合并3行，填写水处理设备1台（规格1460×780×1780，备注质量600 kg、功率11 kW、产水量2000 L）与纯水罐1台（规格1200，备注注明为直径），第3行空白。表中明确单位仅有 kg、kW、L，规格数值未标单位（推断为 mm）；产水量2000 L 未注明时间基准，纯水罐未给高度与容积，均属不确定项。关联说明（第157页）要求房间宜设置在清洁区避免污染、水处理设备应避免日光直射、需考虑运行噪声对周围房间影响、地面承重应符合结构要求。推断性内容：按 mm 理解时水处理设备占地约1.14 m²、高约1.78 m，纯水罐直径1.2 m 投影约1.13 m²；600 kg 质量与11 kW 功率提示需做楼板集中荷载校核、专用电源及设备搬运通道设计；单套设备配置提示为小型单系统制水间。本页未提供房间面积、净高与平面尺寸，装备清单不可替代房间尺寸指标。"
+  }
+}

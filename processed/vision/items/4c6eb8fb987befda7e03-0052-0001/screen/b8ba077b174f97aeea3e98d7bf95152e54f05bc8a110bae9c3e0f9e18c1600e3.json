@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "b8ba077b174f97aeea3e98d7bf95152e54f05bc8a110bae9c3e0f9e18c1600e3",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0052-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "fa07360358597b73ee4b1214",
+      "title": "高层医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0052-0001",
+      "page": 52,
+      "bbox": [
+        0.038,
+        0.168,
+        0.329,
+        0.329
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0052-0001.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 407,
+        "sha256": "666fcf52f960dfeb9426a23f989dad058ee05a71f75961e1c67294753e757589"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0052.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c7c204739fa62ef1785561101e149d75e0314e3a7d6b78e6c351c670346aa9fe"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0052-0002",
+      "page": 52,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.036,
+        0.339,
+        0.33,
+        0.412
+      ],
+      "origin": "source_transcription",
+      "text": "美国纽约康奈尔医学中心，柯立芝、谢普利、布佛芬奇和雅培设计，1933年。与阁式类型相反，美国开发的高层医院非常紧凑。自发现细菌以来，受污染的空气不再被视为疾病的主要原因，人们认为阁式类型已经过时"
+    },
+    {
+      "id": "0052-0003",
+      "page": 52,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.036,
+        0.433,
+        0.331,
+        0.476
+      ],
+      "origin": "source_transcription",
+      "text": "美国纽约哥伦比亚大学医学中心（长老会医院），詹姆斯·甘伯·罗杰斯设计，1930年。这座高层建筑是纽约那个时代的标志性医院之一"
+    },
+    {
+      "id": "0052-0007",
+      "page": 52,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.342,
+        0.641,
+        0.949,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "心（Columbia University Medical Center）（长老会医院）和由柯立芝（Coolidge）、谢普利（Shepley）、布尔芬奇（Bulfinch）和雅培（Abbott）设计的纽约康奈尔医学中心（Cornell Medical Center）（1933年）。在欧洲，第二次世界大战之前仅建造了几所高层医院。保罗·纳尔逊（Paul Nelson）为法国里尔市设计了一个大型保健中心，结合医学院、诊所、医院、老人护理院和公寓楼。该综合体的灵感来自哥伦比亚大学长老会医院，并被赞誉为“健康之城”。 $^{86}$ 然而，这座建筑未能建成，而是由让·沃尔特（Jean Walter）设想的一个项目所取代，这个项目曾以他的名字命名，为巴黎克里希市博乔恩医院（Beaujon Hospital）（1933—1935年）。沃尔特的项目建于1935—1953年之间，其特点是内部交通流线严格分离。这样具有管理上的优势，也影响建筑的规模。尽管规模巨大，但被划分为许多从中央核心展开的翼楼。为了降低成本并提高后勤效率，瑞典建筑师赫赫马尔·塞得斯特罗姆（Hjalmar Cederström）和古斯塔夫·比尔奇-林德格伦（Gustav Birch-Lindgren）开发了一种包含25～35位患者的护理单元类型，其病房可容纳1张、2张、4张或6张病床。这些单位集中在一个8层的大楼中。门诊和治疗区域位于独立但平行的翼楼中，这使"
+    },
+    {
+      "id": "0052-0006",
+      "page": 52,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.038,
+        0.846,
+        0.333,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "法国里尔市健康之城，保罗·纳尔逊设计，1933年，模型照片。这是一所大型紧凑型医院的示例。在一座散发着现代理性氛围但尚未建成的建筑物中庆祝现代医学的进步"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "纽约康奈尔医学中心街景外观照，仅表现高层体量与城市环境，无平面、流线或设施配置信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

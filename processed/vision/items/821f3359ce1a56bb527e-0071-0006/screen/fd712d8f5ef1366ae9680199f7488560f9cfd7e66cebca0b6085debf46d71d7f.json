@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "fd712d8f5ef1366ae9680199f7488560f9cfd7e66cebca0b6085debf46d71d7f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:33+00:00",
+  "id": "821f3359ce1a56bb527e-0071-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "title": "核医学单人候诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0071-0006",
+      "page": 71,
+      "bbox": [
+        0.154,
+        0.314,
+        0.703,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0071-0006.png",
+        "dpi": 216,
+        "width": 977,
+        "height": 1188,
+        "sha256": "f8b300ad0f98da9b570b822cc701a6bd63fc4727404eb1b50dc9fe30b881398c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0071.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "810c7f6ead2178df03b01aeffd2abf3263a425622f29c810ea9fecf8518463a6"
+      },
+      "captions": [
+        "核医学单人候诊室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0071-0005",
+      "page": 71,
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.791,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核医学单人候诊室用于患者注射或服用核素药品后独立候诊。需设置播放媒体视频宣教的电视机、洗手盆、卫生间等设施。房间需满足放射防护条件，其中含核素排水需单独收集至核素衰变池。"
+    },
+    {
+      "id": "0071-0003",
+      "page": 71,
+      "unit_id": "b5518f94c3887dcf082d5d8f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "25. 核医学单人候诊室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "核医学单人候诊室平面布局图标注2500×6100、卫生间4㎡、候诊区11㎡、辐射防护墙及洗手盆、呼叫按钮等设备定位，属功能房间详图核心证据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d5715ca8e394362b8670e43a72eec3e",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

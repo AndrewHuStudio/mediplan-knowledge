@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "a0011dffb64e603179325c8fc2772af012b66946607959f257802fcfb3a00dd5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:07+00:00",
+  "id": "821f3359ce1a56bb527e-0146-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "title": "MRI-GRT（8 MV 直线加速器）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0146-0006",
+      "page": 146,
+      "bbox": [
+        0.185,
+        0.314,
+        0.825,
+        0.789
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0146-0006.png",
+        "dpi": 216,
+        "width": 1139,
+        "height": 1176,
+        "sha256": "63915159d08cac28160115088eaa37efebf8c9849707d639e3c49cb81040ea86"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0146.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "098d04126a63344c5f6258aaa7ba780e16f80592563bb5d7060637899d448600"
+      },
+      "captions": [
+        "MRI-GRT（8MV直线加速器）平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0146-0005",
+      "page": 146,
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "bbox": [
+        0.228,
+        0.23,
+        0.816,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:直线加速器是用于癌症放射治疗的大型医疗设备，它通过产生X射线和电子线，对病人体内的肿瘤进行直接照射，从而达到消除或减小肿瘤的目的。MRI与直线加速器同室设置可更加有效、准确地对病灶部位进行诊断、定位和治疗（如泌尿系统和前列腺疾病治疗）。"
+    },
+    {
+      "id": "0146-0003",
+      "page": 146,
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "bbox": [
+        0.174,
+        0.123,
+        0.44,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "62.MRI-GRT (8 MV 直线加速器)"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "MRI-GRT平面图给出13190×9060总体尺寸、治疗区50㎡、迷路16㎡、主次防护墙、MR屏蔽层、0.5mT等位线与电缆沟布置，是核心工艺流线详图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/6f2b1cc983044b728da239495923f7e5",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

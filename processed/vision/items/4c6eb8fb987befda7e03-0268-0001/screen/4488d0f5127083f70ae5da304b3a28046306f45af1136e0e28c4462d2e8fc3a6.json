@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "4488d0f5127083f70ae5da304b3a28046306f45af1136e0e28c4462d2e8fc3a6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0268-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0268-0001",
+      "page": 268,
+      "bbox": [
+        0.037,
+        0.078,
+        0.952,
+        0.678
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0268-0001.png",
+        "dpi": 216,
+        "width": 1635,
+        "height": 1516,
+        "sha256": "8a7e05c76c1e149b007e74525197a771339022d4acde76f49db3252dbb4b61ce"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0268.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c55c88c1c9df699a2d7113135d0d9e6c15e16ac25d88ee45ec81979fe66da95b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0268-0010",
+      "page": 268,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.655,
+        0.704,
+        0.953,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "这个康复中心获得了许多奖项，它代表了一个项目的第一阶段，这个项目最终将用三个更大的建筑取代7个杂乱的低层展馆，形成一个分散的校园。现有展馆占据的区域将归还给自然。由科恩·范·维尔森（Koen van Velsen）设计的诊所顶楼在一片梁林的支撑下，高悬在入口上方，期待着扩建的计划。每年将有3400名康复人员在此接受治疗。这里的康复治疗主要针对儿童和呼吸系统疾病患者。"
+    },
+    {
+      "id": "0268-0002",
+      "page": 268,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.042,
+        0.715,
+        0.256,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "赫罗特·克利门达尔康复中心"
+    },
+    {
+      "id": "0268-0005",
+      "page": 268,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.349,
+        0.718,
+        0.601,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Koen van Velsen Architects"
+    },
+    {
+      "id": "0268-0003",
+      "page": 268,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.042,
+        0.735,
+        0.331,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Rehabilitation Center Groot Klimmendaal"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "上半部为带指北针与比例尺的总平面，表达康复中心分散校园布局与新建体量位置，需高清提取场地关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

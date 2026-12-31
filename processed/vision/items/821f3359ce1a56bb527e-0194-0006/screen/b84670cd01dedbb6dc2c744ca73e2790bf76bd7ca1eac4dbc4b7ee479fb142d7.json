@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "b84670cd01dedbb6dc2c744ca73e2790bf76bd7ca1eac4dbc4b7ee479fb142d7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:46+00:00",
+  "id": "821f3359ce1a56bb527e-0194-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "6b1eb468b20fd500bd607075",
+      "title": "核方打印室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0194-0006",
+      "page": 194,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0194-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "7d7c26170d49ad97d01ddc499b9fec5a6147c8d4f0b4f2882c0927d737cfd48d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0194.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "dd9c9e6e90b0f9c60dea07bab11c8006c8939dd6756b533570750732333c9da9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0193-0005",
+      "page": 193,
+      "unit_id": "6b1eb468b20fd500bd607075",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核方打印室是静配中心药剂调配完成送至排药间后，相关人员对药剂调配记录与处方再次核对，并打印相关核对记录或相关程序文件的场所。可按一般办公室的设置进行布置。室内应设打印机、资料柜等。"
+    },
+    {
+      "id": "0193-0003",
+      "page": 193,
+      "unit_id": "6b1eb468b20fd500bd607075",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "83.核方打印室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表列网络4口、电话1口、插座9个、照度300lx、色温3300~5300K、温湿度及上下水配置，为关键机电指标，合并单元格需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/10988edca86f45e0b626eb302c0975c9",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

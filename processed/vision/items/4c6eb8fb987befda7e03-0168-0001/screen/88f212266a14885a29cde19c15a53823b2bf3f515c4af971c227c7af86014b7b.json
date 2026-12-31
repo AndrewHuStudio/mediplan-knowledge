@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "88f212266a14885a29cde19c15a53823b2bf3f515c4af971c227c7af86014b7b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0168-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0168-0001",
+      "page": 168,
+      "bbox": [
+        0.034,
+        0.064,
+        0.941,
+        0.673
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0168-0001.png",
+        "dpi": 216,
+        "width": 1621,
+        "height": 1539,
+        "sha256": "263a1ee3db58b655fcab1a23cdaf703273f6074931217434b1e79faf37485f2f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0168.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1aa293fdb56473dcf3ea82fe73c0b7d4b744a4b1dfe6d5d93e9d419a5fa1c6ca"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0168-0002",
+      "page": 168,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.033,
+        0.702,
+        0.329,
+        0.861
+      ],
+      "origin": "source_transcription",
+      "text": "空间的普通门诊，这里每个科室都有独立诊室。医院的组织原则是将住院部置于与门诊部同等级别。每个楼层选择不同的设计特色，有助于儿童、父母与医护人员之间建立更亲密的关系。由于医院对患儿及其父母同等重视，医院董事会采纳了以家庭为中心的护理原则，每一间单人卧室配备父母睡眠设施。"
+    },
+    {
+      "id": "0168-0004",
+      "page": 168,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.34,
+        0.702,
+        0.638,
+        0.841
+      ],
+      "origin": "source_transcription",
+      "text": "口在二层的事实，并隐藏下层的配送与服务区域。二层还有行政与学习中心，楼上是外科和普通门诊。医院每层有专属的颜色、纹理、图像以及艺术品，为寻路提供了便利。此外，主题公园海洋世界（Sea World）为医院捐赠的水池景观也有助于病人以及来访者找到目的地。"
+    },
+    {
+      "id": "0168-0003",
+      "page": 168,
+      "unit_id": "7b0918f0815878e9a9574c96",
+      "bbox": [
+        0.034,
+        0.867,
+        0.33,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "该建筑布局包括6层，底层架空层用于配送和服务。精心的景观设计掩盖入"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "五幅室内实景覆盖等候区、电梯厅、游戏区与儿童病房，病房中床位、设备带与家属座椅布置可佐证以家庭为中心的护理空间配置。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

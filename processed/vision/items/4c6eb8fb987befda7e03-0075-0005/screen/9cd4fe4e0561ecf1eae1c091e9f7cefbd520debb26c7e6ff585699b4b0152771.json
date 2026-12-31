@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "9cd4fe4e0561ecf1eae1c091e9f7cefbd520debb26c7e6ff585699b4b0152771",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0075-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e49dab19e228210af8a5e434",
+      "title": "模式1:单功能门诊部",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0075-0005",
+      "page": 75,
+      "bbox": [
+        0.362,
+        0.351,
+        0.809,
+        0.916
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0075-0005.png",
+        "dpi": 216,
+        "width": 799,
+        "height": 1428,
+        "sha256": "647cd24a240dbb8ac93f0b834599ecb63f1d65353d55a7d594f485dcdd1c5ca2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0075.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a230658dcc284515907e1e66ee1ff74ea0b81dff4d6176db33b555807467be51"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0075-0004",
+      "page": 75,
+      "unit_id": "e49dab19e228210af8a5e434",
+      "bbox": [
+        0.359,
+        0.301,
+        0.962,
+        0.338
+      ],
+      "origin": "source_transcription",
+      "text": "第一种模式（A）把咨询与检查区域作为传统的“医生办公室”。此模式数字化水平通常很低。医务人员使用咨询与检查室不仅用来与患者协商，还要用来学习，做行政工"
+    },
+    {
+      "id": "0075-0008",
+      "page": 75,
+      "unit_id": "b1f1e1e976b503f7b3028990",
+      "bbox": [
+        0.054,
+        0.696,
+        0.348,
+        0.739
+      ],
+      "origin": "source_transcription",
+      "text": "咨询与检查室兼作医学专家的研究区域，使其和相邻的检查区域在专家会诊时间以外不能被其他科室使用。"
+    },
+    {
+      "id": "0075-0010",
+      "page": 75,
+      "unit_id": "64f7c6fbdc1156b160ca8428",
+      "bbox": [
+        0.054,
+        0.756,
+        0.348,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "将检查区域与医学专家的研究区域分开，可以更有效地使用咨询与检查室。"
+    },
+    {
+      "id": "0075-0012",
+      "page": 75,
+      "unit_id": "8698f45c02ac62021f8ebf39",
+      "bbox": [
+        0.054,
+        0.8,
+        0.348,
+        0.856
+      ],
+      "origin": "source_transcription",
+      "text": "存档和后台功能位于前台区域之外（咨询室、接待处、等候区）；医疗专家及助手使用灵活的共享工作区，可以更好地利用和协调前台与后台办公设施。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "A—D四种门诊咨询/检查/研究区功能拓扑模式对比图，含大量小字功能标注，是核心功能关系图，需高清复核文字。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

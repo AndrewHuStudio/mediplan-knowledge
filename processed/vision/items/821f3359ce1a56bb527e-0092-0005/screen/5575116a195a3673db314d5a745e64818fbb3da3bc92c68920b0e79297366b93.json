@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "5575116a195a3673db314d5a745e64818fbb3da3bc92c68920b0e79297366b93",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:24+00:00",
+  "id": "821f3359ce1a56bb527e-0092-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "title": "婴儿洗澡间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0092-0005",
+      "page": 92,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0092-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "49ea2b1ee1bbc4b90fa36bf0ad14ae0673ee91f9ea6fd996bb92ec0272f984a8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0092.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "109688600d13cae9f8129ad231a2ab4910a3a30c1a99d8b417376fe8f8850993"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0091-0005",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.205,
+        0.23,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:婴儿洗澡间用于为新生儿、婴儿定期洗澡，可进行量体称重、洗澡、按摩抚触等项目。为新生儿区的辅助功能房间，房间内恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜，婴儿洗澡池需设置温控装置，防止婴儿烫伤。此房型多为新生儿区集中洗澡时用。"
+    },
+    {
+      "id": "0091-0003",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "35. 婴儿洗澡间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "装备清单含抚触台、婴儿洗澡池、洗手盆、婴儿秤的数量与规格尺寸及恒温超温监测等备注，合并单元格多，需高清提取核对。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cc7a391f9ecf43eebaa34005c6bf2cc3",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

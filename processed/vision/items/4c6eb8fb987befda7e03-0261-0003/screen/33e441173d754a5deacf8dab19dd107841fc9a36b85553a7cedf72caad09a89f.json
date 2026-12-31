@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "33e441173d754a5deacf8dab19dd107841fc9a36b85553a7cedf72caad09a89f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0261-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5426b480fcc766daf94529af",
+      "title": "癌症治疗中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0261-0003",
+      "page": 261,
+      "bbox": [
+        0.663,
+        0.404,
+        0.954,
+        0.548
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0261-0003.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 365,
+        "sha256": "195e9c369e476809f28417df386938f06350611f70a7329a5325ebdf00f98913"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0261.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6233a5704893bf9f185138e921f9208a75122eba1afd46afa9f1574dd34d11ac"
+      },
+      "captions": [
+        "夜景 | 庭院景色 | 社交场所"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0261-0008",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.662,
+        0.714,
+        0.957,
+        0.771
+      ],
+      "origin": "source_transcription",
+      "text": "比实际厚得多。该咨询中心位于一家医院旁边，并对医院提供的干预性治疗和为患者提供的治疗参考框架表示认可与肯定。"
+    },
+    {
+      "id": "0261-0006",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.355,
+        0.714,
+        0.651,
+        0.791
+      ],
+      "origin": "source_transcription",
+      "text": "在覆层后面，小心翼翼地不让任何东西扰乱它们简单的几何形状。白色也是建筑内部装饰的主要颜色，但地板和窗框由坚固的竹子制成。"
+    },
+    {
+      "id": "0261-0007",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.355,
+        0.797,
+        0.651,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "家具选用的材料包括坚固的天然材料，如不上漆的硬木、皮革和羊毛，使室内既现代时尚又舒适。部分墙壁完全被木制书架覆盖，形成一个完美的方形网格，其中一些漆成白色。它们排列在被窗户穿透的外墙上并作为窗框的一部分，表明墙"
+    },
+    {
+      "id": "0261-0004",
+      "page": 261,
+      "unit_id": "5426b480fcc766daf94529af",
+      "bbox": [
+        0.049,
+        0.714,
+        0.343,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "分出两个庭院，每个庭院由两个相似但面宽很窄的建筑进行围合。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "社交空间室内照片，示意厨房岛台与起居区合并布置，可作辅助参考但无尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "signature": "a392e59672be0e4bba5df6acac19c68b82e9ee2f6cfe95c2c034e60518549159",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:24+00:00",
+  "id": "821f3359ce1a56bb527e-0094-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "367dee0760c2f74354ed328a",
+      "title": "治疗处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0094-0005",
+      "page": 94,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0094-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "bb03bc2b1b58c675759609586d944534514b3e40237b80e8fdb2a012c96ccbeb"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0094.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9d34500804bc8bd18c97bdc9b7e31d86664e3b0ac890ce434d7e1a54f1afaf6f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0093-0005",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.204,
+        0.23,
+        0.792,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:治疗处置室用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等。一般为一医一患，需要一定的活动空间，医患共用入口。"
+    },
+    {
+      "id": "0093-0003",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "36. 治疗处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "1a14573132b7e8eb47a40be96263ae7ff14db44241ffe82ca0fcc183af7e9221",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/e9126e928d154c92ab503766c7a59239",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "治疗处置室装备清单",
+    "table_number": null,
+    "table_purpose": "列出治疗处置室内应配置的家具与设备名称、数量、规格尺寸及配置备注，供医疗功能房间装备配置与深化设计参考。",
+    "applicability": {
+      "scope": "医疗建筑治疗处置室（清洁有创操作房间）",
+      "conditions": [
+        "按一医一患、医患共用入口的使用模式配置",
+        "治疗设备需根据具体治疗项目确定",
+        "吊柜操作台需现场测量定制",
+        "医用推车尺寸随产品型号变化"
+      ],
+      "unit_id": "367dee0760c2f74354ed328a",
+      "unit_title": "治疗处置室"
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "key": "装备清单",
+          "span_columns": 2,
+          "sub_columns": [
+            {
+              "key": "类别",
+              "note": "原表该子列无表头文字，为竖向合并的分组列（家具／设备）"
+            },
+            {
+              "key": "装备名称",
+              "note": "原表该子列无独立表头文字，包含在“装备清单”合并表头下"
+            }
+          ]
+        },
+        {
+          "key": "数量"
+        },
+        {
+          "key": "规格"
+        },
+        {
+          "key": "备注"
+        }
+      ],
+      "merged_cells": [
+        "表头“装备清单”横跨类别列与装备名称列",
+        "类别列“家具”纵向合并覆盖治疗床至其下5个空行",
+        "类别列“设备”纵向合并覆盖治疗设备、工作站及其下1个空行"
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "治疗床",
+        "quantity": "1",
+        "specification": "1800×700×600",
+        "remark": "宜安装一次性床垫卷筒纸",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "specification": "300",
+        "remark": "直径",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "医用推车",
+        "quantity": "1",
+        "specification": "600×475×960",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "吊柜操作台",
+        "quantity": "1",
+        "specification": "1400×650×1850",
+        "remark": "现场测量定制",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "row_state": "空白预留行（家具组内共5行空白）",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "治疗设备",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "根据治疗项目配置相应设备",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "包括显示器、主机、打印机",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "row_state": "空白预留行（设备组内1行空白）",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "件／台（表中仅给数值1，未标注单位）",
+      "specification": "未标注单位；三段式数值按长×宽×高识读，推断为毫米(mm)",
+      "trash_bin_specification": "300，备注明确为“直径”，推断单位毫米(mm)",
+      "explicit_unit_in_table": false
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本页表格为完整单表，未见“续表”标签；表内空白行为预留行而非跨页断行。"
+    },
+    "design_knowledge": [
+      "治疗处置室装备分为“家具”与“设备”两大类，家具5项、设备2项，每项数量均为1，对应一医一患的单操作位配置。",
+      "治疗床规格1800×700×600，备注“宜安装一次性床垫卷筒纸”，体现清洁有创操作的感染控制与一次性耗材更换要求。",
+      "洗手盆需配套防水板、纸巾盒、洗手液，镜子为可选项，说明手卫生设施为该房间必备而镜子非强制。",
+      "垃圾桶以直径300控制规格，属圆形桶体选型指标。",
+      "医用推车600×475×960为参考尺寸，实际“尺寸根据产品型号”，设计留位应按选型产品复核。",
+      "吊柜操作台1400×650×1850需“现场测量定制”，属非标定制家具，设计应预留墙面长度与净高条件。",
+      "治疗设备不固定规格，按治疗项目（如清洁换药、小针刀、骶骨疗法等）配置。",
+      "工作站包含显示器、主机、打印机，需预留信息点位与台面空间。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（横跨两子列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.41
+        ],
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "左侧竖向合并单元格标注分组“家具”，其下依次列出治疗床、洗手盆、垃圾桶、医用推车、吊柜操作台。",
+        "region": [
+          0.212,
+          0.41,
+          0.35,
+          0.53
+        ],
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "治疗床行：数量1，规格1800×700×600，备注“宜安装一次性床垫卷筒纸”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆行：数量1，规格栏为“—”，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "垃圾桶行：数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "医用推车行：数量1，规格600×475×960，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "吊柜操作台行：数量1，规格1400×650×1850，备注“现场测量定制”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "左侧竖向合并单元格标注分组“设备”，其下列出治疗设备、工作站。",
+        "region": [
+          0.212,
+          0.53,
+          0.35,
+          0.583
+        ],
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "治疗设备行：数量1，规格“—”，备注“根据治疗项目配置相应设备”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "工作站行：数量1，规格“—”，备注“包括显示器、主机、打印机”。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "家具组治疗床至吊柜操作台之后有5行完全空白的预留行；设备组工作站之后有1行空白预留行，仅保留表格线。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "表内所有规格数值均未标注计量单位，表中无表注文字。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：治疗处置室用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等；一般为一医一患，需要一定的活动空间，医患共用入口。",
+        "evidence_ids": [
+          "0093-0005"
+        ]
+      },
+      {
+        "statement": "正文房间条目编号为“36. 治疗处置室”。",
+        "evidence_ids": [
+          "0093-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "表中三段式规格（如1800×700×600）按医疗家具惯例识读为长×宽×高，单位推断为毫米；原表未标注单位。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "各装备数量均为1，与正文“一般为一医一患”的单患者操作模式相吻合，可推断该清单对应单人操作位标准配置。",
+        "evidence_ids": [
+          "0094-0005",
+          "0093-0005"
+        ]
+      },
+      {
+        "statement": "治疗床“宜安装一次性床垫卷筒纸”与洗手盆配套洗手液、纸巾盒，可推断为满足清洁有创操作的感染控制与手卫生要求。",
+        "evidence_ids": [
+          "0094-0005",
+          "0093-0005"
+        ]
+      },
+      {
+        "statement": "表名“治疗处置室装备清单”系依据所属房间单元与表头“装备清单”组合得出，图面本身未印表题与表号。",
+        "evidence_ids": [
+          "0094-0005",
+          "0093-0003"
+        ]
+      },
+      {
+        "statement": "吊柜操作台高1850且需现场测量定制，可推断其为落地台面加上部吊柜的组合家具，设计需按墙面实际长度与净高深化。",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列计量单位未在表中标注，毫米单位为推断，需以原书说明确认。",
+        "cell": "规格列全部数值单元格",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆备注文字末端接近表格右边界，“镜子（可选）”的括号内容是否完整收录无法完全确认。",
+        "cell": "家具／洗手盆／备注",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下两个子列无独立表头文字，子列名称“类别”“装备名称”为结构化命名，非原表文字。",
+        "cell": "表头第1—2子列",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      },
+      {
+        "statement": "空白行用途（预留补充装备或排版留白）未在图表中说明。",
+        "cell": "家具组末尾5行、设备组末尾1行",
+        "evidence_ids": [
+          "0094-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间“治疗处置室”（正文条目36）的装备清单，采用四列结构：装备清单（含竖向合并的类别列与装备名称列）、数量、规格、备注，无表号与表注。家具类共5项，数量均为1：治疗床1800×700×600，备注“宜安装一次性床垫卷筒纸”；洗手盆规格“—”，备注“防水板、纸巾盒、洗手液、镜子（可选）”；垃圾桶规格300，备注“直径”；医用推车600×475×960，备注“尺寸根据产品型号”；吊柜操作台1400×650×1850，备注“现场测量定制”。设备类2项，数量均为1：治疗设备规格“—”，备注“根据治疗项目配置相应设备”；工作站规格“—”，备注“包括显示器、主机、打印机”。家具组末有5行、设备组末有1行空白预留行。表中未标注单位，三段式尺寸按长×宽×高、单位毫米为推断。正文说明该房间用于清洁有创操作（清洁换药、小针刀、骶骨疗法等），一般一医一患、需一定活动空间、医患共用入口；据此推断本清单为单人操作位标准配置，并体现一次性耗材与手卫生的感染控制要求。设计参考要点：非标吊柜操作台需现场测量定制并预留墙面与净高，医用推车与治疗设备按选型和治疗项目复核尺寸与点位，工作站需预留显示器、主机、打印机的台面与信息化条件。"
+  }
+}

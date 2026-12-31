@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "2e28b5fe11a2e9bd81de51753b6b08dc7a8833cc0c292c4e40b9b41333f8ce07",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:47+00:00",
+  "id": "4c6eb8fb987befda7e03-0064-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "title": "典型医院布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0064-0005",
+      "page": 64,
+      "bbox": [
+        0.346,
+        0.697,
+        0.947,
+        0.905
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0064-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 526,
+        "sha256": "f4234407a91a851eb8e359866ad7134316a9cf79bfd67c4c28529f8cb3e16af4"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0064.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "717e1386fc06f82752c55f2b5f603aab331bc68d245867d16273bd06de3456f6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0064-0004",
+      "page": 64,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.037,
+        0.818,
+        0.334,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "西班牙穆尔西亚（Murcia）的洛斯·阿科斯·德尔·马·梅诺（Los Arcos del Mar Menor）大学医院，Casa Solo Arquitectos事务所设计，2011年。入口位于广场上，有阴影保护游客免受阳光照射，明亮的白色侧翼标志着广场到入口大厅的方向"
+    },
+    {
+      "id": "0064-0003",
+      "page": 64,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.341,
+        0.538,
+        0.947,
+        0.678
+      ],
+      "origin": "source_transcription",
+      "text": "自20世纪90年代以来，人们一直试图在医院与城市之间引入中介空间。其中一种策略是通过模拟商场与商业街的形式设置商业空间。在荷兰，这些区域通常称为“健康林荫大道”（health boulevards），因为人们发现大多数设施与健康有关。这些中介空间可能对其他形式的零售业有吸引力，医院也因此保证了探访者的持续流动和潜在的客户。在购物区出租零售空间可以成为医院额外收入的来源，但这种方法的可行性取决于规划法规、城市区划和与零售购物相关的立法。也存在某些与此相关的议论，如认为购物空间的气氛可能不适合医院。"
+    },
+    {
+      "id": "0064-0002",
+      "page": 64,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.341,
+        0.435,
+        0.946,
+        0.533
+      ],
+      "origin": "source_transcription",
+      "text": "进行设计，并且与医院内部紧密相连。但这种做法在汽车普及之前并不常见，现在几乎已经消失。通常情况下，人们可以找到停车场和车道，以及叠加在上面的人行通道。这些行人必须从停车场到达建筑物。游客必须找到入口车道，将车停放在停车场并前往医疗机构。每个步骤都需要了解环境、找到合适的转折点以及找到正确的建筑物。如果没有合适的环境线索和定位辅助工具（如标志和地图），他们很有可能会迷路。 $^{102}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "入口广场实景对应遮阳雨棚与白色侧翼导向的设计策略说明，可作辅助案例，但缩略图已足以说明，无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f5c7f946d8104c9d82f7d86906ebca3f",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

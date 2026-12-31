@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "60c00470464137dfe1877f8bb6af30def1029417e9ca27154572fd77057e3fd1",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0238-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "cf80de85a052240604ca825e",
+      "title": "门诊诊所和卫生中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0238-0002",
+      "page": 238,
+      "bbox": [
+        0.034,
+        0.393,
+        0.941,
+        0.677
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0238-0002.png",
+        "dpi": 216,
+        "width": 1621,
+        "height": 718,
+        "sha256": "f80085b670f87b319bbe74d87b9e9fb149704f50cb9e05d1e10a0dd21c3b2dab"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0238.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "251556317568176a114731f1781cb217a3cef4554f6896192b33e068c9dd8c75"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0238-0010",
+      "page": 238,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.647,
+        0.704,
+        0.944,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "鲁基健康诊所位于一个老人辅助生活和护理中心旁，与当地社区紧密相连。诊所含有牙科门诊并提供简单的医疗保健服务，同时设有儿童保育设施。鲁基是芬兰奥卢省（Oulu）的一个小社区，位于芬兰北部奥斯特罗博斯尼亚（Ostrobothnia）地区，约有4500名居民，诊所周围环绕着松树林。"
+    },
+    {
+      "id": "0238-0003",
+      "page": 238,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.035,
+        0.715,
+        0.104,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "鲁基诊所"
+    },
+    {
+      "id": "0238-0006",
+      "page": 238,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.34,
+        0.718,
+        0.594,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 alt Arkkitehdit,\nArchitecture Office Karsikas"
+    },
+    {
+      "id": "0238-0004",
+      "page": 238,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.035,
+        0.735,
+        0.19,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Ruukki Health Clinic"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "木饰面外观与停车场实景照片，属普通外观记录，无设计指标或空间组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

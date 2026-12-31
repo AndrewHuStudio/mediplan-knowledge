@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "484458e853bc5c513d66a880e8e3392543680a58427109a18bd316d95248ecdd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0148-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0004",
+      "page": 148,
+      "bbox": [
+        0.347,
+        0.393,
+        0.946,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0148-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 713,
+        "sha256": "43b43c495dc61a1fcc06cb2eb88b025b4c2f604b766129f4d8af39609cb75e4c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0148.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "99b702633629a4a63413309cc3b5020062459892a5a4222d6923a61098a336cb"
+      },
+      "captions": [
+        "接待台 | 入口有玻璃大厅以及圆角 | “房中房” 主厅与天花板上悬挂的艺术作品 | 主要走廊的中庭和楼梯"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0148-0013",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.652,
+        0.704,
+        0.95,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "Twente光谱医院的扩建项目取代了两个现有设施。这些设施彼此相邻，由一条800米长的人行天桥连接，在两所医院旧址上建设。该医院与格罗宁根大学医学中心（University Medical Center of Groningen）合作。综合来说，该医院具有完备的医疗条件，治愈了大量患者，符合成为教学医院的资格要求。MST通过网络与奥尔登扎尔（Oldenzaal）、哈克斯伯格和洛赛尔（Haaksbergen and Losser）的医院连接，并"
+    },
+    {
+      "id": "0148-0008",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.347,
+        0.717,
+        0.51,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师 IAA建筑事务所"
+    },
+    {
+      "id": "0148-0009",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.347,
+        0.749,
+        0.521,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Twente光谱医院"
+    },
+    {
+      "id": "0148-0010",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.347,
+        0.78,
+        0.464,
+        0.793
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2016年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "建筑外观夜景照片，圆角玻璃体量属造型表现，无实质设计数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

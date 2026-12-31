@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "signature": "d8ebdd6ecccf84060d8f125d91e44948b25354bd9d4d63be1e70257e0fe29efd",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:06:24+00:00",
+  "id": "821f3359ce1a56bb527e-0110-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "title": "早产儿护理间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0110-0005",
+      "page": 110,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0110-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "92892059bff70efb918c190b15b100ee79d4dc989bc7d920c171579386c0ea94"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0110.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bb2c1771d07def4672ece9f5ad1432692e3047650c36b018b43781ee5d91b58a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0109-0005",
+      "page": 109,
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:早产儿护理间用于对早产儿的照管、看护。房间对私密性没有要求，宜采用大空间方式，便于监护和管理。需设置监控、门禁设备，并配合腕带等方式，确保患儿安全。"
+    },
+    {
+      "id": "0109-0003",
+      "page": 109,
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "44. 早产儿护理间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "32c114c6d38044e4b72085849c4dc495431e2385d3149f504920319637d73760",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4edeb0001844421f8b1a73fb1f135878",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "早产儿护理间 装备清单",
+    "table_number": null,
+    "table_purpose": "列出早产儿护理间内应配置的家具与设备名称、数量、规格尺寸及备注条件，用于房间装备配置与采购、设计深化参照。",
+    "applicability": "适用于医疗建筑新生儿科（NICU/早产儿护理）中的早产儿护理间；表内数量为图册示例房间（13 床规模）的配置量，规格与备注需结合产品型号核对。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "label": "装备清单",
+          "colspan": 2,
+          "children": [
+            {
+              "level": 2,
+              "label": "（类别列，无表头文字）",
+              "values": [
+                "家具",
+                "设备"
+              ],
+              "merged_vertical": true
+            },
+            {
+              "level": 2,
+              "label": "（装备名称列，无表头文字）"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "label": "数量"
+        },
+        {
+          "level": 1,
+          "label": "规格"
+        },
+        {
+          "level": 1,
+          "label": "备注"
+        }
+      ],
+      "notes": "首列“装备清单”表头横跨类别列与名称列；类别列“家具”“设备”为纵向合并单元格，分别覆盖 10 行与 3 行。"
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "新生儿床",
+        "quantity": "13",
+        "spec": "825×530×910",
+        "remark": "质量16 kg（睡盆5 kg），对角刹车系统",
+        "row_index": 1
+      },
+      {
+        "category": "家具",
+        "item": "边台",
+        "quantity": "3组",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "row_index": 2
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 3,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 4,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 5,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 6,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 7,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 8,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 9,
+        "status": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 10,
+        "status": "空白行"
+      },
+      {
+        "category": "设备",
+        "item": "治疗带",
+        "quantity": "13",
+        "spec": "600×500×950",
+        "remark": "尺寸根据产品型号",
+        "row_index": 11
+      },
+      {
+        "category": "设备",
+        "item": "摄像监控",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "row_index": 12
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_index": 13,
+        "status": "空白行"
+      }
+    ],
+    "units": {
+      "规格": "表中未标注单位（按图册惯例推断为 mm，长×宽×高）",
+      "质量": "kg",
+      "数量": "件/组（边台以“组”计）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "表结构标注 continuation=false，本页表格未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "早产儿护理间按 13 张新生儿床配置，治疗带数量与床位数一一对应（13），体现每床一套治疗带的配置原则。",
+      "新生儿床规格 825×530×910，整床质量 16 kg，其中睡盆 5 kg，带对角刹车系统，便于移动与固定。",
+      "边台按 3 组配置，服务多个床位，规格随产品型号确定。",
+      "摄像监控配置 2 套，与正文“需设置监控、门禁设备，并配合腕带等方式，确保患儿安全”相呼应。",
+      "房间宜采用大空间集中护理方式，无私密性要求，便于监护与管理（正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "表格里“规格”列数值（825×530×910、600×500×950）未标单位，按医疗建筑图册惯例推断为毫米（mm），顺序为长×宽×高。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "表名“早产儿护理间 装备清单”由房间标题与表头“装备清单”组合而成，图面本身未印表题与表号。",
+        "evidence_ids": [
+          "0110-0005",
+          "0109-0003"
+        ]
+      },
+      {
+        "statement": "治疗带数量 13 与新生儿床数量 13 相同，推断为按每床一套治疗带配置。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "摄像监控 2 套对应大空间集中监护需求，推断为覆盖整个护理间的视频监控点位，而非每床设置。",
+        "evidence_ids": [
+          "0110-0005",
+          "0109-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“规格”列未注明单位，mm 为推断值，需与图册凡例核对。",
+        "cell": "规格列（新生儿床、治疗带）",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "治疗带规格 600×500×950 与常见治疗带（长条形设备带）尺寸形态不符，疑为原文排版或数据异常，按图面原值忠实保留，未作修改。",
+        "cell": "设备—治疗带—规格",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "家具类 8 行、设备类 1 行为空白预留行，无法确认是否在其他版本中填写内容。",
+        "cell": "家具第3—10行、设备第3行",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "正文说明提及门禁与腕带，但装备清单中未列门禁设备与腕带，二者是否另表列出无法确认。",
+        "cell": "设备类各行",
+        "evidence_ids": [
+          "0110-0005",
+          "0109-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（跨两列）、“数量”、“规格”、“备注”。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ],
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "类别列纵向合并单元格“家具”覆盖 10 行，“设备”覆盖 3 行。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "家具—新生儿床：数量 13，规格 825×530×910，备注“质量16 kg（睡盆5 kg），对角刹车系统”。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "家具—边台：数量 3组，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "设备—治疗带：数量 13，规格 600×500×950，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "设备—摄像监控：数量 2，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "家具类除前 2 行外其余 8 行、设备类除前 2 行外其余 1 行均为空白单元格。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      },
+      {
+        "statement": "规格列数值未附单位；质量以 kg 标注。",
+        "evidence_ids": [
+          "0110-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：早产儿护理间用于对早产儿的照管、看护。房间对私密性没有要求，宜采用大空间方式，便于监护和管理。需设置监控、门禁设备，并配合腕带等方式，确保患儿安全。",
+        "evidence_ids": [
+          "0109-0005"
+        ]
+      },
+      {
+        "statement": "房间条目编号与名称为“44. 早产儿护理间”。",
+        "evidence_ids": [
+          "0109-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第110页“44. 早产儿护理间”的装备清单，采用“装备清单（类别+名称）／数量／规格／备注”四栏结构，类别列以合并单元格分为家具与设备。家具配置新生儿床 13 张（规格 825×530×910，整床质量 16 kg，其中睡盆 5 kg，带对角刹车系统）与边台 3 组（规格“—”，尺寸根据产品型号）；设备配置治疗带 13 套（规格 600×500×950，尺寸根据产品型号）与摄像监控 2 套（规格“—”，尺寸根据产品型号）。家具类另有 8 行、设备类另有 1 行空白预留行。配套正文说明该房间用于早产儿照管看护，对私密性无要求，宜采用大空间方式便于监护管理，需设置监控、门禁设备并配合腕带确保患儿安全。推断内容：规格单位按图册惯例为 mm（图中未标）；治疗带数量与床位数一致，推断为每床一套；摄像监控 2 套推断为覆盖大空间的整体监控点位；表名由房间标题与表头组合而成。存疑内容：治疗带规格 600×500×950 与常见设备带形态不符，按原值保留待核；正文提及的门禁与腕带未在本清单中列出。该表可作为早产儿护理间床位规模、家具设备配置与安全管理设施设置的设计参考。"
+  }
+}

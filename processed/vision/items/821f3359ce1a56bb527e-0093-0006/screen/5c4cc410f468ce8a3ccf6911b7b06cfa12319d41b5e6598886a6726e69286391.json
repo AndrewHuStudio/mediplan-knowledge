@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "5c4cc410f468ce8a3ccf6911b7b06cfa12319d41b5e6598886a6726e69286391",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:24+00:00",
+  "id": "821f3359ce1a56bb527e-0093-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "367dee0760c2f74354ed328a",
+      "title": "治疗处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0093-0006",
+      "page": 93,
+      "bbox": [
+        0.154,
+        0.306,
+        0.799,
+        0.786
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0093-0006.png",
+        "dpi": 216,
+        "width": 1148,
+        "height": 1189,
+        "sha256": "646bad5c6a5b4884b3abba7889ea747863c562cd738c49ee5f85a1acdd56ebb6"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0093.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7fdf5cb2f7099d3363f423b070ff794b424881b6c0d4aa0510b7b7fa5412f095"
+      },
+      "captions": [
+        "治疗处置室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0093-0005",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.204,
+        0.23,
+        0.792,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:治疗处置室用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等。一般为一医一患，需要一定的活动空间，医患共用入口。"
+    },
+    {
+      "id": "0093-0003",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "36. 治疗处置室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "治疗处置室平面详图，3000×4100、12㎡，标注治疗带（氧气、弱电、双电源、接地）、治疗床居中、操作台距地900、设备停放位等布置与尺寸，需高清识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cc7a391f9ecf43eebaa34005c6bf2cc3",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

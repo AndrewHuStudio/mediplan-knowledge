@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "5704085d6762c94c7f367dbd5724d305509b4bdc811bea6822d001f3b19d7436",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0129-0003",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0129-0003",
+      "page": 129,
+      "bbox": [
+        0.193,
+        0.479,
+        0.782,
+        0.693
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0129-0003.png",
+        "dpi": 144,
+        "width": 703,
+        "height": 361,
+        "sha256": "aec5da5fe2b457d3ba1f4cee610740374ce5769f97905785e66e7e81b3a0cb5f"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0129.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "76c3e64133a11922ecf8458ff86b702b6b8abad87d308b04fbab8a3d673f79f9"
+      },
+      "captions": [
+        "图2 病理科功能关系"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0129-0004",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.358,
+        0.765,
+        0.617,
+        0.785
+      ],
+      "origin": "source_transcription",
+      "text": "5.15 功能检查科用房"
+    },
+    {
+      "id": "0129-0005",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.132,
+        0.805,
+        0.84,
+        0.852
+      ],
+      "origin": "source_transcription",
+      "text": "5.15.1 大型医院中超声与电生理设置较多,常常独立分科设置。但小型医院仍是相对集中设置。"
+    },
+    {
+      "id": "0129-0006",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.132,
+        0.858,
+        0.828,
+        0.879
+      ],
+      "origin": "source_transcription",
+      "text": "5.15.2、5.15.3 脑电图与肌电图应考虑设置铜网屏蔽门、窗等。"
+    },
+    {
+      "id": "0129-0001",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.159,
+        0.136,
+        0.373,
+        0.152
+      ],
+      "origin": "source_transcription",
+      "text": "（1）血、尿、便常规检验:"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "病理科功能关系图给出取材来源、制片各工序与镜检报告、残体处理的流向，属工艺流线与房间关系资料，需高清识别框内文字。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "532f03c58490ab321e987ae569f059fda5d6987da713bda0fd51d61f62188d17",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:40+00:00",
+  "id": "821f3359ce1a56bb527e-0183-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "title": "放射免疫分析室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0183-0006",
+      "page": 183,
+      "bbox": [
+        0.164,
+        0.307,
+        0.806,
+        0.784
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0183-0006.png",
+        "dpi": 216,
+        "width": 1142,
+        "height": 1182,
+        "sha256": "c27659ef1aa720591a3cc38d0ed7cdf2637ae90276076718345c36fc3a2ea03d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0183.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3a0a404cdefda929eee95f067ccf8ff4a64078079218e1adf21103febdbdba14"
+      },
+      "captions": [
+        "放射免疫分析室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0183-0005",
+      "page": 183,
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:放射免疫分析室是进行放射性药品检验分析的房间。实验操作中医护人员应采取一定的防辐射措施。检验标本为静脉采血，若远离采血区，需规划标本运输流程。"
+    },
+    {
+      "id": "0183-0003",
+      "page": 183,
+      "unit_id": "fb7a68608706ca58e85e5e6d",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "78. 放射免疫分析室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "放射免疫分析室平面详图标注3850×6100、16㎡/7㎡分区、分析仪与冰箱工作站布置及插座高度，是功能布局与尺寸的直接证据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aa3c117c616e4ea5a4f2c76ac9226f0e",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

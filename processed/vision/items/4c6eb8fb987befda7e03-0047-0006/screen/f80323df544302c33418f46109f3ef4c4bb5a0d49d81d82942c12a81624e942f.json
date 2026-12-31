@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f80323df544302c33418f46109f3ef4c4bb5a0d49d81d82942c12a81624e942f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0047-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "11734598df5528e47594ae81",
+      "title": "作为慈善机构的医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0047-0006",
+      "page": 47,
+      "bbox": [
+        0.359,
+        0.178,
+        0.645,
+        0.469
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0047-0006.png",
+        "dpi": 216,
+        "width": 511,
+        "height": 736,
+        "sha256": "3f5389818a1249db6806d0de91eb678ac32603fcda73e3c1a8ccad0e861d8062"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0047.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c85f56c72e680631047a97a6808adec06874f81eea35d01a6b3cff98ede8ac7b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0047-0008",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.353,
+        0.487,
+        0.955,
+        0.544
+      ],
+      "origin": "source_transcription",
+      "text": "到神职人员所能提供的有限范围之外。值得注意的是，在那段时间里，菲拉雷特同时注意到了建筑物的卫生状况。在此期间，城市中的一些地方通常用作照顾患有传染性疾病的人，在建筑密集区之外为他们架设简单的营房，以防止疾病进一步传播。"
+    },
+    {
+      "id": "0047-0002",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.046,
+        0.488,
+        0.342,
+        0.561
+      ],
+      "origin": "source_transcription",
+      "text": "英国伦敦切尔西皇家医院，克里斯托弗·雷恩（Christopher Wren）设计，1682年。这是一家为受伤海军作战人员所建造的医院，由国家创办，雇用了该国最受尊重的建筑师之一雷恩设计了一座带有大型中央庭院的宽敞建筑"
+    },
+    {
+      "id": "0047-0009",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.354,
+        0.549,
+        0.955,
+        0.606
+      ],
+      "origin": "source_transcription",
+      "text": "在18世纪，政府作为医院建设的拥护者加入了教堂和城市的队伍。政府将其人口视为其繁荣与军事力量的主要支柱之一，因此主要集中于军事医院的建设。这一战略让人回想起罗马建造的病所。"
+    },
+    {
+      "id": "0047-0003",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.047,
+        0.576,
+        0.343,
+        0.634
+      ],
+      "origin": "source_transcription",
+      "text": "英国伦敦格林尼治皇家海军医院，克里斯托弗·雷恩设计，1694年。1688年光荣革命之后，大英帝国的崛起也使海军及其所有机构不断扩大"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "普利茅斯皇家海军医院平面，分栋病房、连廊与厨房教堂等图例齐全并附比例尺，是阁式布局与流线关键图纸，德文小字需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

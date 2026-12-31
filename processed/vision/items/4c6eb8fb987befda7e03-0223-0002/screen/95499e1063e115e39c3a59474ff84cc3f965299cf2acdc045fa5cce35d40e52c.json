@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "95499e1063e115e39c3a59474ff84cc3f965299cf2acdc045fa5cce35d40e52c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0223-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0223-0002",
+      "page": 223,
+      "bbox": [
+        0.054,
+        0.405,
+        0.655,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0223-0002.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 714,
+        "sha256": "5510f0b3c6b6c4bd60a65ce00831ffebd548df09843b5cf46c9329b66534bbda"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0223.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2a0fac0474d2c9f7a3b2dff04cec7d552d2d72e02522ef0ffbbe7e925b95a53b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0223-0003",
+      "page": 223,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.053,
+        0.715,
+        0.351,
+        0.875
+      ],
+      "origin": "source_transcription",
+      "text": "要在26个手术室进行100多次手术，使其成为美国最受欢迎的心脏手术中心之一，因此有必要进行扩建。然而在诊所旁边，挤在主楼和赫伯特·欧文展馆（Herbert Irving Pavilion）之间，有一块土地没有被人动过，因为场地中一块坚硬的岩石使得建造变得困难和昂贵。现在扩大诊所的需求使得克服这些困难变得势在必行。"
+    },
+    {
+      "id": "0223-0005",
+      "page": 223,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.36,
+        0.715,
+        0.658,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "邻的赫伯特·欧文展馆的直线形成对比。俯瞰哈得孙河，薇薇安和西摩·米尔斯坦家庭心脏中心（Vivian and Seymour Milstein Family Heart Center）的新侧翼呈现了令人印象深刻的景观。在公共区域，曲线标志着原建筑与新增建筑之间的过渡，让扩建部分富有特性，并优雅地连接到现有的建筑物。旧建筑与新建筑之间的过渡区最终形成一个大中庭，可通往等候区和面向玻璃幕墙的前厅空间，它可以通过现有建筑的"
+    },
+    {
+      "id": "0223-0007",
+      "page": 223,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.667,
+        0.715,
+        0.964,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "大厅到达，也可以通过它自己的入口从小巷到达。横跨4层高中庭的桥梁促进了新旧两翼之间的互动。实验室和医学影像位于地下室，一层设有附带前厅的会议中心、礼堂和会议室。二层为侵入性心脏科套房，设有11个心脏导管实验室。三层为门诊手术中心，由8个手术室组成:2个立体定向手术室，4个微创手术室，2个普通手术室。四层有诊断设备和超声心动图，五层设有20个重症监护室。"
+    },
+    {
+      "id": "0223-0004",
+      "page": 223,
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "bbox": [
+        0.054,
+        0.88,
+        0.351,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师面临的任务是让扩建部分个性鲜明。他们通过引入弯曲的立面，与相"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "哈得孙河方向夜景远景照片，主体为天空与桥，建筑细节不可辨，无设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "005ac19dafe4a61a70bc34353c252da4fc923a65ac8407d585c0873270a7ca0b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0246-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e578f0ef21b1576ca8aa220d",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0246-0005",
+      "page": 246,
+      "bbox": [
+        0.345,
+        0.393,
+        0.945,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0246-0005.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 716,
+        "sha256": "9533bc1f92c0a57f93b4dc329e8008b647a26dd3a861e2fdd723db29db01e910"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0246.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "31de0ee167f7f9a3f57db3dc752e9b8e06b5cdd9dd30e6649728ae996a86dc62"
+      },
+      "captions": [
+        "外部有两层楼高的柱廊 | 主入口 | 庭院景观 | 面向庭院的景观 | 大厅"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0246-0013",
+      "page": 246,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.65,
+        0.705,
+        0.946,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "新伊丽莎白二世女王医院位于英国首批花园城市赫特福德郡（Hertfordshire）韦林市（Welwyn）。与英国国民医疗服务体系几十年来建设的传统大型综合医疗设施不同，其规模相对适中，设计友好，结合了当地特有的田园景观。该医院含有门诊部、产前产后护理、留观病房、医技部以及一些诊断设施（如X射线、MRI和CT扫描）等。该建筑表明了新的医疗设施有着向地方和初级保健方"
+    },
+    {
+      "id": "0246-0009",
+      "page": 246,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.344,
+        0.719,
+        0.536,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Penoyre & Prasad"
+    },
+    {
+      "id": "0246-0010",
+      "page": 246,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.345,
+        0.75,
+        0.634,
+        0.777
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Assemble Community Partnership; NHS Hertfordshire"
+    },
+    {
+      "id": "0246-0011",
+      "page": 246,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.345,
+        0.795,
+        0.461,
+        0.808
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2015年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "两层柱廊与建筑外观夜景照片，属普通外观实景，柱廊策略已由图注和平面表达。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

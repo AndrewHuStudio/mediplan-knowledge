@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:55.729206+00:00",
+    "elapsed_s": 22.634,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-fa81e7a3-5ec2-9d51-92e7-dbcb81157ec1",
+    "usage": {
+      "prompt_tokens": 5205,
+      "total_tokens": 6720,
+      "completion_tokens": 1515,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 1522,
+        "text_tokens": 3683
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 909
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611485332886971596e93ae34pyY57El",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0aa80650bac047af9c743f63b1027548",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-fa81e7a3-5ec2-9d51-92e7-dbcb81157ec1\",\"object\":\"chat.completion\",\"created\":1796557735,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Header table for room card, merged cells, simple content (space category, room name, code R5030201). Low design value? It's room identification info card. Policy: 相同房间信息卡若已有完整文字可跳过. This header table has minimal info — category 办公生活, 空间及行为, code. Grade B? It's basically a title/ID header. Could be C? It carries room code which is useful identifier but little design info. Hmm. The header table is merged, not reviewed. I'd say B with enhance? Or C skip since it's just naming info duplicating title text. The room code R5030201 is a useful index. But grading: A priority for functional room details, plans, tables with key indicators/constraints. Header table is just classification — low substantive design info. I'd grade C skip? But C should have clear low-value basis: it's a title header repeating room name and category, no design data. Actually room code is a classification identifier, mildly useful. Many similar tasks treat these header cards as B skip or C skip. Given merged structure but trivial content fully visible in image, I'll grade B, action skip? Rule: \\\"基础转录已核对，或者简单表格的完整转录与缩略图可对上时，保留价值等级并给出跳过依据\\\". The image is fully legible; content trivial. But table_structure merged=true, simple_grid=false, reviewed_against_page=false. Guidance: \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". Header has merged cells but no professional content beyond naming. So C skip seems fine: 仅为房间名称/编码表头，无尺寸、装备或设计约束信息.\\n\\nHmm but room code could be considered key index. I'll go C skip for S01, S03, S07, S09 (headers). Actually S03/S09 say 装备及环境 header — same trivial.\\n\\nS02: plan drawing with dimensions 2700×4100, 11㎡, furniture layout — A enhance.\\n\\nS04: 建筑要求 table: 净尺寸 2700×4100, 面积11㎡, 高度≥2.6m, 装修 requirements — key indicators/constraints, merged cells → A enhance.\\n\\nS05: 装备清单 table with merged cells (家具/设备), quantities, 冰箱 525×475×1208 — A enhance (equipment list priority). Merged, many empty rows; enhance to verify.\\n\\nS06: 机电要求 table with照明 300lx 3300-5300K Ra≥80, 插座4, 温湿度 — key indicators, merged → A enhance.\\n\\nS08: plan 3500×3500 12㎡ with equipment annotations — A enhance.\\n\\nHeaders: maybe B skip is safer? The instruction says C mainly 普通外观、装饰图、出版信息和缺少实质设计信息的效果图. Header tables aren't listed but \\\"缺少实质设计信息\\\" applies. I'll grade C skip with reason: 表头仅含空间类别、房间名称与编码，无设计指标，且与正文标题重复.\\n\\nHmm, but room code R5030201 is unique info not in text. Could argue B skip: 信息卡表头，内容已在缩略图完整可读（类别/名称/编码），无新增设计信息，跳过. That satisfies \\\"简单表格的完整转录与缩略图可对上\\\" — but transcription null. The image itself is fully legible. I think B skip is defensible and less risky than C. Which to choose? The header carries room编码 which is an index key — mild value. I'll choose B skip for headers, reasoning content fully legible in thumbnail and duplicates title, no design metrics.\\n\\nActually grade B definition: 能说明具体空间组织、设施配置、构造措施或设计策略的辅助图表. Header doesn't do that. C: 缺少实质设计信息. Header lacks substantive design info → C skip. I'll go C skip.\\n\\nFinal.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别“办公生活/空间及行为”、房间名称、编码R5030201），与正文标题重复，无尺寸、装备或设计约束等实质设计信息。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"医生休息室平面布局图，含2700×4100净尺寸、11㎡面积、800门洞及水槽、边台、沙发、冰箱定位与距地900/300插座标高，属功能房间详图核心证据，需高清提取标注。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"信息卡表头仅重复空间类别、房间名称与编码R5030201，无设计指标，价值低。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出净尺寸2700×4100、面积11㎡、净高不小于2.6m及墙地面易清洁、顶棚吸声等关键设计约束，含合并单元格，需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单列边台、水槽、沙发各1及冰箱525×475×1208，属装备配置优先内容；表头与家具/设备分组为合并单元格且多空行，需高清提取核对。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度300lx、色温3300~5300K、显色指数≥80、五孔插座4个、湿度30~60%、温度18~26℃等关键指标，合并单元格复杂表头需enhance复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"表头仅含空间类别、房间名称“医护休息室”与编码R5030203，与正文标题重复，无实质设计信息。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"医护休息室平面图，3500×3500、12㎡，标注餐桌餐椅、储物柜、边台、微波炉、水池、冰箱及工作站预留、距地900/300点位与可选饮水/咖啡机，功能布局与尺寸证据充分，需高清提取。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"C\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"信息卡表头仅重复类别、房间名称与编码R5030203，无尺寸或装备等设计信息，低价值。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":5205,\"total_tokens\":6720,\"completion_tokens\":1515,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":1522,\"text_tokens\":3683},\"completion_tokens_details\":{\"reasoning_tokens\":909}}}",
+  "prompt_hash": "2918d43eca36d7b9df5203c0a5239a52a718b7440cec6da4457e624ebf99b6e5",
+  "request_model": "qwen4-max"
+}

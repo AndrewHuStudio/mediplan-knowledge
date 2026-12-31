@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "signature": "e827f6b8b0791627c79d43f03bb2bda781844a246f915cea98601f05a0aa9723",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:24:28+00:00",
+  "id": "821f3359ce1a56bb527e-0206-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "689d569940ad209984a26ece",
+      "title": "无障碍卫生间（助浴）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0004",
+      "page": 206,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0206-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "03ffe2eb916eaaf4b3c1eeb60b5d715e954e2c6876b039e859603589de48e3ca"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0206.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "951782e17209176a6334d3d40c56f5a597099cea0d2327bac815713138353765"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0205-0005",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:助浴式无障碍卫生间具备卫生间、助浴的功能。助浴是对行动不便、洗浴困难的患者进行辅助洗浴的服务。通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求。房间需满足无障碍需求。"
+    },
+    {
+      "id": "0205-0003",
+      "page": 205,
+      "unit_id": "689d569940ad209984a26ece",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "89. 无障碍卫生间（助浴）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "84e9a75c2a98007f69144d64b1d210e5a6266bb7c669fc8b55ee33859ff2e876",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/9a8762e6e72845df9c091d358dbd9e66",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "无障碍卫生间（助浴）建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定助浴式无障碍卫生间功能房间的净尺寸、面积、高度及装修等建筑要求，作为该房间详图信息卡的建筑要求部分。",
+    "applicability": "适用于医疗建筑中编号89的功能房间“无障碍卫生间（助浴）”，即具备卫生间与助浴功能、供行动不便及洗浴困难患者使用的无障碍房间。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "spans": "第1列，行类别列"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "spans": "第2列，要求内容列"
+      }
+    ],
+    "rows": [
+      {
+        "category": "净尺寸",
+        "merged": true,
+        "merge_note": "“净尺寸”单元格纵向合并，对应两行规格",
+        "cells": [
+          {
+            "spec": "开间×进深：2900×2800",
+            "raw_value": "2900×2800",
+            "unit": "mm（表中未标注单位，按建筑详图惯例推断）"
+          },
+          {
+            "spec": "面积：8 m²，高度：不小于2.6 m",
+            "raw_value": "面积 8 m²；高度 ≥2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "category": "装修",
+        "merged": true,
+        "merge_note": "“装修”单元格纵向合并，对应两行规格",
+        "cells": [
+          {
+            "spec": "墙地面材料应便于清扫、冲洗、防滑，不污染环境",
+            "raw_value": "墙地面材料应便于清扫、冲洗、防滑，不污染环境",
+            "unit": null
+          },
+          {
+            "spec": "顶棚材料应耐潮湿",
+            "raw_value": "顶棚材料应耐潮湿",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "category": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "spec": "—",
+            "raw_value": "—",
+            "unit": null,
+            "note": "原表以破折号表示，未给出具体要求"
+          }
+        ]
+      },
+      {
+        "category": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "spec": "—",
+            "raw_value": "—",
+            "unit": null,
+            "note": "原表以破折号表示，未给出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（推断，原表未标注）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为该房间信息卡的建筑要求部分，未见跨页续表标记；房间说明文字位于第205页。"
+    },
+    "design_knowledge": [
+      "助浴式无障碍卫生间净开间×进深为2900×2800，面积约8 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、冲洗、防滑，且不污染环境；顶棚材料应耐潮湿，以适应助浴冲洗工况。",
+      "助浴是对行动不便、洗浴困难患者进行辅助洗浴的服务，通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。",
+      "需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求；房间需满足无障碍需求。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深2900×2800的单位应为毫米（mm），原表未标注单位，按建筑详图尺寸标注惯例推断。",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "面积8 m²为2.9 m×2.8 m≈8.12 m²的取整表述，与净尺寸行相互印证。",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "本表属于第205页“89. 无障碍卫生间（助浴）”房间信息卡的建筑要求表，表题由房间标题与说明关联得出，表内自身无标题。",
+        "evidence_ids": [
+          "0205-0003",
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "门窗、安全私密两栏以“—”填写，推断为该图册未对此两项提出专门要求，而非数据缺失；实际设计仍应遵循无障碍及隐私相关规范。",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：2900×2800”未在表中标注单位，mm为推断值。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”栏均为破折号“—”，无法确认是‘无特殊要求’还是‘详见其他条文’。",
+        "cell": "门窗；安全私密",
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并单元格）第一行规格为“开间×进深：2900×2800”，原表未标注单位。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二行规格为“面积：8 m²，高度：不小于2.6 m”，面积单位m²、高度单位m，高度为下限约束“不小于”。",
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并单元格）第一行规格为“墙地面材料应便于清扫、冲洗、防滑，不污染环境”，使用约束词“应”。",
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二行规格为“顶棚材料应耐潮湿”，使用约束词“应”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行与“安全私密”行的规格栏均填写破折号“—”，未给出具体内容。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0206-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "助浴式无障碍卫生间具备卫生间、助浴的功能；助浴是对行动不便、洗浴困难的患者进行辅助洗浴的服务，通常配合移动洗浴床、移动洗浴车、悬吊移动设备等辅助器材。",
+        "evidence_ids": [
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "需配备手持喷淋头，且喷淋管长度应满足患者全身冲洗要求；房间需满足无障碍需求。",
+        "evidence_ids": [
+          "0205-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“89. 无障碍卫生间（助浴）”。",
+        "evidence_ids": [
+          "0205-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中编号89“无障碍卫生间（助浴）”房间信息卡的建筑要求表（第206页），两列结构为“建筑要求／规格”。净尺寸要求：开间×进深2900×2800（单位mm为推断，原表未标注），面积8 m²，高度不小于2.6 m；装修要求：墙地面材料应便于清扫、冲洗、防滑且不污染环境，顶棚材料应耐潮湿；门窗与安全私密两栏原表填“—”，未给出专门要求。结合第205页说明，该房间兼具卫生间与助浴功能，服务于行动不便、洗浴困难患者的辅助洗浴，通常配合移动洗浴床、移动洗浴车、悬吊移动设备等器材，需配备手持喷淋头且喷淋管长度应满足全身冲洗要求，房间需满足无障碍需求。表题与房间归属、尺寸单位为专业推断，其余为图表与正文原始内容。"
+  }
+}

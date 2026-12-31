@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "0d7ac3d321c0c674dca3b2313507fe7eb482556a2b6cc4ce544a54d365bdd311",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:33+00:00",
+  "id": "821f3359ce1a56bb527e-0073-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "title": "结构化教室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0073-0004",
+      "page": 73,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0073-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "01c33d4a2e6657e03591ed17849b7b2cd6ee2ee2652cedcf02f2a477ac7615fa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0073.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f3e8240efc582382e6c811921f308f9b153d1b00cac8ee598a40972a2f568b8e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0073-0005",
+      "page": 73,
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结构化教学法(TEACCH)，即“孤独症和相关交流障碍儿童的治疗和教育”，是针对孤独症和相关交流障碍儿童的一套教育和训练方法。指导者安排有组织、有系统的学习环境，并尽量利用视觉提示，通过个别化学习计划，帮助自闭症儿童建立良好的行为习惯，培养他们独立生活的能力，以便融入集体和社会。"
+    },
+    {
+      "id": "0073-0003",
+      "page": 73,
+      "unit_id": "5256f64c6248b01c3d1a88c0",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "26. 结构化教室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "仅空间类别、结构化教室名称与编码R1220108的标识表头，缩略图文字完整，无设计实质信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d5715ca8e394362b8670e43a72eec3e",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

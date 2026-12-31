@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:17.978343+00:00",
+    "elapsed_s": 22.381,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-ab83a95c-3b95-9438-8f4d-79a7b302e5ff",
+    "usage": {
+      "prompt_tokens": 9755,
+      "total_tokens": 11008,
+      "completion_tokens": 1253,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2938,
+        "text_tokens": 6817
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 268
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611471710781732296e93ae3oUbjTvDm",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/796a536404b84f739a812a748caab104",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-ab83a95c-3b95-9438-8f4d-79a7b302e5ff\",\"object\":\"chat.completion\",\"created\":1796557643,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item. These are room detail tables and drawings from a medical functional room detail book.\\n\\nPattern: header tables (空间类别/房间名称) are simple metadata — low value, C skip. Building requirements tables (建筑要求) with dimensions — A, but merged cells complex? They have merged cells and key constraints (dimensions, area, height). Per policy, complex tables with merged cells and professional content → enhance. Equipment lists (装备清单) and MEP (机电要求) — A, merged cells, enhance. Drawings (平面布局图) — A enhance.\\n\\nHeader tables S04, S06, S10, S12, S16, S18: just room name/code metadata, simple, C skip. Though merged true, content trivial.\\n\\nBuilding requirement tables S01, S07, S13: contain net dimensions, area, height, finishes — key design constraints, A. Merged cells, reviewed_against_page false → enhance.\\n\\nEquipment lists S02, S08, S14: A enhance. MEP S03, S09, S15: A enhance. Drawings S05, S11, S17: A enhance.\\n\\nLet me write reasons concisely.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"隔离分娩室建筑要求表，含净尺寸6000×7200、面积43㎡、高度不小于2.6m及装修吸声等关键设计约束，合并单元格且未核对页面，需高清复核。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"隔离分娩室装备清单，列家具设备数量、规格尺寸及无影灯功率等配置指标，合并表头复杂，应enhance提取。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"隔离分娩室机电要求表，含医疗气体终端数量、照度色温显色指数、温湿度及净化等关键指标，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别与房间名称编码的页眉信息表，无尺寸或设备实质设计信息。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"睡眠脑电图室平面布局图，标注3000×5000尺寸、检查区/分析区分区面积及家具设备与监控布置，属功能房间详图。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页眉表，仅房间名称与编码，无实质设计数据。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"睡眠脑电图室建筑要求表，含3000×5000净尺寸、15㎡、高度及遮光窗帘控噪等约束，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"睡眠脑电图室装备清单，含家具设备规格尺寸与工作站配置，合并表头复杂应enhance。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"睡眠脑电图室机电要求表，含弱电接口、照度色温、温湿度等指标，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"空间类别与房间名称编码页眉表，无实质设计信息。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"语言治疗室平面布局图，标注2700×4100尺寸、分析/治疗分区及诊桌工作站、测评系统、预留插座布置，属功能详图。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页眉表，仅房间名称编码，无设计数据。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"语言治疗室建筑要求表，含2700×4100净尺寸、11㎡、高度及吸声顶棚约束，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"语言治疗室装备清单，含T形诊桌、测评训练系统规格尺寸等配置，合并表头应enhance。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"语言治疗室机电要求表，含接口数量、照度色温、温湿度等指标，合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"空间类别与房间名称编码页眉表，无实质设计信息。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"儿童视听感统训练室平面布局图，标注2700×5000尺寸、统合训练/控制分区、观察窗及显示器音箱工作站布置，属功能详图。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页眉表，仅房间名称编码，无设计数据。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9755,\"total_tokens\":11008,\"completion_tokens\":1253,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":2938,\"text_tokens\":6817},\"completion_tokens_details\":{\"reasoning_tokens\":268}}}",
+  "prompt_hash": "ccef44ed5c515092da3891b8430bf2cbd3be1c44641490600017103bdd154c81",
+  "request_model": "qwen4-max"
+}

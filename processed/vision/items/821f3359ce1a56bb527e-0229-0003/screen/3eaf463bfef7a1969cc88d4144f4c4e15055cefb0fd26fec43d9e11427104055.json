@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "3eaf463bfef7a1969cc88d4144f4c4e15055cefb0fd26fec43d9e11427104055",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "821f3359ce1a56bb527e-0229-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b584209df3a8da18a5fd4689",
+      "title": "",
+      "kind": "page_context",
+      "scope": "room_index"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0229-0003",
+      "page": 229,
+      "bbox": [
+        0.116,
+        0.18,
+        0.89,
+        0.9
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0229-0003.png",
+        "dpi": 216,
+        "width": 1376,
+        "height": 1783,
+        "sha256": "70d3de537430d8f8b37f6af94fb0de4b2e21bd588c377e3c98baa9b5993c5a7a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0229.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "77793bf7e0c4e7d7972740decf6d7967b1d4db8600c1fdb496a0b32f07fbb30a"
+      },
+      "captions": [
+        "附录 房间编码及名称对照表"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "房间编码—名称—页码对照表，含跨行合并的“空间类别”列，提供全书功能房间分类体系；合并单元格且未与页面核对，需高清复核编码与页码。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "73c474ac6c5e7762c4799dd98948d0a357e9a0f97ace74da54ad10a97b146d4b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:00+00:00",
+  "id": "821f3359ce1a56bb527e-0219-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "68030095c6721098303d43c6",
+      "title": "自动发药窗口",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0219-0006",
+      "page": 219,
+      "bbox": [
+        0.156,
+        0.315,
+        0.819,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0219-0006.png",
+        "dpi": 216,
+        "width": 1179,
+        "height": 1186,
+        "sha256": "1d4a2bfb614067291c7b1a55334067f6e30b354751259f24afdb1e7bdf1e8242"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0219.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "fcb6e81a808076ead74b997b46c88b27f2a3aa6fd609158f02397d0fc0346499"
+      },
+      "captions": [
+        "自动发药窗口平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座呼叫电话地漏",
+        "感应龙头电视观片灯网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0219-0005",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.205,
+        0.231,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:药房自动发药是应用自动化设备替代人工摆药，对盒装药品进行自动化储存、出药和发送。自动发药机采用计算机管理和自动控制系统，可以减少药房取药的工作量、降低错发误发概率。医院应根据发药量、设备型号确定房间面积和预留条件。"
+    },
+    {
+      "id": "0219-0003",
+      "page": 219,
+      "unit_id": "68030095c6721098303d43c6",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "96. 自动发药窗口"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "自动发药窗口平面图，含7500×6000尺寸、45㎡面积、摆药主机占地6~8㎡及装载区/发药区/取药区流线，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9b36785064e048dfa62346d55dd6bcf0",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

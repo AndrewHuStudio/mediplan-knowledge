@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "2881f3b58880cceb1f80fecf4ae9b3a1da2ab3e4efa0051fbe6b2e5f8a5617e4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0141-0017",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0141-0017",
+      "page": 141,
+      "bbox": [
+        0.824,
+        0.216,
+        0.898,
+        0.251
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0141-0017.png",
+        "dpi": 216,
+        "width": 133,
+        "height": 89,
+        "sha256": "54b698c7d49c61e2d2d368b08a37fec6905eb1d5ca1d6292e4c53cf35ff11380"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0141.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9ef503c92a3c97e0b1862c78e182758b9d8640a9aca935a33699f65bdde0933e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0141-0024",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.667,
+        0.715,
+        0.963,
+        0.875
+      ],
+      "origin": "source_transcription",
+      "text": "垂直，且连接两个体量。天窗的设计保证建筑内部采光充足。街道的两端各有一个绿色中庭。而建筑底部则参照附近建筑使用红砖材质。四层悬臂略微向外；诊所用浅灰色的垂直面板装饰。代表Zaans地区历史的木制曲线（标志着二层天窗与室内阳台）结构以及艺术品，有助于创造一个友好、睦邻的形象。"
+    },
+    {
+      "id": "0141-0007",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.208,
+        0.262,
+        0.295,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "10. 患者电梯"
+    },
+    {
+      "id": "0141-0003",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.207,
+        0.233,
+        0.259,
+        0.245
+      ],
+      "origin": "source_transcription",
+      "text": "8. 服务"
+    },
+    {
+      "id": "0141-0005",
+      "page": 141,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.207,
+        0.248,
+        0.259,
+        0.259
+      ],
+      "origin": "source_transcription",
+      "text": "9. 客梯"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "极小的剖切位置示意键图，仅标示剖面连接两体量的位置，实质信息已由 S03/S04 剖面覆盖。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

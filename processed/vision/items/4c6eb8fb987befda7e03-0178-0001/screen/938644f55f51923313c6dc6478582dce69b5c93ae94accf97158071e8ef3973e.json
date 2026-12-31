@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "938644f55f51923313c6dc6478582dce69b5c93ae94accf97158071e8ef3973e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0178-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0178-0001",
+      "page": 178,
+      "bbox": [
+        0.036,
+        0.154,
+        0.945,
+        0.246
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0178-0001.png",
+        "dpi": 216,
+        "width": 1624,
+        "height": 234,
+        "sha256": "9edac2420ee1f0ace0a743c1b8e8f6807929a448a9a8233a137e85d84cacad5b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0178.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b1936bb78cbcd9f6bf65b7fdfe234a696b3964919e7ec8e0b820f7fb96a9c66e"
+      },
+      "captions": [
+        "建筑西北向立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0178-0005",
+      "page": 178,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.649,
+        0.703,
+        0.946,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "作为2008年的竞赛结果，德皇弗朗兹·约瑟夫医院母婴和外科中心如同催化剂，已经失去原有规划结构的医院综合体得以重建。零碎且随意的加建往往导致建筑质量损坏，这是老式大型医疗设施的典型特征。临时医院似乎比较容易受到破坏，例如德皇弗朗兹·约瑟夫医院。母婴和外科中心取代了临时医院，占据了从原医院主体建筑到特里斯特大街（Triester Straße）之间的范围。它的朝向与原有综"
+    },
+    {
+      "id": "0178-0003",
+      "page": 178,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.036,
+        0.713,
+        0.33,
+        0.78
+      ],
+      "origin": "source_transcription",
+      "text": "德皇弗朗兹·约瑟夫医院母婴和外科中心\nMother-Child and Surgical Center\nKaiser-Franz-Josef-Spital\n奥地利维也纳"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "西北立面图仅示穿孔立面分格与体量轮廓，无层高标注或功能信息，构造细节不足以支撑加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

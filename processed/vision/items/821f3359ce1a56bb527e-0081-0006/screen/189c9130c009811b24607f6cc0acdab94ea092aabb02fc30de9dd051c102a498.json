@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "189c9130c009811b24607f6cc0acdab94ea092aabb02fc30de9dd051c102a498",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:28+00:00",
+  "id": "821f3359ce1a56bb527e-0081-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "title": "心肺复苏室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0081-0006",
+      "page": 81,
+      "bbox": [
+        0.158,
+        0.308,
+        0.731,
+        0.786
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0081-0006.png",
+        "dpi": 216,
+        "width": 1020,
+        "height": 1184,
+        "sha256": "6a7690f39b75614625b73bc894a52f8efca7a9701312ea17a4639d05dd34076a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0081.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2eb91820c258a309877d44d93e3fdc2c020ad7ea5a5a9dfcd66c7d688baaf283"
+      },
+      "captions": [
+        "心肺复苏室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0081-0005",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.205,
+        0.231,
+        0.805,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心肺复苏室为急诊抢救用房，用于对各种原因引起的心跳骤停实施救护和操作，以保护心、脑等重要器官。房间内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及各种抢救药品、物品。"
+    },
+    {
+      "id": "0081-0003",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "30. 心肺复苏室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "心肺复苏室功能房间详图，含6000×5000轴网、30㎡面积、药品耗材区/抢救区分区及吊塔、无影灯、除颤仪、洗手盆等设备定位与预留距地900等安装要求，属核心详图证据，需高清图核读小字标注与尺寸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/52a002993f4346fab946ebdeb14f3582",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

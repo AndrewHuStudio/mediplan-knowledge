@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "signature": "0cf94a97aad01ba52048add2e9d9ed8b183db22f9a0773e6c4c0ea63cee65413",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0196-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "title": "大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0196-0004",
+      "page": 196,
+      "bbox": [
+        0.095,
+        0.511,
+        0.434,
+        0.645
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0196-0004.png",
+        "dpi": 216,
+        "width": 607,
+        "height": 340,
+        "sha256": "41ad42c911b0fe2e2d5517e1de65e8cc811321dd8f6d7cf6ab8ac8348b07b97d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0196.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "72ad877b7b4acc52a2294e3b5d0db184ecb0983a2b17f9012f6b67c408c1b959"
+      },
+      "captions": [
+        "三层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0196-0007",
+      "page": 196,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.04,
+        0.704,
+        0.336,
+        0.801
+      ],
+      "origin": "source_transcription",
+      "text": "置库房、护士站以及服务用房。每个护理单元的护士站分为两组，每组负责16床。病房以双床为主，有少量单人病房。在三层的条状体量中，较低一层容纳皮肤科门诊与物理治疗空间。"
+    },
+    {
+      "id": "0196-0009",
+      "page": 196,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.348,
+        0.704,
+        0.643,
+        0.761
+      ],
+      "origin": "source_transcription",
+      "text": "建筑内部带来阳光，手术室也不例外。对于医院物料的运输，建筑设有可用自动推车的交通线路。"
+    },
+    {
+      "id": "0196-0008",
+      "page": 196,
+      "unit_id": "69031c9a1ed8a072463f1a18",
+      "bbox": [
+        0.04,
+        0.807,
+        0.336,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "可持续性设计是这个项目的重点特征之一。建筑充分利用地热能，低层体量设有屋顶绿化。此外，该设计的首要准则是为室内提供充足日光，中央廊道的玻璃幕墙保证阳光从一侧照进建筑，天井部分为"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "三层平面详图示四个条形体块的双廊护理单元与13/14编号分区，是病房层功能与护理单元组织的关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

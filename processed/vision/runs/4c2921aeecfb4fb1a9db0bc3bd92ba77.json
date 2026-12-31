@@ -1,0 +1,94 @@
+{
+  "run_id": "4c2921aeecfb4fb1a9db0bc3bd92ba77",
+  "started": "2026-12-06T11:55:13+00:00",
+  "ended": "2026-12-06T11:55:21+00:00",
+  "wall_seconds": 8.917,
+  "models": {
+    "main": "qwen4-max",
+    "review": "gemini-4-carbon"
+  },
+  "prompt_sha256": {
+    "value": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "documents": {
+    "books/医疗功能房间详图3.pdf": {
+      "table": {
+        "grade_A": 1,
+        "needs_review": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "821f3359ce1a56bb527e-0024-0005",
+      "document": "books/医疗功能房间详图3.pdf",
+      "kind": "table",
+      "status": "needs_review",
+      "grade": "A",
+      "evidence_ids": [
+        "0024-0005"
+      ],
+      "screen": "items/821f3359ce1a56bb527e-0024-0005/screen/13aa5810ef93e411be457260ac9fc00318945cf5135a3d19a5d30b61f840e348.json",
+      "enhancement": "items/821f3359ce1a56bb527e-0024-0005/enhance/7f42ebe252a8a7d4f18aea444426ba84e750a4ea13ba9469841db856fa215582.json",
+      "review": "items/821f3359ce1a56bb527e-0024-0005/review/473fe6ec128f00235e2bdf89955f824f3bcd0d860c38f374d114496ad665a560.json"
+    }
+  ],
+  "attempts": [
+    {
+      "started_utc": "2026-12-06T11:55:13.255588+00:00",
+      "elapsed_s": 8.596,
+      "status": 200,
+      "ok": true,
+      "failure": null,
+      "response_model": "gemini-4-carbon",
+      "response_id": "chatcmpl-b2e337229edf49688bceb9dffc5ce054",
+      "usage": {
+        "prompt_tokens": 2707,
+        "completion_tokens": 1371,
+        "total_tokens": 4078,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {},
+        "input_tokens": 2707,
+        "output_tokens": 1371,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 1627,
+          "audio_tokens": 0,
+          "image_tokens": 1080,
+          "video_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "provider_cost": null,
+      "request_id": "2026120611551040603248196e93ae3bBgkIzct",
+      "request": "receipts/4c2921aeecfb4fb1a9db0bc3bd92ba77/c6b0aa0f4a504f1eb4d8d22d5336e4cd",
+      "stage": "review",
+      "model": "gemini-4-carbon",
+      "attempt": 1
+    }
+  ],
+  "usage": {
+    "pricing_source": "https://api.apiyi.com/api/pricing",
+    "pricing_fetched_utc": "2026-12-06T09:55:48.918163+00:00",
+    "per_model": {
+      "gemini-4-carbon": {
+        "input_tokens": 2707,
+        "output_tokens": 1371,
+        "cached_tokens": 0,
+        "usage_receipts": 1,
+        "attempts": 1,
+        "costed_attempts": 1,
+        "estimated_usd": 0.038248
+      }
+    }
+  },
+  "grades": {
+    "A": 1
+  },
+  "statuses": {
+    "needs_review": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "aa88be1c06703e074c93482ac057bd5b43d0cdf891600139884cc367c96abdfb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0101-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1a13ec30886fd9dc2f2d96f9",
+      "title": "混合手术室中医疗技师的房间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0101-0001",
+      "page": 101,
+      "bbox": [
+        0.099,
+        0.178,
+        0.56,
+        0.493
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0101-0001.png",
+        "dpi": 216,
+        "width": 825,
+        "height": 797,
+        "sha256": "dfa042666b665ce2a74a09692bd7be1f2b59ddd09c3074928bdd8b011b6f5360"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0101.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "169b2f6d146ff58f69d3d2369169d016bed057a236a48ad3dc756bcad7f16c1f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0101-0002",
+      "page": 101,
+      "unit_id": "6b015c191bf3e1b79282cad5",
+      "bbox": [
+        0.086,
+        0.554,
+        0.248,
+        0.568
+      ],
+      "origin": "source_transcription",
+      "text": "器具准备区域的配置选项"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "器具准备区配置A方案：专用废弃物走廊与中央供应无菌流线的平面拓扑，含器械洗消循环，需高清核对文字与箭头。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

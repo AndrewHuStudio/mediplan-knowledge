@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "01cdda0141ba3841e6a0f0a0daa470f9a0e27e1835eda2835c3973b7461de1a2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0036-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "title": "病人、访客和工作人员",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0036-0009",
+      "page": 36,
+      "bbox": [
+        0.346,
+        0.682,
+        0.944,
+        0.905
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0036-0009.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 564,
+        "sha256": "37b95350f29f487c8507ec7e045aee5bc3d5b556b855721fd0d15e583ce68f85"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0036.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e4e4010b41ccf8b90e3bdb9cad12f3d97199e1ab9f9459766280bfcd464f3344"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0036-0010",
+      "page": 36,
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "bbox": [
+        0.037,
+        0.863,
+        0.331,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰海牙哈加（HAGA）医院分娩室，MVSA建筑事务所设计，2016年。产科病房采用了循证设计研究的结论，如增加室外绿化"
+    },
+    {
+      "id": "0036-0008",
+      "page": 36,
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "bbox": [
+        0.343,
+        0.539,
+        0.945,
+        0.657
+      ],
+      "origin": "source_transcription",
+      "text": "孕妇即使在分娩时也不算是生病，不应被当作病人对待。她们去医院的唯一原因是需要一个安全可靠的环境，在那里有医疗专家和技术可以处理潜在的并发症。即使在像荷兰这样有着长期在家分娩传统的发达国家，越来越多的女性也放弃了这种做法，因为她们越来越意识到这种做法存在潜在风险，尤其是在分娩期间需要转诊的情况下。 $^{49}$ 除了母亲和婴儿外，产科还需要考虑家人、朋友和亲属的探视。医院的一些产科病房由助产士监督与管理；医疗专家和护士对其他人员负责。"
+    },
+    {
+      "id": "0036-0007",
+      "page": 36,
+      "unit_id": "db79ff465715c827c0a5bd21",
+      "bbox": [
+        0.343,
+        0.518,
+        0.523,
+        0.535
+      ],
+      "origin": "source_transcription",
+      "text": "病人、访客和工作人员"
+    },
+    {
+      "id": "0036-0006",
+      "page": 36,
+      "unit_id": "01f52a0c3262397b5b7f2cdf",
+      "bbox": [
+        0.343,
+        0.436,
+        0.942,
+        0.492
+      ],
+      "origin": "source_transcription",
+      "text": "保障安全是产科的基本要求之一:所有的来访者都要受到监控，这就要求入口有人看守且限制入口的数量，使产科作为一个独立的单元。同时应该建立一个健全可靠的婴儿安全系统，比如婴儿标签、闭路电视、报警床垫等。 $^{48}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "哈加医院分娩室实景直接体现循证设计的采光与室外绿化视野策略，并显示床位、婴儿床与设备带的空间关系，可补充病房设计知识。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "7d006b2265a7dac66ff380e4cb29f03db31ff00109dbbce901bafe74c87f85d7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0231-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0231-0002",
+      "page": 231,
+      "bbox": [
+        0.054,
+        0.405,
+        0.96,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0231-0002.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 714,
+        "sha256": "835a6499b6ee0d6dbac6a100633bf24d8e5c0554dc873eccff7814fad126dc2a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0231.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "fef8daa62ff35a7b130d2999ecbb4c7d8da87837f9789805b7c5c93cbdea3d24"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0231-0003",
+      "page": 231,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.052,
+        0.716,
+        0.351,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "(Hôpital Necker-Enfants Malades)。基因成像中心本身致力于研究，因此患者不会在那里过夜。孩子们通常由父母陪同，从医院的一侧进入大楼，在首层找到诊所。该研究所的研究实验室促进了约400名不同领域专家的密切交流合作，这些专家拥有多个技术中心以及一个DNA数据中心可供使用，可用于各种形式的遗传分析、细胞和分子成像、基因转移程序等。二层设有一个可容纳250人的会议中心。该诊所还包含"
+    },
+    {
+      "id": "0231-0004",
+      "page": 231,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.36,
+        0.716,
+        0.656,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "了咨询室、临床研究设施、生物资源中心和11个罕见疾病专业单位。研究所内部花园景观建立了研究人员和访问诊所的儿童之间的视觉联系；通常设立在露台的社交空间不断刺激着临床医生和患者之间的互动——这就是研究所所谓的“金三角”。"
+    },
+    {
+      "id": "0231-0006",
+      "page": 231,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.667,
+        0.716,
+        0.962,
+        0.793
+      ],
+      "origin": "source_transcription",
+      "text": "此展示了整个场地的景观，并邀请患者和家长共同享受该建筑的公共空间，尤其是6层楼高的大礼堂，该礼堂有一个光线充足的室内花园，与蒙帕纳斯大道一侧的大厅相连。"
+    },
+    {
+      "id": "0231-0007",
+      "page": 231,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.667,
+        0.798,
+        0.962,
+        0.875
+      ],
+      "origin": "source_transcription",
+      "text": "协同作用是追踪遗传病起源的关键策略，也是基因成像中心的核心事业。研究直接影响了治疗策略，而治疗策略又会产生引发进一步调查的问题。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "幕墙细部与转角外观照片，仅展示立面图形效果，缺少实质设计数据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

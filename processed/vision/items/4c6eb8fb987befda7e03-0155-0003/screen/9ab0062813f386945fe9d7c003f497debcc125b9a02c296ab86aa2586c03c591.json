@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "9ab0062813f386945fe9d7c003f497debcc125b9a02c296ab86aa2586c03c591",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0155-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0155-0003",
+      "page": 155,
+      "bbox": [
+        0.057,
+        0.404,
+        0.964,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0155-0003.png",
+        "dpi": 216,
+        "width": 1621,
+        "height": 711,
+        "sha256": "1577a0008705ecff964e3058497de75aa6c1e60e6d46ba0ccbd33f2995938d4d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0155.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3b796e0e658f817b3162436685042ddf53017e8aa8e26403a1f7a6d8ffd17059"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0155-0004",
+      "page": 155,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.055,
+        0.714,
+        0.353,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "室内受到强烈的阳光直射。建筑顶部是两个椭圆形塔楼，覆盖着明亮、闪光的材料，形成菱形面板，与下方盒子的水平形态形成鲜明对比。无论从规模、视觉特征还是所选用的材料上看，这个雕塑般的建筑都与周围环境格格不入。正如设计师们所预想的，这是一个完全内向型的综合体，更为关注内部空间的营造。尽管这座建筑可能是特别的，但在此之前也有先例。这是彻底地重新定义过去人"
+    },
+    {
+      "id": "0155-0005",
+      "page": 155,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.361,
+        0.714,
+        0.659,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "们所熟知的医院类型。该医院类型通常被称为“松饼上的火柴盒”，以其德语名称“塔台”式而闻名，即在底部的盒子容纳治疗区、门诊以及急诊科，并在顶部分隔出患者的使用空间。雷伊·胡安·卡洛斯国王医院的三层盒子由三个平行区组成:住院部临街并与主入口连接；中央保留治疗区域；而第三区，利用静谧的露台区分医技部中间区域以提供急诊。天井通过圆形天窗采光，门诊部咨询室"
+    },
+    {
+      "id": "0155-0006",
+      "page": 155,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.669,
+        0.714,
+        0.964,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "临街，表皮包裹、遮阳面板有效阻挡直射光。"
+    },
+    {
+      "id": "0155-0007",
+      "page": 155,
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "bbox": [
+        0.669,
+        0.756,
+        0.965,
+        0.874
+      ],
+      "origin": "source_transcription",
+      "text": "盒子顶部的两个病房围绕花园庭院。每座塔楼的5层均设病房，通过走廊可欣赏室外花园景观，到达朝向室外的病房；每块覆盖在墙上的闪亮面板镶嵌着圆形窗户，提供患者周围郊区的景观，同时避免阳光直射。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "右图急诊入口雨棚圆形天窗采光实景，直接对应正文天井圆形天窗采光策略，可补充采光设计知识。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

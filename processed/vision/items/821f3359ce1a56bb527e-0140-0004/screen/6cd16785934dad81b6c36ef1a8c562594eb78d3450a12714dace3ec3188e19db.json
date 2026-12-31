@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "signature": "6cd16785934dad81b6c36ef1a8c562594eb78d3450a12714dace3ec3188e19db",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:01+00:00",
+  "id": "821f3359ce1a56bb527e-0140-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "title": "沙盘治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0140-0004",
+      "page": 140,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.335
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0140-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 254,
+        "sha256": "0980367a1616abab9fec84baec32fe75a329b7c36e7ff7cfaffae6185239c2f0"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0140.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "829af045b2a15a070a67950d5a25187e59d1044c796c281583cdf96ce06ddd45"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0139-0005",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.198,
+        0.231,
+        0.246,
+        0.244
+      ],
+      "origin": "source_transcription",
+      "text": "说明:"
+    },
+    {
+      "id": "0139-0006",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.264,
+        0.232,
+        0.777,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "沙盘治疗室是利用沙盘和玩具进行儿童心理疗法的功能用房，能够触及儿童内心深层的问题，使得儿童在游戏中能平衡外在现实和内在现实，逐步达到自我治愈，改变行为的目的。适用于儿童自闭症、多动症、抑郁症、攻击行为、注意力不集中、作业拖拉、自控力差、恐惧症等。"
+    },
+    {
+      "id": "0139-0003",
+      "page": 139,
+      "unit_id": "b8bc19a4d85afe37ea2b61bd",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "59. 沙盘治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表给出3000×4100、12㎡、净高宜不小于2.6m及自然采光通风的门窗要求，属关键设计约束，合并表需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/2a89065559f744e0b958e648da4ba626",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "signature": "3d7b60ca722f50fc406c68b7b3d1aa530d055a886794be86f2e822cd96b779e6",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:10+00:00",
+  "id": "821f3359ce1a56bb527e-0198-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "title": "护士长办公室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0198-0004",
+      "page": 198,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0198-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "3418b3fb20fd293f83f89cd744a593d72233aa3659131966e82ec993c7e40e60"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0198.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3aec44556a29d0d0bc43a68a5d84d3d8576eccab1df0c60f5c651286485fe9e1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0197-0005",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系。室内除工位外还需布置储物柜，用于储存物品。"
+    },
+    {
+      "id": "0197-0003",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "85. 护士长办公室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "9ce577abcad8981c95f73e744f3aebb9fcb9e852f2a00ea68e3dcc4ebf4dda29",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/da95c6633fe04410a30e1ce27747efe7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "护士长办公室 建筑要求与规格表（表题未在图面直接标注，据所属房间信息卡命名）",
+    "table_number": null,
+    "table_purpose": "规定护士长办公室的净尺寸、装修、门窗及安全私密等建筑要求及其对应规格指标，供医疗功能房间设计参照。",
+    "applicability": {
+      "room": "护士长办公室",
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "scope": "catalog",
+      "conditions": "适用于护理单元内护士长办公室的功能房间设计；表中“应”“需”“不小于”等为原始约束性表述，须保留。"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "column": 1,
+        "text": "建筑要求"
+      },
+      {
+        "level": 1,
+        "column": 2,
+        "text": "规格"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "净尺寸",
+            "merged": true,
+            "rowspan": 2
+          },
+          {
+            "header": "规格",
+            "sub_row": 1,
+            "value": "开间×进深：2500×4000",
+            "raw": "开间×进深:2500×4000"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "cells": [
+          {
+            "header": "规格",
+            "sub_row": 2,
+            "value": "面积：10 m²，高度：不小于2.6 m",
+            "raw": "面积:10 m²， 高度:不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "装修",
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "装修",
+            "merged": true,
+            "rowspan": 2
+          },
+          {
+            "header": "规格",
+            "sub_row": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint_wording": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "装修",
+        "cells": [
+          {
+            "header": "规格",
+            "sub_row": 2,
+            "value": "顶棚应采用吸声材料",
+            "constraint_wording": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "category": "门窗",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "门窗"
+          },
+          {
+            "header": "规格",
+            "value": "—",
+            "status": "原表以破折号表示无特定要求，非空缺"
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "category": "安全私密",
+        "cells": [
+          {
+            "header": "建筑要求",
+            "value": "安全私密"
+          },
+          {
+            "header": "规格",
+            "value": "需设置隔帘保护患者隐私",
+            "constraint_wording": "需"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（图面未标注单位，按建筑详图惯例推断）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": true,
+      "relation": "本页（第198页）表格为第197页“85. 护士长办公室”房间信息卡的组成部分（建筑要求部分），无“续表”字样标注。",
+      "previous_page": 197,
+      "current_page": 198,
+      "basis": "推断：依据同一 unit_id 与相邻页码及房间名称对应关系"
+    },
+    "design_knowledge": [
+      "护士长办公室净开间×进深为2500×4000，面积10 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料。",
+      "门窗栏为“—”，表示该项无专门规格要求。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系；室内除工位外还需布置储物柜用于储存物品（来自第197页说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”与“规格”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左列纵向合并两行）对应规格：“开间×进深:2500×4000”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二子行规格：“面积:10 m²，高度:不小于2.6 m”，面积单位 m²、高度单位 m 为图面原标注。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ]
+      },
+      {
+        "statement": "“装修”行（左列纵向合并两行）第一子行规格：“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”第二子行规格：“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格：“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0198-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系；室内除工位外还需布置储物柜，用于储存物品。",
+        "evidence_ids": [
+          "0197-0005"
+        ],
+        "region": [
+          0.204,
+          0.231,
+          0.793,
+          0.26
+        ]
+      },
+      {
+        "statement": "房间信息卡编号与名称为“85. 护士长办公室”。",
+        "evidence_ids": [
+          "0197-0003"
+        ],
+        "region": [
+          0.15,
+          0.122,
+          0.296,
+          0.139
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "“2500×4000”未标注单位，按建筑详图惯例推断为毫米（mm），即净开间2.5 m、净进深4.0 m。",
+        "evidence_ids": [
+          "0198-0004"
+        ]
+      },
+      {
+        "statement": "2.5 m×4.0 m=10 m²，与表中“面积:10 m²”自洽，可佐证尺寸单位推断及面积为净面积。",
+        "evidence_ids": [
+          "0198-0004"
+        ]
+      },
+      {
+        "statement": "本表为第197页“85. 护士长办公室”信息卡的建筑要求部分，属跨页同一房间卡片，依据同 unit_id 与相邻页码推断。",
+        "evidence_ids": [
+          "0198-0004",
+          "0197-0003"
+        ]
+      },
+      {
+        "statement": "“需设置隔帘保护患者隐私”提示该办公室可能兼有与患者交流/谈话的功能场景，属功能推断，图面未给出隔帘位置。",
+        "evidence_ids": [
+          "0198-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格自身无表题与表号，名称依所属房间信息卡命名，非图面原文。",
+        "evidence_ids": [
+          "0198-0004",
+          "0197-0003"
+        ]
+      },
+      {
+        "statement": "“开间×进深:2500×4000”单位未在图面标注，mm 为推断值。",
+        "evidence_ids": [
+          "0198-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行的类别名称在图像下缘略有裁切，按“安全私密”识读；如有“安全私密性”等完整写法无法完全确认。",
+        "evidence_ids": [
+          "0198-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“85. 护士长办公室”房间信息卡（第197—198页）的建筑要求表，两列结构：建筑要求／规格。净尺寸：开间×进深2500×4000（单位mm为推断），面积10 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗：无特定要求（—）；安全私密：需设置隔帘保护患者隐私。配套说明要求护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，室内除工位外还需布置储物柜。推断内容：尺寸单位为mm、面积与尺寸自洽、本表与第197页卡片为同一房间跨页组成、隔帘暗示兼有患者谈话场景。该表可作为护理单元护士长办公室的面积、净高、装修与隐私设计参考指标。"
+  }
+}

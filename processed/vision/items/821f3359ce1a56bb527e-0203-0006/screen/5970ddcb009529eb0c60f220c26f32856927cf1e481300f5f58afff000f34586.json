@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "5970ddcb009529eb0c60f220c26f32856927cf1e481300f5f58afff000f34586",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:34+00:00",
+  "id": "821f3359ce1a56bb527e-0203-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "title": "联合会诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0203-0006",
+      "page": 203,
+      "bbox": [
+        0.156,
+        0.316,
+        0.775,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0203-0006.png",
+        "dpi": 216,
+        "width": 1101,
+        "height": 1182,
+        "sha256": "f90f590e2308d361315b9c9d4b04187eb35c30d88d2f04848064c4d83151d742"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0203.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0e291c9cfa496844a699c0fad2af8a3cf4ddc3461b78497f1066bc5a49149f70"
+      },
+      "captions": [
+        "联合会诊室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0203-0005",
+      "page": 203,
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.331
+      ],
+      "origin": "source_transcription",
+      "text": "说明:联合会诊室可用于各个临床科室对于患疑难病例的多科室、多专业的联合会诊和病例讨论。参加会诊人员一般为各专业专家或主治医师。会诊申请科室的医生先汇报病例（患者的临床症状、体征及检验、检查结果），该专业上一级医生做出分析，提出初步诊断，受邀请科室的医生再根据患者的临床症状、体征检验、检查结果，给出病情分析、做出诊断，对暂不能做出诊断的病例，提出进一步的检验、检查要求，供会诊提出科室的医生参考和安排。要求设计音像系统，预置电话端口，设足够的电源及接口。"
+    },
+    {
+      "id": "0203-0003",
+      "page": 203,
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "88. 联合会诊室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "联合会诊室平面布局详图，标注4100×4100、17㎡、门宽800、距地300及投影、洗手盆、多媒体柜等设备布置与预留要求，需高清提取尺寸与注记。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4441394e02df4e34b81eaf721330b24b",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

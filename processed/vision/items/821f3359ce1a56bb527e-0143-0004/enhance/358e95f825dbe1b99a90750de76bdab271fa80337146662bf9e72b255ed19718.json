@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "signature": "358e95f825dbe1b99a90750de76bdab271fa80337146662bf9e72b255ed19718",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:12:12+00:00",
+  "id": "821f3359ce1a56bb527e-0143-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "title": "DR 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0143-0004",
+      "page": 143,
+      "bbox": [
+        0.197,
+        0.234,
+        0.8,
+        0.311
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0143-0004.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 191,
+        "sha256": "625db81b4ad8672e311169e7c0d95b66792083671f7f00093b7ddde27d58b040"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0143.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cf8b82adf707a99a55dc2c1f7835bfbcfebf1338893b4bc8e208bc27732d9b5"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e6bd18afe3efdb24b5138e4dfcce7c76c4e88c559e71cd9582a4203f0406c9a2",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/6122ecc2db484c9899f57873ead1f80e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "防护门窗技术指标表（DR 室）",
+    "table_number": null,
+    "table_purpose": "规定 DR 室扫描间与操作间防护门、观察窗的洞口尺寸技术指标，供防护门窗选型与土建预留洞口设计使用。",
+    "applicability": {
+      "scope": "catalog",
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "unit_title": "DR 室",
+      "conditions": [
+        "适用于 DR 室的扫描间（检查间）与操作间（控制间）之间的防护门窗",
+        "表中仅给出尺寸指标，未给出铅当量等防护性能要求"
+      ]
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "防护门窗",
+              "col_span": 1,
+              "row_span": 1,
+              "note": "第一列，行为房间名称（扫描间、操作间）"
+            },
+            {
+              "text": "技术指标",
+              "col_span": 2,
+              "row_span": 1,
+              "note": "合并表头，横跨指标名称列与数值列"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "text": null,
+              "note": "第一列无二级表头，直接为房间名称"
+            },
+            {
+              "text": "（指标名称列，无独立表头文字）",
+              "note": "如“门尺寸（宽×高）”“观察窗尺寸（宽×高）”"
+            },
+            {
+              "text": "（指标数值列，无独立表头文字）",
+              "note": "如 1200×2100"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "text": "技术指标",
+          "span": "第2—3列合并"
+        },
+        {
+          "text": "扫描间",
+          "span": "第1列纵向合并2行（门尺寸行、观察窗尺寸行）"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "room": "扫描间",
+        "item": "门尺寸（宽×高）",
+        "value": "1200×2100",
+        "unit": "mm（表中未标注，按建筑门窗惯例推断）",
+        "raw_cells": [
+          "扫描间",
+          "门尺寸（宽×高）",
+          "1200×2100"
+        ]
+      },
+      {
+        "row_index": 2,
+        "room": "扫描间",
+        "item": "观察窗尺寸（宽×高）",
+        "value": "1500×800",
+        "unit": "mm（表中未标注，按建筑门窗惯例推断）",
+        "raw_cells": [
+          "扫描间（纵向合并单元格）",
+          "观察窗尺寸（宽×高）",
+          "1500×800"
+        ]
+      },
+      {
+        "row_index": 3,
+        "room": "操作间",
+        "item": "门尺寸（宽×高）",
+        "value": "900×2100",
+        "unit": "mm（表中未标注，按建筑门窗惯例推断）",
+        "raw_cells": [
+          "操作间",
+          "门尺寸（宽×高）",
+          "900×2100"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "门尺寸（宽×高）",
+        "unit": "mm",
+        "stated_in_table": false,
+        "note": "表内未出现单位符号，mm 为推断"
+      },
+      {
+        "indicator": "观察窗尺寸（宽×高）",
+        "unit": "mm",
+        "stated_in_table": false,
+        "note": "表内未出现单位符号，mm 为推断"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "请求标注 continuation=false；但截取区域内未见完整表题，可能为某页大表中的“防护门窗”局部"
+    },
+    "design_knowledge": [
+      "DR 室扫描间防护门洞口尺寸取 1200×2100（宽×高），可满足推床/轮椅及影像设备进出。",
+      "DR 室扫描间与操作间之间设观察窗，尺寸 1500×800（宽×高），便于技师观察受检者。",
+      "DR 室操作间门洞口尺寸取 900×2100（宽×高），为常规单扇门尺度。",
+      "扫描间与操作间的门窗均归入“防护门窗”类别，说明其需按射线防护要求设置。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中数值单位应为毫米（mm），依据 1200×2100、900×2100 等典型建筑门窗洞口尺度判断。",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "观察窗应为扫描间与操作间之间的防护铅玻璃观察窗，用于操作间内技师对扫描间内受检者的观察。",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "扫描间门宽 1200 大于操作间门宽 900，推断扫描间门需兼顾病床/担架通行，操作间门仅供工作人员通行。",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "本表可能为 DR 室完整技术指标表中的“防护门窗”分项截取，非独立完整表格。",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无表题与表号，标题“防护门窗技术指标表（DR 室）”为根据表头与房间信息卡拟定，非原文。",
+        "cell": "表题位置（截取区域内不存在）",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "尺寸单位未在表中标注，mm 为推断值。",
+        "cell": "数值列 1200×2100 / 1500×800 / 900×2100",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "截取图像顶部与底部似有被裁切的表格线，无法确认是否存在其他行（如其他房间或防护铅当量指标）。",
+        "cell": "表格上下边界",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "“1200×2100”等数值是否指洞口尺寸还是门窗扇尺寸，表中未明确。",
+        "cell": "门尺寸（宽×高）行",
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头第一列为“防护门窗”，右侧为跨两列的合并表头“技术指标”。",
+        "region": [
+          0.197,
+          0.234,
+          0.8,
+          0.311
+        ],
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "第一列“扫描间”纵向合并两行，分别对应“门尺寸（宽×高）”与“观察窗尺寸（宽×高）”。",
+        "region": [
+          0.197,
+          0.234,
+          0.8,
+          0.311
+        ],
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "扫描间 门尺寸（宽×高）= 1200×2100（表内未标单位）。",
+        "region": [
+          0.197,
+          0.234,
+          0.8,
+          0.311
+        ],
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "扫描间 观察窗尺寸（宽×高）= 1500×800（表内未标单位）。",
+        "region": [
+          0.197,
+          0.234,
+          0.8,
+          0.311
+        ],
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      },
+      {
+        "statement": "操作间 门尺寸（宽×高）= 900×2100（表内未标单位），操作间未列观察窗行。",
+        "region": [
+          0.197,
+          0.234,
+          0.8,
+          0.311
+        ],
+        "evidence_ids": [
+          "0143-0004"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本表为 DR 室“防护门窗”技术指标表（表题、表号为拟定，原截取图中无标题）。表头为“防护门窗”与跨列合并的“技术指标”，第一列按房间划分：扫描间（纵向合并两行）与操作间。扫描间门尺寸（宽×高）1200×2100，观察窗尺寸（宽×高）1500×800；操作间门尺寸（宽×高）900×2100。表内未标注单位，按建筑门窗惯例推断为毫米。表未给出铅当量等防护性能参数，亦无表注。推断：观察窗为扫描间与操作间之间的防护观察窗；扫描间较宽的门洞用于病床/设备通行；本表可能是 DR 室完整指标表的局部截取。设计参考价值在于为 DR 室防护门与铅玻璃观察窗的洞口预留与选型提供尺寸依据。"
+  }
+}

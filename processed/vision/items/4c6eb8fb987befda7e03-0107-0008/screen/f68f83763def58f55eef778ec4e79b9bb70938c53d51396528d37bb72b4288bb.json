@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f68f83763def58f55eef778ec4e79b9bb70938c53d51396528d37bb72b4288bb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0107-0008",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1c7c9f7aec2374d4d8b8e9ee",
+      "title": "病床",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0107-0008",
+      "page": 107,
+      "bbox": [
+        0.06,
+        0.7,
+        0.351,
+        0.802
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0107-0008.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 259,
+        "sha256": "3928e8efc8c08c855edb2969093e34ae5465ff53e0851c2c8dcdfeaacdc71514"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0107.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1b2ce83cb84d3cdcb9d237b508689a719a852dd285fe303de69618d1d8dcd7b4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0107-0009",
+      "page": 107,
+      "unit_id": "1c7c9f7aec2374d4d8b8e9ee",
+      "bbox": [
+        0.058,
+        0.812,
+        0.353,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "英国布拉德福德的布拉德福德皇家医院（Bradford Royal Infirmary）ICU，Bridger Carr建筑师事务所设计，2016年。重症监护病房有16间单人房，分成四组，玻璃隔墙可以是灰白色或磨砂，半透明或透明的；该重症监护病房设置了一个模仿日光的照明系统，以此来体现白天和黑夜的节律"
+    },
+    {
+      "id": "0107-0010",
+      "page": 107,
+      "unit_id": "07c4ac68cf66bb5e56724e44",
+      "bbox": [
+        0.366,
+        0.714,
+        0.405,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "病房"
+    },
+    {
+      "id": "0107-0011",
+      "page": 107,
+      "unit_id": "07c4ac68cf66bb5e56724e44",
+      "bbox": [
+        0.366,
+        0.734,
+        0.966,
+        0.81
+      ],
+      "origin": "source_transcription",
+      "text": "病房是ICU单元中最小的模块。一般倡导患者拥有独立房间，可以使阳光直接进入，同时拥有良好的视野，以尽量降低定向障碍的发生率及其他不良影响。为了使患者更容易找到方向，有必要在房间内设置时钟和日历，以显示正确的时间和日期。日历或白板可用于显示值班护士的时间表和姓名。"
+    },
+    {
+      "id": "0107-0007",
+      "page": 107,
+      "unit_id": "1c7c9f7aec2374d4d8b8e9ee",
+      "bbox": [
+        0.366,
+        0.59,
+        0.966,
+        0.687
+      ],
+      "origin": "source_transcription",
+      "text": "ICU病床可以根据患者的体位进行广泛的定制，并配备人工通气、生命保障、食物供给和重要功能监测所需的设备。在规则的患者病床周围最小净空区域内，医护人员应能够自由活动，该区域通常是从病床侧面1.8米宽与从床脚测量1.2米宽所涵盖的范围。除生命保障设备外，该区域不应布置家具、设备和其他任何障碍物。患者应该可以在床上方便地与医务人员进行沟通。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "实景显示ICU单人病房沿走廊成组布置及玻璃隔墙透明度控制，直接印证正文的分组与可视性设计策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

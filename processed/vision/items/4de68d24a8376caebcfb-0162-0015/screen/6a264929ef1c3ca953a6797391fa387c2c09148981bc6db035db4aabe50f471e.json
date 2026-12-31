@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "6a264929ef1c3ca953a6797391fa387c2c09148981bc6db035db4aabe50f471e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:54+00:00",
+  "id": "4de68d24a8376caebcfb-0162-0015",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "8fa1751cb76caea3b568ed9d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0162-0015",
+      "page": 162,
+      "bbox": [
+        0.168,
+        0.753,
+        0.868,
+        0.871
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0162-0015.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 200,
+        "sha256": "1f43d9a12a8d41b333faeac78254c65fcafedbedc342c39cceacf9443a821b40"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0162.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "edbe86bcef204208582eb351574e50493c631c09b89625f827c4515cfc8ade6b"
+      },
+      "captions": [
+        "表 4A 敏感医疗设备最大磁感应强度"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0162-0014",
+      "page": 162,
+      "unit_id": "8fa1751cb76caea3b568ed9d",
+      "bbox": [
+        0.162,
+        0.625,
+        0.871,
+        0.726
+      ],
+      "origin": "source_transcription",
+      "text": "IEC60364-7-710:2021 Low-voltage electrical installations-part 7-710:Requirements for special installations or locations-Medical locations 附录 B 中表明系列敏感医疗设备的环境 50Hz 磁感应强度 B 不超过表 4A 中的值,可供参考。"
+    },
+    {
+      "id": "0162-0013",
+      "page": 162,
+      "unit_id": "8fa1751cb76caea3b568ed9d",
+      "bbox": [
+        0.216,
+        0.598,
+        0.497,
+        0.619
+      ],
+      "origin": "source_transcription",
+      "text": "(9)联结的接线尽可能短。"
+    },
+    {
+      "id": "0162-0012",
+      "page": 162,
+      "unit_id": "8fa1751cb76caea3b568ed9d",
+      "bbox": [
+        0.215,
+        0.572,
+        0.521,
+        0.593
+      ],
+      "origin": "source_transcription",
+      "text": "(8)电缆布线路径避免环路。"
+    },
+    {
+      "id": "0162-0011",
+      "page": 162,
+      "unit_id": "8fa1751cb76caea3b568ed9d",
+      "bbox": [
+        0.214,
+        0.545,
+        0.868,
+        0.567
+      ],
+      "origin": "source_transcription",
+      "text": "(7)电力电缆与建筑物防雷引下线充分隔开(大间距或屏蔽)。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 敏感医疗设备 | 磁感应强度 |\n| --- | --- |\n| 肌电图(EMG) | 0.1μT |\n| 脑电图(EEG) | 0.2μT |\n| 心电图(ECG) | 0.4μT |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "三行简单网格表给出EMG/EEG/ECG的50Hz磁感应强度限值，完整转录与缩略图逐项一致，无合并或跨页，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "dfdc6bc8b2ce1eaa75bfd68b1c7a64e6e60baf232881f916424ba1f8e704f18c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:08+00:00",
+  "id": "821f3359ce1a56bb527e-0151-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "title": "后装治疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0151-0005",
+      "page": 151,
+      "bbox": [
+        0.189,
+        0.362,
+        0.791,
+        0.582
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0151-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 546,
+        "sha256": "f013d4424f91afadef3e1ebe697632277a1dd51bd42aadb0f922cf00ad741f97"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0151.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "eaf19dd905ec5804674c280192e75bf3555369088ea61da4fe8c07eb9acda3d1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0150-0005",
+      "page": 150,
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.317
+      ],
+      "origin": "source_transcription",
+      "text": "说明:铜-252中子后装治疗室是利用铜-252中子治疗机对肿瘤患者进行近距离放射治疗的场所，适用于治疗宫颈癌、子宫内膜癌、阴道及宫颈黑色素瘤、子宫肉瘤、阴道癌，食管癌、直肠癌、肛管癌，口腔涎腺肿瘤、鼻咽癌、口腔癌、喉癌、扁桃体癌及其他肿瘤如皮肤癌、软组织肿瘤、黑色素瘤等。此设备又称“中子刀”，其放射源为252Cf中子源（Californium 铜-252），半衰期为2.645年。此房间仅作为后装治疗房间，施源器置入、定位等均在专用房间完成。"
+    },
+    {
+      "id": "0150-0003",
+      "page": 150,
+      "unit_id": "e26637e3bfb2a9512e278dc2",
+      "bbox": [
+        0.174,
+        0.122,
+        0.303,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "63. 后装治疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "后装治疗室家具设备清单含规格尺寸与后装机功率、含放射源等备注，合并表未核对需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c1bc469285847ada654d4e6d625e3cf",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

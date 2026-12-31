@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "signature": "154c45908cae7d99bc411448e0dbd6da8b8ccd3aaa42a6a087972fedc5518998",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:02:08+00:00",
+  "id": "821f3359ce1a56bb527e-0088-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "title": "注射室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0088-0004",
+      "page": 88,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0088-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "99c35501ecf4664dcbb75641a9a1dab585965beaf186548a573f977d1e8c978f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0088.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a0906e6636e3f1088e3cb32072a039aeb65b5b3db39968de9803e5b9d11e3b61"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0087-0005",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.204,
+        0.231,
+        0.783,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:注射室用于门急诊注射针剂药品。患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。"
+    },
+    {
+      "id": "0087-0003",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "33. 注射室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e4edf32e1472109f385a8a69a0b59c4eaeb0e391398dcbfdb793b0e562b3f672",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b3720fc0b22d447eaf0a5b2d0ae7e357",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "注射室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定注射室的净尺寸、装修、门窗及安全私密要求，作为医疗功能房间详图（注射室）的建筑设计控制指标。",
+    "applicability": "适用于门急诊注射室（功能房间编号33. 注射室）；用于患者自行或在他人帮助下进入、由护士按医嘱进行针剂药品注射治疗的房间。表中数值为该房间卡的建筑要求指标，非强制规范条文原文。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，表头行",
+        "children": []
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，表头行（居中，跨该列全部数据行）",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "label_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw": "开间×进深:2100×2400",
+            "item": "开间×进深",
+            "value": "2100×2400",
+            "unit": "mm（图中未注单位，按建筑制图惯例推断）"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw": "面积:5 m²，高度:不小于2.6 m",
+            "items": [
+              {
+                "item": "面积",
+                "value": "5",
+                "unit": "m²"
+              },
+              {
+                "item": "高度",
+                "value": "不小于2.6",
+                "unit": "m",
+                "constraint": "不小于（下限值）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "label_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw": "顶棚应采用吸声材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "—",
+            "value": null,
+            "status": "以破折号“—”占位，未给出具体规格"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "需设置隔帘保护患者隐私",
+            "constraint": "需"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "mm（推断，原表未标注）"
+      },
+      {
+        "item": "面积",
+        "unit": "m²"
+      },
+      {
+        "item": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页仅截取“建筑要求”部分表格，未见续表标签；同房间信息卡其他栏目（如家具设备）不在本图范围内。"
+    },
+    "design_knowledge": [
+      "注射室最小净开间×进深按2100×2400控制，净面积约5 m²，净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，满足注射治疗的清洁与感控要求。",
+      "顶棚应采用吸声材料，控制门急诊注射区噪声。",
+      "注射室需设置隔帘保护患者隐私（注射时需暴露注射部位）。",
+      "门窗栏为“—”，本房间卡未对门窗提出专门规格要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "“2100×2400”的单位为毫米：2.1 m×2.4 m=5.04 m²，与同栏“面积:5 m²”一致。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“面积:5 m²”应理解为约5 m²的最小净面积参考值（由2100×2400推算得5.04 m²），而非精确计算值。",
+        "evidence_ids": [
+          "0088-0004"
+        ]
+      },
+      {
+        "statement": "门窗栏“—”推断为该房间卡未提出特殊门窗要求，不代表可不设门窗。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.318,
+          0.816,
+          0.338
+        ]
+      },
+      {
+        "statement": "隔帘的设置与注射治疗需暴露上臂/臀部等部位的操作相关，用于患者之间及视线遮挡的隐私保护。",
+        "evidence_ids": [
+          "0088-0004",
+          "0087-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无独立表名与表号，仅以“建筑要求／规格”作表头，房间名称由前页标题“33. 注射室”确定。",
+        "evidence_ids": [
+          "0088-0004",
+          "0087-0003"
+        ]
+      },
+      {
+        "statement": "开间×进深“2100×2400”原表未标单位，mm为依据面积换算的推断。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.28,
+          0.255,
+          0.7,
+          0.285
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未说明是净高还是层高，按“净尺寸”行归属推断为室内净高。",
+        "evidence_ids": [
+          "0088-0004"
+        ]
+      },
+      {
+        "statement": "门窗行“—”的确切含义（无要求／见其他条款）无法从图面确认。",
+        "evidence_ids": [
+          "0088-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：第1列“建筑要求”，第2列“规格”（居中）。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.255
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第1列合并跨两子行；规格第1子行为“开间×进深:2100×2400”。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.255,
+          0.816,
+          0.285
+        ]
+      },
+      {
+        "statement": "“净尺寸”规格第2子行为“面积:5 m²，高度:不小于2.6 m”，面积单位m²、高度单位m，高度带“不小于”限定。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.28,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行第1列合并跨两子行；规格第1子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”规格第2子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.28,
+          0.325,
+          0.816,
+          0.338
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列内容为破折号“—”，无数值。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.338,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0088-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：注射室用于门急诊注射针剂药品；患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。",
+        "evidence_ids": [
+          "0087-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“33. 注射室”房间信息卡的“建筑要求—规格”表（第88页），两列表头，含合并单元格。净尺寸：开间×进深2100×2400（单位mm为推断），面积5 m²，高度不小于2.6 m（按行归属推断为净高）；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：规格列为“—”，未给出具体要求（含义不确定）；安全私密：需设置隔帘保护患者隐私。正文说明注射室用于门急诊针剂药品注射，患者自行或在他人帮助下进入，护士按医嘱与规范实施注射治疗。设计参考：单人注射单元约5 m²、净高≥2.6 m，强调易清洁饰面、吸声顶棚与隔帘隐私保护；隔帘与注射需暴露部位的关联属推断。"
+  }
+}

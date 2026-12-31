@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "signature": "5f13a9025757cc8b51a6816d97014b20a1077cad1a3e4a1b3370e79a1fbafb61",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:00:56+00:00",
+  "id": "821f3359ce1a56bb527e-0082-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "title": "心肺复苏室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0082-0004",
+      "page": 82,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0082-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "2125e9765bfcbc6b014aa51d64ca516232e205f8f283dd8f0996d08ab38e8378"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0082.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f1c029c0a34ac2bd020ceab3b64525ebbfab534f78fa97e5f876fa06e22a89b2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0081-0005",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.205,
+        0.231,
+        0.805,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心肺复苏室为急诊抢救用房，用于对各种原因引起的心跳骤停实施救护和操作，以保护心、脑等重要器官。房间内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及各种抢救药品、物品。"
+    },
+    {
+      "id": "0081-0003",
+      "page": 81,
+      "unit_id": "5f945160ce8362a0bfc866d8",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "30. 心肺复苏室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "60e47dc515f49e1998c49238e44c056fbd5ff9bc99e0da6f5f6f8561ff5d26b2",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/f7517e5fbcd74c2b97cc55935ee6a637",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定心肺复苏室的净尺寸、装修、门窗及安全私密等建筑设计要求",
+    "applicability": {
+      "room": "心肺复苏室",
+      "scope": "急诊抢救用房（心肺复苏室）的建筑设计要求",
+      "conditions": "表中数值为净尺寸要求；高度为“不小于2.8 m”的下限控制；装修与门窗条款保留“应”“宜”原始约束措辞"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1
+          },
+          {
+            "text": "规格",
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "row_label_merged": true,
+        "row_label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "text": "开间×进深:6000×5000",
+            "raw_value": "6000×5000",
+            "unit": null
+          },
+          {
+            "sub_row": 2,
+            "text": "面积:30 m²，高度:不小于2.8 m",
+            "raw_value": {
+              "面积": "30",
+              "高度": "不小于2.8"
+            },
+            "unit": {
+              "面积": "m²",
+              "高度": "m"
+            }
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "row_label_merged": true,
+        "row_label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "text": "墙地面材料应便于清扫、擦洗，不污染环境，阴阳角宜做成圆角",
+            "raw_value": null,
+            "unit": null
+          },
+          {
+            "sub_row": 2,
+            "text": "顶棚应采用吸声材料",
+            "raw_value": null,
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "row_label_merged": false,
+        "row_label_rowspan": 1,
+        "cells": [
+          {
+            "sub_row": 1,
+            "text": "门应设置非透视窗",
+            "raw_value": null,
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "row_label_merged": false,
+        "row_label_rowspan": 1,
+        "cells": [
+          {
+            "sub_row": 1,
+            "text": "—",
+            "raw_value": "—",
+            "unit": null,
+            "state": "以破折号占位，未给出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "面积",
+        "unit": "m²",
+        "source": "表内明确标注"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "source": "表内明确标注"
+      },
+      {
+        "item": "开间×进深",
+        "unit": null,
+        "source": "表内未标注单位（6000×5000）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页仅见“建筑要求—规格”部分，未见续表标签"
+    },
+    "design_knowledge": [
+      "心肺复苏室净尺寸推荐开间×进深6000×5000，对应面积30 m²，净高不小于2.8 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境；阴阳角宜做成圆角，利于清洁与感染控制。",
+      "顶棚应采用吸声材料，控制抢救用房的噪声与混响。",
+      "门应设置非透视窗，兼顾观察与视线遮蔽。",
+      "心肺复苏室属急诊抢救用房，用于心跳骤停的救护与操作，需配置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及抢救药品、物品（据关联正文）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格纵向合并两行）右侧第一子行为“开间×进深:6000×5000”，未标注单位。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行右侧第二子行为“面积:30 m²，高度:不小于2.8 m”，面积单位m²、高度单位m，高度为下限值。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格纵向合并两行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境，阴阳角宜做成圆角”。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为“门应设置非透视窗”。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为“—”，无具体文字要求。",
+        "evidence_ids": [
+          "0082-0004"
+        ],
+        "region": [
+          0.212,
+          0.343,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "心肺复苏室为急诊抢救用房，用于对各种原因引起的心跳骤停实施救护和操作，以保护心、脑等重要器官；房间内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及各种抢救药品、物品。",
+        "evidence_ids": [
+          "0081-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间条目编号与名称为“30. 心肺复苏室”。",
+        "evidence_ids": [
+          "0081-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该“建筑要求—规格”表属于心肺复苏室条目，依据为同一单元标题“30. 心肺复苏室”及说明文字与本表同属该房间信息卡。",
+        "evidence_ids": [
+          "0081-0003",
+          "0081-0005",
+          "0082-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深6000×5000的单位推断为mm，其乘积30 m²与表中“面积:30 m²”一致。",
+        "evidence_ids": [
+          "0082-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行以“—”占位，推断为该表未对此项提出专门要求，而非另有隐藏条文。",
+        "evidence_ids": [
+          "0082-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:6000×5000”单元格未标注长度单位，mm为推断值。",
+        "evidence_ids": [
+          "0082-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”单元格仅为“—”，无法确认是“无要求”还是“数据缺省”。",
+        "evidence_ids": [
+          "0082-0004"
+        ]
+      },
+      {
+        "statement": "本页图像未显示表格标题与表号，表名依据关联正文推断。",
+        "evidence_ids": [
+          "0082-0004",
+          "0081-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为心肺复苏室（条目“30. 心肺复苏室”）的建筑要求—规格对照表，含合并单元格。净尺寸：开间×进深6000×5000（单位未标，推断为mm），面积30 m²，高度不小于2.8 m。装修：墙地面材料应便于清扫、擦洗，不污染环境，阴阳角宜做成圆角；顶棚应采用吸声材料。门窗：门应设置非透视窗。安全私密：以“—”占位，未给出具体要求。据关联正文，心肺复苏室为急诊抢救用房，用于心跳骤停的救护与操作以保护心、脑等重要器官，室内需设置呼吸机、除颤仪、起搏器、心电图机等抢救仪器及抢救药品、物品。表名与房间归属、尺寸单位为推断，其余为表内原始数据。"
+  }
+}

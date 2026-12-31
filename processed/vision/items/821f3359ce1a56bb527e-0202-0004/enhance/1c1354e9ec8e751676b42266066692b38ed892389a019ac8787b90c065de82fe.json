@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "signature": "1c1354e9ec8e751676b42266066692b38ed892389a019ac8787b90c065de82fe",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:45+00:00",
+  "id": "821f3359ce1a56bb527e-0202-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "title": "医护休息室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0202-0004",
+      "page": 202,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0202-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "bb00fb42f6bf030002853be1699adfa4243a180f1a8d477bb9d00ff3c4bad854"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0202.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f8581af71e8d80d89f0c3a3b25c85149d8bc8299a04b6f403f7559942933a42f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0201-0005",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.205,
+        0.23,
+        0.792,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:医护休息室是医护人员休息的区域，可在此房间休息、用餐、饮茶。房间内设置微波炉、冰箱，若有条件，可设置饮水机、咖啡机、制冰机等设备，并预留工作人员水杯、餐具存放位置。"
+    },
+    {
+      "id": "0201-0003",
+      "page": 201,
+      "unit_id": "3e5b2fd8673a0cbeedfe3319",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "87. 医护休息室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "4442f31757fc508e67252ddc18a0db23723b2e7d8e615af3c767281af91296f1",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/eca9a749399c4a698aabf22376ef6ebc",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "医护休息室 建筑要求",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定医护休息室的净尺寸、装修、门窗及安全私密等建筑设计指标，供功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中医护人员休息、用餐、饮茶使用的医护休息室（图册第87项功能房间）；表中数值为该房间的建筑要求规格，非强制性规范条文原文。",
+    "headers": [
+      {
+        "level": 1,
+        "column_index": 1,
+        "text": "建筑要求",
+        "row_span": 1,
+        "col_span": 1
+      },
+      {
+        "level": 1,
+        "column_index": 2,
+        "text": "规格",
+        "row_span": 1,
+        "col_span": 1
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_merged": true,
+        "category_row_span": 2,
+        "sub_rows": [
+          {
+            "sub_row_index": 1,
+            "specification_raw": "开间×进深：3500×3500",
+            "parameters": [
+              {
+                "name": "开间",
+                "value": "3500",
+                "unit": null,
+                "unit_note": "原表未标注单位"
+              },
+              {
+                "name": "进深",
+                "value": "3500",
+                "unit": null,
+                "unit_note": "原表未标注单位"
+              }
+            ]
+          },
+          {
+            "sub_row_index": 2,
+            "specification_raw": "面积：12 m²，高度：不小于2.6 m",
+            "parameters": [
+              {
+                "name": "面积",
+                "value": "12",
+                "unit": "m²",
+                "qualifier": null
+              },
+              {
+                "name": "高度",
+                "value": "2.6",
+                "unit": "m",
+                "qualifier": "不小于"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "category_merged": true,
+        "category_row_span": 2,
+        "sub_rows": [
+          {
+            "sub_row_index": 1,
+            "specification_raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint_wording": "应"
+          },
+          {
+            "sub_row_index": 2,
+            "specification_raw": "顶棚应采用吸声材料",
+            "constraint_wording": "应"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "category_merged": false,
+        "category_row_span": 1,
+        "sub_rows": [
+          {
+            "sub_row_index": 1,
+            "specification_raw": "—",
+            "cell_status": "以破折号“—”表示，未提出具体要求"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "category_merged": false,
+        "category_row_span": 1,
+        "sub_rows": [
+          {
+            "sub_row_index": 1,
+            "specification_raw": "—",
+            "cell_status": "以破折号“—”表示，未提出具体要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "开间×进深",
+        "unit": null,
+        "source": "表内未标注单位"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本表为单页完整表格，第一列“净尺寸”“装修”为纵向合并单元格，各对应两条规格。"
+    },
+    "design_knowledge": [
+      {
+        "statement": "医护休息室的基本平面控制尺寸为开间×进深3500×3500，对应面积指标12 m²。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "医护休息室净高度不应低于2.6 m（原表述“高度：不小于2.6 m”）。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "墙面与地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料，以控制休息、用餐空间的噪声。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "本表对“门窗”“安全私密”两项均以“—”表示，未提出专门建筑要求。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "医护休息室用于医护人员休息、用餐、饮茶，房间内设置微波炉、冰箱，若有条件可设置饮水机、咖啡机、制冰机等设备，并预留工作人员水杯、餐具存放位置。",
+        "evidence_ids": [
+          "0201-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”和“规格”。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "第一列“净尺寸”为合并单元格，对应两条规格：第一条“开间×进深：3500×3500”，第二条“面积：12 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.305
+        ]
+      },
+      {
+        "statement": "第一列“装修”为合并单元格，对应两条规格：“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列为“—”，“安全私密”行规格列为“—”。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "表面标注面积单位为m²（12 m²），高度单位为m（不小于2.6 m）；开间×进深数值3500×3500未附单位。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.3,
+          0.26,
+          0.816,
+          0.305
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：医护休息室是医护人员休息的区域，可在此房间休息、用餐、饮茶。",
+        "evidence_ids": [
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "房间内设置微波炉、冰箱；“若有条件，可设置饮水机、咖啡机、制冰机等设备”，并预留工作人员水杯、餐具存放位置。",
+        "evidence_ids": [
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中编号为“87. 医护休息室”。",
+        "evidence_ids": [
+          "0201-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“3500×3500”的单位推断为毫米（mm），即3.5 m×3.5 m，与表中面积12 m²量级一致；原表未标注该单位。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "3.5 m×3.5 m计算面积为12.25 m²，表中“12 m²”应为取整后的面积控制指标，二者非精确相等。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的要求，推断与休息室兼作用餐、饮茶及交流场所、需降低室内噪声有关（正文说明其使用功能）。",
+        "evidence_ids": [
+          "0202-0004",
+          "0201-0005"
+        ]
+      },
+      {
+        "statement": "墙地面易清扫、擦洗的要求，推断与房间内设置微波炉、冰箱及用餐、饮茶行为可能产生污渍有关。",
+        "evidence_ids": [
+          "0202-0004",
+          "0201-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深：3500×3500”单元格未标注计量单位，mm为推断值，需核对原书说明确认。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.3,
+          0.26,
+          0.816,
+          0.283
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”未明确指净高还是层高，表中行标题为“净尺寸”，倾向为室内净高但无法完全确认。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.3,
+          0.283,
+          0.816,
+          0.305
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”两行为“—”，无法判断是表示“无特殊要求”还是内容在其他页面/表格另行规定。",
+        "evidence_ids": [
+          "0202-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "所提供图像仅为建筑要求表局部，未见房间详图平面、家具设备布置及装备清单，无法核对设备数量与布置尺寸。",
+        "evidence_ids": [
+          "0202-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间图册第87项“医护休息室”的建筑要求表（第202页），两列结构为“建筑要求—规格”，含合并单元格。净尺寸：开间×进深3500×3500（原表未注单位，推断为mm，即3.5 m×3.5 m），面积12 m²，高度不小于2.6 m（是否为净高待确认）。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗、安全私密两项规格均为“—”，未提出具体要求。关联正文（第201页说明）指出该房间供医护休息、用餐、饮茶，设微波炉、冰箱，若有条件可设饮水机、咖啡机、制冰机，并预留水杯、餐具存放位置。推断内容：尺寸单位为mm、12 m²为3.5 m×3.5 m（12.25 m²）取整、吸声与易清洁装修要求与休息兼用餐功能相关。表内无表注、无跨页续表；未见平面详图与装备清单。"
+  }
+}

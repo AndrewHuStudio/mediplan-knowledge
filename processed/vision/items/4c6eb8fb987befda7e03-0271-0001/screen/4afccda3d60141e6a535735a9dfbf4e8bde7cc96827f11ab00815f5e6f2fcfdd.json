@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "4afccda3d60141e6a535735a9dfbf4e8bde7cc96827f11ab00815f5e6f2fcfdd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0271-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "title": "赫罗特·克利门达尔康复中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0271-0001",
+      "page": 271,
+      "bbox": [
+        0.059,
+        0.071,
+        0.952,
+        0.234
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0271-0001.png",
+        "dpi": 216,
+        "width": 1596,
+        "height": 413,
+        "sha256": "cd831aaca32933c54db95478d88a07b900b6bb38549f101f073a5c6fe7450463"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0271.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "711dc981b37fab85ac5a26a67a493abdcc4e49c6100f34a140741723d8e5108c"
+      },
+      "captions": [
+        "四层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "四层平面含编号房间与外围廊道布局，是功能拓扑核心图纸，需高清复核房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

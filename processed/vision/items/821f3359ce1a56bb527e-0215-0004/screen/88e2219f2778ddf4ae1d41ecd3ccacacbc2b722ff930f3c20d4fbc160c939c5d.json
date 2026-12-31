@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "88e2219f2778ddf4ae1d41ecd3ccacacbc2b722ff930f3c20d4fbc160c939c5d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:57+00:00",
+  "id": "821f3359ce1a56bb527e-0215-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "title": "核素废物暂存间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0215-0004",
+      "page": 215,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0215-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "f46d95e8a8a5d0528c01f9937ddb1bbdbcea4bf6fcf893d430d0d27b87acf8f7"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0215.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "201f403175eaae0a9363d66bd1ca38bbedff507380ebe6886335ab44684ca05f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0215-0005",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核素废物暂存间是暂存医用放射性核素废物的场所。房间需具备防护条件，内设专用容器用于盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需要分批存放至衰变周期。房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施，并建立相应的管理制度。接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施，并佩戴个人剂量计。"
+    },
+    {
+      "id": "0215-0003",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.15,
+        0.122,
+        0.314,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "94. 核素废物暂存间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "核素废物暂存间信息卡表头，仅类别、名称与编码，无设计实质信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/43fdd0373da04758824fce3a01a9290d",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

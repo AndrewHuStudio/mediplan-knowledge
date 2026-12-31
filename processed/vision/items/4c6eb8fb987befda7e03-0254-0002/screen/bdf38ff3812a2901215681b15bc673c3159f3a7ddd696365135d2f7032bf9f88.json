@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "bdf38ff3812a2901215681b15bc673c3159f3a7ddd696365135d2f7032bf9f88",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0254-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "eddbf673fda11a6295cb2a4f",
+      "title": "康复和支持诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0254-0002",
+      "page": 254,
+      "bbox": [
+        0.552,
+        0.065,
+        0.941,
+        0.292
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0254-0002.png",
+        "dpi": 216,
+        "width": 696,
+        "height": 574,
+        "sha256": "7c59643520b23ba7f4af726e11aa2acc418b37d543d0a5bd4850ab58cdd6a66a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0254.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "fa7f441c5f0518e0fe95677c0021feb2aac17eaaea930113dccef773d6986b54"
+      },
+      "captions": [
+        "屋顶平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0254-0011",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.646,
+        0.706,
+        0.941,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "在英国的各个麦琪中心都是专门为癌症患者提供支持和改善环境的临时设施。它们通常位于医院旁边，为患者提供了一个充满爱心的环境。该中心由建筑理论家查尔斯·詹克斯的妻子麦琪·凯瑟克·詹克斯创立，并以她的名字命名。1996年，第一家麦琪中心在爱丁堡开业，至今已建成15个中心。麦琪·詹克斯于1995年死于癌症，她相信建筑能够提升人们的精神，所以麦琪中心由顶尖建筑师设计也就不足"
+    },
+    {
+      "id": "0254-0007",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.34,
+        0.719,
+        0.621,
+        0.734
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Rogers Stirk Harbour + Partners"
+    },
+    {
+      "id": "0254-0008",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.341,
+        0.751,
+        0.464,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 麦琪中心"
+    },
+    {
+      "id": "0254-0009",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.341,
+        0.781,
+        0.457,
+        0.794
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2008年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "屋顶平面显示天窗阵列、采光中庭与庭院位置，可解释漂浮屋顶采光策略与平面采光拓扑，需高清提取 openings 布局。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "signature": "a51946554c834678f5b63a503809a26468428bf47fb82a81d97d2920084036dc",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:13:53+00:00",
+  "id": "821f3359ce1a56bb527e-0148-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9266da6264c09a8ab55076f2",
+      "title": "MRI-GRT（8 MV 直线加速器）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0005",
+      "page": 148,
+      "bbox": [
+        0.214,
+        0.362,
+        0.816,
+        0.451
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0148-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 222,
+        "sha256": "88f130c31b7997de92f2d27c2fcc3b3ec4c6b3e755ebe0df05b69340da80f8ee"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0148.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "317fb203fe238dd271ffb9ac1004c707200dc6720f99aa932b67cef166b5a8fa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "02971517ec61ed3a5be36881d779f444472054a58c44ae3fdff22f915df6dde9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/26a0c9c78ac3447194e11d8b8ef5eb6e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "电源要求与技术指标表（直线加速器系统）",
+    "table_number": null,
+    "table_purpose": "给出医用直线加速器系统的供电电源要求及电气技术指标，供放疗机房配电设计、电缆与开关容量选择、接地系统设置参考。",
+    "applicability": {
+      "scope": "房间信息卡单元「MRI-GRT（8 MV 直线加速器）」所列直线加速器系统设备的电源配置",
+      "conditions": [
+        "输入电压 380 V±10%，频率 50/60 Hz",
+        "采用三相五线制（三相线、中性线、接地线）",
+        "峰值功率指标限定于“出束状态”"
+      ],
+      "source_unit_id": "9266da6264c09a8ab55076f2",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 148
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "电源要求",
+              "col_span": 1,
+              "row_span": 1,
+              "children": []
+            },
+            {
+              "label": "技术指标",
+              "col_span": 2,
+              "row_span": 1,
+              "children": [
+                {
+                  "level": 2,
+                  "label": null,
+                  "note": "第二级左侧子列为指标项目列（输入电压/峰值功率/标准功率），表头未标注文字"
+                },
+                {
+                  "level": 2,
+                  "label": null,
+                  "note": "第二级右侧子列为指标数值列，表头未标注文字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "技术指标",
+          "type": "表头横向合并",
+          "span": "覆盖“指标项目列 + 指标数值列”两列"
+        },
+        {
+          "cell": "直线加速器系统",
+          "type": "纵向合并",
+          "span": "覆盖输入电压（2 行数值）、峰值功率、标准功率共 4 个数值行"
+        },
+        {
+          "cell": "输入电压",
+          "type": "纵向合并",
+          "span": "对应 2 行数值：电压/频率值行与接线制行"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "电源要求": "直线加速器系统",
+        "指标项目": "输入电压",
+        "技术指标": "380 V±10%，50/60 Hz",
+        "raw_values": [
+          {
+            "name": "输入电压",
+            "value": "380",
+            "unit": "V",
+            "tolerance": "±10%"
+          },
+          {
+            "name": "频率",
+            "value": "50/60",
+            "unit": "Hz"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "电源要求": "直线加速器系统（合并单元格延续）",
+        "指标项目": "输入电压（合并单元格延续）",
+        "技术指标": "三相五线制（三相线、中性线、接地线）",
+        "raw_values": [
+          {
+            "name": "接线制",
+            "value": "三相五线制",
+            "unit": null,
+            "detail": "三相线、中性线、接地线"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "电源要求": "直线加速器系统（合并单元格延续）",
+        "指标项目": "峰值功率",
+        "技术指标": "出束状态118 kVA，电流86 A",
+        "raw_values": [
+          {
+            "name": "峰值功率（出束状态）",
+            "value": "118",
+            "unit": "kVA",
+            "condition": "出束状态"
+          },
+          {
+            "name": "电流（出束状态）",
+            "value": "86",
+            "unit": "A",
+            "condition": "出束状态"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "电源要求": "直线加速器系统（合并单元格延续）",
+        "指标项目": "标准功率",
+        "技术指标": "29.9 kVA",
+        "raw_values": [
+          {
+            "name": "标准功率",
+            "value": "29.9",
+            "unit": "kVA"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "输入电压",
+        "unit": "V",
+        "symbol_note": "±10% 为允许电压偏差"
+      },
+      {
+        "indicator": "频率",
+        "unit": "Hz"
+      },
+      {
+        "indicator": "峰值功率、标准功率",
+        "unit": "kVA（视在功率）"
+      },
+      {
+        "indicator": "电流",
+        "unit": "A"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "请求标注 continuation=false，图面未见“续表”标签"
+    },
+    "design_knowledge": [
+      "医用直线加速器系统按三相五线制供电，配电回路需含三相线、中性线与专用接地线（PE）。",
+      "设备输入电压为 380 V，允许偏差 ±10%，可适应 50 Hz 或 60 Hz 电源频率。",
+      "设备存在两种负荷工况：出束状态峰值 118 kVA / 86 A，标准（非峰值）功率 29.9 kVA，二者需在配电设计中分别对待。",
+      "表格以“电源要求—技术指标”两级表头组织，属设备电气参数清单型表格，可作为放疗机房电气专业提资依据。"
+    ],
+    "inferences": [
+      {
+        "statement": "峰值功率 118 kVA 约为标准功率 29.9 kVA 的 4 倍，说明加速器为脉冲性冲击负荷，馈线截面、保护开关及上级变压器容量宜按出束峰值 118 kVA/86 A 校核，而能耗与常态负荷统计可用 29.9 kVA。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "type": "专业推断",
+        "basis": "表中同时列出“峰值功率（出束状态）118 kVA，电流86 A”与“标准功率 29.9 kVA”"
+      },
+      {
+        "statement": "“三相五线制（三相线、中性线、接地线）”意味着机房需设置独立保护接地导体，加速器接地要求应结合厂家接地电阻要求另行确定；表中未给出接地电阻数值。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "type": "专业推断",
+        "basis": "接线制说明中明确列出接地线"
+      },
+      {
+        "statement": "标注 50/60 Hz 表明设备对电源频率不敏感，可用于不同频率电网地区，但中国工程按 50 Hz 实施。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "type": "专业推断",
+        "basis": "输入电压行频率标注为“50/60 Hz”"
+      },
+      {
+        "statement": "该表应为「MRI-GRT（8 MV 直线加速器）」房间信息卡中的设备电源要求分项表，用于配合机房平面详图与装备清单使用。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "type": "专业推断",
+        "basis": "请求提供的单元标题为“MRI-GRT（8 MV 直线加速器）”，表内容为直线加速器系统电源参数"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未出现表格编号与表题，table_title 为依据表头内容归纳，非原文标题。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "cell": "表题位置（图面上方无文字）"
+      },
+      {
+        "statement": "“技术指标”下的两个子列（项目列、数值列）无表头文字，子列名称为结构化命名而非原文。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "cell": "第二级表头（空白）"
+      },
+      {
+        "statement": "单元标题“MRI-GRT”与表内“直线加速器系统（8 MV）”内容不一致，MRI 与直线加速器属不同设备，编号含义无法确认，未据此补充 MRI 设备参数。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "cell": "单元标题与表格首列"
+      },
+      {
+        "statement": "“输入电压”单元格纵向合并对应两行数值（电压频率行、接线制行），合并关系依图面横线判断，若原表为独立行则行归属需复核。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "cell": "输入电压 / 380 V±10%，50/60 Hz / 三相五线制"
+      },
+      {
+        "statement": "表内未出现“应”“不应”“宜”“不宜”等规范约束措辞，也未给出功率因数、接地电阻、允许电压跌落、电缆规格等参数，不作补全。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ],
+        "cell": "全表"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头第一列为“电源要求”，右侧为跨两列的“技术指标”。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "“电源要求”列内容为“直线加速器系统”，纵向合并贯通全部指标行。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "指标项目“输入电压”对应数值“380 V±10%，50/60 Hz”。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "“输入电压”下方另一行数值为“三相五线制（三相线、中性线、接地线）”。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "指标项目“峰值功率”对应数值“出束状态118 kVA，电流86 A”，限定条件为出束状态。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "指标项目“标准功率”对应数值“29.9 kVA”。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      },
+      {
+        "statement": "图面区域仅含表格本体，无表题、表号、表注或续表标签。",
+        "evidence_ids": [
+          "0148-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.816,
+          0.451
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本表为医疗建筑功能房间详图资料第148页中「MRI-GRT（8 MV 直线加速器）」单元的设备电源要求表，采用“电源要求 / 技术指标”两级表头，含合并单元格。表内唯一系统为“直线加速器系统”，其输入电压为 380 V±10%、频率 50/60 Hz，供电方式为三相五线制（三相线、中性线、接地线）；峰值功率在出束状态下为 118 kVA、电流 86 A；标准功率为 29.9 kVA。单位为 V、Hz、kVA、A，电压偏差以 ±10% 表示。表内无表号、表注及“应/不应/宜/不宜”类约束措辞，亦无跨页续表。可提取的设计知识为：放疗直线加速器需三相五线制专用回路与独立接地线，且存在出束峰值与标准两种负荷工况。推断部分（非图面原文）：峰值 118 kVA 约为标准 29.9 kVA 的 4 倍，属脉冲冲击负荷，配电导线与保护电器容量宜按峰值 118 kVA/86 A 校核；接地线要求提示需另按厂家要求确定接地电阻；50/60 Hz 标注表明设备频率适应性。不确定项：表题与表号为归纳所得，“技术指标”下两子列无表头文字，单元标题“MRI-GRT”与直线加速器内容不符，输入电压两行数值的合并归属需复核。"
+  }
+}

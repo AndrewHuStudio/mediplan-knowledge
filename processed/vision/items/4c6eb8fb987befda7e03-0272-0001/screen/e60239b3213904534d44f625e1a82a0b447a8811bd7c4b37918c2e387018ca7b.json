@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "e60239b3213904534d44f625e1a82a0b447a8811bd7c4b37918c2e387018ca7b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0272-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "title": "赫罗特·克利门达尔康复中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0272-0001",
+      "page": 272,
+      "bbox": [
+        0.047,
+        0.064,
+        0.64,
+        0.328
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0272-0001.png",
+        "dpi": 216,
+        "width": 1060,
+        "height": 668,
+        "sha256": "fdb9383f4ca779937e67724e43bc7acdd0d44152df2885d89449f4212c2bcac1"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0272.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b08dc2d5d7cbce9a960051c43ccb82a98fd47cd22eff3c87f7fe1c12ef916d85"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0272-0003",
+      "page": 272,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.04,
+        0.715,
+        0.207,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "Chaum抗衰老生活中心"
+    },
+    {
+      "id": "0272-0010",
+      "page": 272,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.653,
+        0.704,
+        0.949,
+        0.864
+      ],
+      "origin": "source_transcription",
+      "text": "尽管每隔一段时间，医学领域就会出现据称能延年益寿的新疗法，但人们还是会思考:衰老是否应该被视为一种医疗状况？虽然长生不老可能不是一种选择，但抵消衰老带来的不愉悦影响的方法是可行的，尽管大多数老年问题是过去不健康生活方式的产物。而探索应对与年龄相关的医疗问题的策略是Chaum的目标之一。"
+    },
+    {
+      "id": "0272-0006",
+      "page": 272,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.347,
+        0.719,
+        0.519,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 KMD Architects"
+    },
+    {
+      "id": "0272-0004",
+      "page": 272,
+      "unit_id": "f12000fb16c2dc1fbae2f55b",
+      "bbox": [
+        0.041,
+        0.734,
+        0.266,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Anti-Aging Life Center Chaum"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "Chaum 二层平面含蜂巢单元、圆形谈话间与曲线走廊，是诊断流线关键图纸，应高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

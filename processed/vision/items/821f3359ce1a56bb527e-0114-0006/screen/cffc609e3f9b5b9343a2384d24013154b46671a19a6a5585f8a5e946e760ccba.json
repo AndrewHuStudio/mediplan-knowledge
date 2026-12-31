@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "cffc609e3f9b5b9343a2384d24013154b46671a19a6a5585f8a5e946e760ccba",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:40+00:00",
+  "id": "821f3359ce1a56bb527e-0114-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "title": "睡眠脑电图室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0114-0006",
+      "page": 114,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0114-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "4a53a5952c54da09ede9310cc939b61b49b8c17c8fb1c9c2805daafdc10e4131"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0114.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "05f696a29338aea3281f2eee46befd48f7614fd7d28826819df2c76b5a6fde44"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0113-0005",
+      "page": 113,
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "bbox": [
+        0.198,
+        0.23,
+        0.777,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:睡眠脑电图一般指多导睡眠图，主要用于睡眠和梦境研究以及抑郁症和睡眠呼吸暂停综合征的诊断。多导睡眠图是通过不同部位的生物电或通过不同传感器获得生物讯号，经前置放大，输出为不同的电讯号，记录出不同的图形以供分析。"
+    },
+    {
+      "id": "0113-0003",
+      "page": 113,
+      "unit_id": "a023588d7cfcaa34b5042813",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "46. 睡眠脑电图室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "睡眠脑电图室机电要求表，含弱电接口、照度色温、温湿度等指标，合并单元格需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/796a536404b84f739a812a748caab104",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

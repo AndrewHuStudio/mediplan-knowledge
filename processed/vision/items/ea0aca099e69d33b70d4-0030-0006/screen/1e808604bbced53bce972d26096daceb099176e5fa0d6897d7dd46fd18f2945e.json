@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "1e808604bbced53bce972d26096daceb099176e5fa0d6897d7dd46fd18f2945e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "ea0aca099e69d33b70d4-0030-0006",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "c202235e209fee9634b62d13",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0030-0006",
+      "page": 30,
+      "bbox": [
+        0.097,
+        0.238,
+        0.901,
+        0.868
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0030-0006.png",
+        "dpi": 144,
+        "width": 958,
+        "height": 1062,
+        "sha256": "77076acc1852ace6e86ace1d251ca1782d7a9f87ac0ab611c60efb72789d08ab"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0030.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "3964d300754a45422aa6b588fe4882e74d71b29b295b174b5cd5e2fabb9a4cae"
+      },
+      "captions": [
+        "表H.1 常见传染病潜伏期、隔离期和观察"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0030-0005",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.181,
+        0.205,
+        0.559,
+        0.221
+      ],
+      "origin": "source_transcription",
+      "text": "H.1 常见传染病潜伏期、隔离期和观察见表H.1。"
+    },
+    {
+      "id": "0030-0004",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.355,
+        0.184,
+        0.644,
+        0.2
+      ],
+      "origin": "source_transcription",
+      "text": "常见传染病潜伏期、隔离期和观察期"
+    },
+    {
+      "id": "0030-0003",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.462,
+        0.162,
+        0.537,
+        0.178
+      ],
+      "origin": "source_transcription",
+      "text": "（资料性）"
+    },
+    {
+      "id": "0030-0002",
+      "page": 30,
+      "unit_id": "c202235e209fee9634b62d13",
+      "bbox": [
+        0.464,
+        0.142,
+        0.535,
+        0.157
+      ],
+      "origin": "source_transcription",
+      "text": "附 录 H"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表H.1给出潜伏期、隔离时间与检疫期等关键指标，约束隔离设施运行管理；合并单元格多、数值区间密集，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

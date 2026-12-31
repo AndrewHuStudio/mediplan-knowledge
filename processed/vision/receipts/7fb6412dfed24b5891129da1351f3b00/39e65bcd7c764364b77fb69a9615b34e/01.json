@@ -1,0 +1,21 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T13:43:48.215206+00:00",
+    "elapsed_s": 20.76,
+    "status": null,
+    "ok": false,
+    "failure": "ConnectionError",
+    "response_model": null,
+    "response_id": null,
+    "usage": null,
+    "finish_reason": null,
+    "provider_cost": null,
+    "request": "receipts/7fb6412dfed24b5891129da1351f3b00/39e65bcd7c764364b77fb69a9615b34e",
+    "stage": "enhance",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": null,
+  "prompt_hash": "f3e8cc7c780895ce8084375079c5e6a7a06ea87e82092c48a3d3ae211feb588b",
+  "request_model": "qwen4-max"
+}

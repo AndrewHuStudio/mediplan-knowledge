@@ -1,0 +1,22 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T12:42:09.181526+00:00",
+    "elapsed_s": 83.639,
+    "status": 400,
+    "ok": false,
+    "failure": "http_or_missing_content",
+    "response_model": null,
+    "response_id": null,
+    "usage": null,
+    "finish_reason": null,
+    "provider_cost": null,
+    "request_id": "2026120612421340213071296e93ae3wQy1HsOg",
+    "request": "receipts/f40bf54305f146e78eb903805e34a33c/e8dc2f445f0241ee8eed9c4def277fac",
+    "stage": "enhance",
+    "model": "qwen4-max",
+    "attempt": 2
+  },
+  "response": "{\"error\":{\"message\":\"Output data may contain inappropriate content. For details, see: ip:port (request id: 2026120612421340213071296e93ae3wQy1HsOg)\",\"localized_message\":\"Unknown error\",\"type\":\"data_inspection_failed\",\"param\":\"\",\"code\":\"data_inspection_failed\"}}",
+  "prompt_hash": "8cf3352763b96b54263b2a9f3dc536c557fe5504d33987171fb958f679ae739c",
+  "request_model": "qwen4-max"
+}

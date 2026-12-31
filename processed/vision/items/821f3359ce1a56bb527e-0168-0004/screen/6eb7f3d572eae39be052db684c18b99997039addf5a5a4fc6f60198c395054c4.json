@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "6eb7f3d572eae39be052db684c18b99997039addf5a5a4fc6f60198c395054c4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:19+00:00",
+  "id": "821f3359ce1a56bb527e-0168-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "title": "回旋加速器室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0168-0004",
+      "page": 168,
+      "bbox": [
+        0.221,
+        0.233,
+        0.825,
+        0.364
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0168-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 325,
+        "sha256": "32bce33c4355a7e8967679b065938c25a355afe3120871869f333742973a5e5e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0168.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4ff510dde85bd24d8bc498f1fa0d01a4425cb725a679b56ea54c4e6724fe5001"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0167-0005",
+      "page": 167,
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "bbox": [
+        0.205,
+        0.23,
+        0.799,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:回旋加速器是利用磁场和电场的共同作用使带电粒子作回旋运动，并在运动中被高频电场反复加速的仪器。回旋加速器是产生各种医用正电子放射性同位素药物的装置，该药物作为示踪剂注入人体后，医生即可通过PET/CT灯显像设备观察到患者脑、心，以及全身其他器官、肿瘤组织的生理和病理及代谢情况，达到对疾病的早期监测与预防。本图为非自屏蔽型回旋加速器布置示意。"
+    },
+    {
+      "id": "0167-0003",
+      "page": 167,
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "bbox": [
+        0.151,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "71. 回旋加速器室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "建筑要求表含加速器室与设备间净尺寸、防辐射门窗尺寸及辐射安全约束，合并单元格需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4d2003aa69904905a868929761b3eb19",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

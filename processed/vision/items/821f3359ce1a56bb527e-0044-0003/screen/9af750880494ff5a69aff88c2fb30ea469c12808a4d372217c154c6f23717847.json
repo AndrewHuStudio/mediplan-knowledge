@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "9af750880494ff5a69aff88c2fb30ea469c12808a4d372217c154c6f23717847",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:12+00:00",
+  "id": "821f3359ce1a56bb527e-0044-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "title": "妇科体检诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0044-0003",
+      "page": 44,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0044-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "bc43dbab8251ee24ae5453143f729effdc2439ec5cb31326e12e7aaccb4c8c3b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0044.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2429934b0f49b03b244870a2b5e82ebd8e7f2b1b1228e6c62e49bfddf1745667"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0043-0005",
+      "page": 43,
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:在妇科体检诊室，医生对患者进行妇科内诊检查、取液、刮片等处置，并记录患者情况。室内色调应柔和，以减轻患者紧张感。房间需设置隔帘以保护患者隐私。"
+    },
+    {
+      "id": "0043-0003",
+      "page": 43,
+      "unit_id": "8c5d8cd68ae749ce3d9cfbe7",
+      "bbox": [
+        0.151,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "11. 妇科体检诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "第44页“装备及环境”标识表头，与S13同编码且文字清晰，无额外设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/919d867c594f49b1a5ac1cb4380dd88c",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

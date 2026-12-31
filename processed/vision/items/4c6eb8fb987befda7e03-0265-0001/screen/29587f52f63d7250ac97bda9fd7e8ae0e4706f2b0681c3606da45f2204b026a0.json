@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "29587f52f63d7250ac97bda9fd7e8ae0e4706f2b0681c3606da45f2204b026a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0265-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "title": "癌症患者保健中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0265-0001",
+      "page": 265,
+      "bbox": [
+        0.051,
+        0.125,
+        0.958,
+        0.278
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0265-0001.png",
+        "dpi": 216,
+        "width": 1620,
+        "height": 388,
+        "sha256": "764bcf90866363ce4152db76de1174cfdae334142e9483af5b37ad22cad95db8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0265.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "49c55c9a93b1c5403c4aaee25fa48225a0ce25e4773fc80618fe9c4baf7d3b7b"
+      },
+      "captions": [
+        "东立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0265-0003",
+      "page": 265,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.05,
+        0.707,
+        0.345,
+        0.784
+      ],
+      "origin": "source_transcription",
+      "text": "著名的麦琪中心不同，麦琪中心完全致力于支持和告知患者，而癌症患者保健中心为患者提供一系列关注患者健康的治疗，以支持在大型医院中实施的医疗干预。"
+    },
+    {
+      "id": "0265-0006",
+      "page": 265,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.357,
+        0.707,
+        0.655,
+        0.908
+      ],
+      "origin": "source_transcription",
+      "text": "小房子的大杂烩，陡峭的屋顶覆盖在室内庭院上，但它仍然是体量的一部分。屋顶采用菱形结构，每个体量屋顶轮廓线与整体体量呈45°夹角。假如外立面与建筑轮廓对齐，就会导致立面与屋顶轮廓线脱离；如果不对齐，就会产生影响周边环境的棱镜效应。带有尖顶和急转弯的围护结构抵御了来自外部的不利影响，这表明该中心保护了患者，其内部世界为患者提供了舒适的环境和支持。在平面上，三个伸"
+    },
+    {
+      "id": "0265-0007",
+      "page": 265,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.664,
+        0.707,
+        0.96,
+        0.888
+      ],
+      "origin": "source_transcription",
+      "text": "展的区域形成了建筑的整体结构。建筑师保留了建筑的中心部分，创造了一个作为建筑核心的天井。在这里，立面覆盖着木材，人行道是颜色温暖的砖材质，庭院点缀着木制的街头家具，营造了一种家庭式的氛围。该中心只有3层，规模不大。底层为使用者提供社会支持和启发的空间，在上层提供了用于运动疗法的房间。三层是由陡峭的金字塔形屋顶形成的空间。"
+    },
+    {
+      "id": "0265-0004",
+      "page": 265,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.05,
+        0.789,
+        0.345,
+        0.887
+      ],
+      "origin": "source_transcription",
+      "text": "该中心位于大学医院附近的一个半住宅区，尽管其占地面积没有明显超出邻近建筑的规模，但人们一眼就能认出它来，因为建筑包裹着铝材，与周围的暗红色砖墙形成了鲜明的对比。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "东立面剖切式图纸显示阳台凹口、入口与室外楼梯及人形尺度，可补充立面与庭院开口策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

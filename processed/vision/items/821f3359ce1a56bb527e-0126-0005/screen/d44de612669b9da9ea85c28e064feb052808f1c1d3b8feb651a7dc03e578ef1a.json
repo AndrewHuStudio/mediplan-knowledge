@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "d44de612669b9da9ea85c28e064feb052808f1c1d3b8feb651a7dc03e578ef1a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:55+00:00",
+  "id": "821f3359ce1a56bb527e-0126-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "title": "阴道镜检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0126-0005",
+      "page": 126,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.627
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0126-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 657,
+        "sha256": "a668e825192bb7d8493ac442790ba4d794ca7e1e816eb42079885f4ae6c29d72"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0126.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "cba939f528c0a0ae3ebb5ecc0e5ba13d5232cef2e4916290232e8b479de780ff"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0125-0005",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.204,
+        0.231,
+        0.798,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:阴道镜(colposcope) 是一种妇科临床诊断仪器，是妇科内窥镜之一。适用于各种宫颈疾病及生殖器病变的诊断，也是男女性疾病早期诊断的重要手段。"
+    },
+    {
+      "id": "0125-0003",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "52. 阴道镜检查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "阴道镜检查室装备清单，妇科床、阴道镜、显微镜等规格尺寸与备注齐全，是设备布置依据；合并单元格表需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cf44dcbbaea740d5959386898ea31eab",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

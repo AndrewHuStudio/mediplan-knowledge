@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "39359e4c5e663cd4512963eea76f77138a18ab694736353dc2ff477fd9bb0311",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:12+00:00",
+  "id": "4c6eb8fb987befda7e03-0235-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f052776cba7b5b5334af7551",
+      "title": "盖伊癌症研究中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0235-0001",
+      "page": 235,
+      "bbox": [
+        0.054,
+        0.077,
+        0.559,
+        0.329
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0235-0001.png",
+        "dpi": 216,
+        "width": 903,
+        "height": 637,
+        "sha256": "ae11f1c561639ef6f0cf44d6a7e8ce34182532a16fa6eff54873d74ec27ef21c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0235.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c1132f5d514bb56968b333217561371906000166482cc1b7e24e038c9e4e7232"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0235-0004",
+      "page": 235,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.055,
+        0.716,
+        0.353,
+        0.856
+      ],
+      "origin": "source_transcription",
+      "text": "之间。该大楼主要由四个两层或三层的医疗组团构成，其中包含了一个入口集群、一个放射治疗科室（欧洲第一个位于地面上的此类科室）、一个门诊集群和一个化疗科室。塔楼的北侧集中了科学研究区和治疗区，重点是研究临床程序和技术；南侧保留用于具有社会性和互动性的治疗区。"
+    },
+    {
+      "id": "0235-0007",
+      "page": 235,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.362,
+        0.716,
+        0.66,
+        0.938
+      ],
+      "origin": "source_transcription",
+      "text": "团”（Welcome Village）的患者和访客可享用这里提供的教育和免费治疗活动，或者前往其他三个代表癌症患者治疗阶段的医疗组团:放射治疗、门诊和化疗。每个组团包含2\\~3层楼，门诊部设有成像诊断设施和小型医疗程序，以尽量减少患者的出行。离开电梯后，患者进入一个带有外部种植阳台的广场。每个组团都设有这种小型广场，旨在促进患者和护理者、研究人员和临床医生之间的互动。这些都被设计成一种家庭风格，缓解了各个部门之间不可避免的医疗氛"
+    },
+    {
+      "id": "0235-0008",
+      "page": 235,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.669,
+        0.716,
+        0.967,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "围。这座建筑还包含了五个世界级艺术家的作品:丹尼尔·西尔弗（Daniel Silver）、吉塔·格什温特纳（Gitta Gschwendtner）、安吉拉·布洛克（Angela Bulloch）、卡雷尔·马滕斯和玛丽尔·诺伊德克（Karel Martens and Mariele Neudecker）。设计师伊凡·哈伯（Ivan Harbour）认为改善人们的生活是建筑师的责任，而建筑则是一个有效的工具。因此，在人性化的建筑中提供以病人为中心的护理服务是主要目标之一。"
+    },
+    {
+      "id": "0235-0005",
+      "page": 235,
+      "unit_id": "f052776cba7b5b5334af7551",
+      "bbox": [
+        0.056,
+        0.861,
+        0.352,
+        0.939
+      ],
+      "origin": "source_transcription",
+      "text": "大楼的入口是一个双层高的玻璃大厅，充当了城市外部和城市内部氛围之间的过渡区。它被设计为医学院的新门户，可容纳不同的使用者和路人。到达“迎宾组"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面（含场地环境），显示入口集群与城市界面关系，房间标注需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/4ca9e6b5c3404a0c9d4a113e78556588",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

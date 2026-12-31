@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "4f648fb51123fec7183524d70a2a10ba7723368454af6d3c35afc14eb4d73a69",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0200-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0200-0001",
+      "page": 200,
+      "bbox": [
+        0.041,
+        0.065,
+        0.364,
+        0.382
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0200-0001.png",
+        "dpi": 216,
+        "width": 578,
+        "height": 801,
+        "sha256": "6c8e201b40cda78714e05465428e079427946bd58247e28e94be1bc432eefb4a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0200.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "5e6db07d3872052468aff0d020d00ba12fda9cb95010974d96a16aa1eded765d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0200-0004",
+      "page": 200,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.039,
+        0.702,
+        0.337,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "走廊连接着建筑群，走在玻璃走廊可以看到小镇独特的景观。地下室为后勤和技术部门，一、二层集中布置医院的公共功能，三层是医技部，四层主要为技术功能用房，五\\~七层为门诊部。在病房中可以一览城市风貌和自然景观。绿色庭院为患者和工作人员提供可欣赏景观、亲近自然的理想环境，这些绿色空间是患者走向外部世界的第一步。景观设计师意识到大自然对情感、心理和物"
+    },
+    {
+      "id": "0200-0005",
+      "page": 200,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.346,
+        0.702,
+        0.643,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "理的重要影响，根据医院使用者的范围和需求，提供三个阶段户外体验。中心一楼25%的空间充满绿色植物，增强了自然体验。室外公共空间模糊了建筑与外部环境的界限，激发起对空间更积极的使用；它通过艺术品和当地的植物物种而增强，并与尼德尔瓦河（Nidelva River）的自然保护区相连。另一方面，圣奥拉夫的公共空间逐渐与特隆赫姆的历史部分融合，由宏伟的尼达罗斯大教"
+    },
+    {
+      "id": "0200-0006",
+      "page": 200,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.654,
+        0.703,
+        0.949,
+        0.739
+      ],
+      "origin": "source_transcription",
+      "text": "堂（Nidaros Cathedral）及其充满活力的日常生活主导。"
+    },
+    {
+      "id": "0200-0007",
+      "page": 200,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.832,
+        0.765,
+        0.948,
+        0.78
+      ],
+      "origin": "source_transcription",
+      "text": "朱塞佩·拉坎纳"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "玻璃连接走廊实景直接说明正文所述“走廊连接建筑群”的医疗街策略，可读取采光顶木构折板、扶手与两侧界面做法，值得选择性增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

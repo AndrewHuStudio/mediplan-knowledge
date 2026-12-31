@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "998ab444e7e45362efc1b19bf1faee16fdcc46455b498345cf9995581cc6ebcf",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:00+00:00",
+  "id": "821f3359ce1a56bb527e-0133-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e83b9ba1a573e82b845abb02",
+      "title": "ADL 训练区",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0133-0004",
+      "page": 133,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0133-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "5b6ec00a6a25bda223d98948e644f1d07ffef3cad67522c9579e91f672b59cb4"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0133.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6833571e7bbc229b10856bd68d3681546822cba2ac1ac76f03c987d70803ead6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0133-0005",
+      "page": 133,
+      "unit_id": "e83b9ba1a573e82b845abb02",
+      "bbox": [
+        0.205,
+        0.231,
+        0.81,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:ADL训练即日常生活活动能力训练，是恢复病前生活自理的一种康复治疗方式。包括厨房操作、饮水进食动作、器具使用、更衣动作、移动动作、步行动作、个人卫生动作和入浴动作、排泄动作等。需根据患者年龄、体质、疾病的不同阶段、动作损害情况及康复进展情况选择适宜的训练方式。"
+    },
+    {
+      "id": "0133-0003",
+      "page": 133,
+      "unit_id": "e83b9ba1a573e82b845abb02",
+      "bbox": [
+        0.15,
+        0.123,
+        0.275,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "56.ADL 训练区"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅空间类别与房间编码表头，无尺寸、家具或工艺信息，设计参考价值低。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/8dfedc6d565f48eabd9e5c93831935e2",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

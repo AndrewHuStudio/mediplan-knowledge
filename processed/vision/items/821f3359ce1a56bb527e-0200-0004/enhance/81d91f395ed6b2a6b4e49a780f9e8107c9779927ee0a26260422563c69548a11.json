@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "signature": "81d91f395ed6b2a6b4e49a780f9e8107c9779927ee0a26260422563c69548a11",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:23:21+00:00",
+  "id": "821f3359ce1a56bb527e-0200-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "title": "医生休息室（沙发）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0200-0004",
+      "page": 200,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0200-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "268f9329821fc255e2e8c5c87d5a590f6d0878bc953021078e42df1c2189cb4f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0200.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "36de01063499ad42ad7fddcd90fba7b8124e0f35e65e473eb6cb654c3dd674bc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0199-0005",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.785,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:手术室的医生休息室，专供医生在每台手术间隙休息。可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量，并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。"
+    },
+    {
+      "id": "0199-0003",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "86. 医生休息室（沙发）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "8b6f864743c6c39955de540b5c0c6eefd0a1e62e1b6a39f609f59e29bef04fa7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/80eaa87dca55474c87c7cbfee942b173",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "医生休息室（沙发）建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "规定手术部医生休息室（沙发型）的净尺寸、面积、高度及装修、门窗、安全私密等建筑要求，作为功能房间详图的建筑设计指标依据。",
+    "applicability": "适用于手术区（手术部）内供医生在每台手术间隙休息使用的医生休息室（沙发型）；房间可设在手术区，需严格控制污染并经过消毒。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_id": "c1",
+          "label": "建筑要求",
+          "level": 1,
+          "parent": null,
+          "role": "行标题（要求类别）"
+        },
+        {
+          "col_id": "c2",
+          "label": "规格",
+          "level": 1,
+          "parent": null,
+          "role": "指标内容"
+        }
+      ],
+      "merged_cells": [
+        {
+          "cell": "建筑要求=净尺寸",
+          "span_rows": 2,
+          "description": "“净尺寸”行标题合并对应两条规格：开间×进深；面积、高度"
+        },
+        {
+          "cell": "建筑要求=装修",
+          "span_rows": 2,
+          "description": "“装修”行标题合并对应两条规格：墙地面材料要求；顶棚材料要求"
+        }
+      ],
+      "simple_grid": false
+    },
+    "rows": [
+      {
+        "row_id": "r1",
+        "建筑要求": "净尺寸",
+        "规格": [
+          {
+            "sub_row": "r1-1",
+            "item": "开间×进深",
+            "raw_value": "开间×进深:2700×4100",
+            "value": "2700×4100",
+            "unit": "mm（表中未标注单位，按建筑制图惯例推断）",
+            "condition": null
+          },
+          {
+            "sub_row": "r1-2",
+            "item": "面积、高度",
+            "raw_value": "面积:11 m²，高度:不小于2.6 m",
+            "value": {
+              "面积": "11",
+              "高度": "不小于2.6"
+            },
+            "unit": {
+              "面积": "m²",
+              "高度": "m"
+            },
+            "condition": "高度为下限值（不小于）"
+          }
+        ]
+      },
+      {
+        "row_id": "r2",
+        "建筑要求": "装修",
+        "规格": [
+          {
+            "sub_row": "r2-1",
+            "item": "墙地面材料",
+            "raw_value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "condition": "强制性措辞“应”"
+          },
+          {
+            "sub_row": "r2-2",
+            "item": "顶棚",
+            "raw_value": "顶棚应采用吸声材料",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "condition": "强制性措辞“应”"
+          }
+        ]
+      },
+      {
+        "row_id": "r3",
+        "建筑要求": "门窗",
+        "规格": [
+          {
+            "sub_row": "r3-1",
+            "item": null,
+            "raw_value": "—",
+            "value": null,
+            "unit": null,
+            "condition": "原表以破折号“—”表示无特殊要求/未规定"
+          }
+        ]
+      },
+      {
+        "row_id": "r4",
+        "建筑要求": "安全私密",
+        "规格": [
+          {
+            "sub_row": "r4-1",
+            "item": null,
+            "raw_value": "—",
+            "value": null,
+            "unit": null,
+            "condition": "原表以破折号“—”表示无特殊要求/未规定"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm",
+        "status": "表中未标出单位，按建筑净尺寸标注惯例推断"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "status": "表内明确标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "status": "表内明确标注"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整单表，未见续表标签"
+    },
+    "design_knowledge": [
+      "医生休息室（沙发型）净开间×进深为2700×4100，净面积11 m²，净高度不小于2.6 m。",
+      "装修要求：墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料，以满足手术区清洁控制与休息安静需求。",
+      "门窗、安全私密两项在原表中以“—”表示，未提出专门指标。",
+      "该房间属手术区配套休息空间，可设在手术区，需严格控制污染、房间需经过消毒；医生只需脱掉最外层外科消毒衣即可进入。",
+      "室内配置咖啡机、饮水机及饮料、点心、汉堡等补充能量食品，并设质地柔软舒适的沙发供医生短时休息调整。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深2700×4100的单位应为mm，换算净面积约11.07 m²，与表中标注的11 m²取整一致。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的目的是降低噪声、保证手术间隙休息质量，与房间“稍作休息和调整”的使用定位相符。",
+        "evidence_ids": [
+          "0200-0004",
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”填“—”推断为本图册未对该房间提出附加专项要求，而非允许不设门窗。",
+        "evidence_ids": [
+          "0200-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2700×4100”单元格未标注长度单位，mm为惯例推断，原表未明示。",
+        "cell": "建筑要求=净尺寸 / 规格=开间×进深",
+        "evidence_ids": [
+          "0200-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”行的“—”含义（无要求或不适用）无法从表内确认。",
+        "cell": "建筑要求=门窗、安全私密",
+        "evidence_ids": [
+          "0200-0004"
+        ]
+      },
+      {
+        "statement": "本表格图像未见表号与表题，表名依据同单元正文标题“86. 医生休息室（沙发）”确定。",
+        "evidence_ids": [
+          "0199-0003",
+          "0200-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一条规格原文为“开间×进深:2700×4100”，无单位标注。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二条规格原文为“面积:11 m²，高度:不小于2.6 m”，面积单位m²、高度单位m，高度为下限。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行第一条规格原文为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”行第二条规格原文为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.35,
+          0.816,
+          0.36
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”两个行标题各纵向合并对应两条规格子行，表格非简单网格。",
+        "evidence_ids": [
+          "0200-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.32,
+          0.345
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "手术室的医生休息室专供医生在每台手术间隙休息；可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      },
+      {
+        "statement": "房间内设有质地柔软舒适的沙发，可以让医生稍作休息和调整。",
+        "evidence_ids": [
+          "0199-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“医生休息室（沙发）”（条目86，第200页）的建筑要求与规格表，两列结构（建筑要求／规格），其中“净尺寸”“装修”为合并行标题。净尺寸：开间×进深2700×4100（单位未标注，推断为mm），面积11 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗与安全私密两项均为“—”，未提出专项指标（其确切含义不确定）。配套正文说明该房间专供医生在每台手术间隙休息，可设在手术区但需严格控制污染、房间需经过消毒，医生脱去最外层外科消毒衣即可进入；室内配咖啡机、饮水机及饮料点心汉堡等补充能量，并设柔软舒适沙发。推断：2700×4100 mm换算约11.07 m²，与表面11 m²取整吻合；顶棚吸声做法服务于休息降噪需求。该表可作为手术部医生休息空间面积、净高与清洁装修选材的设计检索依据。"
+  }
+}

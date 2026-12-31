@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "signature": "0ccfe8435854ea2260a950cc3548299f5f27fe478c5fdafabe57cc396da43a2a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:10:45+00:00",
+  "id": "821f3359ce1a56bb527e-0132-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "6be49f7251e9cf014acd15ed",
+      "title": "肿瘤热疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0132-0006",
+      "page": 132,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0132-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "2b0fb70615e1e9725dbb801c41e12667ef163ec5afb8e7a52ba1b013e92c345b"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0132.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "205c546dd7903c51da108919cb4c4ac2f81bcb443d6f28349f455ab3b571fbd4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0131-0005",
+      "page": 131,
+      "unit_id": "6be49f7251e9cf014acd15ed",
+      "bbox": [
+        0.205,
+        0.231,
+        0.777,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:热疗室是使用肿瘤热疗仪采用加热方法治疗肿瘤的功能房间。采用射频、超声、微波、激光或者红外线等物理手段进行加热杀死肿瘤细胞，是手术、放疗、化疗和生物治疗外治疗肿瘤的方法。"
+    },
+    {
+      "id": "0131-0003",
+      "page": 131,
+      "unit_id": "6be49f7251e9cf014acd15ed",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "55. 肿瘤热疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "862d20fbe5d6681e2a8c5cedb559d1cdc2ef18cf85127febad2c511f8cc9819f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/89eec7066bbb4889a6651850ce18e626",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以分类清单形式列出肿瘤热疗室所需的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，含数量、规格与备注，供房间机电设计与设备预留参考。",
+    "applicability": {
+      "room": "肿瘤热疗室",
+      "scope": "catalog",
+      "conditions": "适用于以肿瘤热疗仪（射频、超声、微波、激光或红外线等加热手段）开展肿瘤热疗的功能房间；表内指标为该房间机电配置要求，未在图面标注适用等级或医院类别限定。",
+      "evidence_ids": [
+        "0132-0006",
+        "0131-0005",
+        "0131-0003"
+      ]
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "key": "机电要求",
+          "label": "机电要求",
+          "colspan": 2,
+          "sub_columns": [
+            {
+              "key": "category",
+              "label": "（大类，无独立表头，纵向合并单元格）"
+            },
+            {
+              "key": "item",
+              "label": "（机电项目，无独立表头）"
+            }
+          ]
+        },
+        {
+          "key": "quantity",
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "key": "spec",
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "key": "remark",
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "notes": "表头“机电要求”横跨左侧两列（大类列与项目列）；左侧大类列按医疗气体、弱电、强电、给排水、暖通纵向合并。"
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": "",
+        "row_span_category": 3
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": "",
+        "row_span_category": 4
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": "",
+        "merged_cells": "规格与备注合并为一格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "12",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "row_span_category": 3
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "row_span_category": 2
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": ""
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": "",
+        "merged_cells": "数量与规格合并为一格，值 30～60",
+        "row_span_category": 3
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风，排风量大于新风量",
+        "merged_cells": "数量与规格合并为一格"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足规定要求",
+        "remark": "",
+        "merged_cells": "数量与规格合并为一格（是否含备注列无法确认）"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx",
+        "value": "300"
+      },
+      {
+        "item": "色温",
+        "unit": "K",
+        "value": "3300～5300"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（Ra）",
+        "value": "不低于80"
+      },
+      {
+        "item": "电插座电压",
+        "unit": "V",
+        "value": "220"
+      },
+      {
+        "item": "电插座频率",
+        "unit": "Hz",
+        "value": "50"
+      },
+      {
+        "item": "湿度",
+        "unit": "%",
+        "value": "30～60"
+      },
+      {
+        "item": "温度",
+        "unit": "℃",
+        "value": "冬季20～24；夏季23～26"
+      },
+      {
+        "item": "数量",
+        "unit": "未标注（接口/插座/上下水按处或个计）",
+        "value": "3、1、12、1"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "notes": "图面未见“续表”标签或表编号，无法判断是否为跨页表格的一部分。"
+    },
+    "design_knowledge": [
+      "肿瘤热疗室的医疗气体（氧气O、负压V、正压A）数量与规格均为“—”，即本表未提出医疗气体终端配置要求。",
+      "弱电配置：网络接口3个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）；电视接口、呼叫接口为“—”。",
+      "强电配置：照明照度300 lx，色温3300～5300 K，显色指数不低于80；电插座12个，220 V、50 Hz，备注“五孔”；接地为“—”。",
+      "给排水配置：上下水1处，规格“安装混水器”，备注“洗手盆”；地漏为“—”。",
+      "暖通配置：湿度30～60%；温度冬季20～24 ℃、夏季23～26 ℃；备注要求“机械排风，排风量大于新风量”；净化项要求“新风量满足规定要求”。",
+      "表中“—”表示该项未给出数量或规格，空白备注表示无补充说明，不应据此补全数据。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“肿瘤热疗室”的机电要求表，表题与编号未在图面出现，房间归属依据同单元正文标题“55. 肿瘤热疗室”及热疗室说明确定。",
+        "evidence_ids": [
+          "0132-0006",
+          "0131-0003",
+          "0131-0005"
+        ],
+        "basis": "表格所在页面与正文同属肿瘤热疗室单元"
+      },
+      {
+        "statement": "“机械排风，排风量大于新风量”意味着房间维持相对负压，气流由外部流向室内，可推断用于控制设备散热与室内气味/热量外溢；图面未标注压力梯度数值或气流箭头。",
+        "evidence_ids": [
+          "0132-0006"
+        ],
+        "basis": "暖通行备注文字"
+      },
+      {
+        "statement": "设置12个五孔插座且不需医疗气体，可推断该房间以电驱动热疗设备为主、非麻醉或抢救类治疗空间，用电点位需求较高。",
+        "evidence_ids": [
+          "0132-0006",
+          "0131-0005"
+        ],
+        "basis": "强电行数量与医疗气体行“—”，结合正文对热疗仪加热原理的说明"
+      },
+      {
+        "statement": "“净化：新风量满足规定要求”未给出净化等级，可推断该房间按一般空调通风房间控制，具体新风量需依现行相关规范取值。",
+        "evidence_ids": [
+          "0132-0006"
+        ],
+        "basis": "暖通净化行原文仅为定性要求"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”括号内字符为字母O还是数字0无法确认，按图面转录为“O”。",
+        "cell": "医疗气体/氧气 项目名",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "“净化”行合并范围无法确认：文字“新风量满足规定要求”居中于数量+规格区域，是否同时合并备注列不能判定。",
+        "cell": "暖通/净化 数量-规格-备注",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "“照明”行规格文字延伸至备注列范围，判断为规格与备注合并，但分隔线是否存在于原图不清晰。",
+        "cell": "强电/照明 规格-备注",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "表格名称与编号在图面缺失，无法确认原书表号。",
+        "cell": "表题区域",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "“—”的确切含义（不需要设置 / 由工程确定 / 未作规定）表中未说明。",
+        "cell": "多处数量与规格“—”",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "湿度、温度行的数值是否同时约束数量列不存在，数量列被合并，故无独立数量值。",
+        "cell": "暖通/湿度、温度 数量列",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”“数量”“规格”“备注”，其中“机电要求”横跨左侧大类列与项目列两列。",
+        "region": "表头行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "左侧大类列纵向合并为5组：医疗气体（3行）、弱电（4行）、强电（3行）、给排水（2行）、暖通（3行），共15个项目行。",
+        "region": "表格最左列",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体组：氧气(O)、负压(V)、正压(A)三行的数量与规格均为“—”，备注列空白。",
+        "region": "第1—3数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "弱电组：网络接口 数量3、规格RJ45；电话接口 数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "region": "第4—7数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "强电组照明行：数量“—”，规格文字为“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，该文字横跨规格与备注列区域。",
+        "region": "第8数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "强电组电插座行：数量12，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格为“—”。",
+        "region": "第9—10数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "给排水组：上下水 数量1、规格“安装混水器”、备注“洗手盆”；地漏 数量与规格为“—”。",
+        "region": "第11—12数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "暖通组湿度行项目名为“湿度/%”，数量与规格合并格内数值为“30～60”，备注空白。",
+        "region": "第13数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "暖通组温度行项目名为“温度/℃”，合并格内为“冬季:20～24；夏季:23～26”，备注为“机械排风，排风量大于新风量”。",
+        "region": "第14数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "暖通组净化行合并格内文字为“新风量满足规定要求”，未标注净化等级或换气次数。",
+        "region": "第15数据行",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      },
+      {
+        "statement": "图面未出现表格编号、表题、表注或“续表”标签。",
+        "region": "整幅表格区域",
+        "evidence_ids": [
+          "0132-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:热疗室是使用肿瘤热疗仪采用加热方法治疗肿瘤的功能房间。采用射频、超声、微波、激光或者红外线等物理手段进行加热杀死肿瘤细胞，是手术、放疗、化疗和生物治疗外治疗肿瘤的方法。",
+        "evidence_ids": [
+          "0131-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为肿瘤热疗室的机电要求清单表（表题与编号未在图面出现，房间归属由同单元正文标题“55. 肿瘤热疗室”及热疗室说明推断）。表头为机电要求（含大类列与项目列）、数量、规格、备注，左侧按医疗气体、弱电、强电、给排水、暖通五类纵向合并。原始数据为：医疗气体氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电网络接口3个RJ45、电话接口1个RJ11（备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座12个220 V/50 Hz、备注“五孔”，接地为“—”；给排水上下水1处、规格“安装混水器”、备注“洗手盆”，地漏为“—”；暖通湿度30～60%，温度冬季20～24 ℃、夏季23～26 ℃，备注“机械排风，排风量大于新风量”，净化项为“新风量满足规定要求”。正文说明热疗室使用肿瘤热疗仪，通过射频、超声、微波、激光或红外线等物理加热手段杀灭肿瘤细胞，属手术、放疗、化疗和生物治疗之外的治疗方法。推断内容：排风量大于新风量意味着房间相对负压以控制热量与气味外溢；不设医疗气体终端且插座数量多，反映其为电驱动设备主导的治疗房间；净化仅作定性新风要求，具体数值需依现行规范确定。表中“—”与空白备注的确切含义、净化行合并范围及氧气括号字符（O/0）无法确认。"
+  }
+}

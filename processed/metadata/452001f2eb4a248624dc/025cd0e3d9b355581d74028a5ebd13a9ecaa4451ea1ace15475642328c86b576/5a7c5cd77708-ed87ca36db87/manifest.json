@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "status": "processed",
+  "built_at": "2026-12-06T09:08:59+00:00",
+  "build_signature": "5a7c5cd77708affb737b6b95ad49f478211f6859f442b4f06bd4a3fb0bf71095",
+  "source": {
+    "document_id": "452001f2eb4a248624dc",
+    "relative_path": "guidelines/建筑与市政工程无障碍通用规范.pdf",
+    "sha256": "025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576",
+    "pages": 20,
+    "size": 2916281,
+    "profile": "clause",
+    "tier": "standard",
+    "pdf_metadata": {
+      "format": "PDF 1.5",
+      "title": "<333831383320BDA8D6FED3EBCAD0D5FEB9A4B3CCCEDED5CFB0ADCDA8D3C3B9E6B7B6392E3238B2F0B7D6B0E62E706466>",
+      "author": "Administrator",
+      "subject": "",
+      "keywords": "",
+      "creator": "PScript5.dll Version 5.2.2",
+      "producer": "Acrobat Distiller 9.0.0 (Windows)",
+      "creationDate": "D:20210929101615+08'00'",
+      "modDate": "D:20261206150210+08'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "edition": {
+    "label": null,
+    "effective_from": null,
+    "status": "source_identity_only",
+    "revision_notice": null,
+    "primary_source": null,
+    "body_pages": null,
+    "commentary_pages": null,
+    "native_evidence": {
+      "1": "",
+      "2": "",
+      "3": ""
+    },
+    "reported_identifiers": {}
+  },
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "backends": {
+    "small_model": "onnx",
+    "vlm": "llama-cpp",
+    "weights": "local"
+  },
+  "evidence_renderer": {
+    "name": "PyMuPDF",
+    "version": "2.1"
+  },
+  "source_snapshot": "metadata/cache/sources/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/source.pdf",
+  "products": {
+    "chunks": "chunks/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/units.jsonl",
+    "tables": "tables/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/tables.jsonl",
+    "markdown": "markdown/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/mineru.md",
+    "page_evidence": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/pages.jsonl",
+    "quality": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/quality.json",
+    "assets": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/5a7c5cd77708-ed87ca36db87/assets.json"
+  },
+  "quality": {
+    "passed": true,
+    "pages_expected": 20,
+    "pages_parsed": 20,
+    "pages_with_evidence": 20,
+    "pages_with_blocks": 20,
+    "blocks": 254,
+    "units_by_kind": {
+      "page_context": 20,
+      "clause": 108
+    },
+    "visual_blocks": {},
+    "room_codes_from_index": 0,
+    "visually_reviewed_recoveries": [],
+    "review_counts": {},
+    "blocking": []
+  }
+}

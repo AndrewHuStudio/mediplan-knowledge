@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "signature": "4154a1e9b09126493f7a60e9f70c9c76a6bb0812565b4adff75feb21dd66e941",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:58:11+00:00",
+  "id": "4de68d24a8376caebcfb-0112-0012",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0112-0012",
+      "page": 112,
+      "bbox": [
+        0.166,
+        0.818,
+        0.865,
+        0.879
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0112-0012.png",
+        "dpi": 144,
+        "width": 833,
+        "height": 104,
+        "sha256": "98b9a3d6178ddf6999f2db1fa7f4059af9292622f56d3da02fc4850fbd29729a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0112.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "172c7fcc2f87850f3b7c8412f89b1a5ac670fe308839d6cc0fa1e979d759bba4"
+      },
+      "captions": [
+        "表 1D 放射科分项检查占比"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0113-0002",
+      "page": 113,
+      "bbox": [
+        0.141,
+        0.141,
+        0.842,
+        0.286
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0113-0002.png",
+        "dpi": 144,
+        "width": 836,
+        "height": 245,
+        "sha256": "5ed541e1338c144604fe5fcca2b1824ef68b0d7ef10d552a9f53e1efe2372159"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0113.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "7db6407f04259692d5d7144deef6a62fa43421b6bde0b6a3b0e170c23bef38b0"
+      },
+      "captions": [
+        "续表1D"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0112-0011",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.826,
+        0.764,
+        0.863,
+        0.782
+      ],
+      "origin": "source_transcription",
+      "text": "(4)"
+    },
+    {
+      "id": "0112-0010",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.195,
+        0.736,
+        0.836,
+        0.758
+      ],
+      "origin": "source_transcription",
+      "text": "单项设备机房间数=单项设备日检患者量/单机日均检查量"
+    },
+    {
+      "id": "0112-0009",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.826,
+        0.71,
+        0.862,
+        0.728
+      ],
+      "origin": "source_transcription",
+      "text": "(3)"
+    },
+    {
+      "id": "0112-0007",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.213,
+        0.627,
+        0.532,
+        0.648
+      ],
+      "origin": "source_transcription",
+      "text": "无统计数据时可按下式测算:"
+    },
+    {
+      "id": "0113-0003",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.189,
+        0.293,
+        0.519,
+        0.313
+      ],
+      "origin": "source_transcription",
+      "text": "(4)超声科诊疗量参数参考值。"
+    },
+    {
+      "id": "0113-0004",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.187,
+        0.319,
+        0.506,
+        0.339
+      ],
+      "origin": "source_transcription",
+      "text": "有统计数据时可按下式测算:"
+    },
+    {
+      "id": "0113-0006",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.132,
+        0.422,
+        0.848,
+        0.469
+      ],
+      "origin": "source_transcription",
+      "text": "新设计超声室间数=(日门诊量+床位数)×23%/单机日均检查量\n(6)"
+    },
+    {
+      "id": "0113-0007",
+      "page": 113,
+      "unit_id": "108714b15ee2373fc3c9f26d",
+      "bbox": [
+        0.803,
+        0.45,
+        0.84,
+        0.469
+      ],
+      "origin": "source_transcription",
+      "text": "(6)"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": true,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 单项设备 | 分项设备占比 | 单机日均检查量(例/d) |\n| --- | --- | --- |\n| DR | 50% | 60 |",
+    "linked_pages": 2
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表1D的分项设备占比与单机日均检查量直接用于计算机房数量，属放射科工艺配置约束；跨页且转录仅DR一行，需复核CT/MRI/胃肠等续表数值与单位。",
+  "model": "qwen4-max",
+  "receipt": "receipts/2ac1b58a33c14cbea8e57faad5df4d0f/2621e58fbce84c329ca06603083c0fc8",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

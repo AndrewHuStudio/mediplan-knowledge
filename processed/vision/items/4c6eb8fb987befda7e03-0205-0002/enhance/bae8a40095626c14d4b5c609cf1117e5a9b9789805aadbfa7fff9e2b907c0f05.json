@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "signature": "bae8a40095626c14d4b5c609cf1117e5a9b9789805aadbfa7fff9e2b907c0f05",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:42:34+00:00",
+  "id": "4c6eb8fb987befda7e03-0205-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0205-0002",
+      "page": 205,
+      "bbox": [
+        0.125,
+        0.537,
+        0.887,
+        0.896
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0205-0002.png",
+        "dpi": 216,
+        "width": 1362,
+        "height": 907,
+        "sha256": "5b739eb6ac70dffc5f60de88525dbeb08d56bb9716c681d2a9bba63c66070097"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0205.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1a707633f784569058917b8fea2b669ee9c970787623d60ef77fa3b70cac476d"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f9a336bfa018aa82f36ebbf3c62a0722067bc94d62118151d63d42afec448cf9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/84b0147b556045dcb21b4fb911c78963",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

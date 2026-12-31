@@ -1,0 +1,3239 @@
+{
+  "passed": true,
+  "pages_expected": 234,
+  "pages_parsed": 234,
+  "pages_with_evidence": 234,
+  "pages_with_blocks": 233,
+  "blocks": 1724,
+  "units_by_kind": {
+    "page_context": 28,
+    "room": 100
+  },
+  "visual_blocks": {
+    "image": 107,
+    "table": 533
+  },
+  "room_codes_from_index": 100,
+  "visually_reviewed_recoveries": [],
+  "review_counts": {
+    "drawing_labels_unverified": 107,
+    "architectural_table_values_unverified": 533,
+    "empty_parse_check_source": 1,
+    "room_code_unverified_or_conflicting": 1
+  },
+  "blocking": [],
+  "review_items": [
+    {
+      "page": 1,
+      "block": "0001-0002",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 3,
+      "block": "0003-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 10,
+      "block": "0010-0013",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 11,
+      "block": "0011-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 11,
+      "block": "0011-0011",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 14,
+      "block": "0014-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 15,
+      "block": "0015-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 16,
+      "block": "0016-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 17,
+      "block": "0017-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 23,
+      "block": "0023-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 23,
+      "block": "0023-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 24,
+      "block": "0024-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 24,
+      "block": "0024-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 24,
+      "block": "0024-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 24,
+      "block": "0024-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 25,
+      "block": "0025-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 25,
+      "block": "0025-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 26,
+      "block": "0026-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 26,
+      "block": "0026-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 26,
+      "block": "0026-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 26,
+      "block": "0026-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 27,
+      "block": "0027-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 27,
+      "block": "0027-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 28,
+      "block": "0028-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 28,
+      "block": "0028-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 28,
+      "block": "0028-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 28,
+      "block": "0028-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 29,
+      "block": "0029-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 29,
+      "block": "0029-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 30,
+      "block": "0030-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 30,
+      "block": "0030-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 30,
+      "block": "0030-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 30,
+      "block": "0030-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 31,
+      "block": "0031-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 31,
+      "block": "0031-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 32,
+      "block": "0032-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 32,
+      "block": "0032-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 32,
+      "block": "0032-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 32,
+      "block": "0032-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 33,
+      "block": "0033-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 33,
+      "block": "0033-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 34,
+      "block": "0034-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 34,
+      "block": "0034-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 34,
+      "block": "0034-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 34,
+      "block": "0034-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 35,
+      "block": "0035-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 35,
+      "block": "0035-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 36,
+      "block": "0036-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 36,
+      "block": "0036-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 36,
+      "block": "0036-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 36,
+      "block": "0036-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 37,
+      "block": "0037-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 37,
+      "block": "0037-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 38,
+      "block": "0038-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 38,
+      "block": "0038-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 38,
+      "block": "0038-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 38,
+      "block": "0038-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 39,
+      "block": "0039-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 39,
+      "block": "0039-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 40,
+      "block": "0040-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 40,
+      "block": "0040-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 40,
+      "block": "0040-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 40,
+      "block": "0040-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 41,
+      "block": "0041-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 41,
+      "block": "0041-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 42,
+      "block": "0042-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 42,
+      "block": "0042-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 42,
+      "block": "0042-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 42,
+      "block": "0042-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 43,
+      "block": "0043-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 43,
+      "block": "0043-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 44,
+      "block": "0044-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 44,
+      "block": "0044-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 44,
+      "block": "0044-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 44,
+      "block": "0044-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 45,
+      "block": "0045-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 45,
+      "block": "0045-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 46,
+      "block": "0046-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 46,
+      "block": "0046-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 46,
+      "block": "0046-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 46,
+      "block": "0046-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 47,
+      "block": "0047-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 47,
+      "block": "0047-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 48,
+      "block": "0048-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 48,
+      "block": "0048-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 48,
+      "block": "0048-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 48,
+      "block": "0048-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 49,
+      "block": "0049-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 49,
+      "block": "0049-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 50,
+      "block": "0050-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 50,
+      "block": "0050-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 50,
+      "block": "0050-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 50,
+      "block": "0050-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 51,
+      "block": "0051-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 51,
+      "block": "0051-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 52,
+      "block": "0052-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 52,
+      "block": "0052-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 52,
+      "block": "0052-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 52,
+      "block": "0052-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 53,
+      "block": "0053-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 53,
+      "block": "0053-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 54,
+      "block": "0054-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 54,
+      "block": "0054-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 54,
+      "block": "0054-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 54,
+      "block": "0054-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 55,
+      "block": "0055-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 55,
+      "block": "0055-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 56,
+      "block": "0056-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 56,
+      "block": "0056-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 56,
+      "block": "0056-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 56,
+      "block": "0056-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 57,
+      "block": "0057-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 57,
+      "block": "0057-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 58,
+      "block": "0058-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 58,
+      "block": "0058-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 58,
+      "block": "0058-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 58,
+      "block": "0058-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 59,
+      "block": "0059-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 59,
+      "block": "0059-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 60,
+      "block": "0060-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 60,
+      "block": "0060-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 60,
+      "block": "0060-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 60,
+      "block": "0060-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 61,
+      "block": "0061-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 61,
+      "block": "0061-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 62,
+      "block": "0062-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 62,
+      "block": "0062-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 62,
+      "block": "0062-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 62,
+      "block": "0062-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 63,
+      "block": "0063-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 63,
+      "block": "0063-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 64,
+      "block": "0064-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 64,
+      "block": "0064-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 64,
+      "block": "0064-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 64,
+      "block": "0064-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 65,
+      "block": "0065-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 65,
+      "block": "0065-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 66,
+      "block": "0066-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 66,
+      "block": "0066-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 66,
+      "block": "0066-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 66,
+      "block": "0066-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 67,
+      "block": "0067-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 67,
+      "block": "0067-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 68,
+      "block": "0068-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 68,
+      "block": "0068-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 68,
+      "block": "0068-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 68,
+      "block": "0068-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 69,
+      "block": "0069-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 69,
+      "block": "0069-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 70,
+      "block": "0070-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 70,
+      "block": "0070-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 70,
+      "block": "0070-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 70,
+      "block": "0070-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 71,
+      "block": "0071-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 71,
+      "block": "0071-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 72,
+      "block": "0072-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 72,
+      "block": "0072-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 72,
+      "block": "0072-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 72,
+      "block": "0072-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 73,
+      "block": "0073-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 73,
+      "block": "0073-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 74,
+      "block": "0074-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 74,
+      "block": "0074-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 74,
+      "block": "0074-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 74,
+      "block": "0074-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 75,
+      "block": "0075-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 75,
+      "block": "0075-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 76,
+      "block": "0076-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 76,
+      "block": "0076-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 76,
+      "block": "0076-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 76,
+      "block": "0076-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 77,
+      "block": "0077-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 77,
+      "block": "0077-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 78,
+      "block": "0078-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 78,
+      "block": "0078-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 78,
+      "block": "0078-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 78,
+      "block": "0078-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 79,
+      "block": "0079-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 79,
+      "block": "0079-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 80,
+      "block": "0080-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 80,
+      "block": "0080-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 80,
+      "block": "0080-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 80,
+      "block": "0080-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 81,
+      "block": "0081-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 81,
+      "block": "0081-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 82,
+      "block": "0082-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 82,
+      "block": "0082-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 82,
+      "block": "0082-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 82,
+      "block": "0082-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 83,
+      "block": "0083-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 83,
+      "block": "0083-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 84,
+      "block": "0084-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 84,
+      "block": "0084-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 84,
+      "block": "0084-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 84,
+      "block": "0084-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 85,
+      "block": "0085-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 85,
+      "block": "0085-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 86,
+      "block": "0086-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 86,
+      "block": "0086-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 86,
+      "block": "0086-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 86,
+      "block": "0086-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 87,
+      "block": "0087-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 87,
+      "block": "0087-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 88,
+      "block": "0088-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 88,
+      "block": "0088-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 88,
+      "block": "0088-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 88,
+      "block": "0088-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 89,
+      "block": "0089-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 89,
+      "block": "0089-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 90,
+      "block": "0090-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 90,
+      "block": "0090-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 90,
+      "block": "0090-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 90,
+      "block": "0090-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 91,
+      "block": "0091-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 91,
+      "block": "0091-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 92,
+      "block": "0092-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 92,
+      "block": "0092-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 92,
+      "block": "0092-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 92,
+      "block": "0092-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 93,
+      "block": "0093-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 93,
+      "block": "0093-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 94,
+      "block": "0094-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 94,
+      "block": "0094-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 94,
+      "block": "0094-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 94,
+      "block": "0094-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 95,
+      "block": "0095-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 95,
+      "block": "0095-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 96,
+      "block": "0096-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 96,
+      "block": "0096-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 96,
+      "block": "0096-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 96,
+      "block": "0096-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 97,
+      "block": "0097-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 97,
+      "block": "0097-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 98,
+      "block": "0098-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 98,
+      "block": "0098-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 98,
+      "block": "0098-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 98,
+      "block": "0098-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 99,
+      "block": "0099-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 99,
+      "block": "0099-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 100,
+      "block": "0100-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 100,
+      "block": "0100-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 100,
+      "block": "0100-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 100,
+      "block": "0100-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 101,
+      "block": "0101-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 101,
+      "block": "0101-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 102,
+      "block": "0102-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 102,
+      "block": "0102-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 102,
+      "block": "0102-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 102,
+      "block": "0102-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 103,
+      "block": "0103-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 103,
+      "block": "0103-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 104,
+      "block": "0104-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 104,
+      "block": "0104-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 104,
+      "block": "0104-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 104,
+      "block": "0104-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 105,
+      "block": "0105-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 105,
+      "block": "0105-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 106,
+      "block": "0106-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 106,
+      "block": "0106-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 106,
+      "block": "0106-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 106,
+      "block": "0106-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 107,
+      "block": "0107-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 107,
+      "block": "0107-0005",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 108,
+      "block": "0108-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 108,
+      "block": "0108-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 108,
+      "block": "0108-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 108,
+      "block": "0108-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 109,
+      "block": "0109-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 109,
+      "block": "0109-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 110,
+      "block": "0110-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 110,
+      "block": "0110-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 110,
+      "block": "0110-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 110,
+      "block": "0110-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 111,
+      "block": "0111-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 111,
+      "block": "0111-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 112,
+      "block": "0112-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 112,
+      "block": "0112-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 112,
+      "block": "0112-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 112,
+      "block": "0112-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 113,
+      "block": "0113-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 113,
+      "block": "0113-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 114,
+      "block": "0114-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 114,
+      "block": "0114-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 114,
+      "block": "0114-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 114,
+      "block": "0114-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 115,
+      "block": "0115-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 115,
+      "block": "0115-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 116,
+      "block": "0116-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 116,
+      "block": "0116-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 116,
+      "block": "0116-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 116,
+      "block": "0116-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 117,
+      "block": "0117-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 117,
+      "block": "0117-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 118,
+      "block": "0118-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 118,
+      "block": "0118-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 118,
+      "block": "0118-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 118,
+      "block": "0118-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 119,
+      "block": "0119-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 119,
+      "block": "0119-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 120,
+      "block": "0120-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 120,
+      "block": "0120-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 120,
+      "block": "0120-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 120,
+      "block": "0120-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 121,
+      "block": "0121-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 121,
+      "block": "0121-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 122,
+      "block": "0122-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 122,
+      "block": "0122-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 122,
+      "block": "0122-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 122,
+      "block": "0122-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 123,
+      "block": "0123-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 123,
+      "block": "0123-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 124,
+      "block": "0124-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 124,
+      "block": "0124-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 124,
+      "block": "0124-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 124,
+      "block": "0124-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 125,
+      "block": "0125-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 125,
+      "block": "0125-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 126,
+      "block": "0126-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 126,
+      "block": "0126-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 126,
+      "block": "0126-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 126,
+      "block": "0126-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 127,
+      "block": "0127-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 127,
+      "block": "0127-0005",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 128,
+      "block": "0128-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 128,
+      "block": "0128-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 128,
+      "block": "0128-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 128,
+      "block": "0128-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 129,
+      "block": "0129-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 129,
+      "block": "0129-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 130,
+      "block": "0130-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 130,
+      "block": "0130-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 130,
+      "block": "0130-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 130,
+      "block": "0130-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 131,
+      "block": "0131-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 131,
+      "block": "0131-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 132,
+      "block": "0132-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 132,
+      "block": "0132-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 132,
+      "block": "0132-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 132,
+      "block": "0132-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 133,
+      "block": "0133-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 133,
+      "block": "0133-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 134,
+      "block": "0134-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 134,
+      "block": "0134-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 134,
+      "block": "0134-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 134,
+      "block": "0134-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 135,
+      "block": "0135-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 135,
+      "block": "0135-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 136,
+      "block": "0136-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 136,
+      "block": "0136-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 136,
+      "block": "0136-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 136,
+      "block": "0136-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 137,
+      "block": "0137-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 137,
+      "block": "0137-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 138,
+      "block": "0138-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 138,
+      "block": "0138-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 138,
+      "block": "0138-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 138,
+      "block": "0138-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 139,
+      "block": "0139-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 139,
+      "block": "0139-0007",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 140,
+      "block": "0140-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 140,
+      "block": "0140-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 140,
+      "block": "0140-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 140,
+      "block": "0140-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 141,
+      "block": "0141-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 141,
+      "block": "0141-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 142,
+      "block": "0142-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 142,
+      "block": "0142-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 142,
+      "block": "0142-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 142,
+      "block": "0142-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 143,
+      "block": "0143-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 143,
+      "block": "0143-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 143,
+      "block": "0143-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 143,
+      "block": "0143-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 143,
+      "block": "0143-0007",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 144,
+      "block": "0144-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 144,
+      "block": "0144-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 145,
+      "block": "0145-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 145,
+      "block": "0145-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 145,
+      "block": "0145-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 145,
+      "block": "0145-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 146,
+      "block": "0146-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 146,
+      "block": "0146-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 147,
+      "block": "0147-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 147,
+      "block": "0147-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 147,
+      "block": "0147-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 147,
+      "block": "0147-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 148,
+      "block": "0148-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 148,
+      "block": "0148-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 148,
+      "block": "0148-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 148,
+      "block": "0148-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 148,
+      "block": "0148-0007",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 149,
+      "block": "0149-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 149,
+      "block": "0149-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 149,
+      "block": "0149-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 150,
+      "block": "0150-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 150,
+      "block": "0150-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 151,
+      "block": "0151-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 151,
+      "block": "0151-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 151,
+      "block": "0151-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 151,
+      "block": "0151-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 152,
+      "block": "0152-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 152,
+      "block": "0152-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 153,
+      "block": "0153-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 153,
+      "block": "0153-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 153,
+      "block": "0153-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 153,
+      "block": "0153-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 154,
+      "block": "0154-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 154,
+      "block": "0154-0005",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 154,
+      "block": "0154-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 155,
+      "block": "0155-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 155,
+      "block": "0155-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 155,
+      "block": "0155-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 155,
+      "block": "0155-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 156,
+      "block": "0156-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 156,
+      "block": "0156-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 156,
+      "block": "0156-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 157,
+      "block": "0157-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 157,
+      "block": "0157-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 158,
+      "block": "0158-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 158,
+      "block": "0158-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 158,
+      "block": "0158-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 158,
+      "block": "0158-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 159,
+      "block": "0159-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 159,
+      "block": "0159-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 160,
+      "block": "0160-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 160,
+      "block": "0160-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 160,
+      "block": "0160-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 160,
+      "block": "0160-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 161,
+      "block": "0161-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 161,
+      "block": "0161-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 162,
+      "block": "0162-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 162,
+      "block": "0162-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 162,
+      "block": "0162-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 162,
+      "block": "0162-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 163,
+      "block": "0163-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 163,
+      "block": "0163-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 164,
+      "block": "0164-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 164,
+      "block": "0164-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 164,
+      "block": "0164-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 164,
+      "block": "0164-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 165,
+      "block": "0165-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 165,
+      "block": "0165-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 166,
+      "block": "0166-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 166,
+      "block": "0166-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 166,
+      "block": "0166-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 166,
+      "block": "0166-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 167,
+      "block": "0167-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 167,
+      "block": "0167-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 168,
+      "block": "0168-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 168,
+      "block": "0168-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 168,
+      "block": "0168-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 168,
+      "block": "0168-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0007",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 169,
+      "block": "0169-0008",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 170,
+      "block": "0170-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 170,
+      "block": "0170-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 171,
+      "block": "0171-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 171,
+      "block": "0171-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 171,
+      "block": "0171-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 171,
+      "block": "0171-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 172,
+      "block": "0172-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 172,
+      "block": "0172-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 173,
+      "block": "0173-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 173,
+      "block": "0173-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 173,
+      "block": "0173-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 173,
+      "block": "0173-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 174,
+      "block": "0174-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 174,
+      "block": "0174-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 175,
+      "block": "0175-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 175,
+      "block": "0175-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 175,
+      "block": "0175-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 175,
+      "block": "0175-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 176,
+      "block": "0176-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 176,
+      "block": "0176-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 177,
+      "block": "0177-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 177,
+      "block": "0177-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 177,
+      "block": "0177-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 177,
+      "block": "0177-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 178,
+      "block": "0178-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 178,
+      "block": "0178-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 179,
+      "block": "0179-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 179,
+      "block": "0179-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 179,
+      "block": "0179-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 179,
+      "block": "0179-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 180,
+      "block": "0180-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 180,
+      "block": "0180-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 180,
+      "block": "0180-0007",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 181,
+      "block": "0181-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 181,
+      "block": "0181-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 181,
+      "block": "0181-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 182,
+      "block": "0182-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 182,
+      "block": "0182-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 182,
+      "block": "0182-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 183,
+      "block": "0183-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 183,
+      "block": "0183-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 184,
+      "block": "0184-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 184,
+      "block": "0184-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 184,
+      "block": "0184-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 184,
+      "block": "0184-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 185,
+      "block": "0185-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 185,
+      "block": "0185-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 185,
+      "block": "0185-0007",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 186,
+      "block": "0186-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 186,
+      "block": "0186-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 186,
+      "block": "0186-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 186,
+      "block": "0186-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 187,
+      "block": "0187-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 187,
+      "block": "0187-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 188,
+      "block": "0188-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 188,
+      "block": "0188-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 188,
+      "block": "0188-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 188,
+      "block": "0188-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 189,
+      "block": "0189-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 189,
+      "block": "0189-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 190,
+      "block": "0190-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 190,
+      "block": "0190-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 190,
+      "block": "0190-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 190,
+      "block": "0190-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 191,
+      "block": "0191-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 191,
+      "block": "0191-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 192,
+      "block": "0192-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 192,
+      "block": "0192-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 192,
+      "block": "0192-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 192,
+      "block": "0192-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 193,
+      "block": "0193-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 193,
+      "block": "0193-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 194,
+      "block": "0194-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 194,
+      "block": "0194-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 194,
+      "block": "0194-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 194,
+      "block": "0194-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 195,
+      "block": "0195-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 195,
+      "block": "0195-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 196,
+      "block": "0196-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 196,
+      "block": "0196-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 196,
+      "block": "0196-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 196,
+      "block": "0196-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 197,
+      "block": "0197-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 197,
+      "block": "0197-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 198,
+      "block": "0198-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 198,
+      "block": "0198-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 198,
+      "block": "0198-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 198,
+      "block": "0198-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 199,
+      "block": "0199-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 199,
+      "block": "0199-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 200,
+      "block": "0200-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 200,
+      "block": "0200-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 200,
+      "block": "0200-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 200,
+      "block": "0200-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 201,
+      "block": "0201-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 201,
+      "block": "0201-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 202,
+      "block": "0202-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 202,
+      "block": "0202-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 202,
+      "block": "0202-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 202,
+      "block": "0202-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 203,
+      "block": "0203-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 203,
+      "block": "0203-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 204,
+      "block": "0204-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 204,
+      "block": "0204-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 204,
+      "block": "0204-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 204,
+      "block": "0204-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 205,
+      "block": "0205-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 205,
+      "block": "0205-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 206,
+      "block": "0206-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 206,
+      "block": "0206-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 206,
+      "block": "0206-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 206,
+      "block": "0206-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 207,
+      "block": "0207-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 207,
+      "block": "0207-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 208,
+      "block": "0208-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 208,
+      "block": "0208-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 208,
+      "block": "0208-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 208,
+      "block": "0208-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 209,
+      "block": "0209-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 209,
+      "block": "0209-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 210,
+      "block": "0210-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 210,
+      "block": "0210-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 210,
+      "block": "0210-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 210,
+      "block": "0210-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 211,
+      "block": "0211-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 211,
+      "block": "0211-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 212,
+      "block": "0212-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 212,
+      "block": "0212-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 212,
+      "block": "0212-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 212,
+      "block": "0212-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 213,
+      "block": "0213-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 213,
+      "block": "0213-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 214,
+      "block": "0214-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 214,
+      "block": "0214-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 214,
+      "block": "0214-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 214,
+      "block": "0214-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 215,
+      "block": "0215-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 215,
+      "block": "0215-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 216,
+      "block": "0216-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 216,
+      "block": "0216-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 216,
+      "block": "0216-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 216,
+      "block": "0216-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 217,
+      "block": "0217-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 217,
+      "block": "0217-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 218,
+      "block": "0218-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 218,
+      "block": "0218-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 218,
+      "block": "0218-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 218,
+      "block": "0218-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 219,
+      "block": "0219-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 219,
+      "block": "0219-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 220,
+      "block": "0220-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 220,
+      "block": "0220-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 220,
+      "block": "0220-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 220,
+      "block": "0220-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 221,
+      "block": "0221-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 221,
+      "block": "0221-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 222,
+      "block": "0222-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 222,
+      "block": "0222-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 222,
+      "block": "0222-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 222,
+      "block": "0222-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 223,
+      "block": "0223-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 223,
+      "block": "0223-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 224,
+      "block": "0224-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 224,
+      "block": "0224-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 224,
+      "block": "0224-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 224,
+      "block": "0224-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 225,
+      "block": "0225-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 225,
+      "block": "0225-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 226,
+      "block": "0226-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 226,
+      "block": "0226-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 226,
+      "block": "0226-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 226,
+      "block": "0226-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 227,
+      "block": "0227-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 227,
+      "block": "0227-0006",
+      "reason": "drawing_labels_unverified"
+    },
+    {
+      "page": 228,
+      "block": "0228-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 228,
+      "block": "0228-0004",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 228,
+      "block": "0228-0005",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 228,
+      "block": "0228-0006",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 229,
+      "block": "0229-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 230,
+      "block": "0230-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 231,
+      "block": "0231-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 232,
+      "block": "0232-0003",
+      "reason": "architectural_table_values_unverified"
+    },
+    {
+      "page": 233,
+      "reason": "empty_parse_check_source"
+    },
+    {
+      "page": 154,
+      "room_number": 65,
+      "reason": "room_code_unverified_or_conflicting",
+      "ocr_candidates": [
+        "R3330404"
+      ]
+    }
+  ]
+}

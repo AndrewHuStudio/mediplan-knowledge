@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "424dac5dac166ef1c90da494636f6de1098364057201777682be681702e14bde",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:09+00:00",
+  "id": "821f3359ce1a56bb527e-0066-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d84732ff3f331eb34e42bfcd",
+      "title": "骨髓移植层流病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0066-0003",
+      "page": 66,
+      "bbox": [
+        0.179,
+        0.164,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0066-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 140,
+        "sha256": "e6368fa71fb832636f7de9ddcdd9e7c44c536c77d07ca60fe3269ad1c6b4d232"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0066.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "49dfbff50b78a10f50127fa845833f280cf4d910e7d4d500493509590baa66c6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0065-0005",
+      "page": 65,
+      "unit_id": "d84732ff3f331eb34e42bfcd",
+      "bbox": [
+        0.198,
+        0.23,
+        0.793,
+        0.316
+      ],
+      "origin": "source_transcription",
+      "text": "说明:层流病房主要用于治疗血液病、实体瘤、各种免疫性疾病的造血干细胞移植，重症再生障碍性贫血治疗，肿瘤放化疗或化学中毒等各种原因所致的中性粒细胞减少，治疗免疫缺陷病、急性放射病等。此类患者由于免疫功能低下，易导致感染或感染难以控制，严重者甚至危及生命，此时给患者提供无菌的全环境保护和无菌护理就显得非常重要，而层流病房恰可满足上述要求，显著降低患者感染、死亡风险。"
+    },
+    {
+      "id": "0065-0003",
+      "page": 65,
+      "unit_id": "d84732ff3f331eb34e42bfcd",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "22. 骨髓移植层流病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "同房间装备及环境页表头，内容与S06重复且文字清晰可读，仅编码识别信息，无需再加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/3c338369daa64c3192be08305f660917",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

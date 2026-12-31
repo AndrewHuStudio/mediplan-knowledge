@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "1ff753f387d31605e834531b0580dc376eb9259dd0ea1eb6f4f3610641fe0936",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:09+00:00",
+  "id": "821f3359ce1a56bb527e-0067-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "title": "核素病房（双人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0067-0006",
+      "page": 67,
+      "bbox": [
+        0.156,
+        0.315,
+        0.799,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0067-0006.png",
+        "dpi": 216,
+        "width": 1144,
+        "height": 1184,
+        "sha256": "7823ad3d9468c272216e97ee8235636cb8c59f83df85e36e533a54ad0376aa42"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0067.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bccaea6f68a49dc806273b52261ee80e4bc41dfc3ccbe7d1f3cec48c302de8fb"
+      },
+      "captions": [
+        "核素病房(双人)平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0067-0005",
+      "page": 67,
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核素病房（双人）是用于核医学科的特殊护理病房。患者注射药物后在一定时间内对周边有辐射，病房区应与医护辅助区分开设置，保护医护安全。活性期内患者排泄物也有辐射，坐便器排放管路需防辐射，汇流至衰变池。"
+    },
+    {
+      "id": "0067-0003",
+      "page": 67,
+      "unit_id": "b32b633bb08f43fb7f8831bc",
+      "bbox": [
+        0.15,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "23. 核素病房（双人）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "核素病房双人平面详图，标注4300×8500、双护理区与卫浴分区、下水管路防护及防护门、电视安装高度等防辐射布置要点，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/3c338369daa64c3192be08305f660917",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

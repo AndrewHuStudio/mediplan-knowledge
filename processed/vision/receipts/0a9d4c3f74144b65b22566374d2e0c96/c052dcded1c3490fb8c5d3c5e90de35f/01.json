@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:33.826327+00:00",
+    "elapsed_s": 23.291,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-affc8d63-5a53-9c3d-a5ab-5d16b05e4e9d",
+    "usage": {
+      "prompt_tokens": 10045,
+      "total_tokens": 11577,
+      "completion_tokens": 1532,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 3033,
+        "text_tokens": 7012
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 451
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611483282519860696e93ae34E3msLD1",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c052dcded1c3490fb8c5d3c5e90de35f",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-affc8d63-5a53-9c3d-a5ab-5d16b05e4e9d\",\"object\":\"chat.completion\",\"created\":1796557716,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item.\\n\\nS01: header table \\\"空间类别/空间及行为/房间名称 维修间 R6210402\\\" — merged cells, but simple header card with minimal design info. It's just identification. Grade B or C? It carries room code and category — modest. Policy: room info cards with complete text can skip. These header tables are simple, transcription visible matches image. I'd grade B skip? Actually the header card only has category and code — low design value but not C decoration. Common approach: B skip since simple and fully legible. But merged=true triggers enhance per rule \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". Header card has merged cells but content trivial (no professional metrics). I'll grade C? Hmm, C requires clear low-value basis. Room code identification is publication-ish metadata. I'd say B skip: simple header, fully readable, no dimensions. Let's be consistent: S01, S03, S07, S09, S13, S15 headers → B skip (simple, legible, only category/code).\\n\\nActually maybe grade C for pure identification headers? They do give functional classification (医疗辅助) and room coding which is mildly useful. B skip is safe.\\n\\nS02: plan drawing with dimensions → A enhance.\\nS04: 建筑要求 table with dims 6800×5500, area 37m², height ≥2.6m, finishes → A enhance (merged cells).\\nS05: equipment list with sizes → A enhance.\\nS06: MEP requirements table → A enhance.\\nS08: plan → A enhance.\\nS10: building requirements → A enhance.\\nS11: equipment list → A enhance.\\nS12: MEP → A enhance.\\nS14: plan → A enhance.\\nS16: building req → A enhance.\\nS17: equipment → A enhance.\\nS18: MEP → A enhance.\\n\\nAll A enhance. Fine.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别、空间及行为、房间名称与编码R6210402），图中文字与缩略图完全对应，无尺寸或装备等实质设计数据。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"维修间平面布局图，标注6800×5500开间进深、办公区14㎡/维修区23㎡、维修台与工作站布置及插座距地900等安装尺寸，需高清提取尺寸与家具定位。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页的表头卡，仅含类别、房间名与编码，转录与图像一致，无专业指标需复核。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含净尺寸6800×5500、面积37㎡、净高不小于2.6m及墙地面易清扫、顶棚吸声等约束，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单给出办公桌、资料柜、维修台、洗手盆等数量与规格尺寸，属装备配置关键数据，合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表载明照度300lx、色温3300~5300K、显色指数≥80、插座15个、温湿度18~26℃及机械排风等设计指标，需高清复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"精子库信息卡表头，仅类别与编码R6210601，图像清晰且与转录一致，无设计参数。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"精子库平面图标注5000×4100、20㎡、液氮储罐35L/80型排布、互锁传递窗及气体浓度报警与耐低温地面要求，为核心功能详图。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，内容为类别、房间名与编码，无实质设计信息，缩略图可核对。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出5000×4100、20㎡、净高≥2.6m、耐低温地面与防缺氧排风等关键约束，合并单元格需高清提取。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单列液氮罐16个（450×700，35L/80型）、转运罐、医用推车与互锁传递窗尺寸，是工艺装备核心数据。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度100lx、色温与显色指数、温湿度21~25℃、机械排风及Ⅳ级洁净用房要求，属关键环境指标需复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"体检备餐间信息卡表头，仅类别、房间名与编码R6310104，图像与转录一致，无设计数据。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"备餐间平面图标注2000×3500、7㎡、取餐区与备餐区分区、冰箱微波炉电磁炉水槽布置及距地300/900插座定位，需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，只有类别与房间编码，无尺寸或指标，缩略图已可核对。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出2000×3500、7㎡、净高≥2.6m及墙地面易清洁、顶棚防潮等约束，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含食品柜台2500×6000×900（保温或保冷）、操作台3000×600×800、水槽及冰箱微波炉开水器规格，为配置关键数据。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表列照度300lx、显色指数≥80、插座6个、上下水接水槽、温湿度18~26℃及需机械排风，属设计约束需高清提取。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10045,\"total_tokens\":11577,\"completion_tokens\":1532,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":3033,\"text_tokens\":7012},\"completion_tokens_details\":{\"reasoning_tokens\":451}}}",
+  "prompt_hash": "33aa7393d2169d043c1b95ebc8d24a0a0171fd1e1b981e52bc34c2e219e27e51",
+  "request_model": "qwen4-max"
+}

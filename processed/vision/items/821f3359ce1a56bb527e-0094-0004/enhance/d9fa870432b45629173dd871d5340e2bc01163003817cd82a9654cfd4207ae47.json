@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "signature": "d9fa870432b45629173dd871d5340e2bc01163003817cd82a9654cfd4207ae47",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:15+00:00",
+  "id": "821f3359ce1a56bb527e-0094-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "367dee0760c2f74354ed328a",
+      "title": "治疗处置室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0094-0004",
+      "page": 94,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0094-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "0f25df2932c9eca7eeec56cb4f8ab5243950a83fbe87ca384faa5cbdd3ea53a8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0094.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "9d34500804bc8bd18c97bdc9b7e31d86664e3b0ac890ce434d7e1a54f1afaf6f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0093-0005",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.204,
+        0.23,
+        0.792,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:治疗处置室用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等。一般为一医一患，需要一定的活动空间，医患共用入口。"
+    },
+    {
+      "id": "0093-0003",
+      "page": 93,
+      "unit_id": "367dee0760c2f74354ed328a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "36. 治疗处置室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "9a87a29be652400452a4b1cbb61a7ef11660a7a6f00a8cc8c43a2cbd67d3b5a7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/4ca19c92f2cf4a478e7cf3c3d1f90d4e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "治疗处置室 建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定治疗处置室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中的治疗处置室（用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等；一般一医一患，医患共用入口）。表中要求为该图册给出的房间设计指标，非直接引用规范条文。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "label_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_value": "开间×进深:3000×4100",
+            "parsed": {
+              "开间": 3000,
+              "进深": 4100,
+              "unit": "mm（表中未标注单位，按建筑制图惯例推断）"
+            }
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_value": "面积:12 m²，高度:不小于2.6 m",
+            "parsed": {
+              "面积": "12 m²",
+              "高度": "不小于2.6 m"
+            }
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "label_merged": true,
+        "label_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "column": "规格",
+            "raw_value": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "sub_row": 2,
+            "column": "规格",
+            "raw_value": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "label_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw_value": "需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "source": "表内明确标注"
+      },
+      {
+        "indicator": "开间×进深",
+        "unit": null,
+        "source": "表内未标注单位，推断为 mm"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格未见“续表”标签；表格自“建筑要求/规格”表头开始，至“安全私密”行结束。"
+    },
+    "design_knowledge": [
+      "治疗处置室净开间×进深为3000×4100，面积12 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "门应设置非通视窗、U形门把手；窗户设置应保证自然采光和通风的需要。",
+      "需设置隔帘保护病患隐私；房间如果为落地窗，应设置安全栏杆保护医患安全。",
+      "房间用途为清洁有创操作（清洁换药、小针刀、骶骨疗法等），一般一医一患，需一定活动空间，医患共用入口（来自关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "“开间×进深:3000×4100”未标单位，按医疗建筑详图惯例应为毫米（mm），即净尺寸3.0 m×4.1 m。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "3000 mm×4100 mm 的几何面积约为12.3 m²，表中“面积:12 m²”应为取整后的房间使用面积指标，二者不矛盾。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "表格无表号与表题，其名称依据所属功能房间单元“治疗处置室”及相邻页标题“36. 治疗处置室”确定。",
+        "evidence_ids": [
+          "0094-0004",
+          "0093-0003"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”指房间净高（装修完成后地面至顶棚底），因该行归入“净尺寸”类别。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "门设非通视窗与U形门把手、室内设隔帘，是为在医患共用入口、一医一患条件下兼顾观察与隐私保护，并便于手持器械时开门。",
+        "evidence_ids": [
+          "0094-0004",
+          "0093-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:3000×4100”单元格未标注计量单位，mm为推断值，需与图册其他房间表统一核对。",
+        "cell": "净尺寸 / 规格（第1子行）",
+        "evidence_ids": [
+          "0094-0004"
+        ]
+      },
+      {
+        "statement": "“顶棚应采用吸声材料”一行文字字号较小，个别字形（“顶棚”）辨认存在轻微不确定性，语义可确认为顶棚吸声要求。",
+        "cell": "装修 / 规格（第2子行）",
+        "evidence_ids": [
+          "0094-0004"
+        ]
+      },
+      {
+        "statement": "表格是否在本页之后继续（如装备清单、家具设备行）无法从当前图面确认，截图仅含建筑要求部分。",
+        "cell": null,
+        "evidence_ids": [
+          "0094-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：第1列“建筑要求”，第2列“规格”。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标签纵向合并2个子行，对应规格“开间×进深:3000×4100”与“面积:12 m²，高度:不小于2.6 m”。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“装修”行标签纵向合并2个子行，规格分别为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.35,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要”。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.42,
+          0.816,
+          0.46
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全”。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.46,
+          0.816,
+          0.5
+        ]
+      },
+      {
+        "statement": "面积数值“12”后带上标单位 m²；高度写作“不小于2.6 m”，为下限约束表述。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.24,
+          0.31,
+          0.7,
+          0.35
+        ]
+      },
+      {
+        "statement": "图面表格未出现表号、表题及表注文字。",
+        "evidence_ids": [
+          "0094-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.5
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:治疗处置室用于清洁有创操作，如清洁换药、小针刀、骶骨疗法等。一般为一医一患，需要一定的活动空间，医患共用入口。",
+        "evidence_ids": [
+          "0093-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图册中的条目名称与序号为“36. 治疗处置室”。",
+        "evidence_ids": [
+          "0093-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“36. 治疗处置室”的建筑要求表（第94页），采用“建筑要求—规格”两列结构，“净尺寸”“装修”行标签各纵向合并两个子行。净尺寸要求开间×进深3000×4100（单位未标，推断为mm）、面积12 m²、高度不小于2.6 m；装修要求墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗要求门应设置非通视窗、U形门把手，窗户设置应保证自然采光和通风的需要；安全私密要求需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全。关联正文说明该房间用于清洁有创操作（清洁换药、小针刀、骶骨疗法等），一般一医一患，需要一定活动空间，医患共用入口。推断内容：尺寸单位为mm；12 m²为3.0 m×4.1 m（约12.3 m²）取整后的面积指标；“高度”指房间净高；非通视窗、U形把手与隔帘的组合意在兼顾隐私保护与操作便利。表内未标注单位、顶棚行个别字形及是否存在后续续表为待确认项。"
+  }
+}

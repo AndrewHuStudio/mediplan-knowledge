@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "149b9b65470be6bf880057bf889cf017e7a44fc8c0a5bebf0f8bff4e217e3e89",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:26+00:00",
+  "id": "4c6eb8fb987befda7e03-0243-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0243-0001",
+      "page": 243,
+      "bbox": [
+        0.051,
+        0.078,
+        0.406,
+        0.39
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0243-0001.png",
+        "dpi": 216,
+        "width": 635,
+        "height": 789,
+        "sha256": "e5585dc6a1839f84e9094e63d9e25a2fd04317c4f8c3c6140251ab701e1bea75"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0243.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6ff8d26a483f3cd4da02227c4e87a667eb26b99c3827787dd13562e1ac3bcec4"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面含家具布置、候诊排椅与多组天井，直接表达门诊功能分区与流线，需高清提取房间关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fea68d69453b4f788da063b106a5b39e",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

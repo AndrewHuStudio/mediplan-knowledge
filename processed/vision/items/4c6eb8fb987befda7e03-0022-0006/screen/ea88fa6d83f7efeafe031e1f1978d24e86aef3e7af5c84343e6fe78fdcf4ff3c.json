@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "ea88fa6d83f7efeafe031e1f1978d24e86aef3e7af5c84343e6fe78fdcf4ff3c",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0022-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "title": "范式转变？患者视角",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0022-0006",
+      "page": 22,
+      "bbox": [
+        0.345,
+        0.647,
+        0.945,
+        0.906
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0022-0006.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 655,
+        "sha256": "9e678cce2e1bd9e1be9530dffaadc88c9ebafc6744e16aea74feb41021224887"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0022.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "00a1d4706d3819da8324c702402b4d7500949e635ee1aa886516c329a519025a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0022-0005",
+      "page": 22,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.036,
+        0.647,
+        0.33,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "英国伦敦发生3起霍乱疫情后，土木工程师约瑟夫·巴瑟杰特爵士（Sir Joseph Bazalgette）（站在右上角）为这座建于1859—1875年的城市开发了管道系统，这是19世纪规模最大、成本最高的医疗卫生运动。这确保了污水不再倾倒在泰晤士河沿岸，彻底改善了公众健康"
+    },
+    {
+      "id": "0022-0003",
+      "page": 22,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.035,
+        0.319,
+        0.328,
+        0.391
+      ],
+      "origin": "source_transcription",
+      "text": "在19世纪30年代和40年代，流行病地形图开始定期出现，它们在确定疾病来源方面发挥了重要作用，霍乱是这些早期地图的主要焦点。这张由J.N.C.罗滕堡（J.N.C.Rothenburg）博士绘制的地图，描绘了1832年德国汉堡的霍乱爆发地"
+    },
+    {
+      "id": "0022-0002",
+      "page": 22,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.342,
+        0.209,
+        0.94,
+        0.265
+      ],
+      "origin": "source_transcription",
+      "text": "公共医疗体系的存在是否意味着它们的医院与中世纪的医院是同种公共建筑，即能否代表社会共同价值观的机构呢？似乎不是，因为公共卫生现在是一个不断进行政治辩论的领域。尽管如此，医院仍然是城市中最重要的公共建筑之一。"
+    },
+    {
+      "id": "0022-0001",
+      "page": 22,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.342,
+        0.168,
+        0.938,
+        0.203
+      ],
+      "origin": "source_transcription",
+      "text": "现在基于供给的系统也出现这种趋势，这表明面向市场的系统在患者授权方面的优势也可以融入该系统中。 $^{21}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "19世纪伦敦下水道施工历史照片，市政卫生背景资料，非医疗建筑设计证据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

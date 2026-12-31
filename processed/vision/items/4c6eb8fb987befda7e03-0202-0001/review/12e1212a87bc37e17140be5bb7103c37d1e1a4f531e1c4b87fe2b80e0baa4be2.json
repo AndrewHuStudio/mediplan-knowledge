@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "signature": "12e1212a87bc37e17140be5bb7103c37d1e1a4f531e1c4b87fe2b80e0baa4be2",
+  "stage": "review",
+  "updated_at": "2026-12-06T13:47:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0202-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0202-0001",
+      "page": 202,
+      "bbox": [
+        0.032,
+        0.064,
+        0.327,
+        0.342
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0202-0001.png",
+        "dpi": 216,
+        "width": 527,
+        "height": 703,
+        "sha256": "a122f1e7252389e28f9b71496e2f0883dd18e0772ccd0c591f5ae475a38e7ca3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0202.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2870e8190586b3a9e9fdb1b5d06fc32b485b663569caa02548fe9d0d0272d73b"
+      },
+      "captions": [
+        "总平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0202-0006",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.714,
+        0.182,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "阿克斯胡斯大学医院"
+    },
+    {
+      "id": "0202-0009",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.34,
+        0.717,
+        0.554,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 C. F. Møller Architects"
+    },
+    {
+      "id": "0202-0007",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.734,
+        0.247,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Akershus University Hospital"
+    },
+    {
+      "id": "0202-0008",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.751,
+        0.102,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "挪威奥斯陆"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "6a442bd2815475b2cc51222b48746ad1fef5ae0f1a674cf86508f7b2247adf4b",
+  "model": "gemini-4-carbon",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d5ec973f1ab843338b396c453e99bbdf/5cd45ad90aee4bf99ff982ad99401560",
+  "format_repaired": true,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "cross_check_requires_confirmation",
+  "knowledge": {
+    "drawing_type": "总平面图",
+    "title": "阿克斯胡斯大学医院总平面",
+    "spatial_functions": {
+      "building_type": "综合\n性大学医院",
+      "main_zones": [
+        "医疗建筑主体",
+        "地面停车场",
+        "绿\n地及景观空间",
+        "周边道路交通网络"
+      ]
+    },
+    "dimensions": null,
+    "equipment_and_furniture": null,
+    "spatial_layout": "建筑呈组团式布局，主体\n由西侧的大型多翼指状建筑体和东侧的独立院区建筑组成。建筑群嵌套\n于大面积的绿化景观之中，形成院落式或围合式与分散式相结合的规划格局\n。",
+    "spatial_relationships": "医院建筑位于规划地块核心，北侧连接环岛路网\n，东侧有独立辅助建筑群。建筑组团间通过景观带自然分隔，保持建筑主体与道路\n交通的适度距离。",
+    "circulation": "采用环形路网组织交通，北侧设置主要环岛出\n入口，连接外部城市道路；内部设置多条主干车道围绕建筑主体，患者流线与医护流线\n通过多入口进行引导，停车场位于建筑北侧，便于人流快速分流。",
+    "design_knowledge": "\n该项目体现了“疗愈环境”设计理念，通过大型绿色空间包裹医疗建筑，利用指状排\n布提高各功能分区的采光与通风效率，交通组织采用外部环线截留交通流，确保\n核心医疗区安静。",
+    "visible_text": [
+      "阿克斯胡斯大学医院",
+      "\nAkershus University Hospital",
+      "挪威奥斯陆",
+      "建筑设计 C. F. Møller\n Architects"
+    ],
+    "inferences": [
+      {
+        "statement": "建筑西侧\n的多翼结构具有良好的病房自然采光策略。",
+        "evidence_ids": [
+          "0202-0001"
+        ]
+      },
+      {
+        "statement": "院区北侧的停车场布局旨在实现医\n患车辆与核心医疗区交通的快速剥离。",
+        "evidence_ids": [
+          "0202-0001"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图中\n各建筑组团的具体功能属性（如急诊、门诊、病房区）在图中未明确标注。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "阿克斯胡斯大学\n医院总平面设计采用组团化布局与大规模生态景观融合的策略。医院主体由西侧指状分布\n的多翼建筑与东侧独立建筑组成。总平面利用北侧环路系统进行交通组织，并将停车场布置\n在基地边缘，有效缓解了外部交通对院区的干扰。设计体现了高生态融合度和良好的流线分离布局\n特征。",
+    "image_facts": [
+      {
+        "statement": "医院包含两个主要建筑组团，西\n侧为多翼指状布局，东侧为独立建筑布局。",
+        "evidence_ids": [
+          "0202-0001"
+        ]
+      },
+      {
+        "statement": "基地北侧设有环\n岛及大面积停车场，作为主要的交通节点。",
+        "evidence_ids": [
+          "0202-0001"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "\n医院位于挪威奥斯陆，由 C. F. Møller Architects 设计。",
+        "evidence_ids": [
+          "0202-0006",
+          "0202-0007",
+          "0202-0008",
+          "0202-0009"
+        ]
+      }
+    ]
+  }
+}

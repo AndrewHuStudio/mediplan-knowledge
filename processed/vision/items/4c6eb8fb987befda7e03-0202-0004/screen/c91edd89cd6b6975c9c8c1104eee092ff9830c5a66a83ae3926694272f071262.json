@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "c91edd89cd6b6975c9c8c1104eee092ff9830c5a66a83ae3926694272f071262",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0202-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0202-0004",
+      "page": 202,
+      "bbox": [
+        0.034,
+        0.393,
+        0.326,
+        0.537
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0202-0004.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 365,
+        "sha256": "989929ab645a2b1bb3a9129c6dbd0d9df5be522c71d4dbb6313f61d18b147a5b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0202.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2870e8190586b3a9e9fdb1b5d06fc32b485b663569caa02548fe9d0d0272d73b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0202-0006",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.714,
+        0.182,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "阿克斯胡斯大学医院"
+    },
+    {
+      "id": "0202-0009",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.34,
+        0.717,
+        0.554,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 C. F. Møller Architects"
+    },
+    {
+      "id": "0202-0007",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.734,
+        0.247,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Akershus University Hospital"
+    },
+    {
+      "id": "0202-0008",
+      "page": 202,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.034,
+        0.751,
+        0.102,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "挪威奥斯陆"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "建筑外观逆光照片，前景树木遮挡立面，主要为形象性外观记录，未提供空间组织或构造设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

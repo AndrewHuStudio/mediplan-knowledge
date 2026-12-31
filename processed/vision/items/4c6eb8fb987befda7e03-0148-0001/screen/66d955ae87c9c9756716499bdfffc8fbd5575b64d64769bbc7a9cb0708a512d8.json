@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "66d955ae87c9c9756716499bdfffc8fbd5575b64d64769bbc7a9cb0708a512d8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0148-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0148-0001",
+      "page": 148,
+      "bbox": [
+        0.175,
+        0.066,
+        0.946,
+        0.202
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0148-0001.png",
+        "dpi": 216,
+        "width": 1378,
+        "height": 345,
+        "sha256": "9501194da92563c209f45bfea8e5dcb380ee1e01abe12d3a7c3b2c0b016c05c7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0148.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "99b702633629a4a63413309cc3b5020062459892a5a4222d6923a61098a336cb"
+      },
+      "captions": [
+        "中庭纵向剖"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0148-0013",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.652,
+        0.704,
+        0.95,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "Twente光谱医院的扩建项目取代了两个现有设施。这些设施彼此相邻，由一条800米长的人行天桥连接，在两所医院旧址上建设。该医院与格罗宁根大学医学中心（University Medical Center of Groningen）合作。综合来说，该医院具有完备的医疗条件，治愈了大量患者，符合成为教学医院的资格要求。MST通过网络与奥尔登扎尔（Oldenzaal）、哈克斯伯格和洛赛尔（Haaksbergen and Losser）的医院连接，并"
+    },
+    {
+      "id": "0148-0008",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.347,
+        0.717,
+        0.51,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师 IAA建筑事务所"
+    },
+    {
+      "id": "0148-0005",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.04,
+        0.715,
+        0.161,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "Twente光谱医院"
+    },
+    {
+      "id": "0148-0006",
+      "page": 148,
+      "unit_id": "0145375d0b620cce9320b5b9",
+      "bbox": [
+        0.041,
+        0.734,
+        0.233,
+        0.748
+      ],
+      "origin": "source_transcription",
+      "text": "Medisch Spectrum Twente"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "中庭纵向剖面显示楼层竖向功能分区与中庭采光关系，可补充垂直组织策略，需高清复核层次。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

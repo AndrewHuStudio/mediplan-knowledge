@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "f625112615640cb3c7f5c7c4a9ddabc21aec8a338bc4ead81ae1e8a49725ee38",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:05+00:00",
+  "id": "821f3359ce1a56bb527e-0054-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "title": "体格发育监测室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0054-0003",
+      "page": 54,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0054-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "21771b3c47043812108b24411ec0e2f06a5095566f8ce2340665fbd5128833be"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0054.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "fc5ba896882907c69c4f7dfeb356e79ee1e64abf52822adaa4681b3a828fcb25"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0053-0005",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.204,
+        0.23,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:体格发育监测室是为体格发育迟缓的婴儿、儿童提供保健服务、评估检测、诊断和干预指导的功能用房。"
+    },
+    {
+      "id": "0053-0003",
+      "page": 53,
+      "unit_id": "35f9c506cf2939a2275e6f71",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "16. 体格发育监测室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "信息卡表头（装备及环境、房间名称、编码R1020521），结构简单、文字完整可读，保留编码信息即可，无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d9da30286d3b43db8a8e0d6f1e9b0d68",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

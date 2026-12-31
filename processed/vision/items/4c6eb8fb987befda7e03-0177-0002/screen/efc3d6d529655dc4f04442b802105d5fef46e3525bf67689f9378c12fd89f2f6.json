@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "efc3d6d529655dc4f04442b802105d5fef46e3525bf67689f9378c12fd89f2f6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0177-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0177-0002",
+      "page": 177,
+      "bbox": [
+        0.052,
+        0.404,
+        0.345,
+        0.686
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0177-0002.png",
+        "dpi": 216,
+        "width": 525,
+        "height": 713,
+        "sha256": "555b90257f6f34caeadac03b389b43730d1543cd4bce449685f5c07c5d8795c8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0177.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f0cd59f1b78c03b67e9fded042982a147e5e84213b738746cb200afe1ff6b9fe"
+      },
+      "captions": [
+        "中庭朝向理疗空间视角 | 新旧建筑之间的内街 | 手术室 | 由Tinker Imagineers设计的艺术品走廊"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "下幅手术室实景可见吊塔、影像设备与手术台布置，上幅示中庭与理疗空间的视线关系，可补充功能房间设施配置。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

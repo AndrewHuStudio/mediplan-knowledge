@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "269643a94095238981b5dc9f84c63b8adad6e7d19aef436b3bab3d7070030399",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0128-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "36b7d0817ff67c87703e3dd0",
+      "title": "二层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0128-0007",
+      "page": 128,
+      "bbox": [
+        0.04,
+        0.393,
+        0.332,
+        0.52
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0128-0007.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 322,
+        "sha256": "69d37630138ebdbcb396eef87ce63aa4b98613976d2de0873d3c9778aab25a53"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0128.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e9630d6e8847c045f6af9dd9517467fe88da9daf3d4e8b4da4576cf05641858d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0128-0003",
+      "page": 128,
+      "unit_id": "90e09350625a8d3780fc9eaf",
+      "bbox": [
+        0.039,
+        0.269,
+        0.097,
+        0.282
+      ],
+      "origin": "source_transcription",
+      "text": "一层平面"
+    },
+    {
+      "id": "0128-0009",
+      "page": 128,
+      "unit_id": "337510dd16982a427df007ab",
+      "bbox": [
+        0.04,
+        0.714,
+        0.157,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "Butaro地方医院"
+    },
+    {
+      "id": "0128-0010",
+      "page": 128,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.04,
+        0.733,
+        0.214,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Butaro District Hospital"
+    },
+    {
+      "id": "0128-0011",
+      "page": 128,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.041,
+        0.751,
+        0.125,
+        0.762
+      ],
+      "origin": "source_transcription",
+      "text": "卢旺达Butaro"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "山地环境中的建筑外观照片，主要表现体量与景观，未直接说明具体设计策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

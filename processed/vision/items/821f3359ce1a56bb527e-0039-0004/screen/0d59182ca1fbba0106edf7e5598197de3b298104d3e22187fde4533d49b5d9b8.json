@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "0d59182ca1fbba0106edf7e5598197de3b298104d3e22187fde4533d49b5d9b8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:12+00:00",
+  "id": "821f3359ce1a56bb527e-0039-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "dbaa014a11eebf52dafd6150",
+      "title": "预约式妇科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0039-0004",
+      "page": 39,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0039-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "82994b877321ab1ecece801448d7706190b41438278e8826ccb8f4dc3f270487"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0039.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e08acb4574177f7002feccce4c0a1e28f611aead6d5102b08778be7124f3d35e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0039-0005",
+      "page": 39,
+      "unit_id": "dbaa014a11eebf52dafd6150",
+      "bbox": [
+        0.205,
+        0.23,
+        0.791,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:妇科诊室适用于妇科、计划生育科。医生为了解患者病情，必要时需对患者进行检查，患者卧于妇科诊察床上，医生对患者进行妇科内诊检查、取液、刮片等处置。室内环境应柔和舒适，以缓解病患紧张感。房间需设置隔帘保护患者隐私。"
+    },
+    {
+      "id": "0039-0003",
+      "page": 39,
+      "unit_id": "dbaa014a11eebf52dafd6150",
+      "bbox": [
+        0.15,
+        0.122,
+        0.305,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "9. 预约式妇科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "仅为房间标识表头（空间类别、房间名称、编码R1020302），缩略图文字完整清晰且与房间标题一致，无尺寸或工艺信息，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/919d867c594f49b1a5ac1cb4380dd88c",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

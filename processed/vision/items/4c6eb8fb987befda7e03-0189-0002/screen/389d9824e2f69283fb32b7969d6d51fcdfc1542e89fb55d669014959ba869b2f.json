@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "389d9824e2f69283fb32b7969d6d51fcdfc1542e89fb55d669014959ba869b2f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0189-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "title": "皇家儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0189-0002",
+      "page": 189,
+      "bbox": [
+        0.057,
+        0.405,
+        0.963,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0189-0002.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 714,
+        "sha256": "b6d3ccf9e3ac0778ce9c030c7553ac008c5a490f9ba8a318e2c379676f80811a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0189.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "478b61a5b44e954e8ea751f4b3e2d059e25e0f2440809c5534bd1f0ec28741d2"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0189-0003",
+      "page": 189,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.055,
+        0.715,
+        0.353,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "健康的有益影响（降低心率以获得更高的幸福感）。这些影响可以追溯到史前时代，那时我们的祖先喜欢能看到周围环境的地方，例如人类最早居住的地方是大草原。草原周边是开阔的田野，稀疏地点缀着树木。植物发出食物充足的信号，据说这也是它们仍然能产生积极情绪的原因。在远古时代，作为保护物种的基本要素而发展起来的事物从未消失，至今仍指导着我们的基本反应。皇家公园的设计方式类"
+    },
+    {
+      "id": "0189-0004",
+      "page": 189,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.362,
+        0.715,
+        0.658,
+        0.751
+      ],
+      "origin": "source_transcription",
+      "text": "似于这种开放式景观，医院的两翼融入公园，公园又渗透到建筑中。"
+    },
+    {
+      "id": "0189-0006",
+      "page": 189,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.669,
+        0.715,
+        0.965,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "第二种策略是被动互动。利用窗户提供视觉联系（将窗框顶部设计为镜子，使不能离开病床的儿童能够看到户外的景观），从观景平台或者建筑庭院引入绿色植物来实现。第三种策略是通过自然促进社会互动，例如邀请人们相互分享欣赏自然风光的感受。第四种策略是鼓励孩子们进行体育锻炼，为他们设计特别的运动路径。最后，在医院的整体布局中促进与自然的直接接触，例如通过景观操场进入公园。"
+    },
+    {
+      "id": "0189-0005",
+      "page": 189,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.362,
+        0.757,
+        0.659,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "项目中采用的五种设计策略，可以概括为提升建筑内部的绿色品质，其中一些策略使用先进的技术模拟自然。第一种策略是提供自然的图像，而不是自然本身，包括人造自然以及对自然现象的应用。例如音响（播放水流声或鸟鸣声）、珊瑚树枝形式的家庭座椅和高度超过7米的圆柱形水族馆，它们也是导航系统中的地标。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "右图为7层通高中央医院街实景，直接说明天窗采光与垂直空间组织策略，左图补充公园渗透关系，值得选择性增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

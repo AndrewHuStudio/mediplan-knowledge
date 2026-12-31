@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:51:36.935746+00:00",
+    "elapsed_s": 17.465,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-ec59cf74-1db6-9975-a1f9-1c32d1038dd1",
+    "usage": {
+      "prompt_tokens": 4779,
+      "total_tokens": 5421,
+      "completion_tokens": 642,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 1992,
+        "text_tokens": 2787
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 205
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611513526413154296e93ae369qfE7tl",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-ec59cf74-1db6-9975-a1f9-1c32d1038dd1\",\"object\":\"chat.completion\",\"created\":1796557900,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: 患者区域示意图 with 1.5m dimensions, normative appendix figure with constraint meaning (electrical safety medical location patient zone). A grade, enhance (drawing). It's a drawing with dimensions defining patient environment — key constraint. A, enhance.\\n\\nS02: simple table, 3 rows, transcription matches image exactly. B grade (auxiliary indicator table for sensitive equipment magnetic flux). Simple grid verified against thumbnail; skip. Grade B, action skip. Actually it carries key indicators/constraints? It's reference values from IEC, commentary. B with skip since simple transcription matches.\\n\\nS03: merged cells, complex table 信息点布置, no transcription. A grade (设备布置/信息点配置 per room, design constraints). enhance.\\n\\nS04-S08: continuation merged tables, same. A, enhance.\\n\\nS08 last rows include 公共区域 wireless coverage — still A.\\n\\nAll good.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"规范附图以1.5m尺寸界定患者区域（侧视与俯视），是医疗场所电气安全分级的空间约束依据，需高清提取尺寸与边界关系。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"三行简单网格表给出EMG/EEG/ECG的50Hz磁感应强度限值，完整转录与缩略图逐项一致，无合并或跨页，无需二次识别。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"表5信息点布置按门诊部各医疗场所列出基本/一般/扩大需求插座数量与备注，含合并单元格且无转录，属设备配置约束需高清复核。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"续表5跨页且含部门列合并，给出候诊区、挂号收费取药窗口及医技设备的插座数量与用途，需高清提取完整行内容。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"续表5跨页合并表，明确手术室每间2个或4个双孔插座及安装位置等配置要求，无转录，需高清复核。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"续表5跨页合并表，规定病房、卫生间插座数量与分机号码、内外网用途等约束，单元格文字密集需高清提取。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"续表5跨页合并表，含多人病房、护士站、主任办公室等信息点数量及备注（避免互相干扰、内外网分设），需高清复核。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"续表5跨页合并表，覆盖医生办公室、示教室、护理区无线覆盖及公共区域配置要求，含合并备注单元格，需高清提取。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":4779,\"total_tokens\":5421,\"completion_tokens\":642,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":1992,\"text_tokens\":2787},\"completion_tokens_details\":{\"reasoning_tokens\":205}}}",
+  "prompt_hash": "9c01e4307e9f5dfec199af9147ae6fb9d3e162c8e9b12ee161a615d01d337b80",
+  "request_model": "qwen4-max"
+}

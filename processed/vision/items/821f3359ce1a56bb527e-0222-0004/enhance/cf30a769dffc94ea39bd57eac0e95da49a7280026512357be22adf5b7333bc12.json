@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "signature": "cf30a769dffc94ea39bd57eac0e95da49a7280026512357be22adf5b7333bc12",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:27:39+00:00",
+  "id": "821f3359ce1a56bb527e-0222-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a41273b85f016d544662bb74",
+      "title": "仪器设备库房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0004",
+      "page": 222,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0222-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "4fdf8bfdb911c905f6ce6b7b08bfc9c73b3c0ffd28c0ec38b84113d72e3c37f6"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0222.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6fad79ead0aa308391a32ad281b18dd2c2c7af7cc65c3c7bb0b112ff6e92267f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0221-0005",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:仪器设备库房是用于医疗设备储存的辅助用房。房间应充分利用立体空间，合理收纳，分类存放，并为满足设备充电需要预留足够插座。房间多设于病房护理单元、ICU护理单元等区域。"
+    },
+    {
+      "id": "0221-0003",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "97. 仪器设备库房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "3a3e0d4860e643c0efb781a2a15b4cbc9947823e683a14532d791497c820944a",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ab771080db7c45f3a8d6f3ba5dfb13f7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "仪器设备库房 建筑要求表（图面未标注表题，依据同单元正文标题“97. 仪器设备库房”命名）",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定仪器设备库房的净尺寸、装修、门窗与安全私密等建筑设计要求，供功能房间详图设计与核查使用。",
+    "applicability": "适用于医疗设备储存的辅助用房——仪器设备库房；据关联正文，该类房间多设于病房护理单元、ICU护理单元等区域。表内数值为房间级指标，非整层或整区指标。",
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "level": 1,
+          "label": "建筑要求",
+          "span": 1,
+          "role": "row_header",
+          "evidence_ids": [
+            "0222-0004"
+          ]
+        },
+        {
+          "level": 1,
+          "label": "规格",
+          "span": 1,
+          "role": "value",
+          "evidence_ids": [
+            "0222-0004"
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "建筑要求",
+          "label": "净尺寸",
+          "row_span": 2,
+          "covered_value_rows": [
+            "开间×进深:2000×3500",
+            "面积:7 m²，高度:不小于2.6 m"
+          ],
+          "evidence_ids": [
+            "0222-0004"
+          ]
+        },
+        {
+          "column": "建筑要求",
+          "label": "装修",
+          "row_span": 2,
+          "covered_value_rows": [
+            "墙地面材料应便于清扫、擦洗，不污染环境",
+            "顶棚应采用吸声材料"
+          ],
+          "evidence_ids": [
+            "0222-0004"
+          ]
+        }
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "建筑要求": "净尺寸",
+        "规格": "开间×进深:2000×3500",
+        "sub_row": 1,
+        "raw_text": "开间×进深:2000×3500",
+        "values": {
+          "开间": "2000",
+          "进深": "3500",
+          "unit_as_printed": null
+        },
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "row_index": 2,
+        "建筑要求": "净尺寸（合并单元格续行）",
+        "规格": "面积:7 m²，高度:不小于2.6 m",
+        "sub_row": 2,
+        "raw_text": "面积:7 ㎡ ，高度:不小于2.6 m",
+        "values": {
+          "面积": "7",
+          "面积单位": "m²",
+          "高度": "不小于2.6",
+          "高度单位": "m",
+          "constraint": "不小于"
+        },
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "row_index": 3,
+        "建筑要求": "装修",
+        "规格": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "sub_row": 1,
+        "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "constraint_words": [
+          "应"
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "row_index": 4,
+        "建筑要求": "装修（合并单元格续行）",
+        "规格": "顶棚应采用吸声材料",
+        "sub_row": 2,
+        "raw_text": "顶棚应采用吸声材料",
+        "constraint_words": [
+          "应"
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "row_index": 5,
+        "建筑要求": "门窗",
+        "规格": "可设置门禁",
+        "sub_row": null,
+        "raw_text": "可设置门禁",
+        "constraint_words": [
+          "可"
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "row_index": 6,
+        "建筑要求": "安全私密",
+        "规格": "—",
+        "sub_row": null,
+        "raw_text": "—",
+        "cell_state": "以破折号占位，未给出具体要求",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      }
+    ],
+    "units": {
+      "面积": "m²（图面作 ㎡）",
+      "高度": "m",
+      "开间×进深": "图面未标注单位（数值 2000×3500）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面仅见“建筑要求/规格”两列六行内容，未见续表标签；本表位于第222页，房间说明文字位于第221页。"
+    },
+    "design_knowledge": [
+      "仪器设备库房参考净开间×进深为 2000×3500，净面积 7 m²。",
+      "房间净高度要求为不小于 2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境。",
+      "顶棚应采用吸声材料。",
+      "门窗方面可设置门禁（选择性措施，非强制）。",
+      "“安全私密”一栏以“—”表示，未提出专门要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行规格为“开间×进深:2000×3500”，图面未标注长度单位。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.285
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行规格为“面积:7 ㎡，高度:不小于2.6 m”，面积单位 ㎡、高度单位 m，高度带“不小于”限定。",
+        "region": [
+          0.212,
+          0.283,
+          0.816,
+          0.305
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.303,
+          0.816,
+          0.322
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.336
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“可设置门禁”。",
+        "region": [
+          0.212,
+          0.334,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为破折号“—”，无数值或文字要求。",
+        "region": [
+          0.212,
+          0.343,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”与“装修”均为纵向合并单元格，各对应右侧两条规格行；“门窗”“安全私密”各占一行。",
+        "region": [
+          0.212,
+          0.233,
+          0.35,
+          0.35
+        ],
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：仪器设备库房是用于医疗设备储存的辅助用房；房间应充分利用立体空间，合理收纳，分类存放，并为满足设备充电需要预留足够插座；房间多设于病房护理单元、ICU护理单元等区域。",
+        "evidence_ids": [
+          "0221-0005"
+        ]
+      },
+      {
+        "statement": "关联正文条目标题为“97. 仪器设备库房”，可确认本表所属功能房间名称。",
+        "evidence_ids": [
+          "0221-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "“2000×3500”未注单位，按医疗建筑详图惯例推断为毫米（即 2.0 m×3.5 m）；其乘积 7 m² 与表面积指标一致，可互为校核。",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "表内“面积:7 ㎡”与“开间×进深”同处“净尺寸”项下，推断该面积为房间净使用面积而非建筑面积。",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“可设置门禁”属选择性（宜/可）措施，而非强制要求；结合库房存放医疗设备的用途，推断门禁用于设备资产管理与出入控制。",
+        "evidence_ids": [
+          "0222-0004",
+          "0221-0005"
+        ]
+      },
+      {
+        "statement": "“安全私密”栏为“—”，推断该类库房无专门的安全私密设计要求，而非遗漏数据。",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "顶棚要求吸声材料，推断与库房邻近病房/ICU护理单元、需控制设备搬移与运行噪声有关（表内未说明原因）。",
+        "evidence_ids": [
+          "0222-0004",
+          "0221-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“开间×进深:2000×3500”单元格未标注长度单位，mm 为推断而非图面标注。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "图面未见表格编号与表题，table_number 置空，表题为依据正文标题的推定命名。",
+        "cell": "表题区域（图面缺失）",
+        "evidence_ids": [
+          "0222-0004",
+          "0221-0003"
+        ]
+      },
+      {
+        "statement": "“安全私密—”中破折号的确切含义（无要求／不适用／同其他房间通用要求）无法从图面确认。",
+        "cell": "安全私密 / 规格",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未说明是净高还是层高，图面无进一步限定。",
+        "cell": "净尺寸 / 高度",
+        "evidence_ids": [
+          "0222-0004"
+        ]
+      },
+      {
+        "statement": "本次证据仅为建筑要求表，未包含该房间平面图与家具设备（装备）清单，货架规格、插座数量与布置无法确认。",
+        "cell": null,
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第222页“仪器设备库房”（正文条目97）的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为跨两行的合并单元格。净尺寸：开间×进深 2000×3500（图面未注单位，推断为 mm），面积 7 ㎡，高度不小于 2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：可设置门禁；安全私密：以“—”占位，未提要求。关联正文说明该房间为医疗设备储存辅助用房，应充分利用立体空间、合理收纳、分类存放，并为设备充电预留足够插座，多设于病房护理单元、ICU护理单元等区域。以上单位换算、净面积判定、门禁与吸声做法的目的解释均为推断，非图面或正文原文。"
+  }
+}

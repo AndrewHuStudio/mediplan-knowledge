@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "pages_expected": 178,
+  "pages_parsed": 178,
+  "pages_with_evidence": 178,
+  "pages_with_blocks": 178,
+  "blocks": 2032,
+  "units_by_kind": {
+    "page_context": 178,
+    "clause": 473
+  },
+  "visual_blocks": {
+    "table": 31,
+    "equation": 7,
+    "image": 5
+  },
+  "room_codes_from_index": 0,
+  "visually_reviewed_recoveries": [
+    {
+      "page": 79,
+      "text": "8.1.3 医疗用房内严禁采用TN-C接地系统。",
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/2d970c7418ef-d3a9245a1b4e/0079-0002.png",
+        "dpi": 144,
+        "width": 602,
+        "height": 43,
+        "sha256": "0da4bf5d8e876c6b3c5f602f21ffb0f3008a4e95d0702f356a8fb1e904e9c303"
+      }
+    }
+  ],
+  "review_counts": {},
+  "blocking": [],
+  "review_items": []
+}

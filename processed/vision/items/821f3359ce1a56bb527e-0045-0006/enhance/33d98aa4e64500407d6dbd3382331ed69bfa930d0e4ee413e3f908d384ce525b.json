@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "33d98aa4e64500407d6dbd3382331ed69bfa930d0e4ee413e3f908d384ce525b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:43:11+00:00",
+  "id": "821f3359ce1a56bb527e-0045-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e0c9f5b8a655877e4e42ce9a",
+      "title": "儿科诊室（小儿）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0045-0006",
+      "page": 45,
+      "bbox": [
+        0.156,
+        0.315,
+        0.799,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0045-0006.png",
+        "dpi": 216,
+        "width": 1144,
+        "height": 1184,
+        "sha256": "5f4fef57b79542f4425686a31d50624a8c5df8a61c899107ba7d5c2bf4e1394e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0045.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e04daa8c25091d603331c8c96d405192b2a41372b5f93188adca7b05607539e3"
+      },
+      "captions": [
+        "儿科诊室（小儿）平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0045-0003",
+      "page": 45,
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "12. 儿科诊室（小儿）"
+    },
+    {
+      "id": "0045-0005",
+      "page": 45,
+      "bbox": [
+        0.205,
+        0.231,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿科诊室是医生进行问诊、检查、诊断并完成诊查记录的场所。针对较小幼儿的诊查，应设置软面打包台面，便于医生就近检查。房间墙面可设置彩色图形、卡通动画形象用于引导缓解患儿紧张情绪。通常需要一名家长陪同，陪伴并介绍患儿病情。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "383af78eeb2092e1e62f2a160b585bf665169aa9f0b8393c0fd560713d447fc7",
+  "model": "qwen4-max",
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "398178da01a666dc94b7baa8b91e56e710c5b6688e7f9cffed7cdc82c4d3fbb9"
+  },
+  "receipt": "receipts/fcbba5015e3b4a28a76f83d031ff0f28/ba7a55d9ce314d0a802fdc74b229f8ca",
+  "format_repaired": false,
+  "status": "needs_review",
+  "reason": "invalid_text_facts_evidence",
+  "knowledge": null
+}

@@ -1,0 +1,806 @@
+{
+  "updated_at": "2026-12-06T09:28:09+00:00",
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "source_documents_discovered": 8,
+  "selected": [
+    "books/医疗功能房间详图3.pdf",
+    "books/医院建筑设计指南.pdf",
+    "guidelines/建筑与市政工程无障碍通用规范.pdf",
+    "guidelines/建筑防火通用规范.pdf",
+    "guidelines/民用建筑通用规范.pdf",
+    "standards/医疗机构门急诊医院感染管理标准.pdf",
+    "standards/医院隔离技术标准.pdf",
+    "standards/综合医院建筑设计标准.pdf"
+  ],
+  "processed_documents": 8,
+  "pages_parsed": 842,
+  "documents": {
+    "standards/综合医院建筑设计标准.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:18:11+00:00",
+      "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+      "source": {
+        "document_id": "4de68d24a8376caebcfb",
+        "relative_path": "standards/综合医院建筑设计标准.pdf",
+        "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+        "pages": 178,
+        "size": 11887031,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.7",
+          "title": "",
+          "author": "",
+          "subject": "",
+          "keywords": "",
+          "creator": "",
+          "producer": "PyPDF2",
+          "creationDate": "",
+          "modDate": "D:20250104200637+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": "GB 51039-2014（2024年版）",
+        "effective_from": "2025-02-01",
+        "status": "pinned_local_edition",
+        "revision_notice": "住房城乡建设部公告2024年第175号",
+        "primary_source": "https://wjw.fj.gov.cn/jggk/csxx/ghyxxc/gzdt/202412/t20241231_6600821.htm",
+        "body_pages": [
+          14,
+          96
+        ],
+        "commentary_pages": [
+          100,
+          177
+        ],
+        "native_evidence": {
+          "1": "UDC \np \n中华人民共和国国家标准m \nGB 51039-2014 \n综合医院建筑设计标准\nStandard for design of general hospital \n( 2024年版）\n2014-12-02\n发布\n2015-08-01\n实施\n中华人民共和国住房和城乡建设部\n联合发布\n国家市场监督管理总局\nUDC\n中华人民共和国国家标准CB\nP\nGB 51039-2014\n综合医院建筑设计标准\nStandard for design of general hospital\n(2024年版)\n2014-12-02 发布\n2015-08-01 实施\n中 华人民 共 和 国 住房 和 城乡建 设 部\n国 家 市 场 监 督 管 理 总 局\n联合发布",
+          "3": "局部修订说明\n本标准此次局部修订工作是依据住房城乡建设部《关于印发\n2021 年工程建设规范标准编制及相关工作计划的通知》（建标函\n〔2021 〕11 号），由国家卫生健康委规划发展与信息化司、中国中元\n国际工程有限公司会同有关单位共同完成。\n此次局部修订完善了建筑空间和机电系统的设计要求，增加\n了平急两用空间的要求，提升了智慧医院、安全性能、人性化设施、\n绿色环保等方面的要求，调整了医疗工艺测算方式；修改的主要内\n容包括：新增了中医门诊、皮肤科门诊、医学美容科、营养科、其他\n保障用房等科室要求，完善了急诊部、感染疾病门诊等科室的具体\n要求，增加了多学科治疗、日间治疗中心、多功能复合于术室等新\n医疗模式的相关内容，以及自助服务、远程会诊、物流系统等“智慧\n医院”相关内容，在选址、应急水源、医用气体监测报警等方面提高\n了安全性能的相关要求，补充母婴室、卫生间衣物挂钩、样本放置\n架等人性化设计的相关内容，增加了能起监测、污水处理等节能、\n环保方面的新要求，部分条文与近期出台、更新的医疗卫生行业、\n建筑行业相关技术标准、规范相协调等。\n本标准中下划线部分为修订的内容，用黑体字标志的条文为\n强制性条文，必须严格执行。\n本标准起草单位：中国中元国际工程有限公司\n海南省肿瘤医院\n无锡市人民医院\n华建集团上海建筑设计研究院有限公司\n中国建筑科学研究院有限公司\n中国勘察设计协会\n• 1 • \n局部修订说明\n本标准此次局部修订工作是依据住房城乡建设部《关于印发\n2021年工程建设规范标准编制及相关工作计划的通知》(建标函\n〔2021〕11号),由国家卫生健康委规划发展与信息化司、中国中元\n国际工程有限公司会同有关单位共同完成。\n此次局部修订完善了建筑空间和机电系统的设计要求，增加\n了平急两用空间的要求，提升了智慧医院、安全性能、人性化设施、\n绿色环保等方面的要求，调整了医疗工艺测算方式；修改的主要内\n容包括：新增了中医门诊、皮肤科门诊、医学美容科、营养科、其他\n保障用房等科室要求，完善了急诊部、感染疾病门诊等科室的具体\n要求，增加了多学科治疗、日间治疗中心、多功能复合手术室等新\n医疗模式的相关内容，以及自助服务、远程会诊、物流系统等“智慧\n医院\"相关内容，在选址、应急水源、医用气体监测报警等方面提高\n了安全性能的相关要求，补充母婴室、卫生间衣物挂钩、样本放置\n架等人性化设计的相关内容，增加了能耗监测、污水处理等节能、\n环保方面的新要求，部分条文与近期出台、更新的医疗卫生行业、\n建筑行业相关技术标准、规范相协调等。\n本标准中下划线部分为修订的内容，用黑体字标志的条文为\n强制性条文，必须严格执行。\n本 标准起 草 单位：中国中元国际工程有限公司\n海南省肿瘤医院\n无锡市人民医院\n华建集团上海建筑设计研究院有限公司\n中国建筑科学研究院有限公司\n中国勘察设计协会\n·1·",
+          "178": "中华人民共和国住房和城乡建设部公告\n2024 年第175 号\n住房城乡建设部关于发布国家标准\n《综合医院建筑设计规范》局部修订的公告\n现批准国家标准《综合医院建筑设计标准》GB 51039 \n2014 \n局部修订的条文，自\n2025 年2 月\n1 日起实施。标准名称修改为\n《综合医院建筑设计标准》。\n局部修订的条文在住房城乡建设部门户网站（www. mohurd. \ngov. en）公开，并在《工程建设标准化》刊登。\n中华人民共和国住房和城乡建设部\n2024 年10 月\n25 日\n规范库 www.guifanku.com\n中华人民共和国住房和城乡建设部公告\n2024年 第175号\n住房城乡建设部关于发布国家标准\n《综合医院建筑设计规范》局部修订的公告\n现批准国家标准《综合医院建筑设计标准》GB 51039—2014\n局部修订的条文，自2025年2月1日起实施。标准名称修改为\n《综合医院建筑设计标准》。\n局部修订的条文在住房城乡建设部门户网站(www.mohurd.\ngov.cn)公开，并在《工程建设标准化》刊登。\n中华人民共和国住房和城乡建设部\n2024年10月25日",
+          "14": "1\n总则\n1. o. 1 \n为规范综合医院建筑设计，坚持以人民健康为中心，满足\n新时代医疗服务功能需要，符合医防融合、平急两用、安全高效、经\n济适用、节能环保、绿色低碳、智慧健康等方面的要求，推动医院建\n设高质量发展，制定本标准。\n1. 0. 2\n本标准适用于新建、改建和扩建的综合医院的建筑设计。\n其他医疗工程项目可参照执行。\n1. o. 3 \n医疗工艺应根据医院的建设规模、管理模式和科室设置\n等确定。医院建筑设计应满足医疗工艺要求。\n1. 0. 4 \n综合医院建筑设计除应符合本标准外，尚应符合国家现行\n有关标准的规定。\n• 1 • \n规范库 www.guifanku.com\n1 总 则\n1.0.1 为规范综合医院建筑设计，坚持以人民健康为中心，满足\n新时代医疗服务功能需要，符合医防融合、平急两用、安全高效、经\n济适用、节能环保、绿色低碳、智慧健康等方面的要求，推动医院建\n设高质量发展，制定本标准。\n1.0.2 本标准适用于新建、改建和扩建的综合医院的建筑设计。\n其他医疗工程项目可参照执行。\n1.0.3 医疗工艺应根据医院的建设规模、管理模式和科室设置\n等确定。医院建筑设计应满足医疗工",
+          "96": "11\n蒸汽系统\n11.0.1 \n医院宜设置蒸汽系统。蒸汽可用于消毒供应、食品加工、\n配餐、洗衣、污洗、空气加温等。当消毒供应、空气加湿采用蒸汽\n时，应在使用点前的管道上设置过滤除污装置。\n11. o. 2 \n中心（消毒）供应室消耗蒸汽的量宜按Zkg/(h •床）～\n2. 5kg/ (h. 床）计算，其他的蒸汽用量应根据具体情况确定。中心（消\n毒）供应室蒸汽凝结水宜集中回收处理后，排至城市污水。\n11. o. 3 \n蒸汽供应压力应符合表11. 0. 3 的规定。\n表11. 0. 3 \n蒸汽供应压力\n蒸直供应压力（MPa)\nI \n使用场所\n。川8\n| 中心（消毒）供应室、厨房、洗衣房、配餐间、污洗间等\nω \n| \n空气加湿等\n11.0.4 蒸汽、蒸汽凝结水管道及设备应采取保温措施。有关设\n备、管道和附件的保温计算、材料选择及结构要求，可按现行国家\n标准《设备及管道绝热技术通则》GB/T 4272 、《设备及管道绝热设\n计导则》GB/T 8175 和《工业设备及管道绝热工程设计规范》GB\n50264 的有关规定设计。\n• 83 • \n规范库 www.guifanku.com\n11 蒸 汽 系",
+          "100": "中华人民共和国国家标准\n综合医院建筑设计标准\nGB 51039-2014 \n(2024 年版）\n条文说明\n规范库 www.guifanku.com\n中华人民共和国国家标准\n综合医院建筑设计标准\nGB 51039—2014\n(2024年版)\n条 文 说 明"
+        },
+        "reported_identifiers": {
+          "GB 51039-2014": {
+            "page": 1,
+            "origin": "source_native_text"
+          },
+          "GB 51039—2014": {
+            "page": 1,
+            "origin": "source_transcription"
+          }
+        }
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/source.pdf",
+      "products": {
+        "chunks": "chunks/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/units.jsonl",
+        "tables": "tables/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/tables.jsonl",
+        "markdown": "markdown/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/mineru.md",
+        "page_evidence": "metadata/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/pages.jsonl",
+        "quality": "metadata/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/quality.json",
+        "assets": "metadata/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 178,
+        "pages_parsed": 178,
+        "pages_with_evidence": 178,
+        "pages_with_blocks": 178,
+        "blocks": 2032,
+        "units_by_kind": {
+          "page_context": 178,
+          "clause": 473
+        },
+        "visual_blocks": {
+          "table": 31,
+          "equation": 7,
+          "image": 5
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [
+          {
+            "page": 79,
+            "text": "8.1.3 医疗用房内严禁采用TN-C接地系统。",
+            "crop": {
+              "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0079-0002.png",
+              "dpi": 144,
+              "width": 602,
+              "height": 43,
+              "sha256": "0da4bf5d8e876c6b3c5f602f21ffb0f3008a4e95d0702f356a8fb1e904e9c303"
+            }
+          }
+        ],
+        "review_counts": {},
+        "blocking": []
+      }
+    },
+    "books/医疗功能房间详图3.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:18:59+00:00",
+      "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+      "source": {
+        "document_id": "821f3359ce1a56bb527e",
+        "relative_path": "books/医疗功能房间详图3.pdf",
+        "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+        "pages": 234,
+        "size": 133542639,
+        "profile": "room",
+        "tier": "advanced",
+        "pdf_metadata": {
+          "format": "PDF 1.4",
+          "title": "",
+          "author": "",
+          "subject": "",
+          "keywords": "",
+          "creator": "",
+          "producer": "pypdf",
+          "creationDate": "",
+          "modDate": "",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": "医疗功能房间详图集 III",
+        "effective_from": null,
+        "status": "pinned_local_edition",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "",
+          "2": "总策划    董永青\n编    著    杨    磊\n编    委    崔卫东    马春萍    李鹏成    张    博\n编    审    左厚才    赵    焱    傅馨延    丁泉峰    穆金亮\n南 京\nⅢ\n医疗\n功能房间\n详图集",
+          "3": "编       著   杨  磊\n项 目 策 划   凤凰空间／翟永梅\n责 任 编 辑   赵  研  刘屹立  \n特 约 编 辑   翟永梅\n出 版 发 行   江苏凤凰科学技术出版社\n出版社地址   南京市湖南路1号A楼，邮编：210009\n出版社网址   http：//www.pspress.cn\n总  经  销   天津凤凰空间文化传媒有限公司\n总经销网址   http：//www.ifengspace.cn\n印       刷   河北京平诚乾印刷有限公司\n开       本   889 mm×1 194 mm  1／16\n印       张   14.5\n字       数   290 000\n版       次   2021年6月第1版\n印       次   2021年6月第1次印刷\n标 准 书 号   ISBN  978-7-5713-1893-2\n定       价   98.00元\n图书如有印装质量问题，可随时向销售部调换（电话：022-87893668）。 \n    医疗功能房间详图集. Ⅲ / 杨磊编著. -- 南京 :\n江苏凤凰科学技术出版社, 2021.6\n    ISBN 978-7-5713-1893-2\n    Ⅰ. ①医… Ⅱ. ①杨… Ⅲ. ①医院－建筑设计－图集\n Ⅳ. ①TU246.1-64\n    中国版本图书馆CIP数据核字(2021)第078746号\n医疗功能房间详图集Ⅲ\n图书在版编目（CIP）数据"
+        },
+        "reported_identifiers": {}
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/source.pdf",
+      "products": {
+        "chunks": "chunks/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/units.jsonl",
+        "tables": "tables/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/tables.jsonl",
+        "markdown": "markdown/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/mineru.md",
+        "page_evidence": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/pages.jsonl",
+        "quality": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/quality.json",
+        "assets": "metadata/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 234,
+        "pages_parsed": 234,
+        "pages_with_evidence": 234,
+        "pages_with_blocks": 233,
+        "blocks": 1724,
+        "units_by_kind": {
+          "page_context": 28,
+          "room": 100
+        },
+        "visual_blocks": {
+          "image": 107,
+          "table": 533
+        },
+        "room_codes_from_index": 100,
+        "room_code_status_counts": {
+          "corroborated": 99,
+          "conflict": 1
+        },
+        "visually_reviewed_recoveries": [],
+        "review_counts": {
+          "drawing_labels_unverified": 107,
+          "architectural_table_values_unverified": 533,
+          "empty_parse_check_source": 1,
+          "room_code_unverified_or_conflicting": 1
+        },
+        "blocking": []
+      }
+    },
+    "books/医院建筑设计指南.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:28:05+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "4c6eb8fb987befda7e03",
+        "relative_path": "books/医院建筑设计指南.pdf",
+        "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+        "pages": 277,
+        "size": 199583672,
+        "profile": "illustrated",
+        "tier": "advanced",
+        "pdf_metadata": {
+          "format": "PDF 1.3",
+          "title": "",
+          "author": "",
+          "subject": "",
+          "keywords": "",
+          "creator": "",
+          "producer": "",
+          "creationDate": "D:20250714213450Z",
+          "modDate": "D:20250714213450Z",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "",
+          "2": "",
+          "3": ""
+        },
+        "reported_identifiers": {}
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/source.pdf",
+      "products": {
+        "chunks": "chunks/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/units.jsonl",
+        "tables": "tables/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/tables.jsonl",
+        "markdown": "markdown/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/mineru.md",
+        "page_evidence": "metadata/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/pages.jsonl",
+        "quality": "metadata/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/quality.json",
+        "assets": "metadata/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 277,
+        "pages_parsed": 277,
+        "pages_with_evidence": 277,
+        "pages_with_blocks": 277,
+        "blocks": 2773,
+        "units_by_kind": {
+          "section": 244
+        },
+        "visual_blocks": {
+          "image": 573,
+          "table": 21,
+          "chart": 2
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {
+          "drawing_labels_unverified": 575,
+          "architectural_table_values_unverified": 21
+        },
+        "blocking": []
+      }
+    },
+    "guidelines/建筑与市政工程无障碍通用规范.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:17:28+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "452001f2eb4a248624dc",
+        "relative_path": "guidelines/建筑与市政工程无障碍通用规范.pdf",
+        "sha256": "025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576",
+        "pages": 20,
+        "size": 2916281,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.5",
+          "title": "<333831383320BDA8D6FED3EBCAD0D5FEB9A4B3CCCEDED5CFB0ADCDA8D3C3B9E6B7B6392E3238B2F0B7D6B0E62E706466>",
+          "author": "Administrator",
+          "subject": "",
+          "keywords": "",
+          "creator": "PScript5.dll Version 5.2.2",
+          "producer": "Acrobat Distiller 9.0.0 (Windows)",
+          "creationDate": "D:20210929101615+08'00'",
+          "modDate": "D:20261206150210+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "",
+          "2": "",
+          "3": ""
+        },
+        "reported_identifiers": {}
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/source.pdf",
+      "products": {
+        "chunks": "chunks/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/units.jsonl",
+        "tables": "tables/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/tables.jsonl",
+        "markdown": "markdown/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/mineru.md",
+        "page_evidence": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/pages.jsonl",
+        "quality": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/quality.json",
+        "assets": "metadata/452001f2eb4a248624dc/025cd0e3d9b355581d74028a5ebd13a9ecaa4451ea1ace15475642328c86b576/814f72e16429-90fed3787d0d/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 20,
+        "pages_parsed": 20,
+        "pages_with_evidence": 20,
+        "pages_with_blocks": 20,
+        "blocks": 254,
+        "units_by_kind": {
+          "page_context": 20,
+          "clause": 108
+        },
+        "visual_blocks": {},
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {},
+        "blocking": []
+      }
+    },
+    "guidelines/建筑防火通用规范.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:19:14+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "c9933b580bf456940cb9",
+        "relative_path": "guidelines/建筑防火通用规范.pdf",
+        "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+        "pages": 66,
+        "size": 169376901,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.7",
+          "title": "",
+          "author": "",
+          "subject": "",
+          "keywords": "",
+          "creator": "Aspose Ltd.",
+          "producer": "Aspose.PDF for .NET 19.12",
+          "creationDate": "D:20230213172301+08'00'",
+          "modDate": "D:20261206145853+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "",
+          "2": "",
+          "3": ""
+        },
+        "reported_identifiers": {}
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/source.pdf",
+      "products": {
+        "chunks": "chunks/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/units.jsonl",
+        "tables": "tables/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/tables.jsonl",
+        "markdown": "markdown/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/mineru.md",
+        "page_evidence": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/pages.jsonl",
+        "quality": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/quality.json",
+        "assets": "metadata/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 66,
+        "pages_parsed": 66,
+        "pages_with_evidence": 66,
+        "pages_with_blocks": 66,
+        "blocks": 917,
+        "units_by_kind": {
+          "page_context": 66,
+          "clause": 241
+        },
+        "visual_blocks": {
+          "table": 4
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {
+          "pdf_evidence_warning": 2
+        },
+        "blocking": []
+      }
+    },
+    "guidelines/民用建筑通用规范.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:17:29+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "f2dfdcb76cacf8cd58e9",
+        "relative_path": "guidelines/民用建筑通用规范.pdf",
+        "sha256": "048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557",
+        "pages": 24,
+        "size": 3533794,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.5",
+          "title": "<33383336322047422035355858582D3230325820C3F1D3C3BDA8D6FECDA8D3C3B9E6B7B620B2F0B7D6B0E62E706466>",
+          "author": "Administrator",
+          "subject": "",
+          "keywords": "",
+          "creator": "PScript5.dll Version 5.2.2",
+          "producer": "Acrobat Distiller 9.0.0 (Windows)",
+          "creationDate": "D:20220725110456+08'00'",
+          "modDate": "D:20261206150210+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "",
+          "2": "",
+          "3": ""
+        },
+        "reported_identifiers": {}
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/source.pdf",
+      "products": {
+        "chunks": "chunks/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/units.jsonl",
+        "tables": "tables/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/tables.jsonl",
+        "markdown": "markdown/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/mineru.md",
+        "page_evidence": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/pages.jsonl",
+        "quality": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/quality.json",
+        "assets": "metadata/f2dfdcb76cacf8cd58e9/048cbfd54586cdf9619bf2d5495d24965bf7a874d0254adc9146cfdf2923d557/814f72e16429-f5eeb9760f4b/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 24,
+        "pages_parsed": 24,
+        "pages_with_evidence": 24,
+        "pages_with_blocks": 24,
+        "blocks": 297,
+        "units_by_kind": {
+          "page_context": 24,
+          "clause": 142
+        },
+        "visual_blocks": {
+          "table": 2
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {},
+        "blocking": []
+      }
+    },
+    "standards/医疗机构门急诊医院感染管理标准.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:17:30+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "841faa77a3a9d95ef14d",
+        "relative_path": "standards/医疗机构门急诊医院感染管理标准.pdf",
+        "sha256": "c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da",
+        "pages": 11,
+        "size": 361164,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.7",
+          "title": "标准名称",
+          "author": "CNIS",
+          "subject": "",
+          "keywords": "",
+          "creator": "WPS 文字",
+          "producer": "",
+          "creationDate": "D:20260714114726+08'00'",
+          "modDate": "D:20261206150209+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "ICS 11.020\nCCS C 05\nWS\n中华人民共和国卫生行业标准\nWS/T 591—2026\n代替WS/T 591-2018\n医疗机构门急诊医院感染管理标准\nStandard for prevention and control of healthcare associated infection in outpatient\ndepartment and emergency department in healthcare facilities\n2026 - 06 - 29 发布\n2026 - 12 - 01 实施\n中华人民共和国国家卫生健康委员会\n发布",
+          "2": "WS/T 591—2026\nI\n前  言\n本标准为推荐性标准。\n本标准代替WS/T 591-2018《医疗机构门急诊医院感染管理规范》，与WS/T 591-2018相比，除结构\n调整和编辑性改动外，主要技术变化如下：\n——更改了培训和宣教的内容（见5.1、5.2，2018年版的5.1、5.2）；\n——更改了医疗保健相关感染暴发或疑似暴发的流行病学调查内容（见6.2，2018年版的6.2）；\n——更改了需要隔离的传染病患者或者疑似患者的分诊流程（见7.7、7.8，2018年版的7.7、7.8）；\n——更改了门急诊风险区域的划分标准（见8.5.1，2018年版的8.5.1）；\n——更改了普通诊室的空气净化措施（见8.6，2018年版的8.6）；\n——更改了经空气传播疾病的隔离和预防措施（见9.2.c)，2018年版的9.2.c)）；\n——增加了其他传播疾病的隔离与预防措施（见9.2.d)）；\n——删除了特殊科室如采血室、注射室等患者可能丢弃医疗废物的区域应放置医疗废物桶，内装黄\n色医疗废物袋（见2018年版的10.2）；\n——更改了个人防护用品的选用指征（见附录B，2018年版的附录B）。\n本标准由国家卫生健康标准委员会医院感染控制标准专业委员会负责技术审查和技术咨询，由国家\n卫生健康委医疗管理服务指导中心负责协调性和格式审查，由国家卫生健康委医政司负责业务管理、法\n规司负责统筹管理。\n本标准起草单位：四川大学华西医院、北京大学第一医院、复旦大学附属中山医院、中国人民解放\n军总医院、中南大学湘雅医院、中国医科大学附属盛京医院、江苏大学附属澳洋医院。\n本标准主要起草人：宗志勇、尹维佳、乔甫、申文武、李六亿、高晓东、刘运喜、吴安华、张秀月、\n江佳佳。\n本标准于2018年首次发布，本次为第一次修订。",
+          "3": "WS/T 591—2026\n1\n医疗机构门急诊医院感染管理标准\n1\n范围\n本标准规定了医疗机构门诊和急诊科（部、室）（以下简称门急诊）医院感染管理的要求，门急诊\n医院感染的关键措施包括宣教和培训、监测与报告、预检分诊、预防和控制感染的基本措施、基于传播\n途径的预防措施、医疗废物处置等。\n本标准适用于提供门急诊服务的各级各类医疗机构。\n2\n规范性引用文件\n下列文件中的内容通过文中的规范性引用而构成本标准必不可少的条款。其中，注日期的引用文件，\n仅该日期对应的版本适用于本标准；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本\n标准。\nGB 15982\n医院消毒卫生标准\nWS/T 311\n医院隔离技术标准\nWS/T 312\n医院感染监测标准\nWS/T 313\n医务人员手卫生规范\nWS/T 367\n医疗机构消毒技术规范\nWS/T 368\n医院空气净化管理标准\nWS/T 512\n医疗机构环境表面清洁与消毒管理标准\nWS/T 524\n医院感染暴发控制标准\n3\n术语和定义\n下列术语和定义适用于本标准。\n3.1\n医疗保健相关感染healthcare-associated infection\n患者或就诊者在诊断、治疗和预防等医疗保健活动中所获得的感染。\n3.2\n呼吸道卫生respiratory hygiene\n呼吸道感染患者佩戴医用外科口罩、在咳嗽或打喷嚏时用纸巾盖住口鼻、接触呼吸道分泌物后实施\n手卫生，并与其他人保持1m以上距离的一组措施。\n[来源：WS/T 313—2019，3.16]\n3.3\n安全注射safe injection\n对接受注射者无害，使实施注射操作的医护人员不暴露于可避免的危险，注射后的废弃物不对环境\n和他人造成危害。\n3.4"
+        },
+        "reported_identifiers": {
+          "WS/T 591—2026": {
+            "page": 1,
+            "origin": "source_native_text"
+          },
+          "WS/T 313—2019": {
+            "page": 3,
+            "origin": "source_native_text"
+          },
+          "WS/T 591-2018": {
+            "page": 1,
+            "origin": "source_transcription"
+          }
+        }
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/source.pdf",
+      "products": {
+        "chunks": "chunks/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/units.jsonl",
+        "tables": "tables/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/tables.jsonl",
+        "markdown": "markdown/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/mineru.md",
+        "page_evidence": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/pages.jsonl",
+        "quality": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/quality.json",
+        "assets": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/814f72e16429-d6f2977be748/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 11,
+        "pages_parsed": 11,
+        "pages_with_evidence": 11,
+        "pages_with_blocks": 11,
+        "blocks": 202,
+        "units_by_kind": {
+          "page_context": 11,
+          "clause": 63
+        },
+        "visual_blocks": {
+          "table": 1
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {},
+        "blocking": []
+      }
+    },
+    "standards/医院隔离技术标准.pdf": {
+      "schema_version": 2,
+      "status": "processed",
+      "built_at": "2026-12-06T09:17:33+00:00",
+      "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+      "source": {
+        "document_id": "ea0aca099e69d33b70d4",
+        "relative_path": "standards/医院隔离技术标准.pdf",
+        "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+        "pages": 32,
+        "size": 1220992,
+        "profile": "clause",
+        "tier": "standard",
+        "pdf_metadata": {
+          "format": "PDF 1.7",
+          "title": "",
+          "author": "",
+          "subject": "",
+          "keywords": "",
+          "creator": "",
+          "producer": "Foxit PhantomPDF打印机 Foxit PhantomPDF Printer Version 7.0.6.1223",
+          "creationDate": "D:20230823144046+08'00'",
+          "modDate": "D:20261206150210+08'00'",
+          "trapped": "",
+          "encryption": null
+        }
+      },
+      "edition": {
+        "label": null,
+        "effective_from": null,
+        "status": "source_identity_only",
+        "revision_notice": null,
+        "primary_source": null,
+        "body_pages": null,
+        "commentary_pages": null,
+        "native_evidence": {
+          "1": "ICS 11.020 \nCCS  C 05 \n      \nWS \n中华人民共和国卫生行业标准 \nWS/T 311—2023 \n代替WS/T 311—2009 \n医院隔离技术标准 \nStandard for isolation technique in hospitals \n \n \n \n2023 - 08 - 20 发布 \n2024 - 02 - 01 实施 \n中华人民共和国国家卫生健康委员会  \n发布",
+          "2": "WS/T 311—2023 \n \n \nI \n \n目 次 \n \n前言 ....................................................................... II \n1 范围 ....................................................................... 1 \n2 规范性引用文件 ............................................................. 1 \n3 术语和定义 ................................................................. 1 \n4 隔离的管理要求 ............................................................. 5 \n5 建筑布局与隔离要求 ......................................................... 5 \n6 医务人员个人防护用品的使用 ................................................. 8 \n7 不同传播途径疾病的隔离预防原则与措施 ...................................... 10 \n附 录 A（规范性）口罩的戴摘方法 ........................................... 13 \n附 录 B（规范性）护目镜或防护面罩的戴摘方法 ............................... 15 \n附 录 C（规范性）一次性使用灭菌橡胶外科手套戴脱方法 ....................... 16 \n附 录 D（资料性）隔离衣与医用一次性防护服穿脱方法 ......................... 18 \n附 录 E（规范性）标准预防措施 ............................................. 21 \n附 录 F（资料性）医务人员防护用品穿脱流程 ................................. 23 \n附 录 G（资料性）常见传染病传染源、传播途径及隔离预防 ..................... 24 \n附  录  H（资料性）常见传染病潜伏期、隔离期和观察期 ......................... 26",
+          "3": "WS/T 311—2023 \n \n \nII \n \n前  言 \n本标准为推荐性标准。 \n本标准替代WS/T 311—2009《医院隔离技术规范》，与WS/T 311—2009相比，主要修改\n内容如下： \n——在“规范性引用文件” 中增加了需引用的标准（见第2章）； \n——在“术语和定义”中增加了“一次性使用医用口罩”、“呼吸道卫生/咳嗽礼仪”、     \n   “隔离患者”、“适合性检验”、“佩戴气密性检查”（见3.8.3、3.16、3.17、3.18、  \n    3.19），修改了“标准预防”、“医用外科口罩”、“医用防护口罩”、“护目镜”、 \n   “防护面罩（防护面屏）”、“隔离衣”、“防护服”、“负压病区（室）”的定 \n    义（见3.4、3.8.1、3.8.2、3.8.4、3.8.5、3.8.7、3.8.8、3.15，2009年版的3.4、 \n    3.9.2、3.9.3、3.9.4、3.9.5、3.9.7、3.9.8、3.16），删除了“感染链”、“纱 \n    布口罩”、“床单位消毒”、“终末消毒”的定义（见2009年版的3.8、3.9.1、3.17、 \n    3.18）； \n——修改了感染性疾病病区的建筑布局与隔离要求，即提炼了通用要求，经接触传播疾  \n    病、经飞沫传播疾病、经空气传播疾病、负压隔离病区（室）均统一纳入本节内容    \n   （见5.3，2009年版的5.4）； \n——修改了门诊的建筑布局与隔离要求，包括建筑布局、候诊方式、预检分诊、隔离要 \n    求等（见5.4，2009年版的5.6）； \n——修改了口罩的使用要求（见6.2.2，2009年版的6.2）； \n——修改了医用一次性防护服的使用指征（见6.5.3，2009年版的6.5.3）； \n——修改了隔离预防基本原则，提炼通用要求（见7.1，2009年版的7.1）； \n——修改了经接触传播疾病患者的隔离要求（见7.2.2，2009年版的7.2.1）； \n——修改了经飞沫传播疾病患者的隔离要求（见7.3.2，2009年版的7.4.1）； \n——修改了经空气传播疾病患者的隔离要求（见7.4.2，2009年版的7.3.1）； \n——修改了医用防护口罩的佩戴要求（见附录A.3.4，2009年版的附录A.3.4）； \n——增加了摘医用防护口罩方法（见附录A.5）； \n——修改了附录的作用（见附录D，2009年版的附录D）； \n——增加了标准预防措施（见附录E）。 \n本标准由国家卫生健康标准委员会医院感染控制标准专业委员会负责技术审查和技术\n咨询,由国家卫生健康委医疗管理服务指导中心负责协调性和格式审查,由国家卫生健康委\n医政司负责业务管理、法规司负责统筹管理。 \n本标准起草单位：北京大学第一医院、国家卫生健康委医院管理研究所、首都医科大学\n宣武医院、中南大学湘雅医院、中国人民解放军总医院第一医学中心、山东省立医院、首\n都医科大学附属北京地坛医院、中国疾病预防控制中心、首都医科大学附属北京朝阳医院、\n安徽医科大学第一附属医院。 \n本标准主要起草人：李六亿、巩玉秀、王力红、吴安华、刘运喜、李卫光、李兴旺、张\n流波、贾会学、姚希。"
+        },
+        "reported_identifiers": {
+          "WS/T 311—2023": {
+            "page": 1,
+            "origin": "source_native_text"
+          },
+          "WS/T 311—2009": {
+            "page": 1,
+            "origin": "source_transcription"
+          }
+        }
+      },
+      "engine": {
+        "mineru_version": "4.3.0",
+        "python_version": "3.12.7",
+        "manifests": {
+          "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+          "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+        }
+      },
+      "backends": {
+        "small_model": "onnx",
+        "vlm": "llama-cpp",
+        "weights": "local"
+      },
+      "evidence_renderer": {
+        "name": "PyMuPDF",
+        "version": "2.1"
+      },
+      "source_snapshot": "metadata/cache/sources/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/source.pdf",
+      "products": {
+        "chunks": "chunks/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/units.jsonl",
+        "tables": "tables/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/tables.jsonl",
+        "markdown": "markdown/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/mineru.md",
+        "page_evidence": "metadata/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/pages.jsonl",
+        "quality": "metadata/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/quality.json",
+        "assets": "metadata/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/assets.json"
+      },
+      "quality": {
+        "passed": true,
+        "pages_expected": 32,
+        "pages_parsed": 32,
+        "pages_with_evidence": 32,
+        "pages_with_blocks": 32,
+        "blocks": 596,
+        "units_by_kind": {
+          "page_context": 32,
+          "clause": 155
+        },
+        "visual_blocks": {
+          "image": 40,
+          "table": 4
+        },
+        "room_codes_from_index": 0,
+        "room_code_status_counts": {},
+        "visually_reviewed_recoveries": [],
+        "review_counts": {},
+        "blocking": []
+      }
+    }
+  }
+}

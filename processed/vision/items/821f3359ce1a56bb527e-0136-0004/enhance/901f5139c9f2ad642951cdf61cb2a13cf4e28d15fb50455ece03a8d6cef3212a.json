@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "signature": "901f5139c9f2ad642951cdf61cb2a13cf4e28d15fb50455ece03a8d6cef3212a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:10:59+00:00",
+  "id": "821f3359ce1a56bb527e-0136-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "title": "中药熏洗室（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0136-0004",
+      "page": 136,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0136-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "89663d36978c34c4e91903f79c6ba2d25aad3441c93b765caccb36bb56736914"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0136.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8f1dc9472689311d1dd180d1a7ea3e2321c542c0abbec35344ab5668da717504"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0135-0005",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中药熏洗室是进行局部或全身中药熏蒸治疗的场所。房间需设置机械排风设备，就近设置药品、物品及医疗垃圾的存放空间。房间内需设置隔帘保护患者隐私。"
+    },
+    {
+      "id": "0135-0003",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "57. 中药熏洗室（单人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b6fd4bd915ea54abb2dbc213bd31784baaa73a871136da3f9e06a3283a5cd1a7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/f824e05db5754245949d744b2392131f",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中药熏洗室（单人）建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定单人中药熏洗室的净尺寸、装修、门窗及安全私密等建筑设计要求与规格指标，供医疗功能房间设计参考。",
+    "applicability": "适用于中医医院或综合医院中医科中设置单人中药熏洗（局部或全身中药熏蒸治疗）功能房间的建筑设计；表内尺寸为净尺寸，需结合机械排风、药品物品及医疗垃圾存放空间等配套条件使用。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "左侧类别列，纵向跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "右侧内容列总表头，横向覆盖全部规格内容"
+      }
+    ],
+    "rows": [
+      {
+        "category": "净尺寸",
+        "merged_category": true,
+        "sub_rows": [
+          {
+            "item": "开间×进深",
+            "value": "3500×5000",
+            "unit": "mm",
+            "raw_text": "开间×进深:3500×5000"
+          },
+          {
+            "item": "面积、高度",
+            "value": "面积:18 m²，高度:不小于2.6 m",
+            "unit": "m² / m",
+            "raw_text": "面积:18 m²， 高度:不小于2.6 m",
+            "constraint": "高度不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "category": "装修",
+        "merged_category": true,
+        "sub_rows": [
+          {
+            "item": "墙地面",
+            "value": "墙地面材料应便于清扫、冲洗，地面需防水，不污染环境",
+            "raw_text": "墙地面材料应便于清扫、冲洗，地面需防水，不污染环境",
+            "constraint": "应便于清扫、冲洗；地面需防水"
+          },
+          {
+            "item": "顶棚",
+            "value": "顶棚应采用吸声材料，防潮、防霉、耐水蒸气",
+            "raw_text": "顶棚应采用吸声材料，防潮、防霉、耐水蒸气",
+            "constraint": "应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "category": "门窗",
+        "merged_category": false,
+        "sub_rows": [
+          {
+            "item": "门窗",
+            "value": "—",
+            "raw_text": "—",
+            "note": "原表以破折号表示，未给出具体门窗规格要求"
+          }
+        ]
+      },
+      {
+        "category": "安全私密",
+        "merged_category": false,
+        "sub_rows": [
+          {
+            "item": "安全私密",
+            "value": "需设置隔帘保护患者隐私",
+            "raw_text": "需设置隔帘保护患者隐私",
+            "constraint": "需设置隔帘"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "mm（3500×5000，原表未标注单位，按建筑净尺寸惯例为毫米）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为中药熏洗室（单人）房间信息卡的建筑要求部分，与前页（第135页）房间说明同属一个房间单元；未标注“续表”字样。"
+    },
+    "design_knowledge": [
+      "单人中药熏洗室推荐净开间3500 mm、净进深5000 mm，面积约18 m²，室内净高不应小于2.6 m。",
+      "因熏蒸治疗产生大量水蒸气，墙面与地面材料应便于清扫、冲洗，地面需做防水且不污染环境。",
+      "顶棚应采用吸声材料，并具备防潮、防霉、耐水蒸气性能。",
+      "房间需设置隔帘以保护患者隐私。",
+      "房间需设置机械排风设备，并就近设置药品、物品及医疗垃圾存放空间（据关联正文说明）。",
+      "门窗一栏原表为“—”，未提出专门规格要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深3500×5000的单位应为毫米（mm），系按建筑净尺寸标注惯例推断，原表未显式标注单位。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "3.5 m×5.0 m=17.5 m²，表中标注面积18 m²应为取整后的约值，二者非严格换算关系。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "顶棚耐水蒸气、地面防水等要求与中药熏蒸治疗产生湿热蒸汽的功能特点相对应，属高湿度房间的装修控制要点。",
+        "evidence_ids": [
+          "0136-0004",
+          "0135-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“门窗”行内容为破折号“—”，无法确认是表示无特殊要求还是内容留待其他章节规定。",
+        "cell": "门窗 / 规格",
+        "evidence_ids": [
+          "0136-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深数值未标注单位，mm为惯例推断而非图面标注。",
+        "cell": "净尺寸 / 开间×进深",
+        "evidence_ids": [
+          "0136-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格左列表头为“建筑要求”，右列总表头为“规格”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”类别跨两行，第一行标注“开间×进深:3500×5000”（未注单位）。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.265,
+          0.816,
+          0.295
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二行标注“面积:18 m²，高度:不小于2.6 m”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.295,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“装修”类别跨两行，第一行为“墙地面材料应便于清扫、冲洗，地面需防水，不污染环境”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.325
+        ]
+      },
+      {
+        "statement": "“装修”第二行为“顶棚应采用吸声材料，防潮、防霉、耐水蒸气”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为破折号“—”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0136-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：中药熏洗室是进行局部或全身中药熏蒸治疗的场所；房间需设置机械排风设备，就近设置药品、物品及医疗垃圾的存放空间；房间内需设置隔帘保护患者隐私。",
+        "evidence_ids": [
+          "0135-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第136页“中药熏洗室（单人）”房间信息卡的建筑要求表，左列为建筑要求类别（净尺寸、装修、门窗、安全私密），右列为对应规格。净尺寸：开间×进深3500×5000（单位按惯例推断为mm），面积18 m²（推断为17.5 m²的取整约值），高度不小于2.6 m。装修：墙地面材料应便于清扫、冲洗，地面需防水、不污染环境；顶棚应采用吸声材料，防潮、防霉、耐水蒸气。门窗栏为“—”，未给出具体要求（含义待确认）。安全私密：需设置隔帘保护患者隐私。关联正文说明该房间用于局部或全身中药熏蒸治疗，需设机械排风设备并就近设置药品、物品及医疗垃圾存放空间。该表可为中医医院单人熏洗室的面积、净高及耐湿防潮装修设计提供参考。"
+  }
+}

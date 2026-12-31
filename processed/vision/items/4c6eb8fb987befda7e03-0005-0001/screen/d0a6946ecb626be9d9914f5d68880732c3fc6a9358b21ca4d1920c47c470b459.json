@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "d0a6946ecb626be9d9914f5d68880732c3fc6a9358b21ca4d1920c47c470b459",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0005-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "c959b7bb0cf855e48ae61e75",
+      "title": "医院建筑设计指南",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0005-0001",
+      "page": 5,
+      "bbox": [
+        0.0,
+        0.028,
+        0.91,
+        0.968
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0005-0001.png",
+        "dpi": 216,
+        "width": 1626,
+        "height": 2375,
+        "sha256": "ddc8f7d8184fc28374e5592bffc991185464d9150cf0f80a08b591e5efc3488c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0005.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1cb2e06b68667f7efcb1f5a0e1a7dbb4401cbd65624344d33dcdf2e58ca62957"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "门诊走廊候诊实景，可见色彩墙面导向与沿廊座椅布置，属辅助性空间组织参考，但无尺寸与设备信息，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

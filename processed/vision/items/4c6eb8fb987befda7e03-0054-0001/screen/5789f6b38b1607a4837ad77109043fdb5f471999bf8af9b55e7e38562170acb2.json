@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "5789f6b38b1607a4837ad77109043fdb5f471999bf8af9b55e7e38562170acb2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0054-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "fa07360358597b73ee4b1214",
+      "title": "高层医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0054-0001",
+      "page": 54,
+      "bbox": [
+        0.038,
+        0.167,
+        0.481,
+        0.314
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0054-0001.png",
+        "dpi": 216,
+        "width": 792,
+        "height": 373,
+        "sha256": "15921c9aa741b13c58e7118cec67fd0fa4f9908bc73954078ca327fc3a496162"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0054.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "145b81d4366dc0ab00ce49c25593bedeee9cee27115286c7817d4c87e71817b9"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0054-0002",
+      "page": 54,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.035,
+        0.332,
+        0.33,
+        0.36
+      ],
+      "origin": "source_transcription",
+      "text": "K型医院，荷兰格罗宁根的基督教医院，扬·皮特·克鲁斯设计，1965年"
+    },
+    {
+      "id": "0054-0007",
+      "page": 54,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.341,
+        0.332,
+        0.945,
+        0.492
+      ],
+      "origin": "source_transcription",
+      "text": "它们的联系变得容易。这种建筑风格更简单，此类南方医院（Södersjukhuset）（1944年）启发了多个欧洲国家的类似项目。它可以将护理单元重复多次，以达到所需的床位数。在1937年由赫尔曼·鲍尔（Hermann Baur）设计的位于巴塞尔的公民医院（Bürgerspital）中，也可以看到类似的重复扩张。这里的护理病房可容纳1000名患者，由16张病床单位组成，每单元又分为两个六床房和两个双床房。这种集中式布局一方面使得护理、治疗、研究、实验室、办公之间分区明确，另一方面也将医院和大学有效分开。利用加利福尼亚州宜人的气候，埃里希·门德尔松（Erich Mendelsohn）将位于旧金山的迈蒙尼德斯医院（Maimonides Hospital）的病房集中在一个高层楼房中，房间可通往阳台。"
+    },
+    {
+      "id": "0054-0003",
+      "page": 54,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.035,
+        0.376,
+        0.331,
+        0.434
+      ],
+      "origin": "source_transcription",
+      "text": "H型医院，荷兰泰尔讷普市（Terneuzen）的朱莉安娜医院（Julianaziekenhuis），扬·皮特·克鲁斯设计，1954年。H型的形式与主要部门之间有明显区别"
+    },
+    {
+      "id": "0054-0008",
+      "page": 54,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.343,
+        0.518,
+        0.583,
+        0.533
+      ],
+      "origin": "source_transcription",
+      "text": "新型配置——T型、H型、K型"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "格罗宁根医院地面外观照，K型平面关系在图中无法辨识，缺少实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

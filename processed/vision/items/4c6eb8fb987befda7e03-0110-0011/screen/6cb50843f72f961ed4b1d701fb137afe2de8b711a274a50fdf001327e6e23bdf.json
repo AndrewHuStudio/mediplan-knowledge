@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "6cb50843f72f961ed4b1d701fb137afe2de8b711a274a50fdf001327e6e23bdf",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0110-0011",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "c11fd23965d84fa9db9c4ebe",
+      "title": "ICU内部监控和管理的集中和分散模式",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0110-0011",
+      "page": 110,
+      "bbox": [
+        0.545,
+        0.761,
+        0.943,
+        0.904
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0110-0011.png",
+        "dpi": 216,
+        "width": 712,
+        "height": 362,
+        "sha256": "49775e752333fcbd24b12e1323915510872fef98ae4a510ec3e0834f42cefcac"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0110.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3e6896744e89e68bd84ef6e59ba0cea81f538c48376e0f8d04369c87f5e440c6"
+      },
+      "captions": [
+        "D"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0110-0005",
+      "page": 110,
+      "unit_id": "aaae933ea5647fb5432d2e2c",
+      "bbox": [
+        0.341,
+        0.54,
+        0.945,
+        0.575
+      ],
+      "origin": "source_transcription",
+      "text": "下图说明了ICU内部监测和管理的四种布局选项，第101页上的图显示出了典型的重症监护室的组成和布局。"
+    },
+    {
+      "id": "0110-0004",
+      "page": 110,
+      "unit_id": "aaae933ea5647fb5432d2e2c",
+      "bbox": [
+        0.34,
+        0.457,
+        0.945,
+        0.534
+      ],
+      "origin": "source_transcription",
+      "text": "在第五个模式（第99页图例E）中，所有病房都布置在一个大型中央控制室周围，都可以进入自然光。可以非常有效地组织医务人员和其他后勤人员的监督、管理以及工作区域。但控制室只能间接采光且亮度有限，在患者病房使用半透明隔断墙可以增加间接自然光的量，但缺点是会产生移动的阴影。"
+    },
+    {
+      "id": "0110-0003",
+      "page": 110,
+      "unit_id": "aaae933ea5647fb5432d2e2c",
+      "bbox": [
+        0.34,
+        0.375,
+        0.945,
+        0.452
+      ],
+      "origin": "source_transcription",
+      "text": "第四个模式（第99页图例D），将ICU分布在中央庭院周围。病房可以直接接收自然光照，也方便辅助设施的进入。对于较大的ICU部门，可以沿主要交通路线进行镜像对称功能布置。然而，这种复杂的布置需要正确地分配垂直交通，以此允许患者的快速运输。最终目标应该是确保所有ICU患者与其他部门的连接距离大致相等。"
+    },
+    {
+      "id": "0110-0002",
+      "page": 110,
+      "unit_id": "aaae933ea5647fb5432d2e2c",
+      "bbox": [
+        0.34,
+        0.251,
+        0.945,
+        0.37
+      ],
+      "origin": "source_transcription",
+      "text": "第三个模式（第99页图例C），实质上是第二个模式的变体，它让人想起早期的医院方案，因为它将ICU分成单侧独立病房，并通过宽阔的天井获得自然光。在该模式的简易版本中，ICU单元沿着走廊分布，这使得其他辅助设施分布在走廊的另一侧。如果该部门需要大量病床，ICU单元可以直接沿主要交通轴线进行镜像对称布置。在这种情况下，将辅助设施放置在ICU单元的任意一侧，会增加步行距离，另一个缺点是单侧病房进深较短，无法灵活地改变空间的功能用途。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "ICU监控模式D：中央站与病房内监测点结合的混合模式，视线箭头与功能分区清晰，属核心布局比较图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f3566bd1dbfc4d08ada983c09c45a9bb",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

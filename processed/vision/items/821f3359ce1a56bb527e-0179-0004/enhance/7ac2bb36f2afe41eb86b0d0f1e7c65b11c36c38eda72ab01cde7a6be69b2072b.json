@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "signature": "7ac2bb36f2afe41eb86b0d0f1e7c65b11c36c38eda72ab01cde7a6be69b2072b",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:19:27+00:00",
+  "id": "821f3359ce1a56bb527e-0179-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "title": "电泳室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0179-0004",
+      "page": 179,
+      "bbox": [
+        0.189,
+        0.233,
+        0.791,
+        0.349
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0179-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 288,
+        "sha256": "c390f478ca0807de17ecececccd92a842ae0941de0049ac074e521573c02bd3c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0179.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ed0a2e3533fbd720c2a62ab6677d80c669092def8cb9e6a57c11c798c97bbcf1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0178-0005",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.229,
+        0.231,
+        0.784,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。"
+    },
+    {
+      "id": "0178-0003",
+      "page": 178,
+      "unit_id": "934eae572bbc3b280e4cf046",
+      "bbox": [
+        0.176,
+        0.123,
+        0.265,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "76. 电泳室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "fbd27d670157d6f663a98b6873c7cca0f5b3b82004857a439463694af3918ef4",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/726ebffc4a154d70bca6814b063c0e47",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "电泳室建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定电泳室的净尺寸（开间×进深、面积、高度）、装修、门窗及安全私密等建筑要求，作为医疗建筑功能房间设计指标。",
+    "applicability": {
+      "scope": "医疗建筑电泳室（编号76）功能房间设计",
+      "conditions": "用于电泳试验的房间，室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备。"
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "name": "建筑要求",
+          "level": 1
+        },
+        {
+          "name": "规格",
+          "level": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "row_label": "净尺寸",
+          "spans_rows": 2,
+          "description": "“净尺寸”单元格纵向合并，对应“开间×进深”与“面积、高度”两行规格"
+        },
+        {
+          "row_label": "装修",
+          "spans_rows": 2,
+          "description": "“装修”单元格纵向合并，对应墙地面材料与顶棚两行规格"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "建筑要求": "净尺寸",
+        "规格": [
+          {
+            "item": "开间×进深",
+            "value": "3500×5000",
+            "unit": "mm（图中未标单位，按惯例推断）"
+          },
+          {
+            "item": "面积",
+            "value": "17.5",
+            "unit": "m²"
+          },
+          {
+            "item": "高度",
+            "value": "不小于2.6",
+            "unit": "m",
+            "constraint": "不小于"
+          }
+        ]
+      },
+      {
+        "建筑要求": "装修",
+        "规格": [
+          {
+            "item": "墙地面材料",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "constraint": "应"
+          },
+          {
+            "item": "顶棚",
+            "value": "顶棚应采用吸声材料",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "建筑要求": "门窗",
+        "规格": [
+          {
+            "item": "—",
+            "value": "—",
+            "note": "原表为破折号，表示无特别要求或未规定"
+          }
+        ]
+      },
+      {
+        "建筑要求": "安全私密",
+        "规格": [
+          {
+            "item": "—",
+            "value": "—",
+            "note": "原表为破折号，表示无特别要求或未规定"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm（推断，原表未标注）"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null
+    },
+    "design_knowledge": [
+      "电泳室净尺寸开间×进深为3500×5000，净面积17.5 m²，净高度不小于2.6 m。",
+      "电泳室墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "门窗、安全私密两项在原表中以“—”表示，未提出专门要求。",
+      "电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验（见关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深3500×5000的单位应为mm，换算面积3.5 m×5.0 m=17.5 m²，与表中标注面积17.5 m²一致，可佐证尺寸单位为mm。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.233,
+          0.791,
+          0.349
+        ]
+      },
+      {
+        "statement": "顶棚要求吸声材料、墙地面要求易清扫擦洗，推断与电泳试验设备（离心机等）运行噪声及实验室洁净维护需求相关。",
+        "evidence_ids": [
+          "0179-0004",
+          "0178-0005"
+        ]
+      },
+      {
+        "statement": "门窗与安全私密栏为“—”，推断该房间对门窗形式及私密性无特殊专项要求，但仍需满足实验室通用要求。",
+        "evidence_ids": [
+          "0179-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深“3500×5000”原表未标注单位，mm为依据面积换算的推断。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "cell": "净尺寸—开间×进深"
+      },
+      {
+        "statement": "“门窗”“安全私密”两栏为破折号“—”，无法确认是“无要求”还是“未列出”，按原样保留。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "cell": "门窗；安全私密"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”“规格”。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.233,
+          0.791,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并两行）规格为：开间×进深:3500×5000；面积:17.5 m²，高度:不小于2.6 m。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.27,
+          0.791,
+          0.32
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并两行）规格为：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.32,
+          0.791,
+          0.36
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.36,
+          0.791,
+          0.38
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏为“—”。",
+        "evidence_ids": [
+          "0179-0004"
+        ],
+        "region": [
+          0.189,
+          0.38,
+          0.791,
+          0.4
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。",
+        "evidence_ids": [
+          "0178-0005"
+        ]
+      },
+      {
+        "statement": "房间条目编号与名称为“76. 电泳室”。",
+        "evidence_ids": [
+          "0178-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间“76. 电泳室”的建筑要求表，采用“建筑要求—规格”两列结构，其中“净尺寸”“装修”为纵向合并单元格。净尺寸要求开间×进深3500×5000（单位mm为推断，与17.5 m²面积换算一致），净面积17.5 m²，净高度不小于2.6 m。装修要求墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗与安全私密两栏均为“—”，未提出专项要求。关联正文说明电泳室内配置电泳仪、离心机、微波炉、凝胶成像仪等设备，主要用于电泳试验。推断吸声顶棚与易清洁墙地面与设备噪声控制及实验室清洁维护需求相关。该表可作为电泳室平面尺寸、净高及装修做法的设计依据。"
+  }
+}

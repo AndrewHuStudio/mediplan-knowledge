@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "signature": "e65e62006f0272d46e5b2d8c84f666d8e2c8ac44e16e807d9fb16f03e0db34f1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:46:47+00:00",
+  "id": "4c6eb8fb987befda7e03-0243-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0243-0005",
+      "page": 243,
+      "bbox": [
+        0.58,
+        0.668,
+        0.821,
+        0.917
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0243-0005.png",
+        "dpi": 216,
+        "width": 432,
+        "height": 630,
+        "sha256": "897d04d82afb1d9880675284b8dd1d4d888f9a570580ae3952b18135a75e405b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0243.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "6ff8d26a483f3cd4da02227c4e87a667eb26b99c3827787dd13562e1ac3bcec4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "dc0ede57b5566729c2de620ae7f827b7fa2423c9c2284cfe9aafe866f3a9e9f9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/62223cb193574d20885428a1a5b83c3a",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "概念分析示意图（抽象空间图解，非比例建筑平面图）",
+    "title": "内部空间（图面左下角文字标注）",
+    "spatial_functions": [
+      {
+        "name": "内部空间",
+        "function": "图面 only 以文字“内部空间”标示图解主题，未标注具体房间名称或医疗功能分区",
+        "source": "image",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "dimensions": [],
+    "equipment_and_furniture": [],
+    "spatial_layout": "图面为单一红色（橙红）实线勾勒的复杂直角折线轮廓，整体呈多条竖向“指状”体量与横向连接段相互咬合的形态；轮廓内部及凹口处分布多处红色点状虚线（水平与竖向），将轮廓围合区域进一步划分为若干矩形片段。图面无墙厚、门窗、家具、设备或轴网表达，属抽象空间构成图解。",
+    "spatial_relationships": [
+      {
+        "description": "竖向长条形体量与横向连接段交替咬合，形成多个内凹缺口；点状虚线多设置于凹口开口处或长条体量内部，暗示矩形空间单元之间的分界。",
+        "source": "image",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "circulation": [],
+    "design_knowledge": [
+      {
+        "statement": "该图解以“实线轮廓 + 点状虚线分界”的抽象方式表达“内部空间”的构成关系，可用于说明建筑体量咬合、凹凸变化与内部空间划分之间的对应关系；属图册概念示意，非规范条文，亦非具体工程平面。",
+        "type": "图册案例/概念参考",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "内部空间",
+        "location": "图面左下角",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "红色实线可能代表建筑实体边界（墙体或体量外轮廓），点状虚线可能代表非实体的空间界限（如空间单元的暗示性分隔或凹口的封闭线），据此区分“实体围合”与“空间界定”。",
+        "basis": "图面同时使用实线与点状虚线两种线型，且虚线均出现在凹口开口或体量内部划分位置；结合“内部空间”文字标注推断。",
+        "confidence": "中",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "该图可能属于建筑空间/形体构成系列分析图中的一幅（如与“外部空间”等图解成组出现），用于解释复杂平面轮廓如何被读解为若干矩形内部空间的组合。",
+        "basis": "图面仅有抽象轮廓与单一主题词，无比例、尺寸与功能标注，符合概念图解特征；所属单元类型为 section、用途为 reference。",
+        "confidence": "低—中",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "无法确认该抽象轮廓是否对应真实医院平面（如门诊、医技或病房单元），图面无任何房间名称、比例或尺寸。",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "点状虚线的确切含义（空间分界、隐含墙体、视线/边界暗示或体量分解线）无法从图面确定，需原书正文说明。",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "请求未提供 associated_text 与图注，图解的设计意图与上下文无法核实；单元标题为空。",
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "图面左下角有中文标注“内部空间”。",
+        "region": "图面左下角",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "图面主体为一条橙红色实线构成的直角折线闭合轮廓，包含约4—5条竖向长条形突出段与横向连接段，整体呈指状咬合形态。",
+        "region": "图面中部主体",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "轮廓内部及凹口处分布十余处橙红色点状虚线，方向为水平或竖向，长度大致等于所在条状体量的宽度，位置多位于凹口开口处或长条体量端部。",
+        "region": "轮廓各凹口与条状段内",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      },
+      {
+        "statement": "图面无尺寸标注、无比例尺、无轴线、无门窗图例、无房间名称、无面积数值。",
+        "region": "全图",
+        "evidence_ids": [
+          "0243-0005"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本图为《医院建筑设计指南》中的一幅抽象概念分析示意图，图面左下角标注“内部空间”。主体由橙红色实线勾勒出一个复杂直角折线轮廓，呈多条竖向指状体量与横向连接段相互咬合的形态；轮廓凹口与体量内部另有多处橙红色点状虚线，将其划分为若干矩形片段。图面无比例、尺寸、房间名称、设备家具及流线表达，因此不能提取具体空间指标或交通组织信息。【推断】实线可能表示实体边界、点状虚线可能表示暗示性的空间分界，图解意在说明建筑体量咬合与内部空间划分之间的构成关系；该图属图册概念参考，不构成规范要求，其确切含义需结合原书正文确认。"
+  }
+}

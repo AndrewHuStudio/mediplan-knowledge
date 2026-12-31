@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "signature": "27c42c874250ef162af10acf65d90d1cde13a5502ff6659e9bcfe8be992e7b98",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0225-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e8d12592fb50c81b1f637c5f",
+      "title": "拉克罗伊-鲁塞外科诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0225-0002",
+      "page": 225,
+      "bbox": [
+        0.05,
+        0.54,
+        0.695,
+        0.919
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0225-0002.png",
+        "dpi": 216,
+        "width": 1153,
+        "height": 959,
+        "sha256": "17d3c84dade5266644a737aa30d6dea78f5f7f0f81f516cbc8388d4d994c9ea2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0225.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "87a572ad3c3bc488e54992a1017a96d84086ddf3af720e26d75e779e5b61aa66"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面含礼堂、会议中心与中庭入口关系，是功能分区与流线核心图纸，标注需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "659da1ff3270729a33a96c337db7fdbd74bf7506abcb88157e7aba3723ef43d7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:53+00:00",
+  "id": "ea0aca099e69d33b70d4-0028-0006",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "fdb9624c1056a3632277f48c",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0028-0006",
+      "page": 28,
+      "bbox": [
+        0.08,
+        0.261,
+        0.919,
+        0.876
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0028-0006.png",
+        "dpi": 144,
+        "width": 1000,
+        "height": 1036,
+        "sha256": "68be0e13ae6c9ad0f9e423e7a97ff05b576f75dfb5ecedc3a69dbcc5bc9685e1"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0028.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "ea187b4aadfc5385443cb449169227f8f508b2fbb2f841de1ea64c8aff12e5d8"
+      },
+      "captions": [
+        "表 G.1 常见传染病传染源、传播途径及隔离预防"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0028-0005",
+      "page": 28,
+      "unit_id": "fdb9624c1056a3632277f48c",
+      "bbox": [
+        0.18,
+        0.223,
+        0.613,
+        0.239
+      ],
+      "origin": "source_transcription",
+      "text": "G.1 常见传染病传染源、传播途径及隔离预防见表G.1。"
+    },
+    {
+      "id": "0028-0004",
+      "page": 28,
+      "unit_id": "fdb9624c1056a3632277f48c",
+      "bbox": [
+        0.354,
+        0.186,
+        0.68,
+        0.201
+      ],
+      "origin": "source_transcription",
+      "text": "常见传染病传染源、传播途径及隔离预防"
+    },
+    {
+      "id": "0028-0003",
+      "page": 28,
+      "unit_id": "fdb9624c1056a3632277f48c",
+      "bbox": [
+        0.461,
+        0.165,
+        0.538,
+        0.18
+      ],
+      "origin": "source_transcription",
+      "text": "（资料性）"
+    },
+    {
+      "id": "0028-0002",
+      "page": 28,
+      "unit_id": "fdb9624c1056a3632277f48c",
+      "bbox": [
+        0.455,
+        0.143,
+        0.545,
+        0.159
+      ],
+      "origin": "source_transcription",
+      "text": "附 录 G"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表G.1将传染病传播途径与隔离预防措施对应，是隔离防护设计的约束依据；多级合并表头、符号标记（+、++、●）需高清复核提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9dd6a0b1209848c9adc901734dd1c8d2",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

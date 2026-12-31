@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "b9989eaf8d4a31559157bf29f6e57cb28b712f32864e31c93f60f069313ee0a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:46+00:00",
+  "id": "821f3359ce1a56bb527e-0197-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "title": "护士长办公室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0197-0004",
+      "page": 197,
+      "bbox": [
+        0.155,
+        0.163,
+        0.825,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0197-0004.png",
+        "dpi": 216,
+        "width": 1192,
+        "height": 142,
+        "sha256": "44abec7a505d8dd92b5f91620fbcbc4c416e11aff18abcdaf6687b407b661f65"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0197.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b5c38f01d92042fc61467ddd4a9431bf55704dfae2af52bf00efef31cd8e64a0"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0197-0005",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系。室内除工位外还需布置储物柜，用于储存物品。"
+    },
+    {
+      "id": "0197-0003",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "85. 护士长办公室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "护士长办公室标识表头，仅办公生活类别与编码R5010202，缩略图清晰完整，无设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/10988edca86f45e0b626eb302c0975c9",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

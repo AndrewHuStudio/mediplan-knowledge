@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "894aac27ab473e26ca3a2e8d5c7936ce43a8c41989819088a7f027a4455ec258",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:35+00:00",
+  "id": "4c6eb8fb987befda7e03-0078-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5f58c9df074d4d1f95ee94f0",
+      "title": "模式4:多功能门诊部",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0078-0001",
+      "page": 78,
+      "bbox": [
+        0.033,
+        0.178,
+        0.625,
+        0.691
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0078-0001.png",
+        "dpi": 216,
+        "width": 1059,
+        "height": 1297,
+        "sha256": "f90a7a98af136d56b513bb678801d8cb62ee8b14f05902595eff8f5969b84388"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0078.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "db0dfbd8700bb24513a80158506ca59aac1ad5f0d887cc696eba24f7d4d3c85f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0078-0002",
+      "page": 78,
+      "unit_id": "5f58c9df074d4d1f95ee94f0",
+      "bbox": [
+        0.645,
+        0.167,
+        0.882,
+        0.18
+      ],
+      "origin": "source_transcription",
+      "text": "功能单一的专科门诊部与多功能门诊部"
+    },
+    {
+      "id": "0078-0003",
+      "page": 78,
+      "unit_id": "5f58c9df074d4d1f95ee94f0",
+      "bbox": [
+        0.645,
+        0.182,
+        0.94,
+        0.224
+      ],
+      "origin": "source_transcription",
+      "text": "多功能门诊部以患者为中心的优化流程，减少患者流程步骤，减少等待时间，提高护理质量，降低成本"
+    },
+    {
+      "id": "0078-0004",
+      "page": 78,
+      "unit_id": "5f58c9df074d4d1f95ee94f0",
+      "bbox": [
+        0.036,
+        0.842,
+        0.33,
+        0.9
+      ],
+      "origin": "source_transcription",
+      "text": "会诊和诊疗室典型的组成部分:会诊区（米色）、陪同人员和步行者/轮椅（绿色）、检查区域（橙色）和医生工作区（紫色）；档案室是专门针对没有电子医疗记录的门诊部门组成部分"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "单专科与多功能门诊部预约—到院—诊疗—结果全流程对比图，文字密集且承载流程步骤指标，须高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/71a0651e2654415dbc2f50876beb6ab9",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

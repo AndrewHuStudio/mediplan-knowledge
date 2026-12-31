@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "signature": "311a9be3967c3c32ff6133d05359e12eeeab6a7fc0e02e942b50e386fbbdd5a7",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:21:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0029-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "19b10b060bd75a5306cb8129",
+      "title": "医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0029-0004",
+      "page": 29,
+      "bbox": [
+        0.362,
+        0.622,
+        0.96,
+        0.917
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0029-0004.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 747,
+        "sha256": "c59546fcaa86c1ac288e99da083951fe34c4213e3d23976c963977602833580d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0029.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "13be0906655f6b0f544d0f2f977dc452c4ae03a87a45dd3b96f5730cf42f39bc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0029-0005",
+      "page": 29,
+      "unit_id": "19b10b060bd75a5306cb8129",
+      "bbox": [
+        0.054,
+        0.86,
+        0.348,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "早期医院设计是通过组合不同功能元素进行的。Venhoeven CS Architect和Itten+Brechbühl获得2004年荷兰医疗委员会“未来医院”创意竞赛冠军"
+    },
+    {
+      "id": "0029-0003",
+      "page": 29,
+      "unit_id": "19b10b060bd75a5306cb8129",
+      "bbox": [
+        0.36,
+        0.344,
+        0.963,
+        0.586
+      ],
+      "origin": "source_transcription",
+      "text": "这种想法并不新奇。2004年，荷兰医疗委员会赞助了“未来医院”创意竞赛，Venhoeven CS Architecten与Itten+Brechbühl的作品获得竞赛冠军。他们的研究是通过组合不同的功能元素进行医院设计。 $^{41}$ 从功能上讲，对比起医院的其他部分，住院部门与酒店功能最为相似，而且其中许多办公室与普通办公楼中的办公室也非常相似。换句话说，从功能角度看，组成医院的大多数要素并非是专门针对医院类建筑，而是通用的。医院特有的部分最多不超过总建筑的三分之一，这些可以称为“医院核心”。通用设计部分可以与一般的非医疗建筑类似，通常这些空间构成医院类型学的一部分。办公室专家约翰·沃辛顿（John Worthington）指出，对当今医院建造的评论同样适用于30年前的办公楼，而且所讨论的问题在那时就已经解决了。 $^{42}$ 更重要的是，其中一些办公部分或类似酒店的部分并不需要坐落在医院建筑群中。可以将它们分离开来，然后转移到其他位置，而这种概念在荷兰医疗卫生领域中被称为——“schillenmodel”（壳模型）。"
+    },
+    {
+      "id": "0029-0002",
+      "page": 29,
+      "unit_id": "19b10b060bd75a5306cb8129",
+      "bbox": [
+        0.36,
+        0.2,
+        0.962,
+        0.339
+      ],
+      "origin": "source_transcription",
+      "text": "第二组要素涉及医院本体，定义了其去中心化的可能性与限制性。哪一部分的医疗流程可以由患者在家中独立安全地进行？哪一部分又需要由基础护理人员来提供？是否有必要在手术室、导管插入室以及住院部等高科技重症监护设施的类似位置设立分诊部？需特定诊断治疗的低风险患者在缺乏备用机制的分散化医疗设施（如重症监护室）中可能仍然遵循其完整的医疗流程，而需相同诊疗的高风险患者在专科化中心可能至少遵循其部分的医疗流程。无论如何，医院中医疗服务的分区化也会影响其组成；主要体现在新设施如何补充或与现有的医疗设施相互冲突。 $^{40}$"
+    },
+    {
+      "id": "0029-0001",
+      "page": 29,
+      "unit_id": "19b10b060bd75a5306cb8129",
+      "bbox": [
+        0.361,
+        0.18,
+        0.4,
+        0.196
+      ],
+      "origin": "source_transcription",
+      "text": "医院"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "3566eb71a56cac089c89104ed83f52b00d008093b5d9ded3acd3099e854b32bf",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/38b28c9c51bf4fa7962a08e0c96bea81",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_image_facts_evidence",
+  "knowledge": null
+}

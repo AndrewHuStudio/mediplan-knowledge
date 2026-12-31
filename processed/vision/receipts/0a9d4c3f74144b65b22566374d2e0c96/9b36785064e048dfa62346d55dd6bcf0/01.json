@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:48:32.744214+00:00",
+    "elapsed_s": 27.519,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-a569bf63-3446-90ad-9546-9fdd7aaa9b68",
+    "usage": {
+      "prompt_tokens": 10078,
+      "total_tokens": 11763,
+      "completion_tokens": 1685,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 3033,
+        "text_tokens": 7045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 631
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611483175089025396e93ae3fQIXGUx7",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9b36785064e048dfa62346d55dd6bcf0",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-a569bf63-3446-90ad-9546-9fdd7aaa9b68\",\"object\":\"chat.completion\",\"created\":1796557717,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me assess each item.\\n\\nS01: Header card table — space category / room name / code, simple small merged table, low design info (just name and code R6120505). This is basically room identification info card. Grade B or C? It carries room code and category — modest. It's simple, transcription matches image fully visible. Policy: same room info card if complete text can skip. Grade B skip? The card contains category and code — minor but useful metadata. I'd say B skip since fully readable simple table. Actually could be C — but it has room code which is meaningful metadata. Give B skip with reason: simple header card, fully readable, no additional design info.\\n\\nS02: Plan layout drawing with dimensions 5000×6000, zones 抓药区21㎡, 发药区9㎡, equipment annotations. A enhance.\\n\\nS03: header card 装备及环境 — B skip (simple, fully readable).\\n\\nS04: 建筑要求 table with net dimensions, area 30㎡, height ≥2.6m, decoration, doors/windows access control, security. A — key design constraints, merged cells, not reviewed against page. Enhance.\\n\\nS05: 装备清单 furniture equipment list with quantities and sizes — A enhance (merged, complex).\\n\\nS06: 机电要求 table — MEP requirements with illuminance, sockets, temp/humidity — A enhance.\\n\\nS07: header card 自动发药窗口 — B skip.\\n\\nS08: plan drawing 7500×6000, 45㎡, auto dispensing machine — A enhance.\\n\\nS09: header — B skip.\\n\\nS10: 建筑要求 45㎡ height ≥2.8m — A enhance.\\n\\nS11: 装备清单 with 摆药机 3850×1600×2620, 药槽1300, 发药速度1200盒/小时 — A enhance.\\n\\nS12: 机电要求 — A enhance.\\n\\nS13: header — B skip.\\n\\nS14: plan 2000×3500, 7㎡, socket heights — A enhance.\\n\\nS15: header — B skip.\\n\\nS16: 建筑要求 — A enhance.\\n\\nS17: 装备清单 — A enhance (small but has dims; merged table). Could be B skip since simple and readable? It has merged cells and equipment dims — A enhance per policy prioritizing equipment lists.\\n\\nS18: 机电要求 — A enhance.\\n\\nHeaders: maybe grade C? They contain room code and classification — that's substantive metadata but minimal design info. I'll use B skip, reason: 简单信息卡，缩略图文字完整可读，仅房间编码与类别，无额外设计信息。That's defensible.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡（空间类别、房间名称、编码R6120505），缩略图文字完整清晰且与转录一致，无尺寸或布局等额外设计信息。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"中药发药单元平面布局图，含5000×6000轴线尺寸、抓药区21㎡/发药区9㎡分区及料斗、分药桌、发药窗口等设备定位，需高清提取尺寸与标注。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页的简单信息卡，仅类别、房间名与编码，图像文字完整可读，无新增设计约束。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出净尺寸5000×6000、面积30㎡、净高≥2.6m及装修、门禁、监控等设计约束，含合并单元格未经页面核对，需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备装备清单含数量与规格（料斗2000×650×2200、每柜约200味等），为合并单元格复杂表格，需高清提取核对。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度300lx、色温、插座数量、温湿度45~60%等关键指标，合并表头结构复杂，需高清复核数值。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"自动发药窗口信息卡，仅空间类别与编码R6120510，缩略图与转录一致，无实质设计数据。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"自动发药窗口平面图，含7500×6000尺寸、45㎡面积、摆药主机占地6~8㎡及装载区/发药区/取药区流线，需高清提取。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页信息卡，内容仅房间名称与编码，图像完整可读，无补充设计信息。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表载净尺寸7500×6000、面积45㎡、净高≥2.8m及吸声顶棚、门禁、监控要求，属关键约束表需高清复核。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含摆药机3850×1600×2620、药槽1300个、储药15000盒、发药速度1200盒/小时等关键设备指标，需高清提取。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含网络接口6、插座10、照度与色温、温湿度及自然通风优先等指标，合并单元格复杂表格需复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仪器设备库房信息卡，仅类别与编码R6210202，缩略图文字完整，无尺寸或布置信息。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"库房平面图含2000×3500、7㎡、门宽900及双层插座距地1200/900、隔板距地1100等布置尺寸，需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页简单信息卡，仅房间名与编码，图像与转录一致，无额外设计价值。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出2000×3500、7㎡、净高≥2.6m及吸声顶棚、可设门禁等约束，合并表格需高清核对。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含储物柜900×400×1850、仪器车560×475×870及双层隔板充电用途，属设备布置依据，需高清提取。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含插座10个五孔、照度200lx、湿度30~60%、机械排风等充电库房关键指标，复杂合并表需复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10078,\"total_tokens\":11763,\"completion_tokens\":1685,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":3033,\"text_tokens\":7045},\"completion_tokens_details\":{\"reasoning_tokens\":631}}}",
+  "prompt_hash": "274b744a823d146946e273ea65bda6aa01cb91c4dd09e8db485debe59b73422e",
+  "request_model": "qwen4-max"
+}

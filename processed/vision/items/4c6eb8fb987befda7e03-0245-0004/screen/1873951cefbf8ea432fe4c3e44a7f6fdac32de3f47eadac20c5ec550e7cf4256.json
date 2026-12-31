@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "1873951cefbf8ea432fe4c3e44a7f6fdac32de3f47eadac20c5ec550e7cf4256",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0245-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0245-0004",
+      "page": 245,
+      "bbox": [
+        0.362,
+        0.405,
+        0.656,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0245-0004.png",
+        "dpi": 216,
+        "width": 526,
+        "height": 714,
+        "sha256": "7799c8633b4008dfd929100d74f1b36d5d8765d89f4e7b6b6272414fc35e85d3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0245.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f780832079d08425498171cfb3550fb6d913fa9cb957bd9d37d0a7c04eacc852"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0245-0008",
+      "page": 245,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.362,
+        0.716,
+        0.659,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "体块，实现了简洁的整体布局。大厅是后勤枢纽，通高、无竖梃的玻璃幕墙结合玻璃天窗，使其内部充满阳光。面向大厅的内部房间也可以通过内窗，间接接收日光。其中较大体量的侧楼容纳了医院大多数的操作流程，另一较小的侧楼用于支持辅助，两者的二层和三层通过连廊连接。由于加利福尼亚州的低层建筑向郊区扩张，因此主要的交通方式为私家车，这产生了大量的停车需求。加利福尼亚大学洛"
+    },
+    {
+      "id": "0245-0006",
+      "page": 245,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.055,
+        0.716,
+        0.353,
+        0.814
+      ],
+      "origin": "source_transcription",
+      "text": "候，二楼开有天窗，其植物景观活跃了等候空间。百叶窗的设置避免了室内眩光。屋顶上装有太阳能电池板，为建筑提供25%的电力。该建筑还使用了再生钢材作为节能措施。"
+    },
+    {
+      "id": "0245-0009",
+      "page": 245,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.669,
+        0.716,
+        0.965,
+        0.896
+      ],
+      "origin": "source_transcription",
+      "text": "杉矶分校的门诊中心有着全自动停车系统，设有6个落客点，通过LED标志向人们提供指示，指引其进入。随后起重装置将汽车运送到平台上，该平台将把汽车分配到大楼地下六层的380个停车位中，这样可节省50%的泊车空间。这一自动化系统可以减少驾驶员因寻找停车位而产生的1500多公里行驶距离，并且只需两分钟即可取回汽车。"
+    },
+    {
+      "id": "0245-0007",
+      "page": 245,
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "bbox": [
+        0.056,
+        0.819,
+        0.352,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "门诊中心只有3层，含有血液化验室、肿瘤放射科门诊、全科门诊以及附带8间手术室的外科门诊。福洛尼斯设计了两个块状体的侧楼，首层后退处理，二层三层向外悬挑，三层通高的大厅连接两个"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "中庭连廊与内窗实景，所述采光与连廊连接策略已由正文及二、三层平面覆盖，照片增量信息有限。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

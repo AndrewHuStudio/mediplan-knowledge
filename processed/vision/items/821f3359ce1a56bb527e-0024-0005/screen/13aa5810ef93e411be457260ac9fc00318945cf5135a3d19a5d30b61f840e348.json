@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "signature": "13aa5810ef93e411be457260ac9fc00318945cf5135a3d19a5d30b61f840e348",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:15+00:00",
+  "id": "821f3359ce1a56bb527e-0024-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c762a11843f7b081e27b435b",
+      "title": "单人诊室（独立卫生间）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0024-0005",
+      "page": 24,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.598
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0024-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 585,
+        "sha256": "73767cd50d9d25c6ddd811c494917774459ca2c2b78536364b67f270ebd8ba03"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0024.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8ccf1e89ff72055ff1a8fd4e4001474b2a2f751bc55771c628c903494cab95d6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0023-0005",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人诊室是医生与患者直接交流，进行初步检查、初步诊断并完成诊查记录的场所。患者在护士引导或帮助下进入诊室坐定。医生首先进行问诊，然后根据需要，对患者进行体格检查。此房型为医患共用入口型，设置独立等候区，可提供高端及隐私要求高的医疗服务。"
+    },
+    {
+      "id": "0023-0003",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.367,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "1. 单人诊室（独立卫生间）"
+    },
+    {
+      "id": "0023-0007",
+      "page": 23,
+      "unit_id": "c762a11843f7b081e27b435b",
+      "bbox": [
+        0.116,
+        0.909,
+        0.504,
+        0.924
+      ],
+      "origin": "source_transcription",
+      "text": "注:本书图内数据单位除有特殊标注外均为毫米（mm）。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "该房型家具与设备装备清单，含数量、规格尺寸及备注等关键指标；表头与左侧分类为合并单元格且未与页面核对，需高清复核转录。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/840dfafce34640ea99dedead4abf4abd",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

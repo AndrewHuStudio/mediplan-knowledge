@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "2f69e9210d390b789c6497c2ff4baea95683d29fa154c01d321bf40834a790af",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0041-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "title": "产房的布局备选方案",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0041-0004",
+      "page": 41,
+      "bbox": [
+        0.361,
+        0.178,
+        0.958,
+        0.438
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0041-0004.png",
+        "dpi": 216,
+        "width": 1067,
+        "height": 658,
+        "sha256": "a750352fa2239c6ea5c0463cbc63983fa035670ca711d5676cf779c38e6dc75b"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0041.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "5e5102a6a5a9f9afc53b5988eec4ed41972f46623f7e01f3277fb66a17cbb7f3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0041-0003",
+      "page": 41,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.052,
+        0.387,
+        0.346,
+        0.445
+      ],
+      "origin": "source_transcription",
+      "text": "挪威奥斯陆的阿克斯胡斯大学医院（Akershus University Hospital），C. F. Møller建筑事务所设计，2008年。艺术有助于寻找方向和提供身份认同"
+    },
+    {
+      "id": "0041-0005",
+      "page": 41,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.36,
+        0.466,
+        0.96,
+        0.564
+      ],
+      "origin": "source_transcription",
+      "text": "如果医院的每一个方面都能激发所有病人的完美体验和感受，如果它被改造成一座能了解我们所有需求的建筑，照顾我们并监测我们所做的一切，同时预测下一步的需求，让我们尽可能感到舒适，那将会怎样呢？如果这种情况发生，那循证设计肯定会对其做出贡献，因为人们会认为循证设计可以提供科学有效的建筑解决方案，满足人们的所有需求。"
+    },
+    {
+      "id": "0041-0006",
+      "page": 41,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.36,
+        0.569,
+        0.962,
+        0.77
+      ],
+      "origin": "source_transcription",
+      "text": "循证设计是一个相对较新的概念。1984年，罗杰·乌尔里希（Roger Ulrich）教授发表了一篇文章，使其声名鹊起，到目前为止，几乎所有医院在设计时都会参考这篇文章。乌尔里希证明了窗外景观是如何影响病人健康结果的。 $^{54}$  能够看到绿色、自然风景的病人使用的止痛药更少，而且能更快出院，与那些只能盯着一堵砖墙的病人相比，他们对自己在医院度过的时间更为乐观。在很大程度上，病人房间的景观是在建筑设计阶段所决定的，也就是说设计影响健康，并以此扩大了既定的建筑和城市对卫生条件的影响。循证设计说明了现在普遍接受的事实，即患者的个人经历和情绪对他们的康复过程有直接影响，这进一步提高了我们对心理（感觉、经历、感知）和身体（可以明确识别与测量的医疗结果）之间密切联系的认识。人们对这一联系的热切关注甚至被形容为“类似宗教复兴”。 $^{55}$"
+    },
+    {
+      "id": "0041-0007",
+      "page": 41,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.361,
+        0.775,
+        0.962,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "2003年，健康设计中心（the Center for Health Design，CHD）副主任、得克萨斯州农工大学建筑系教授柯克·汉密尔顿（Kirk Hamilton）表示，“在研究和项目评估的最佳可用信息的基础上，循证设计师应与知情客户一起做出决策”。 $^{56}$ 健康设计中心使用了类似的定义:“循证设计是在可靠的研究基础上对建筑环境做出决策，从而达到最佳可能结果的过程。” $^{57}$ 由于这些结果直接或间接影响健康，因此创造一个疗愈的环境被看作一种“互补的治疗方式”。 $^{58}$ 专门从事医院建筑设计的HKS公司负责人莫里斯·斯坦（Morris A.Stein）认为，“……如果不是特别重要的医学技术，循证设计近乎"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "走廊艺术墙照片说明艺术助于导向与身份认同，但无可提取的空间尺寸或组织信息，正文已覆盖该策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

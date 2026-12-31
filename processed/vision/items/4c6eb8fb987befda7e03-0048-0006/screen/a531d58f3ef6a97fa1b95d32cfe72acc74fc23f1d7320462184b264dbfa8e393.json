@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "a531d58f3ef6a97fa1b95d32cfe72acc74fc23f1d7320462184b264dbfa8e393",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0048-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "11734598df5528e47594ae81",
+      "title": "作为慈善机构的医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0048-0006",
+      "page": 48,
+      "bbox": [
+        0.347,
+        0.168,
+        0.945,
+        0.367
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0048-0006.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 503,
+        "sha256": "5330fbce372b16683ba981dd44864687289b7778f8e066278a902f33d0cd92c8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0048.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3829d3db4bfb549934fe5aefc8e010ccb5eed5f59d60ce5d78aa255aa4fbc10d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0048-0007",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.344,
+        0.38,
+        0.948,
+        0.457
+      ],
+      "origin": "source_transcription",
+      "text": "式在维也纳由约瑟夫·冯·夸林（Joseph von Quarin）构思的综合医院（Allgemeines Krankenhaus）达到了顶峰，约瑟夫·冯·夸林在那里当医生时得到建筑师约瑟夫·杰尔（Josef Gerl）的协助，制定了基本的设计原则。他们选择对现有的疗养院进行翻新，并将其改造成为可容纳不少于2000名患者的疗养院。 $^{79}$"
+    },
+    {
+      "id": "0048-0008",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.344,
+        0.462,
+        0.949,
+        0.643
+      ],
+      "origin": "source_transcription",
+      "text": "在文艺复兴时期，科学家开始质疑医学相关的传统观念。这些观念反映了中世纪对宇宙神圣秩序的宗教理念。与此同时，实证研究却发展缓慢，教学医院试图在人体解剖学领域对学生进行教育。大多数教学医院的核心是解剖学剧院（Anatomical Theater）。“剧院”一词并非巧合:在大多数进行解剖的教学医院中，座椅或长凳分层排列，学生们在舞台的四面八方围坐。在这里，学生们看到医生如何解剖尸体并检查人体的内部器官。最古老的教学医院建于1594年的帕多瓦（Padua），至今仍然存在。几个世纪以来，解剖是找出人体运作方式的唯一途径。特定器官的标本存储在玻璃瓶中，最终积累下来的标本通常充满整个房间。鲁道夫·威周（Rudolf Virchow）在柏林的慈善机构工作，19世纪中叶，他革新了病理解剖学，将这一领域确立为医学研究的先锋。"
+    },
+    {
+      "id": "0048-0002",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.038,
+        0.464,
+        0.333,
+        0.508
+      ],
+      "origin": "source_transcription",
+      "text": "德国柏林的查瑞特（Charité）医学院，1727年。最初是为感染传染性疾病的患者在城市边界之外的区域提供庇护所，后来改建成了教学医院"
+    },
+    {
+      "id": "0048-0003",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.037,
+        0.523,
+        0.333,
+        0.581
+      ],
+      "origin": "source_transcription",
+      "text": "奥地利维也纳的综合医院，约瑟夫·盖尔（Josef Gerl）设计，1784年。大型医院的早期案例，该医院由围绕花园的长方形建筑物组成，病房位于中央走廊的两侧"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "维也纳综合医院鸟瞰彩图，可看出围合花园的多院式体量，但病房走廊组织已由正文描述，图中无可提取的尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

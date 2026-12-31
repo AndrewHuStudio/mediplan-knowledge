@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "d5eb85d6ccf9805ab896c088f8315e804719a60009c6a000fcceebb64bf58cb0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0093-0006",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "d556fba733cd78c811f3414e",
+      "title": "10.3.5",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0093-0006",
+      "page": 93,
+      "bbox": [
+        0.17,
+        0.437,
+        0.87,
+        0.581
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0093-0006.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 244,
+        "sha256": "cc1596a4a05082033845bce5954d18f124021a0eef152f0391ee6003a6d7d568"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0093.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "f2d98083722d74dec46272132dbf5ddde0f96b21c583a349cde007cf2f1802c6"
+      },
+      "captions": [
+        "表 10.3.5 氧气管与其他管线之间距离"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0093-0005",
+      "page": 93,
+      "unit_id": "d556fba733cd78c811f3414e",
+      "bbox": [
+        0.167,
+        0.358,
+        0.871,
+        0.405
+      ],
+      "origin": "source_transcription",
+      "text": "10.3.5 氧气管与其他管线之间距离应符合表 10.3.5 的规定, 当间距无法满足时, 应采取安全可靠的技术措施。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 名称 | 平行净距(m) | 交叉净距(m) |\n| --- | --- | --- |\n| 给水排水管 | 0.25 | 0.10 |\n| 热力管 | 0.25 | 0.10 |\n| 燃气管、燃油管 | 0.50 | 0.30 |\n| 绝缘导线或电缆 | 0.50 | 0.10 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "氧气管与其他管线平行/交叉净距为强条性间距约束；简单三列表格转录与缩略图逐行一致（0.25/0.10、0.50/0.30等），无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "5ebc2735cf10c7f95acebd984ddca81ba1cb598086ea2a7fbabe137e9ffdff43",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0248-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4162515bc2c12085591c110",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0248-0004",
+      "page": 248,
+      "bbox": [
+        0.035,
+        0.394,
+        0.327,
+        0.54
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0248-0004.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 369,
+        "sha256": "28927619bbb8317137e5e5835b2c491c520ba74a49ee2e4621ba14cdb8194ccd"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0248.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "88defb9873156b81346891ed402048936ca6704c1e7626462f3adf410d3b165a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0248-0006",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.034,
+        0.716,
+        0.231,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "格拉诺勒斯阿西洛门诊医院"
+    },
+    {
+      "id": "0248-0009",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.342,
+        0.719,
+        0.463,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Pinearq"
+    },
+    {
+      "id": "0248-0007",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.034,
+        0.735,
+        0.329,
+        0.767
+      ],
+      "origin": "source_transcription",
+      "text": "Outpatient Clinic Hospital-Asilo of Granollers"
+    },
+    {
+      "id": "0248-0010",
+      "page": 248,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.342,
+        0.75,
+        0.582,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Fundació Fransesc Ribas"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "历史建筑塔楼与立面外观照片，属风貌展示，无功能或构造信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

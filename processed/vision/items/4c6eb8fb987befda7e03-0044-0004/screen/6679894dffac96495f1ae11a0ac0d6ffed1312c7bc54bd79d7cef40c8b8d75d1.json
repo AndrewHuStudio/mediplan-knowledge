@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "6679894dffac96495f1ae11a0ac0d6ffed1312c7bc54bd79d7cef40c8b8d75d1",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0044-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "title": "产房的布局备选方案",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0044-0004",
+      "page": 44,
+      "bbox": [
+        0.345,
+        0.592,
+        0.946,
+        0.905
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0044-0004.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 791,
+        "sha256": "f78ca29c614d53c7cbfd95453e598c8b76bc115ffb4cf2f478b1b4772a46a3ed"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0044.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "21e4bc6f59b866d5a882d559d1cb2178d071eef1d05ed07f8024fc561e473e4a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0044-0005",
+      "page": 44,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.036,
+        0.862,
+        0.33,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰海牙哈加医院中的朱莉安娜儿童医院（Juliana Children's Hospital），MVSA建筑事务所设计，2015年。日光对人们的健康和幸福有实质性影响"
+    },
+    {
+      "id": "0044-0003",
+      "page": 44,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.34,
+        0.412,
+        0.946,
+        0.573
+      ],
+      "origin": "source_transcription",
+      "text": "尽管乌尔里希教授的发现支持了建筑师们普遍认为的建筑可以对医疗结果产生积极影响的观点，但循证设计在业内仍然是一个颇具争议的现象。因此，该学科的支持者将注意力转向了医院管理者，而不是设计人员。此外，只有很少的循证设计从业者被训练成建筑师，他们大多是环境心理学家。汉密尔顿（Hamilton）是一位少见的将建筑学与循证设计结合起来的医疗专家，他解释道:“科学是研究在现实中可以观察到的原理、规律、规则或结构，而设计是想象一些尚不存在的东西的行为。” $^{71}$ 在《健康环境研究与设计》的第一期中，他就谈到了弥合两者之间差距的必要性。他敦促设计师们掌握必要的技能，以便更好地理解严肃的研究语言。“在大多数情况下……"
+    },
+    {
+      "id": "0044-0002",
+      "page": 44,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.339,
+        0.248,
+        0.943,
+        0.407
+      ],
+      "origin": "source_transcription",
+      "text": "得克萨斯州农工大学健康设计中心（Texas A & M University's Center for Health Systems & Design, CHD）是医学院和建筑学院的合资企业，现已发展成为循证设计最有影响力的机构。其研究成果发表在最著名的卫生保健设计杂志《健康环境研究与设计》（Health Environments Research & Design, HERD）以及《循证设计杂志》和《世界健康设计》上。与设计无关学科的科学家也进入了这个领域，他们的研究成果发表在《环境心理学杂志》《全面质量管理杂志》（TQM Journal）和《环境与行为》上。建筑师可以获得循证设计认证（Evidence-based Design Accreditation and Certification, EDAC），即循证设计方面的专家培训。"
+    },
+    {
+      "id": "0044-0001",
+      "page": 44,
+      "unit_id": "f3b5d1f8bf91639f49af9a83",
+      "bbox": [
+        0.339,
+        0.166,
+        0.941,
+        0.243
+      ],
+      "origin": "source_transcription",
+      "text": "一年内收回成本。2011年推出的“寓言2.0”是一个拥有300床位的虚拟机构，取代了有50年历史的医疗设施，对可能产生的节省成本采用了更为保守的计算方法，并设想了三年的盈亏平衡期。通过改善患者的体验来提高医院的绩效投资——对患者的康复过程有积极的影响，可能比较昂贵，但也可能建立“满意的患者和利润之间的联系”。 $^{70}$"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "朱莉安娜儿童医院中庭实景显示天窗采光、多层回廊与公共活动区的空间组织，可补充日光与中庭设计策略。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

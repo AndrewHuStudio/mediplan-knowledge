@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "signature": "b45593e0368058af6b0694fdb098430062fa65e64844e9696c1c60a58b1fec48",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:52:38+00:00",
+  "id": "821f3359ce1a56bb527e-0036-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b3c70622acf459408e46ce01",
+      "title": "皮肤科诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0036-0004",
+      "page": 36,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0036-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "6760e5a29aeaf3b3d6dba196060acb4ac3259fb7c71f064904c4f4e6ec8e280e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0036.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "4ac3e133e4847d59f90e6223efbd6688bcd513014a3dca1530472209cd1fee51"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0035-0005",
+      "page": 35,
+      "unit_id": "b3c70622acf459408e46ce01",
+      "bbox": [
+        0.205,
+        0.23,
+        0.784,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:皮肤科诊室是用于医患交流、初步检查、初步诊断，并完成诊查记录的场所。一般为一医一患，需要一定的活动空间。皮肤科诊查中脱衣检查较多，房间内需设置隔帘，保护患者隐私。诊疗中常会有异味产生，需排风设施及时排除异味。"
+    },
+    {
+      "id": "0035-0003",
+      "page": 35,
+      "unit_id": "b3c70622acf459408e46ce01",
+      "bbox": [
+        0.151,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "7. 皮肤科诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "840497d59b9672fbd35f49d9d416cf389c42dcf1f7485e27609156948b5fcf61",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/8c26be2a4cba4a14bdbb3684aaa2b990",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "皮肤科诊室建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式规定皮肤科诊室的净尺寸、面积与高度、装修材料、门窗做法及安全私密措施，供功能房间设计与审核对照使用。",
+    "applicability": {
+      "scope": "医疗建筑皮肤科诊室（一医一患诊查房间）",
+      "conditions": "面积、开间进深为净尺寸指标；高度为不小于2.6 m的下限要求；落地窗情形下附加安全栏杆要求。",
+      "unit_id": "b3c70622acf459408e46ce01",
+      "unit_title": "皮肤科诊室"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r1",
+        "category": "净尺寸",
+        "category_row_span": 2,
+        "spec": "开间×进深：2800×4600",
+        "unit": "mm（表中未标注单位，按建筑净尺寸惯例）",
+        "constraint": null,
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "row_id": "r2",
+        "category": "净尺寸",
+        "category_row_span": null,
+        "spec": "面积：13 m²，高度：不小于2.6 m",
+        "unit": "m²；m",
+        "constraint": "高度不小于2.6 m",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "row_id": "r3",
+        "category": "装修",
+        "category_row_span": 2,
+        "spec": "墙地面材料应便于清扫、擦洗，不污染环境",
+        "unit": null,
+        "constraint": "应",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "row_id": "r4",
+        "category": "装修",
+        "category_row_span": null,
+        "spec": "顶棚应采用吸声材料",
+        "unit": null,
+        "constraint": "应",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "row_id": "r5",
+        "category": "门窗",
+        "category_row_span": 1,
+        "spec": "门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+        "unit": null,
+        "constraint": "应",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "row_id": "r6",
+        "category": "安全私密",
+        "category_row_span": 1,
+        "spec": "需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全",
+        "unit": null,
+        "constraint": "需；如设落地窗则应设安全栏杆",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm（原表未标单位）",
+        "value": "2800×4600"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²",
+        "value": "13"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m",
+        "value": "不小于2.6"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格为建筑要求部分，未见续表标签；房间说明文字位于第35页。"
+    },
+    "design_knowledge": [
+      "皮肤科诊室净开间×进深2800×4600 mm，面积13 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料。",
+      "门应设非透视窗与U形门把手；窗户应满足自然采光和通风需要。",
+      "需设隔帘保护病患隐私；若设落地窗，应设安全栏杆保护医患安全。",
+      "房间用于医患交流、初步检查、初步诊断并完成诊查记录，一般一医一患，需一定活动空间（正文说明）。",
+      "皮肤科脱衣检查较多，需隔帘保护隐私；诊疗中常有异味，需排风设施及时排除（正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格第一子行为“开间×进深：2800×4600”，原表未注单位。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格第二子行为“面积：13 m²，高度：不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.28,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行包含两条：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格为“门应设置非透视窗、U形门把手。窗户设置应保证自然采光和通风的需要”。",
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护病患隐私，房间如果有落地窗，应设置安全栏杆保护医患安全”。",
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”为跨两子行的合并单元格，右列对应两条独立规格行。",
+        "region": [
+          0.212,
+          0.26,
+          0.35,
+          0.34
+        ],
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：皮肤科诊室是用于医患交流、初步检查、初步诊断，并完成诊查记录的场所。一般为一医一患，需要一定的活动空间。",
+        "evidence_ids": [
+          "0035-0005"
+        ]
+      },
+      {
+        "statement": "皮肤科诊查中脱衣检查较多，房间内需设置隔帘，保护患者隐私。",
+        "evidence_ids": [
+          "0035-0005"
+        ]
+      },
+      {
+        "statement": "诊疗中常会有异味产生，需排风设施及时排除异味。",
+        "evidence_ids": [
+          "0035-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间2800 mm×进深4600 mm的计算面积约为12.88 m²，与表列13 m²为取整关系，二者一致。",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "2800×4600按建筑平面净尺寸惯例以mm计，表内面积以m²计，故尺寸单位推断为mm。",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "本表属第35页“7. 皮肤科诊室”条目的建筑要求表，与同页房间说明配套使用。",
+        "evidence_ids": [
+          "0035-0003",
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "正文提出排风需求，表中未列通风设备指标，机械排风做法需由暖通专业另行落实。",
+        "evidence_ids": [
+          "0035-0005",
+          "0036-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深“2800×4600”未标注单位，mm为依据惯例的推断。",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "“高度：不小于2.6 m”未明确为净高或层高，无法确认。",
+        "evidence_ids": [
+          "0036-0004"
+        ]
+      },
+      {
+        "statement": "本页未见表格编号与表题，表名依据所属房间条目命名。",
+        "evidence_ids": [
+          "0036-0004",
+          "0035-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "皮肤科诊室建筑要求表（两列：建筑要求／规格）。净尺寸：开间×进深2800×4600（单位未标，推断为mm），面积13 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：门应设非透视窗、U形门把手，窗户应保证自然采光和通风；安全私密：需设隔帘保护病患隐私，如有落地窗应设安全栏杆保护医患安全。配套正文说明该房间用于医患交流、初步检查、初步诊断与诊查记录，一般一医一患，需一定活动空间；脱衣检查多故需隔帘，诊疗异味需排风设施排除。推断：2800×4600约合12.88 m²，与13 m²取整一致；排风设施要求仅见于正文，表中未给具体指标。"
+  }
+}

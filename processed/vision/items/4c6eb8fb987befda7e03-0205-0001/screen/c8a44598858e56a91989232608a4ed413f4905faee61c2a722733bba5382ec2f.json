@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "c8a44598858e56a91989232608a4ed413f4905faee61c2a722733bba5382ec2f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0205-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0205-0001",
+      "page": 205,
+      "bbox": [
+        0.125,
+        0.074,
+        0.896,
+        0.425
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0205-0001.png",
+        "dpi": 216,
+        "width": 1378,
+        "height": 888,
+        "sha256": "978b60e38439397af7e9eadf8cb99ff83c6f67addc667d783bb3b09d75bd5635"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0205.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "1a707633f784569058917b8fea2b669ee9c970787623d60ef77fa3b70cac476d"
+      },
+      "captions": [
+        "六层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "六层平面图，清晰表达病房翼并列布局与医院街串联关系，需高清识别房间与走道。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

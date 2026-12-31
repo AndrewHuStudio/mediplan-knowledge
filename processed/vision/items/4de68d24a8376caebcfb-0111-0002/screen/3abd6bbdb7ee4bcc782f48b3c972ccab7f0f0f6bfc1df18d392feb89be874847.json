@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "signature": "3abd6bbdb7ee4bcc782f48b3c972ccab7f0f0f6bfc1df18d392feb89be874847",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0111-0002",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0111-0002",
+      "page": 111,
+      "bbox": [
+        0.141,
+        0.168,
+        0.845,
+        0.375
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0111-0002.png",
+        "dpi": 144,
+        "width": 840,
+        "height": 350,
+        "sha256": "53af650aadf21feb8da11dab90719d972ae1e1d43cab8701755bb019b7acd169"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0111.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "ffb01fb6351a64e4b0d893003fa680fdea994c54cbcba3890c0934cb0d620323"
+      },
+      "captions": [
+        "表 1A 医院及分科门诊量诊室间数计算步骤"
+      ],
+      "footnotes": [
+        "注:1 分科门诊占比参见表 1B。",
+        "2 单间诊室日均诊疗人次可按 60 人次/(d·间)～80 人次/(d·间)计算。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0111-0001",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.191,
+        0.119,
+        0.553,
+        0.14
+      ],
+      "origin": "source_transcription",
+      "text": "诊室间数采用表1A的步骤测算。"
+    },
+    {
+      "id": "0111-0004",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.189,
+        0.717,
+        0.495,
+        0.738
+      ],
+      "origin": "source_transcription",
+      "text": "(2)住院诊疗量参数参考值。"
+    },
+    {
+      "id": "0111-0005",
+      "page": 111,
+      "unit_id": "d71ee208ed7da972addc1bed",
+      "bbox": [
+        0.138,
+        0.744,
+        0.844,
+        0.792
+      ],
+      "origin": "source_transcription",
+      "text": "分科住院床位数:依据获批核定的医院床位数按各科实测床位比例,或参见表1C的各科床位占比参考值设置各分科床位数。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 计算步骤 | 方法 |\n| --- | --- |\n| 第一步:计算医院日门诊量 | 医院日门诊量=新设计年门诊量/门诊年工作日 |\n| 第二步:计算分科日门诊量 | 分科日门诊量=日门诊量×分科门诊占比 |\n| 第三步:计算新设计诊室间数 | 新设计诊室间数=医院或分科日门诊量/单间诊室日均诊疗人次 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "表1A给出门诊量与诊室间数测算公式，脚注60~80人次/(d·间)为关键取值；三步简单表格转录与缩略图一致，脚注已单独记录。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

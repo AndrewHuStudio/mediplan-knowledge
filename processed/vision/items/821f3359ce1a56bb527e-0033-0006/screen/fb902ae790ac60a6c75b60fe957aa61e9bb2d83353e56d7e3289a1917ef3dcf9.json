@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "fb902ae790ac60a6c75b60fe957aa61e9bb2d83353e56d7e3289a1917ef3dcf9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:17+00:00",
+  "id": "821f3359ce1a56bb527e-0033-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "title": "心理评估室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0033-0006",
+      "page": 33,
+      "bbox": [
+        0.156,
+        0.315,
+        0.742,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0033-0006.png",
+        "dpi": 216,
+        "width": 1042,
+        "height": 1186,
+        "sha256": "84938e325135120a848d0223eadd196c46aeff9b8e00f5dcd1b50f7fbba3ffea"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0033.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "96b1f5864c306eefa372b1107c1c8531f3ca7450982b2b50316515fc6db7360c"
+      },
+      "captions": [
+        "心理评估室平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0033-0005",
+      "page": 33,
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "bbox": [
+        0.204,
+        0.231,
+        0.784,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:心理评估是指在生物、心理、社会、医学模式的共同指导下，综合运用谈话、观察、测验的方法，对个体的心理现象进行全面、系统、深入分析的总称。"
+    },
+    {
+      "id": "0033-0003",
+      "page": 33,
+      "unit_id": "2e314d1d0e78e6164e41faf5",
+      "bbox": [
+        0.15,
+        0.122,
+        0.269,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "6. 心理评估室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "心理评估室带尺寸平面（2700×4100、11㎡），标注医患座位、洗手盆、储物柜及距地900/300点位，属功能房间详图核心证据。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e75a0511f2bc48ef8e77475731e217fa",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

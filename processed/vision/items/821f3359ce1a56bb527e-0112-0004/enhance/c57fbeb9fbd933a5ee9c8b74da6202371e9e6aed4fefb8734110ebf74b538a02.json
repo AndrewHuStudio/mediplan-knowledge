@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "signature": "c57fbeb9fbd933a5ee9c8b74da6202371e9e6aed4fefb8734110ebf74b538a02",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:06:35+00:00",
+  "id": "821f3359ce1a56bb527e-0112-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "1cfdbc50db695c745783979d",
+      "title": "隔离分娩室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0112-0004",
+      "page": 112,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0112-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "cbfaf7cff9318933b53f302610d9e45ea45a0e911d627ebeae276390374c80dc"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0112.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "04b08f74bc6dda04064e658c813d04301e65ec189edbdbeef3729c38565e40e4"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0111-0005",
+      "page": 111,
+      "unit_id": "1cfdbc50db695c745783979d",
+      "bbox": [
+        0.198,
+        0.231,
+        0.795,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:隔离分娩室应恒温、恒湿，设置吊柜、矮柜、器械柜等储物空间。操作台上设置新生儿称重、打包设施。房间设置手术灯，并靠近抢救设备，可进行简单助产，并设有独立卫生间。房间内配新生儿复苏设备，含缓冲区，设置独立出入口。"
+    },
+    {
+      "id": "0111-0003",
+      "page": 111,
+      "unit_id": "1cfdbc50db695c745783979d",
+      "bbox": [
+        0.15,
+        0.123,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "45. 隔离分娩室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "c1fe3882b75076ee0744670be91c7538e2db63659b39388d18759eee25f90a55",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/58b9d7b7c4d1451989ed1c765a88a3ce",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "隔离分娩室建筑要求表（规格）",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定隔离分娩室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": "适用于医疗建筑中隔离分娩室（图册房间编号45）的建筑设计；表中数值为该房间的建筑规格要求，装修条目使用“应”的约束性表述。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "建筑要求",
+            "col_span": 1,
+            "row_span": 1
+          },
+          {
+            "text": "规格",
+            "col_span": 1,
+            "row_span": 1
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "row_label_span": 2,
+        "sub_rows": [
+          {
+            "规格": "开间×进深：6000×7200"
+          },
+          {
+            "规格": "面积：43 m²，高度：不小于2.6 m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "row_label_span": 2,
+        "sub_rows": [
+          {
+            "规格": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "规格": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "row_label_span": 1,
+        "sub_rows": [
+          {
+            "规格": "—"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "row_label_span": 1,
+        "sub_rows": [
+          {
+            "规格": "—"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "表中未标注单位（按图册惯例推断为 mm）",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整的“建筑要求”表，未见续表标记。"
+    },
+    "design_knowledge": [
+      "隔离分娩室净尺寸开间×进深为6000×7200，面积43 m²，净高不小于2.6 m。",
+      "墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+      "门窗、安全私密两栏以“—”表示，未提出具体规格要求。",
+      "隔离分娩室的恒温恒湿、储物柜、新生儿称重复苏设施、手术灯、独立卫生间、缓冲区与独立出入口等要求见同房间说明文字，不在本表内。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“6000×7200”的单位应为毫米：6000 mm×7200 mm=43.2 m²，与表中“面积：43 m²”取整一致。",
+        "evidence_ids": [
+          "0112-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”栏填“—”，推断为该表未对这两项提出专门的规格要求，而非数值缺失。",
+        "evidence_ids": [
+          "0112-0004"
+        ]
+      },
+      {
+        "statement": "本表所属房间为“45. 隔离分娩室”，表本身未印表题，房间归属由同单元正文标题与说明确定。",
+        "evidence_ids": [
+          "0111-0003",
+          "0111-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值未在表中标注单位，mm 为推断值。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "cell": "净尺寸 / 开间×进深：6000×7200"
+      },
+      {
+        "statement": "图像未见表格编号与表题，table_number 置空。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "cell": "表头上方区域"
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（左侧单元格纵向合并两行）右侧第一子行为“开间×进深：6000×7200”，无单位标注。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“净尺寸”行右侧第二子行为“面积：43 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行（左侧单元格纵向合并两行）右侧第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.33
+        ]
+      },
+      {
+        "statement": "“装修”行右侧第二子行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.355
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格栏内容为“—”。",
+        "evidence_ids": [
+          "0112-0004"
+        ],
+        "region": [
+          0.212,
+          0.35,
+          0.816,
+          0.365
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文标题为“45. 隔离分娩室”，标明该房间在图册中的序号与名称。",
+        "evidence_ids": [
+          "0111-0003"
+        ]
+      },
+      {
+        "statement": "说明：隔离分娩室应恒温、恒湿，设置吊柜、矮柜、器械柜等储物空间。",
+        "evidence_ids": [
+          "0111-0005"
+        ]
+      },
+      {
+        "statement": "操作台上设置新生儿称重、打包设施。",
+        "evidence_ids": [
+          "0111-0005"
+        ]
+      },
+      {
+        "statement": "房间设置手术灯，并靠近抢救设备，可进行简单助产，并设有独立卫生间。",
+        "evidence_ids": [
+          "0111-0005"
+        ]
+      },
+      {
+        "statement": "房间内配新生儿复苏设备，含缓冲区，设置独立出入口。",
+        "evidence_ids": [
+          "0111-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第112页“隔离分娩室”（图册序号45）的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”各纵向合并两个子行。净尺寸：开间×进深6000×7200（表中未注单位，推断为mm，6000×7200 mm≈43.2 m²，与表面积一致），面积43 m²，高度不小于2.6 m。装修：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。门窗、安全私密两栏均为“—”，推断为未提出专门规格要求。表内无表号、表注及续表标记。同单元正文说明补充：隔离分娩室应恒温恒湿，设吊柜、矮柜、器械柜等储物空间，操作台设新生儿称重、打包设施，设手术灯并靠近抢救设备，可进行简单助产，设独立卫生间，配新生儿复苏设备，含缓冲区并设独立出入口；这些内容来自正文说明而非本表。该表可作为隔离分娩室平面尺寸控制与装修选材的设计依据。"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "signature": "38b83a2944dc92c50119fe1b04c9c5abb25cf2e7b361d239b8366056e14ebf87",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:21:02+00:00",
+  "id": "821f3359ce1a56bb527e-0188-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "91e7bced127ba9303182f290",
+      "title": "二氧化碳培养室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0188-0004",
+      "page": 188,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.336
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0188-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 256,
+        "sha256": "e960db0e828b814ca4f78696174c9b1e594c23a8df155155d9cee7068e12b7f2"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0188.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "422fa0c865272db0ba0271cbf23953935972469c079c50ef335b18f68f3fc5e3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0187-0005",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:二氧化碳培养室内设置二氧化碳培养箱、工作站。二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。"
+    },
+    {
+      "id": "0187-0003",
+      "page": 187,
+      "unit_id": "91e7bced127ba9303182f290",
+      "bbox": [
+        0.15,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "80. 二氧化碳培养室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f7ec81e011c7f19b9e92c2f0192000b2f3542971ab1b1c7d6cf4420894607e2f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/1a1ef10819a941acad4eadf9ebbf05bc",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "二氧化碳培养室建筑要求（规格）表",
+    "table_number": null,
+    "table_purpose": "规定二氧化碳培养室的净尺寸、装修、门窗及安全私密等建筑要求与规格指标，供医疗实验用房设计选用",
+    "applicability": "适用于医疗建筑中开展免疫学、肿瘤学、遗传学及生物工程体外培养实验的二氧化碳培养室；室内设置二氧化碳培养箱、工作站",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged": true,
+        "merge_note": "“净尺寸”单元格纵向合并，对应两行规格内容",
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深:2700×5000",
+            "unit": "mm（图中未标注单位，按建筑惯例推断）"
+          },
+          {
+            "column": "规格",
+            "value": "面积:13 m²，高度:不小于2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "门应设置非透视窗、U形门把手"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "房间如果为落地窗，应设置安全栏杆保护医患安全"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "图中未注明，推断为 mm",
+        "status": "推断"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "status": "图中明示"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "status": "图中明示"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": null
+    },
+    "design_knowledge": [
+      "二氧化碳培养室推荐净开间×进深为 2700×5000，面积 13 m²，净高不小于 2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗，且不污染环境，以满足细胞体外培养的洁净要求。",
+      "门应设置非透视窗与 U 形门把手。",
+      "若房间采用落地窗，应设置安全栏杆以保护医患安全（条件性要求）。",
+      "室内应设置二氧化碳培养箱与工作站（见关联正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 2700×5000 的单位应为毫米（mm），表中未直接标注单位。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.336
+        ]
+      },
+      {
+        "statement": "按 2.7 m×5.0 m 计算面积应为 13.5 m²，与表中“13 m²”略有差异，疑为取整或按轴线/净面积口径不同所致，设计时宜以原表数值为准并复核。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.336
+        ]
+      },
+      {
+        "statement": "U 形门把手便于用手肘或前臂开启，减少手部污染，符合培养室洁净操作需求（专业经验推断，表中未说明理由）。",
+        "evidence_ids": [
+          "0188-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“净尺寸”行中 2700×5000 未标注单位，mm 为推断而非图中明示。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "cell": "净尺寸 / 规格（开间×进深:2700×5000）"
+      },
+      {
+        "statement": "面积标注 13 m² 与 2700×5000 乘积 13.5 m² 不一致，原表未作解释，无法确认取值口径。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "cell": "净尺寸 / 规格（面积:13 m²）"
+      },
+      {
+        "statement": "表格自身无表题与编号，名称依据关联正文“80. 二氧化碳培养室”及单元信息确定。",
+        "evidence_ids": [
+          "0187-0003",
+          "0188-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：第1列“建筑要求”，第2列“规格”。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并单元格）对应两条规格：“开间×进深:2700×5000”与“面积:13 m²，高度:不小于2.6 m”。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ]
+      },
+      {
+        "statement": "“装修”行规格原文：“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.305
+        ]
+      },
+      {
+        "statement": "“门窗”行规格原文：“门应设置非透视窗、U形门把手”。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.305,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格原文：“房间如果为落地窗，应设置安全栏杆保护医患安全”，为带条件的要求。",
+        "evidence_ids": [
+          "0188-0004"
+        ],
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.336
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：二氧化碳培养室内设置二氧化碳培养箱、工作站；二氧化碳培养箱是通过模拟形成细胞或组织在生物体内的生长环境来进行体外培养的一种装置，是开展免疫学、肿瘤学、遗传学及生物工程所必需的实验用房。",
+        "evidence_ids": [
+          "0187-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“80. 二氧化碳培养室”。",
+        "evidence_ids": [
+          "0187-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第188页“二氧化碳培养室”（图册编号80）的建筑要求规格表，两列结构（建筑要求／规格），“净尺寸”为纵向合并单元格。净尺寸要求：开间×进深 2700×5000（单位未标注，推断为 mm），面积 13 m²，高度不小于 2.6 m；装修要求墙地面材料应便于清扫、擦洗、不污染环境；门窗要求门应设置非透视窗、U形门把手；安全私密要求房间如果为落地窗，应设置安全栏杆保护医患安全。关联正文说明室内设置二氧化碳培养箱与工作站，该房间是免疫学、肿瘤学、遗传学及生物工程必需的实验用房。推断项：尺寸单位为 mm；2700×5000 乘积为 13.5 m² 与表面标注 13 m² 存在小幅差异，口径不明；U形把手便于非手部开门以减少污染属经验解释。上述推断与面积差异已分别记入 inferences 与 uncertain_items。"
+  }
+}

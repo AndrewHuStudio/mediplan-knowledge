@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "signature": "264da8a3e9e3cb04c09bad95e2f0ac0b42d0ad64cf79a87818ed25f96e62501f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:52:08+00:00",
+  "id": "4de68d24a8376caebcfb-0144-0004",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    },
+    {
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0144-0004",
+      "page": 144,
+      "bbox": [
+        0.165,
+        0.755,
+        0.865,
+        0.873
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0144-0004.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 199,
+        "sha256": "abfd4d15ef11fc6d924983198ca04517786543b4164b8427047af9fcae556254"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0144.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "5d0fa4ccfc8efc6061e3e6fa47f4cfd6118e514039b386ec3e18e7dd17aba0bb"
+      },
+      "captions": [
+        "表 3 根据室内外空气等级确定新风空气过滤器配置要求的建议"
+      ],
+      "footnotes": []
+    },
+    {
+      "id": "0145-0001",
+      "page": 145,
+      "bbox": [
+        0.141,
+        0.142,
+        0.846,
+        0.23
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0145-0001.png",
+        "dpi": 144,
+        "width": 841,
+        "height": 149,
+        "sha256": "cd5009fcc021e674b5b40995c1f55504a7da1caa35eb2af43f18d7771647fdbe"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0145.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "a88f76541dc3274504d96a3b3cfa2ab301d6fe228ed50189838f57f1575beba6"
+      },
+      "captions": [
+        "续表3",
+        "注:1 过滤器的分类依据 EN 779:2002 Particulate air filters for general ventilation-Determination of the filtration performance，在修订后的 EN 779:2012 Particulate air filters for general ventilation-Determination of the filtration performance 中 F5、F6 标记变更为 M5、M6；"
+      ],
+      "footnotes": [
+        "2 GF 气体过滤器(活性炭过滤器)和/或化学过滤器。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0144-0003",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.16,
+        0.489,
+        0.868,
+        0.725
+      ],
+      "origin": "source_transcription",
+      "text": "欧洲标准 EN 13779:2007 Ventilation for non-residential buildings-Performance requirements for ventilation and room-conditioning systems(2014修订版)也有类似本条文的相关规定,EN 13779:2007(2014修订版)提出集中空调系统的空气过滤器级数和效率应根据当地室外大气状态与室内控制要求设置,如表3所示,给出了根据室内、外空气等级确定新风空气过滤器配置要求的建议,表中 ODA1～ODA3 表示室外空气质量等级(Classification of outdoor air quality, ODA),IDA1～IDA3 表示室内空气质量等级(Classification of indoor air quality, IDA),F7 与 F8 过滤器相当于我国高中效过滤器。"
+    },
+    {
+      "id": "0144-0002",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.159,
+        0.301,
+        0.865,
+        0.483
+      ],
+      "origin": "source_transcription",
+      "text": "本条规定根据室外大气尘浓度确定新风过滤器级数,原规范依据的是室外可吸入颗粒物 PM10 的年平均值,修订后的标准依据的是细颗粒物 PM2.5 的年平均值。PM2.5 粒径小,比表面积大,活性强,易附带有毒、有害物质(如重金属、微生物等),且在大气中的停留时间长、输送距离远,对人体健康和大气环境质量的影响更大。近些年来,呼吸道疾病增多,PM2.5 对人们正常生活影响越来越厉害,与 PM10 相比,社会对 PM2.5 的关注度更高。"
+    },
+    {
+      "id": "0144-0001",
+      "page": 144,
+      "unit_id": "593741c3d9ba97e64a51ce13",
+      "bbox": [
+        0.158,
+        0.113,
+        0.865,
+        0.296
+      ],
+      "origin": "source_transcription",
+      "text": "内的空气应通过必要的过滤处理,新风、回风的源头控制为有效的控制技术措施;同时,为防止冷热盘管的表面积尘,严重影响其热湿交换性能,进入盘管的空气也需进行过滤处理。工程实践表明,设置一级粗效过滤器时,室内空气清洁度有时不易满足要求。工艺性空调,尤其净化空调,其空气过滤器应按有关规范要求设置,如医院手术室,其空调过滤器的设置应符合现行国家标准《医院洁净手术部建筑技术规范》GB 50333—2013的规定。"
+    },
+    {
+      "id": "0145-0002",
+      "page": 145,
+      "unit_id": "7a3548a8dc7f7dd6e635e9ce",
+      "bbox": [
+        0.137,
+        0.357,
+        0.849,
+        0.621
+      ],
+      "origin": "source_transcription",
+      "text": "我国大气尘浓度比欧美国家高,本标准按室外空气质量等级区分新风处理设置等级更合理。依据现行国家标准《环境空气质量标准》GB 3095—2012,我国环境空气质量分为两级(表4)。GB 3095—2012规定环境空气功能区分为二类:一类区为自然保护区、风景名胜区和其他需要特殊保护的区域;二类区为居住区、商业交通居民混合区、文化区、工业区和农村地区。一类区适用一级浓度限值,二类区适用二级浓度限值,综合医院建筑设计参考的是二类区适用的二级浓度限值。本条规定当室外空气质量为二级标准时,采用粗效与中效过滤器两级过滤;当室外空气质量达不到二级标准时,再增加一道高中效过滤器。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null,
+    "linked_pages": 2
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "7512ee486b3c2f8775993c2ff0d8fc31448cb494a2a12a4df08dd7e905f22a43",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/26ff8651d04b4a288a56b7e2f2edb4c3",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "根据室内外空气等级确定新风空气过滤器配置要求的建议",
+    "table_number": "表3（第145页为“续表3”）",
+    "table_purpose": "依据室外空气质量等级（ODA）与室内空气质量等级（IDA）的组合，给出集中空调系统新风空气过滤器级数与效率等级配置的建议，供条文说明中解释新风过滤器设置要求时参考。",
+    "applicability": "条文说明中引用的欧洲标准 EN 13779:2007（2014修订版）关于非居住建筑通风与房间空调系统的建议性配置表；适用于集中空调系统新风过滤器级数与效率的选择参考。属条文说明中的参考建议，非本标准强制条文；工艺性空调、净化空调（如医院手术室）应按《医院洁净手术部建筑技术规范》GB 50333—2013 等有关规范设置。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "室外空气质量",
+              "rowspan": 2,
+              "colspan": 1,
+              "position": "第1列，跨表头两行（合并单元格）"
+            },
+            {
+              "text": "室内空气质量",
+              "rowspan": 1,
+              "colspan": 4,
+              "position": "第2~5列上方合并表头"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "text": "IDA1（优）",
+              "column": 2
+            },
+            {
+              "text": "IDA2（良）",
+              "column": 3
+            },
+            {
+              "text": "IDA3（适中）",
+              "column": 4
+            },
+            {
+              "text": "IDA4（差）",
+              "column": 5
+            }
+          ]
+        }
+      ],
+      "row_header_column": "室外空气质量（ODA1~ODA3）",
+      "cell_meaning": "表体单元格为建议配置的空气过滤器效率等级标记及其组合（“+”表示串联设置多级过滤器）"
+    },
+    "rows": [
+      {
+        "row_header": "ODA1（清洁空气）",
+        "page": 144,
+        "cells": [
+          {
+            "column": "IDA1（优）",
+            "value": "F9"
+          },
+          {
+            "column": "IDA2（良）",
+            "value": "F8"
+          },
+          {
+            "column": "IDA3（适中）",
+            "value": "F7"
+          },
+          {
+            "column": "IDA4（差）",
+            "value": "F5"
+          }
+        ]
+      },
+      {
+        "row_header": "ODA2（多尘空气）",
+        "page": 144,
+        "cells": [
+          {
+            "column": "IDA1（优）",
+            "value": "F7+F9"
+          },
+          {
+            "column": "IDA2（良）",
+            "value": "F6+F8"
+          },
+          {
+            "column": "IDA3（适中）",
+            "value": "F5+F7"
+          },
+          {
+            "column": "IDA4（差）",
+            "value": "F5+F6"
+          }
+        ]
+      },
+      {
+        "row_header": "ODA3（不良空气）",
+        "page": 145,
+        "cells": [
+          {
+            "column": "IDA1（优）",
+            "value": "F7+GF+F9"
+          },
+          {
+            "column": "IDA2（良）",
+            "value": "F7+GF+F9"
+          },
+          {
+            "column": "IDA3（适中）",
+            "value": "F5+F7"
+          },
+          {
+            "column": "IDA4（差）",
+            "value": "F5+F6"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "过滤器配置",
+        "unit": "无量纲，采用 EN 779 过滤器效率等级标记（F5、F6、F7、F8、F9；EN 779:2012 中 F5、F6 改为 M5、M6）"
+      },
+      {
+        "item": "GF",
+        "unit": "无量纲，气体过滤器（活性炭过滤器）和/或化学过滤器的代号"
+      },
+      {
+        "item": "室外/室内空气质量等级",
+        "unit": "等级代号 ODA1~ODA3、IDA1~IDA4"
+      }
+    ],
+    "footnotes": [
+      {
+        "index": 1,
+        "text": "过滤器的分类依据 EN 779:2002 Particulate air filters for general ventilation-Determination of the filtration performance，在修订后的 EN 779:2012 Particulate air filters for general ventilation-Determination of the filtration performance 中 F5、F6 标记变更为 M5、M6；",
+        "source": "第145页表题下注（captions）"
+      },
+      {
+        "index": 2,
+        "text": "GF 气体过滤器（活性炭过滤器）和/或化学过滤器。",
+        "source": "0145-0001"
+      }
+    ],
+    "continuation": {
+      "is_continued": true,
+      "linked_pages": [
+        144,
+        145
+      ],
+      "start": {
+        "page": 144,
+        "caption": "表 3 根据室内外空气等级确定新风空气过滤器配置要求的建议",
+        "rows": [
+          "ODA1（清洁空气）",
+          "ODA2（多尘空气）"
+        ]
+      },
+      "continued": {
+        "page": 145,
+        "caption": "续表3",
+        "rows": [
+          "ODA3（不良空气）"
+        ],
+        "note": "续表重复完整两级表头（室外空气质量 / 室内空气质量 IDA1~IDA4），表下附注1、注2"
+      }
+    },
+    "design_knowledge": [
+      "新风过滤器配置应同时考虑室外空气质量等级（ODA）与室内空气质量控制等级（IDA），室外越差、室内要求越高，所需过滤器级数越多、末级效率越高。",
+      "室外为清洁空气（ODA1）时，可仅设一级过滤器，效率随室内要求由 F5（IDA4）提高到 F9（IDA1）。",
+      "室外为多尘空气（ODA2）时，各室内等级均建议两级过滤组合：F7+F9、F6+F8、F5+F7、F5+F6。",
+      "室外为不良空气（ODA3）且室内要求优或良（IDA1、IDA2）时，建议 F7+GF+F9，即在两级颗粒过滤器之间增设气体过滤器（活性炭）和/或化学过滤器；IDA3、IDA4 时仍为 F5+F7、F5+F6。",
+      "条文说明指出：我国室外空气质量为二级标准时采用粗效与中效两级过滤；达不到二级标准时再增加一道高中效过滤器；F7、F8 相当于我国高中效过滤器。",
+      "进入冷热盘管的空气需过滤，以防止盘管表面积尘影响热湿交换性能；仅设一级粗效过滤器时室内空气清洁度有时不易满足要求。",
+      "医院手术室等净化空调的过滤器设置应符合 GB 50333—2013，不适用本建议表的一般通风配置。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“+”号表示各级过滤器串联组合设置，末位（效率最高）一级为末级过滤器，前端为预过滤。",
+        "evidence_ids": [
+          "0144-0004",
+          "0145-0001",
+          "0144-0003"
+        ]
+      },
+      {
+        "statement": "ODA3 行在 IDA1、IDA2 列插入 GF，说明室外空气不良且室内要求较高时，除颗粒物外还需控制气态污染物。",
+        "evidence_ids": [
+          "0145-0001"
+        ]
+      },
+      {
+        "statement": "本表可作为综合医院一般集中空调新风机组过滤段配置（粗效+中效，必要时加高中效）的选型参照，但洁净手术部等净化区域须另按 GB 50333—2013 执行。",
+        "evidence_ids": [
+          "0144-0003",
+          "0145-0002",
+          "0144-0001"
+        ]
+      },
+      {
+        "statement": "按 EN 779:2012 表述时，表中 F5、F6 应读作 M5、M6，配置组合关系不变。",
+        "evidence_ids": [
+          "0145-0001"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "正文（0144-0003）称“IDA1～IDA3 表示室内空气质量等级”，而表中实际列出 IDA1（优）、IDA2（良）、IDA3（适中）、IDA4（差）共四级，图文表述不一致，以表为准。",
+        "evidence_ids": [
+          "0144-0003",
+          "0144-0004",
+          "0145-0001"
+        ],
+        "region": "第144页正文与表头第2~5列"
+      },
+      {
+        "statement": "注1末尾为分号，未见后续文字，是否存在被截断的注文无法确认。",
+        "evidence_ids": [
+          "0145-0001"
+        ],
+        "region": "第145页表下注1"
+      },
+      {
+        "statement": "表3是否另有表注说明 ODA 等级与我国 GB 3095—2012 浓度限值的对应关系，页面证据中未直接给出。",
+        "evidence_ids": [
+          "0145-0002"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左侧“室外空气质量”单元格跨两行合并，右侧“室内空气质量”横跨4列，下设 IDA1（优）、IDA2（良）、IDA3（适中）、IDA4（差）四个子表头。",
+        "evidence_ids": [
+          "0144-0004"
+        ],
+        "region": [
+          0.165,
+          0.755,
+          0.865,
+          0.873
+        ]
+      },
+      {
+        "statement": "ODA1（清洁空气）行：IDA1=F9，IDA2=F8，IDA3=F7，IDA4=F5（过滤器等级标记，无量纲）。",
+        "evidence_ids": [
+          "0144-0004"
+        ],
+        "region": [
+          0.165,
+          0.755,
+          0.865,
+          0.873
+        ]
+      },
+      {
+        "statement": "ODA2（多尘空气）行：IDA1=F7+F9，IDA2=F6+F8，IDA3=F5+F7，IDA4=F5+F6。",
+        "evidence_ids": [
+          "0144-0004"
+        ],
+        "region": [
+          0.165,
+          0.755,
+          0.865,
+          0.873
+        ]
+      },
+      {
+        "statement": "续表3 中 ODA3（不良空气）行：IDA1=F7+GF+F9，IDA2=F7+GF+F9，IDA3=F5+F7，IDA4=F5+F6；续表重复完整两级表头。",
+        "evidence_ids": [
+          "0145-0001"
+        ],
+        "region": [
+          0.141,
+          0.142,
+          0.846,
+          0.23
+        ]
+      },
+      {
+        "statement": "第145页表下注2：“GF 气体过滤器（活性炭过滤器）和/或化学过滤器。”",
+        "evidence_ids": [
+          "0145-0001"
+        ],
+        "region": [
+          0.141,
+          0.142,
+          0.846,
+          0.23
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "EN 13779:2007（2014修订版）提出集中空调系统的空气过滤器级数和效率应根据当地室外大气状态与室内控制要求设置，如表3所示；表中 ODA1～ODA3 表示室外空气质量等级，IDA1～IDA3 表示室内空气质量等级；F7 与 F8 过滤器相当于我国高中效过滤器。",
+        "evidence_ids": [
+          "0144-0003"
+        ]
+      },
+      {
+        "statement": "本条规定根据室外大气尘浓度确定新风过滤器级数，原规范依据室外 PM10 年平均值，修订后的标准依据细颗粒物 PM2.5 的年平均值。",
+        "evidence_ids": [
+          "0144-0002"
+        ]
+      },
+      {
+        "statement": "新风、回风的源头控制为有效的控制技术措施；为防止冷热盘管表面积尘严重影响热湿交换性能，进入盘管的空气也需进行过滤处理；工程实践表明设置一级粗效过滤器时室内空气清洁度有时不易满足要求。",
+        "evidence_ids": [
+          "0144-0001"
+        ]
+      },
+      {
+        "statement": "工艺性空调尤其净化空调，其空气过滤器应按有关规范要求设置，如医院手术室其空调过滤器的设置应符合现行国家标准《医院洁净手术部建筑技术规范》GB 50333—2013 的规定。",
+        "evidence_ids": [
+          "0144-0001"
+        ]
+      },
+      {
+        "statement": "我国大气尘浓度比欧美国家高，本标准按室外空气质量等级区分新风处理设置等级更合理；依据 GB 3095—2012，环境空气功能区分为二类，一类区适用一级浓度限值，二类区适用二级浓度限值，综合医院建筑设计参考的是二类区适用的二级浓度限值。",
+        "evidence_ids": [
+          "0145-0002"
+        ]
+      },
+      {
+        "statement": "本条规定当室外空气质量为二级标准时，采用粗效与中效过滤器两级过滤；当室外空气质量达不到二级标准时，再增加一道高中效过滤器。",
+        "evidence_ids": [
+          "0145-0002"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《综合医院建筑设计标准》条文说明中引用的 EN 13779:2007（2014修订版）建议表——表3“根据室内外空气等级确定新风空气过滤器配置要求的建议”，跨第144、145两页（第145页标为“续表3”）。表为两级表头：左列“室外空气质量”合并跨两行，右侧“室内空气质量”下分 IDA1（优）、IDA2（良）、IDA3（适中）、IDA4（差）。表体给出过滤器效率等级组合：ODA1（清洁空气）依次为 F9、F8、F7、F5；ODA2（多尘空气）依次为 F7+F9、F6+F8、F5+F7、F5+F6；ODA3（不良空气）依次为 F7+GF+F9、F7+GF+F9、F5+F7、F5+F6。注1说明分类依据 EN 779:2002，EN 779:2012 中 F5、F6 改为 M5、M6；注2说明 GF 为气体过滤器（活性炭过滤器）和/或化学过滤器。关联条文说明指出：新风过滤器级数按室外大气尘浓度（修订后按 PM2.5 年平均值）确定；我国参考 GB 3095—2012 二类区二级浓度限值，室外空气质量达二级标准时采用粗效+中效两级过滤，达不到二级标准时再加一道高中效过滤器；F7、F8 相当于我国高中效过滤器；进入冷热盘管的空气需过滤，仅设一级粗效有时难以满足室内清洁度；医院手术室等净化空调应按 GB 50333—2013 设置。推断部分：“+”表示过滤器串联且末级效率最高；ODA3 且 IDA1/IDA2 时增设 GF 表明需兼顾气态污染物控制；本表仅为一般集中空调新风过滤段选型参考，不替代洁净手术部规范。存疑：正文写“IDA1～IDA3”与表中四级（含 IDA4）不一致；注1以分号结尾，是否有后续注文无法确认。"
+  }
+}

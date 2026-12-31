@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "signature": "ccdfe387bfbc4aa631bffbef49d511fc8daf38c176f68cacb3f60160df17c69f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:34+00:00",
+  "id": "821f3359ce1a56bb527e-0138-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "title": "结肠水疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0138-0005",
+      "page": 138,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0138-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a021d6992f77dd689947892e50b28064e065fd416b8697c267e782751305ba6f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0138.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "59666312e9a3139167b52af6b9546995ccaf2c526729f9bf93f62d0a67b9e0aa"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0137-0005",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.204,
+        0.231,
+        0.791,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:结肠水疗室是通过水疗仪对患者进行治疗的场所。可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。"
+    },
+    {
+      "id": "0137-0003",
+      "page": 137,
+      "unit_id": "5eee84f1df9e4024ea05500c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "58. 结肠水疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ae68bce74d09682c1b225d88d51172137ffc4e1ef44aee7241f766155bf4c81d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7fbb0018c1074defbf4385ba344bdb43",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "结肠水疗室 装备清单",
+    "table_number": null,
+    "table_purpose": "列出结肠水疗室所需的家具与医疗设备名称、数量、规格及备注，作为该功能房间装备配置与选型依据",
+    "applicability": {
+      "scope": "医疗建筑功能房间——结肠水疗室（图集编号 58）",
+      "conditions": [
+        "表内多数装备规格栏为“—”，备注注明“尺寸根据产品型号”，即尺寸随所选产品型号确定",
+        "垃圾桶规格 300，备注为“直径”",
+        "帘轨备注为“直线形”"
+      ],
+      "evidence_ids": [
+        "0138-0005",
+        "0137-0003"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": null,
+            "note": "分类列，无表头文字，单元格纵向合并，取值为“家具”“设备”"
+          },
+          {
+            "level": 2,
+            "label": null,
+            "note": "装备名称列，无表头文字"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span_columns": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span_columns": 1,
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "床头柜",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "直线形",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "坐便器",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "衣架",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "淋浴花洒",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": "浴帘",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": "结肠治疗机",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "row_state": "空白预留行",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "field": "数量",
+        "unit": null,
+        "note": "表中未标注计量单位，按件/台计",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "field": "规格",
+        "unit": null,
+        "note": "表中未标注单位；垃圾桶“300”备注为直径",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整单表，未见续表标签"
+    },
+    "design_knowledge": [
+      "结肠水疗室装备按“家具”“设备”两类分列，家具 8 项、设备 1 项，数量均为 1。",
+      "家具包括床头柜、帘轨、洗手盆、垃圾桶、坐便器、衣架、淋浴花洒、浴帘。",
+      "医疗设备为结肠治疗机 1 台。",
+      "除垃圾桶（规格 300，直径）与帘轨（直线形）外，其余各项规格均为“—”，尺寸根据产品型号确定。",
+      "表中家具与设备各留有 2 行空白行，可供工程补充配置。"
+    ],
+    "inferences": [
+      {
+        "statement": "结肠水疗室内需配套便器与洗浴设施（坐便器、洗手盆、淋浴花洒、浴帘），推断房间需设置给排水与热水管线并考虑隐私遮挡。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "“结肠治疗机”即正文说明中用于治疗的“水疗仪”，为房间核心医疗设备。",
+        "evidence_ids": [
+          "0138-0005",
+          "0137-0005"
+        ]
+      },
+      {
+        "statement": "垃圾桶规格“300”结合备注“直径”，推断为直径 300 mm（表中未标注单位，按建筑装备表惯例推断）。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "帘轨（直线形）与浴帘配合使用，推断用于直线形遮挡隔断而非围绕病床的弧形轨道。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“规格”列数值 300 未标注计量单位，无法从表内确认是否为毫米。",
+        "cell": "家具 / 垃圾桶 / 规格",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下的两个子列（分类列、名称列）无表头文字，分类名称系依据单元格内容判读。",
+        "cell": "表头第 1 列下两级子列",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具与设备各 2 行空白行的用途（预留补充或排版留白）无法确认。",
+        "cell": "家具末 2 行、设备末 2 行",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "本页未见房间面积、开间进深等尺寸指标，表内亦无相关数据。",
+        "cell": null,
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共 4 列：装备清单（跨 2 子列）、数量、规格、备注。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ],
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "第一子列为纵向合并的分类列，取值“家具”（对应 8 项装备及 2 空行）与“设备”（对应 1 项装备及 2 空行）。",
+        "region": [
+          0.212,
+          0.42,
+          0.32,
+          0.583
+        ],
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—床头柜：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—帘轨：数量 1，规格 —，备注 直线形。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—洗手盆：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—垃圾桶：数量 1，规格 300，备注 直径。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—坐便器：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—衣架：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—淋浴花洒：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具—浴帘：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "设备—结肠治疗机：数量 1，规格 —，备注 尺寸根据产品型号。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      },
+      {
+        "statement": "家具类与设备类各有 2 行完全空白的单元格行。",
+        "evidence_ids": [
+          "0138-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "结肠水疗室是通过水疗仪对患者进行治疗的场所，可用于治疗肠道疾病、排除肠道毒素，改善便秘，纠正腹泻，调节肠道菌群失调，预防肠癌。",
+        "evidence_ids": [
+          "0137-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间在图集中的条目为“58. 结肠水疗室”。",
+        "evidence_ids": [
+          "0137-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第 138 页“结肠水疗室”（图集条目 58）的装备清单，采用四列结构：装备清单（含纵向合并的分类列与名称列）、数量、规格、备注。家具类共 8 项，各 1 件：床头柜、帘轨（备注直线形）、洗手盆、垃圾桶（规格 300，备注直径）、坐便器、衣架、淋浴花洒、浴帘；设备类 1 项：结肠治疗机 1 台。除垃圾桶与帘轨外，各项规格均为“—”，备注统一为“尺寸根据产品型号”，表明尺寸随所选产品确定；家具与设备各留 2 行空白行。表内未标注计量单位（推断垃圾桶 300 为直径 300 mm），也未给出房间面积或平面尺寸。正文说明结肠水疗室是通过水疗仪治疗肠道疾病、排除肠道毒素、改善便秘、纠正腹泻、调节肠道菌群失调、预防肠癌的场所。推断：结肠治疗机即说明中的水疗仪；房间需配套便器与淋浴设施，故应配置给排水与热水系统，并以直线形帘轨配浴帘实现隐私遮挡。"
+  }
+}

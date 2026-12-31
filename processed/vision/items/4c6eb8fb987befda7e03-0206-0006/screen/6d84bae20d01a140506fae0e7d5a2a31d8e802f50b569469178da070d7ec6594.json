@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "6d84bae20d01a140506fae0e7d5a2a31d8e802f50b569469178da070d7ec6594",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0206-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0006",
+      "page": 206,
+      "bbox": [
+        0.35,
+        0.749,
+        0.645,
+        0.786
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0206-0006.png",
+        "dpi": 216,
+        "width": 527,
+        "height": 95,
+        "sha256": "dfa36fa67d5b1efbe589d013902a2278ae89760cac1b113b482b8b9105914374"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0206.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "41876423a0de30286457a035b78f653e5b8df519bf83ff8faadb1973b23982ad"
+      },
+      "captions": [
+        "建筑设计 Nickl & Partner Architekten"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0206-0007",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.795,
+        0.468,
+        0.809
+      ],
+      "origin": "source_transcription",
+      "text": "建成时间 2014年"
+    },
+    {
+      "id": "0206-0010",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.655,
+        0.705,
+        0.953,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "在德国，只有大约6%的医疗设施投资用于建造新建筑，大多数是翻新项目，如法兰克福大学医院（the Universitätsklinikum Frankfurt）。原医院建于19世纪末，位于城市郊区并拥有豪华花园，在第二次世界大战期间大部分被毁。在20世纪60年代，由戈德哈德·施韦瑟姆（Godehard Schwethelm）和沃尔特·施伦普（Walter Schlempp）设计的一座新中心建筑为典型的“火柴盒”，即塔台式。由于该设施已"
+    },
+    {
+      "id": "0206-0005",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.043,
+        0.735,
+        0.337,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "Reconstruction of the Johann Wolfgang Goethe University Hospital  \n德国法兰克福"
+    },
+    {
+      "id": "0206-0008",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.826,
+        0.512,
+        0.839
+      ],
+      "origin": "source_transcription",
+      "text": "建筑面积 197460平方米"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "项目业主等出版性信息条，非设计指标表格，转录已完整。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

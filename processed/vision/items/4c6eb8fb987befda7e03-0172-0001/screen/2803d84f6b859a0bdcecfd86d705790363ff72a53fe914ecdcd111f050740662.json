@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "2803d84f6b859a0bdcecfd86d705790363ff72a53fe914ecdcd111f050740662",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0172-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0172-0001",
+      "page": 172,
+      "bbox": [
+        0.034,
+        0.065,
+        0.941,
+        0.674
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0172-0001.png",
+        "dpi": 216,
+        "width": 1621,
+        "height": 1539,
+        "sha256": "ff200313cd96250120ee058bb1519a939a30928d252a4d3915b47f8fd5901378"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0172.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "71c399aa554e2839f1218c2fc2cb201bce5c84502e7145e7ddf33101ca1bb7ac"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0172-0002",
+      "page": 172,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.032,
+        0.702,
+        0.329,
+        0.881
+      ],
+      "origin": "source_transcription",
+      "text": "人及其家属住在顶层。兰德尔儿童医院只有单人卧室，配备酒店品质的设施，例如为家长准备的双人睡椅。医院每层设有用双层玻璃围合而成的家庭休息室，为患者及其家人提供远离病房的休息与放松空间。除此之外，还有家庭健康中心、15座的小型电影院、活动室、游戏室和配有电脑的青少年休息室，供患者及其家人使用。"
+    },
+    {
+      "id": "0172-0004",
+      "page": 172,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.339,
+        0.702,
+        0.637,
+        0.821
+      ],
+      "origin": "source_transcription",
+      "text": "中等规模机构，毗邻一家现有医院，它们共用部分设施。例如，日间手术室与另一栋楼的手术室相连；地下有连通隧道，方便出入；九层为进一步扩建而设计。医院坐落于风景优美的地块，享有停车场和点缀着街道设施的绿地。"
+    },
+    {
+      "id": "0172-0003",
+      "page": 172,
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "bbox": [
+        0.066,
+        0.888,
+        0.327,
+        0.902
+      ],
+      "origin": "source_transcription",
+      "text": "兰德尔儿童医院是一家配有165床的"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "四联实景含日间手术大厅、护士站与病房视野，可补充护士站—病房视线关系及单人病房家属陪护设施配置。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

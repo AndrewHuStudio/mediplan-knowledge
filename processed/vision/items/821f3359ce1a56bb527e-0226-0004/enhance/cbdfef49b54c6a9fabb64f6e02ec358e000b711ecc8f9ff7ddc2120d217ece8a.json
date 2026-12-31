@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "signature": "cbdfef49b54c6a9fabb64f6e02ec358e000b711ecc8f9ff7ddc2120d217ece8a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:28:23+00:00",
+  "id": "821f3359ce1a56bb527e-0226-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "title": "精子库",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0226-0004",
+      "page": 226,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0226-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "85609f844a0d3a600e4b68d6b890e9a63d56b4d1f245c6311ede5476f0b9ac34"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0226.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c17a87bf251797b76579e514138834ae4d7d1f665e85f6f0bb437bc38ec5910f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0225-0005",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.794,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明: 精子库是用于精液低温储存的医疗辅助用房。精液冷藏技术是在精液中加入保护介质以保护精子，校正pH值到7.2～7.4后贮藏于-196℃液氮罐中，能长时间贮藏，需要时融化供人工受精。精子库可用于因病导致绝育预先贮藏、少精症预先多次收集、志愿者供精与人工受精，同时满足志愿者与受精者隔离和双盲的保密要求。"
+    },
+    {
+      "id": "0225-0003",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "99. 精子库"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "63f397b48c03f0e0a8733210750400198b16056d5313c92f15dbd1da12e31062",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/64ad1e99bfab4db6823f35c73720b795",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照形式规定精子库房间的净尺寸、装修、门窗及安全私密方面的建筑设计要求，供医疗功能房间详图设计选用。",
+    "applicability": {
+      "unit_title": "精子库",
+      "unit_kind": "room",
+      "scope": "catalog",
+      "conditions": "适用于生殖医学中心中用于精液低温（液氮）储存的医疗辅助用房；表中尺寸与做法为该功能房间的通用规格要求。",
+      "evidence_ids": [
+        "0226-0004",
+        "0225-0003",
+        "0225-0005"
+      ]
+    },
+    "headers": {
+      "structure": "两列表格，左列为要求类别，右列为对应规格；左列表头“建筑要求”，右列表头“规格”。左列“净尺寸”“装修”为纵向合并单元格，各对应右侧两行内容。",
+      "levels": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "建筑要求",
+              "column": 1,
+              "rowspan": 1,
+              "colspan": 1
+            },
+            {
+              "text": "规格",
+              "column": 2,
+              "rowspan": 1,
+              "colspan": 1
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "text": "建筑要求",
+          "type": "表头列标题",
+          "note": "左列类别列的总标题"
+        },
+        {
+          "text": "净尺寸",
+          "type": "纵向合并",
+          "rowspan": 2,
+          "covers": [
+            "开间×进深：5000×4100",
+            "面积：20 m²，高度：不小于2.6 m"
+          ]
+        },
+        {
+          "text": "装修",
+          "type": "纵向合并",
+          "rowspan": 2,
+          "covers": [
+            "墙地面材料应便于清扫、擦洗，局部地面建议选用耐低温材料",
+            "顶棚材料应不产尘，不污染环境"
+          ]
+        }
+      ],
+      "evidence_ids": [
+        "0226-0004"
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_rowspan": 2,
+        "specification": "开间×进深：5000×4100",
+        "values": [
+          {
+            "item": "开间",
+            "value": 5000,
+            "unit": null,
+            "unit_note": "表中未标注单位，按建筑详图惯例推断为mm"
+          },
+          {
+            "item": "进深",
+            "value": 4100,
+            "unit": null,
+            "unit_note": "表中未标注单位，按建筑详图惯例推断为mm"
+          }
+        ],
+        "constraint_wording": null,
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "净尺寸",
+        "category_rowspan": 2,
+        "specification": "面积：20 m²，高度：不小于2.6 m",
+        "values": [
+          {
+            "item": "面积",
+            "value": 20,
+            "unit": "m²"
+          },
+          {
+            "item": "高度",
+            "value": 2.6,
+            "unit": "m",
+            "relation": "不小于"
+          }
+        ],
+        "constraint_wording": "不小于",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "装修",
+        "category_rowspan": 2,
+        "specification": "墙地面材料应便于清扫、擦洗，局部地面建议选用耐低温材料",
+        "values": [],
+        "constraint_wording": "应；建议",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "装修",
+        "category_rowspan": 2,
+        "specification": "顶棚材料应不产尘，不污染环境",
+        "values": [],
+        "constraint_wording": "应",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "row_index": 5,
+        "category": "门窗",
+        "category_rowspan": 1,
+        "specification": "—",
+        "values": [],
+        "constraint_wording": null,
+        "cell_state": "以破折号“—”填写，表示该项无专门规定（未给出具体门窗要求）",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "row_index": 6,
+        "category": "安全私密",
+        "category_rowspan": 1,
+        "specification": "需设置排风系统，避免人员缺氧窒息",
+        "values": [],
+        "constraint_wording": "需",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "面积",
+        "unit": "m²",
+        "source": "表内明确标注"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "source": "表内明确标注"
+      },
+      {
+        "item": "开间×进深",
+        "unit": null,
+        "source": "表内未标注单位，数值5000×4100按mm推断"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "本页表格为完整的“建筑要求—规格”片段，未见续表标签。"
+    },
+    "design_knowledge": [
+      "精子库房间净开间×进深为5000×4100，面积20 m²，净高不小于2.6 m。",
+      "墙面与地面材料应便于清扫、擦洗；局部地面建议选用耐低温材料。",
+      "顶棚材料应不产尘、不污染环境。",
+      "门窗项无专门规格要求（表内为“—”）。",
+      "安全私密方面需设置排风系统，避免人员缺氧窒息。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头左列为“建筑要求”，右列为“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.25
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一行规格为“开间×进深：5000×4100”，未标注单位。",
+        "region": [
+          0.212,
+          0.25,
+          0.816,
+          0.267
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二行规格为“面积：20 m²，高度：不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.267,
+          0.816,
+          0.283
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第一行规格为“墙地面材料应便于清扫、擦洗，局部地面建议选用耐低温材料”。",
+        "region": [
+          0.212,
+          0.283,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二行规格为“顶棚材料应不产尘，不污染环境”。",
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.317
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格单元格内容为破折号“—”。",
+        "region": [
+          0.212,
+          0.317,
+          0.816,
+          0.333
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置排风系统，避免人员缺氧窒息”。",
+        "region": [
+          0.212,
+          0.333,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”“装修”均为跨两行的合并单元格，分别对应右侧两条规格。",
+        "region": [
+          0.212,
+          0.25,
+          0.3,
+          0.317
+        ],
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "该功能房间编号与名称为“99. 精子库”。",
+        "evidence_ids": [
+          "0225-0003"
+        ]
+      },
+      {
+        "statement": "精子库是用于精液低温储存的医疗辅助用房。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "精液冷藏技术是在精液中加入保护介质以保护精子，校正pH值到7.2～7.4后贮藏于-196℃液氮罐中，能长时间贮藏，需要时融化供人工受精。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "精子库可用于因病导致绝育预先贮藏、少精症预先多次收集、志愿者供精与人工受精，同时满足志愿者与受精者隔离和双盲的保密要求。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“精子库”功能房间的建筑要求表，表题未在图面出现，依据所属单元标题与相邻正文判断。",
+        "evidence_ids": [
+          "0226-0004",
+          "0225-0003",
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "开间×进深5000×4100的单位推断为mm（即5.0 m×4.1 m），表内未直接标注单位。",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“局部地面建议选用耐低温材料”与“需设置排风系统，避免人员缺氧窒息”推断与-196℃液氮罐储存带来的低温溅洒及氮气挥发置换氧气风险相关。",
+        "evidence_ids": [
+          "0226-0004",
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "“安全私密”类别下的排风要求与正文所述志愿者与受精者隔离、双盲保密要求共同构成该房间的安全与私密控制要点，但表内该行仅给出排风内容。",
+        "evidence_ids": [
+          "0226-0004",
+          "0225-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格名称与编号未在图面出现，无法确认原书表题（如“精子库建筑要求表”）及表序号。",
+        "cell": "表题区域（图面缺失）",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深数值5000×4100未标单位，mm为推断而非图面标注。",
+        "cell": "净尺寸 / 开间×进深：5000×4100",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "按5000×4100（mm）计算净面积约为20.5 m²，与表内“面积：20 m²”存在约0.5 m²差异，可能为取整表述，原书未作说明。",
+        "cell": "净尺寸 / 面积：20 m²",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行的“—”是否表示无特殊要求或内容省略，图面无注释可确认。",
+        "cell": "门窗 / —",
+        "evidence_ids": [
+          "0226-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行仅述排风系统，未给出与双盲保密相关的门禁、视线遮挡等具体做法，无法确认是否另有配套要求。",
+        "cell": "安全私密 / 需设置排风系统，避免人员缺氧窒息",
+        "evidence_ids": [
+          "0226-0004",
+          "0225-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“99. 精子库”房间的建筑要求规格表（表题与表号未在图面出现，房间归属为依据单元标题与相邻正文的推断）。表格为两列结构，左列“建筑要求”、右列“规格”，其中“净尺寸”“装修”为跨两行的合并单元格。净尺寸要求：开间×进深5000×4100（表内未注单位，推断为mm），面积20 m²，高度不小于2.6 m；按尺寸推算约20.5 m²，与表面积值略有出入。装修要求：墙地面材料应便于清扫、擦洗，局部地面建议选用耐低温材料；顶棚材料应不产尘、不污染环境。门窗项为“—”，未给出专门规格。安全私密项要求需设置排风系统，避免人员缺氧窒息。相邻正文说明精子库为精液低温储存的医疗辅助用房，精液加保护介质并校正pH至7.2～7.4后贮存于-196℃液氮罐，用于绝育前预存、少精症多次收集、志愿者供精与人工受精，并须满足志愿者与受精者隔离及双盲保密要求。据此推断（非图面标注）：耐低温地面与排风系统分别应对液氮低温溅洒和氮气挥发致缺氧的风险。该表可直接用于精子库房间的面积、净高控制与装修、通风做法的设计选型。",
+    "evidence_registry": {
+      "image": [
+        "0226-0004"
+      ],
+      "text": [
+        "0225-0003",
+        "0225-0005"
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "signature": "a91a2ed9b29335e7b2581faa6dd2cb21224072991d62158d0c7717563fe89b90",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:43+00:00",
+  "id": "821f3359ce1a56bb527e-0108-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "title": "新生儿重症监护病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0108-0004",
+      "page": 108,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.335
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0108-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 254,
+        "sha256": "2138e9e08568dc013b0608570a05e886ffbfc96f6ff4ab857b8ac8d05741e558"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0108.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "97b309ee2ea0b217e6fcb2efd1cb111256e6b9bff2b5417def96e0a96042d784"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0107-0003",
+      "page": 107,
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "bbox": [
+        0.149,
+        0.122,
+        0.351,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "43. 新生儿重症监护病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "NICU建筑要求表，含3100×3800、12㎡、高度宜≥2.8m及采光通风门窗要求；合并表未核对，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d7c3fd7a99b401f9f3257d80a974f8b",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

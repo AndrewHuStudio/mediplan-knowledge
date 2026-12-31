@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "b5eb546d964793d5a3656d13fbb0dc63da2546ed82fa23da2ab1239a1185c0d7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0125-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0125-0001",
+      "page": 125,
+      "bbox": [
+        0.058,
+        0.078,
+        0.96,
+        0.313
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0125-0001.png",
+        "dpi": 216,
+        "width": 1612,
+        "height": 594,
+        "sha256": "1ad0130b79724c61de68bfe5c07b60a3d053bddd63936f3ef042b71fa17516c3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0125.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "51ef88806fcef5b13fd20e99963a6b4340f60f6f645d535c0570acd83fb13c49"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0125-0005",
+      "page": 125,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.36,
+        0.715,
+        0.659,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "业建筑差异较大。长方形体量，首层凹进，立面覆以玻璃幕及黑色面板——盒子如同飘浮在景观之上。而建筑内部，被隐藏的三层设有医技部，突出的部分是一个面向小花园的玻璃手术室。先进的医疗设备让地下室如同古典医院一般。首层的问诊室与门诊部朝南，以通用空间为主:医疗程序所需的专业设备没有固定在房间内，而是安装在方便移动的轮子上。没有指定功能的房间保"
+    },
+    {
+      "id": "0125-0006",
+      "page": 125,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.667,
+        0.715,
+        0.964,
+        0.854
+      ],
+      "origin": "source_transcription",
+      "text": "证其最大灵活性，能置换不同功能。顶部带有金属光泽的盒子设有病房:28间带有浴室的单人间，配备一个带顶的阳台，所有的病房还配备了小型药草花园。在房间内部，设有一张供游客休息的椅子背靠内墙，其位置平日可放置一张床供访客过夜使用。"
+    },
+    {
+      "id": "0125-0003",
+      "page": 125,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.053,
+        0.717,
+        0.351,
+        0.814
+      ],
+      "origin": "source_transcription",
+      "text": "患者应该更青睐巴斯圆形医院。它不仅（给患者）提供优质的医疗服务，还有五星级酒店般的建筑体验。它如同一家舒适的酒店，而非传统意义上的医院——这是巴斯圆形医院最明显的特征。"
+    },
+    {
+      "id": "0125-0004",
+      "page": 125,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.053,
+        0.82,
+        0.352,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "该医院位于巴斯市中心外9公里处，从医院可俯瞰整个工业区和萨默塞特郡（Somerset）的景色。它如同酒店一般，因此，附近及其他地区的患者更愿意来此治疗，该院建筑特征明晰，与附近工"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "病房层平面图，可见28间单人病房带浴室、阳台及中央护理/公共区的房间拓扑与走廊组织，需高清提取房间关系与标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

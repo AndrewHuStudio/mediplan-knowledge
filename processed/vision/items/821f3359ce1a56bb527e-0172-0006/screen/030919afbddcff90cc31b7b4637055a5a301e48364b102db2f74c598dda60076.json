@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "030919afbddcff90cc31b7b4637055a5a301e48364b102db2f74c598dda60076",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:33+00:00",
+  "id": "821f3359ce1a56bb527e-0172-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "title": "储源室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0172-0006",
+      "page": 172,
+      "bbox": [
+        0.179,
+        0.314,
+        0.825,
+        0.819
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0172-0006.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1250,
+        "sha256": "695297917fe6acd84d922f11a8d1d424a2340eed17d568fe08ed8c0c363214d3"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0172.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f1f32be01e42ae803c2740e2907cff8105132296ce9de3af647f5d3deadc56f0"
+      },
+      "captions": [],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏感应龙头 TV 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0172-0005",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:储源室是核医学检查或治疗中存储核素药品的房间。医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。"
+    },
+    {
+      "id": "0172-0003",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.175,
+        0.122,
+        0.267,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "73. 储源室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "储源室平面详图示2200×3000、6㎡、储源区与准备区划分、铅罐铅桶位、放射防护门门禁及墙面防护、点位距地尺寸，功能拓扑与布置价值高。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0565375fd52a47c29df90a49378fa792",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

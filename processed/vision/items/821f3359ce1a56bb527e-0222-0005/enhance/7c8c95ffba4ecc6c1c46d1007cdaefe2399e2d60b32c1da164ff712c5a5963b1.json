@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "signature": "7c8c95ffba4ecc6c1c46d1007cdaefe2399e2d60b32c1da164ff712c5a5963b1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:27:39+00:00",
+  "id": "821f3359ce1a56bb527e-0222-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a41273b85f016d544662bb74",
+      "title": "仪器设备库房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0222-0005",
+      "page": 222,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0222-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "d6317568e9a424d25c0be28c86e57757a50c0feb8dd2b0d3274a881164629836"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0222.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "6fad79ead0aa308391a32ad281b18dd2c2c7af7cc65c3c7bb0b112ff6e92267f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0221-0005",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:仪器设备库房是用于医疗设备储存的辅助用房。房间应充分利用立体空间，合理收纳，分类存放，并为满足设备充电需要预留足够插座。房间多设于病房护理单元、ICU护理单元等区域。"
+    },
+    {
+      "id": "0221-0003",
+      "page": 221,
+      "unit_id": "a41273b85f016d544662bb74",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "97. 仪器设备库房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "3a1aa4b5b66a1a097189e8a94573cb8e82b6ca58ba50803780deae60cdd30696",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b63821222e3843debea26b38108fbdb9",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "装备清单（仪器设备库房）",
+    "table_number": null,
+    "table_purpose": "列出仪器设备库房内应配置的家具与设备名称、数量、规格及备注，作为该功能房间装备配置与采购、布置的依据。",
+    "applicability": "适用于医疗建筑中用于医疗设备储存的辅助用房——仪器设备库房，多设于病房护理单元、ICU护理单元等区域；表列规格尺寸为参考值，实际尺寸根据产品型号确定。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "（类别列，无表头文字）",
+            "note": "纵向合并单元格，值为“家具”“设备”"
+          },
+          {
+            "level": 2,
+            "label": "（名称列，无表头文字）",
+            "note": "填写具体家具/设备名称"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span_columns": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "隔板",
+        "quantity": "1",
+        "spec": "双层",
+        "remark": "尺寸根据产品型号，小设备充电用",
+        "category_rowspan": 10,
+        "status": "已填写"
+      },
+      {
+        "category": "家具",
+        "item": "储物柜",
+        "quantity": "2",
+        "spec": "900×400×1850",
+        "remark": "尺寸根据产品型号",
+        "status": "已填写"
+      },
+      {
+        "category": "家具",
+        "item": "仪器车",
+        "quantity": "5",
+        "spec": "560×475×870",
+        "remark": "尺寸根据产品型号",
+        "status": "已填写"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白行（家具类下共7行空白预留行）"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "category_rowspan": 3,
+        "status": "空白行（设备类共3行，全部空白）"
+      }
+    ],
+    "units": {
+      "quantity": "件/台（表中未标注单位，按数量计）",
+      "spec": "表中未标注单位；900×400×1850、560×475×870 为长×宽×高形式的尺寸数值，单位未在表内注明",
+      "area": null
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整单表，未见续表标记。"
+    },
+    "design_knowledge": [
+      "仪器设备库房属医疗设备储存类辅助用房，装备以储物家具为主：隔板1（双层）、储物柜2、仪器车5。",
+      "隔板备注明确其用途之一为“小设备充电用”，与正文要求为满足设备充电需要预留足够插座相呼应。",
+      "储物柜参考规格900×400×1850、仪器车参考规格560×475×870，均注明“尺寸根据产品型号”，属可调整的参考指标而非强制定值。",
+      "表中“设备”类别未列具体条目，说明该房间常规配置以家具收纳为主，无固定专用医疗设备清单。",
+      "房间应充分利用立体空间、合理收纳、分类存放（正文要求），双层隔板与高柜（1850）配置体现立体收纳思路。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值900×400×1850与560×475×870应为毫米（mm）级的宽×深×高尺寸，符合储物柜与仪器车的常规产品尺度。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.31,
+          0.42,
+          0.55,
+          0.5
+        ],
+        "basis": "表内未注单位，按医疗家具常规尺寸量级推断。"
+      },
+      {
+        "statement": "“双层”隔板配合“小设备充电用”备注，推断隔板宜布置于便于取用且靠近电源插座的位置，形成集中充电收纳区。",
+        "evidence_ids": [
+          "0222-0005",
+          "0221-0005"
+        ],
+        "basis": "表格备注与正文关于预留足够插座的说明。"
+      },
+      {
+        "statement": "家具类保留7行空白、设备类3行全空，推断为通用表格模板的预留填写行，供不同工程按需补充。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "basis": "表体大量空白行的排布形式。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列尺寸单位（推测为mm）在表内未标注，无法确认。",
+        "cell": "规格列：储物柜900×400×1850、仪器车560×475×870",
+        "evidence_ids": [
+          "0222-0005"
+        ]
+      },
+      {
+        "statement": "“装备清单”表头下两个子列无独立表头文字，类别列与名称列的划分为按图面合并关系判定。",
+        "cell": "表头第一列（跨2子列）",
+        "evidence_ids": [
+          "0222-0005"
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（件/台/个），按常规理解记录。",
+        "cell": "数量列：1、2、5",
+        "evidence_ids": [
+          "0222-0005"
+        ]
+      },
+      {
+        "statement": "本页未见房间面积、开间进深等建筑指标，表格仅为装备清单。",
+        "cell": null,
+        "evidence_ids": [
+          "0222-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”（跨两子列）、“数量”、“规格”、“备注”。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "第一子列纵向合并为“家具”，其下依次为隔板、储物柜、仪器车，随后为7行空白行。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.31,
+          0.55
+        ]
+      },
+      {
+        "statement": "隔板：数量1，规格“双层”，备注“尺寸根据产品型号，小设备充电用”。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.31,
+          0.4,
+          0.816,
+          0.425
+        ]
+      },
+      {
+        "statement": "储物柜：数量2，规格900×400×1850（表内未注单位），备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.31,
+          0.425,
+          0.816,
+          0.45
+        ]
+      },
+      {
+        "statement": "仪器车：数量5，规格560×475×870（表内未注单位），备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.31,
+          0.45,
+          0.816,
+          0.475
+        ]
+      },
+      {
+        "statement": "第一子列第二个合并单元格值为“设备”，对应3行，名称、数量、规格、备注均为空白。",
+        "evidence_ids": [
+          "0222-0005"
+        ],
+        "region": [
+          0.212,
+          0.55,
+          0.816,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：仪器设备库房是用于医疗设备储存的辅助用房；房间应充分利用立体空间，合理收纳，分类存放，并为满足设备充电需要预留足够插座；房间多设于病房护理单元、ICU护理单元等区域。",
+        "evidence_ids": [
+          "0221-0005"
+        ]
+      },
+      {
+        "statement": "正文条目编号与名称为“97. 仪器设备库房”。",
+        "evidence_ids": [
+          "0221-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第222页“仪器设备库房”（正文条目97）的装备清单表，表头为装备清单（含类别与名称两子列）、数量、规格、备注。家具类列出隔板1件（双层，备注“尺寸根据产品型号，小设备充电用”）、储物柜2件（900×400×1850）、仪器车5台（560×475×870），后两者备注均为“尺寸根据产品型号”；家具类另有7行空白预留行，设备类3行全部空白，未列固定医疗设备。规格数值表内未标单位，推断为毫米级宽×深×高尺寸。结合正文，该房间为医疗设备储存辅助用房，应充分利用立体空间、合理收纳、分类存放，并为设备充电预留足够插座，多设于病房护理单元与ICU护理单元；双层隔板兼作小设备充电放置面，推断宜靠近插座布置。表中尺寸属可按产品型号调整的参考指标，非强制定值；本页不含面积与房间尺寸信息。"
+  }
+}

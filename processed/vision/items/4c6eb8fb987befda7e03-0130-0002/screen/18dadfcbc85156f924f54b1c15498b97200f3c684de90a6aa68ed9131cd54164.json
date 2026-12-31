@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "18dadfcbc85156f924f54b1c15498b97200f3c684de90a6aa68ed9131cd54164",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0130-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "title": "Butaro District Hospital",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0130-0002",
+      "page": 130,
+      "bbox": [
+        0.042,
+        0.393,
+        0.945,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0130-0002.png",
+        "dpi": 216,
+        "width": 1613,
+        "height": 713,
+        "sha256": "fbc91cb215e35fd7c2e289a29403a94bcf3fcb33a34c3a182ef7346c351d8634"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0130.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "58c00f1d0ea293350f411a559de4aa74fdf902bc7751592734a62c44176ecfea"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0130-0006",
+      "page": 130,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.653,
+        0.703,
+        0.951,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "里尔（Lille）在医疗建筑史上有重要作用。保罗·纳尔逊（Pual Nelson）被拒绝的教堂医院项目以及让·沃尔特（Jean Walter）设计的同一项目是20世纪30年代探索新思维方式的里程碑。同样，让·菲利普·帕加德（Jean-Philippe Pargade）设计的拥有225张床位的私立医院正努力开拓新的领域，并取代两个传统的医疗机构。考虑建造新大楼之前，董事会决定雇用专门从事编程工作的人，促使他们研究"
+    },
+    {
+      "id": "0130-0003",
+      "page": 130,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.04,
+        0.714,
+        0.254,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "维伦纽夫·德阿斯克私立医院"
+    },
+    {
+      "id": "0130-0004",
+      "page": 130,
+      "unit_id": "f09be929488508bbd53abcb9",
+      "bbox": [
+        0.041,
+        0.733,
+        0.294,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "Private Hospital Villeneuve d'Ascq  \n法国里尔"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "夜景立面外观照片，仅表现窗洞韵律与入口灯光，无实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

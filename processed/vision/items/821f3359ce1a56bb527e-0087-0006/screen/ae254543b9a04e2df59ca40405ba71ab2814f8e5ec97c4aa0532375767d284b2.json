@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "ae254543b9a04e2df59ca40405ba71ab2814f8e5ec97c4aa0532375767d284b2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:23+00:00",
+  "id": "821f3359ce1a56bb527e-0087-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "title": "注射室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0087-0006",
+      "page": 87,
+      "bbox": [
+        0.154,
+        0.314,
+        0.725,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0087-0006.png",
+        "dpi": 216,
+        "width": 1016,
+        "height": 1188,
+        "sha256": "084f21fd0039a36c50e4e26f31f6a361b4b6909ef929d6f52dcc3d512746cf39"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0087.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bf69e20e45aceff8cb423022ef50fc8a3d3f989f34b8c765cda524a74e0f7c1a"
+      },
+      "captions": [
+        "注射室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0087-0005",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.204,
+        0.231,
+        0.783,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:注射室用于门急诊注射针剂药品。患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。"
+    },
+    {
+      "id": "0087-0003",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "33. 注射室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "注射室平面详图，含2100×2400尺寸、药品传递窗、药品准备区、医护位与患者位、预留距地900/300及洗手盆布置，需高清识别标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9cca1fc3413d4ed986621bcade5e5b4e",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

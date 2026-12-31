@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "aaaf8eb49615451dcc9136127c2deeafacb5aca343e03f7f9f3f96a3e4bca36d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:32+00:00",
+  "id": "4c6eb8fb987befda7e03-0247-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "title": "New QEII Hospital",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0247-0001",
+      "page": 247,
+      "bbox": [
+        0.053,
+        0.081,
+        0.964,
+        0.284
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0247-0001.png",
+        "dpi": 216,
+        "width": 1628,
+        "height": 514,
+        "sha256": "02b3bff9be4850680230227d8ff611ee5da84877a6ce86ffa04082f0464848e5"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0247.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ee796b1fc35adc154b6a7d14b446109e2bf059957fe11ed5b5724bef3bf50a29"
+      },
+      "captions": [
+        "A-A剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0247-0003",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.058,
+        0.717,
+        0.245,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "面倾斜并重新分配的趋势。"
+    },
+    {
+      "id": "0247-0005",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.363,
+        0.717,
+        0.569,
+        0.732
+      ],
+      "origin": "source_transcription",
+      "text": "信息支持）系统之间的不足。"
+    },
+    {
+      "id": "0247-0007",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.669,
+        0.717,
+        0.965,
+        0.876
+      ],
+      "origin": "source_transcription",
+      "text": "单坡屋顶下，倾斜的屋顶覆盖着镀锌铝板，富有节奏。所有外立面都覆盖手工釉面瓷砖，玻璃、木材以及涂料等材料，给人以友好的印象。窗户的可开启扇使用艺术家夏洛特·曼恩（Charlotte Mann）设计的金属网作为保护，从而避免设置安全栏杆。整栋建筑的设计符合高能效标准，并获得了BREEAM的“优秀”评级。"
+    },
+    {
+      "id": "0247-0004",
+      "page": 247,
+      "unit_id": "b65bb6a00231360bbb19d825",
+      "bbox": [
+        0.055,
+        0.737,
+        0.353,
+        0.918
+      ],
+      "origin": "source_transcription",
+      "text": "尽管医院有内窥镜科，但并不提供外科手术，急救中心和救护车只用于轻症处理。院内没有住院床位，需要进一步治疗的患者将被送往邻近城镇的李斯特医院（Lister Hospital），或者其他更高等级的，专注于高水平治疗的医疗机构。新伊丽莎白二世女王医院作为社区卫生中心这种新型医疗设施模式，以社区为基础，弥补了危机管理（传统医院）和预防保健（提供"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带索引小图的A-A剖面，显示庭院、坡屋顶体量与三层内部空间关系，是竖向空间组织的关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aafdc497a59d4d0a91311e81b34bfc36",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

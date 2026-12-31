@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "4b863bce0ecd0647463544ce7dc3de478529c65feefbc820b7934e718f78bab7",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0156-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "32bd850b2d32194036d9bbbb",
+      "title": "六层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0156-0003",
+      "page": 156,
+      "bbox": [
+        0.034,
+        0.386,
+        0.941,
+        0.904
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0156-0003.png",
+        "dpi": 216,
+        "width": 1621,
+        "height": 1310,
+        "sha256": "ffeb12205d507850ffe617a4a1e85126411e2bb2d22586aa656bc2e28c033f0f"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0156.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c6b2e4be262bbac4340515f9bd633a51af3c007b2b73f38dfb9b549d901ce436"
+      },
+      "captions": [
+        "病房 | 患者浴室 | 大厅 | 带倾斜屋顶的露台 | 入口"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "大厅、露台与夜间入口拼图以氛围和外观表现为主，无可读的空间组织或尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

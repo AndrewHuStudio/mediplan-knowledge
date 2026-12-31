@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "c77e3343d73e10091a8949cbe4d2b0a12af4b5d66345220de7e182652dcdc920",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:54+00:00",
+  "id": "4de68d24a8376caebcfb-0156-0006",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "056cb45b02410b1bde286954",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0156-0006",
+      "page": 156,
+      "bbox": [
+        0.254,
+        0.469,
+        0.788,
+        0.856
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0156-0006.png",
+        "dpi": 144,
+        "width": 637,
+        "height": 653,
+        "sha256": "7773610e06f51738f7f97d2079a57e4d5492df882edc4311d79a6d65776f4348"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0156.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "2a8de013f2aa3ed03c7ec5b55f9e89ea2dc33e9e3af1815d87c79577bcba4787"
+      },
+      "captions": [
+        "图3“患者区域”示意图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0156-0005",
+      "page": 156,
+      "unit_id": "056cb45b02410b1bde286954",
+      "bbox": [
+        0.167,
+        0.438,
+        0.564,
+        0.459
+      ],
+      "origin": "source_transcription",
+      "text": "8.1.1B 患者区域示意如图 3 所示。"
+    },
+    {
+      "id": "0156-0004",
+      "page": 156,
+      "unit_id": "056cb45b02410b1bde286954",
+      "bbox": [
+        0.167,
+        0.385,
+        0.871,
+        0.433
+      ],
+      "origin": "source_transcription",
+      "text": "8.1.1A 本条说明了医院的医疗场所安全设施供电系统分级,便于对本标准第8.1.2条的理解。"
+    },
+    {
+      "id": "0156-0003",
+      "page": 156,
+      "unit_id": "056cb45b02410b1bde286954",
+      "bbox": [
+        0.166,
+        0.279,
+        0.872,
+        0.381
+      ],
+      "origin": "source_transcription",
+      "text": "8.1.1 医院医疗场所的划分主要依据医疗电气设备的部件与人体接触的程度,以及场所停电对患者的影响。本条参考了 IEC 60364-7-710:2005 Low-voltage electrical installations-part 7-710:Requirements for special installations or locations-Medical locations。"
+    },
+    {
+      "id": "0156-0002",
+      "page": 156,
+      "unit_id": "056cb45b02410b1bde286954",
+      "bbox": [
+        0.423,
+        0.24,
+        0.617,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "8.1 一般规定"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "规范附图以1.5m尺寸界定患者区域（侧视与俯视），是医疗场所电气安全分级的空间约束依据，需高清提取尺寸与边界关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

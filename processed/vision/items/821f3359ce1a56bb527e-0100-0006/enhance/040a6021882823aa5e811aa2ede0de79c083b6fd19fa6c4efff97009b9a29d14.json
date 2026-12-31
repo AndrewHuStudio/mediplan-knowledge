@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "signature": "040a6021882823aa5e811aa2ede0de79c083b6fd19fa6c4efff97009b9a29d14",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:04:25+00:00",
+  "id": "821f3359ce1a56bb527e-0100-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "49794417713aa90e6907a946",
+      "title": "中医理疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0100-0006",
+      "page": 100,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0100-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "ae14934b771505c5da1332697e7d724ccd5ca5e342a7e273255ed3177a8afad8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0100.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2847ef07bb426734c5b8e68ac1d64be4b24614ec974bff914ea0b62f100fa94a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0099-0005",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.204,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医理疗室是用于中医治疗操作的场所。房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。"
+    },
+    {
+      "id": "0099-0003",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "39. 中医理疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ed23e89517601358109b18f7cc987f0c446a50ad9822691cc29d06e5abb55bd5",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/945c6064d18c4496ba3e89c0f5fd845c",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中医理疗室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出中医理疗室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置要求、数量、规格及备注，作为该功能房间机电设计的装备清单依据。",
+    "applicability": "适用于中医理疗室（展筋丹揉药、点穴按摩/推拿、针/艾灸、理疗等治疗项目，一般一医一患、医患共用入口）的机电配置设计。",
+    "headers": {
+      "level1": [
+        "机电要求",
+        "数量",
+        "规格",
+        "备注"
+      ],
+      "level2": {
+        "机电要求": [
+          "类别",
+          "项目"
+        ]
+      },
+      "notes": "“机电要求”表头横跨类别与项目两个子列；类别列（医疗气体、弱电、强电、给排水、暖通）为纵向合并单元格。"
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "5",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "merge_note": "数值“30～60”位于规格与备注合并单元格内"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足规定要求",
+        "remark": null,
+        "merge_note": "“新风量满足规定要求”位于规格与备注合并单元格内"
+      }
+    ],
+    "units": [
+      "lx",
+      "K",
+      "V",
+      "Hz",
+      "%",
+      "℃"
+    ],
+    "footnotes": [],
+    "continuation": null,
+    "design_knowledge": [
+      "中医理疗室不配置氧气、负压、正压等医疗气体终端（表中均为—）。",
+      "弱电设网络接口（RJ45）与电话接口（RJ11，或综合布线），电视接口、呼叫接口未作要求。",
+      "照明照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "设5个五孔电插座，220 V、50 Hz。",
+      "给排水设1处上下水，安装混水器，用于洗手盆；地漏未作要求。",
+      "暖通湿度30～60%，温度冬季20～24℃、夏季23～26℃，采用机械排风，新风量满足规定要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "该房间以手法及针灸理疗为主，无需医用气体支持，故医疗气体各项均为—。",
+        "evidence_ids": [
+          "0100-0006",
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆配混水器便于医患操作前后洗手，符合一医一患、注意隐私的使用模式。",
+        "evidence_ids": [
+          "0100-0006",
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "“机械排风”备注位于温度行，推断为暖通专业整体通风方式要求（艾灸等产生气味/烟雾需排风）。",
+        "evidence_ids": [
+          "0100-0006",
+          "0099-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "多数“数量”栏为—，无法确认是“不设”还是“数量另定”。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "湿度行与净化行的数值横跨规格/备注合并单元格，列归属为推断。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为中医理疗室机电要求装备清单，按医疗气体、弱电、强电、给排水、暖通五类列出项目、数量、规格与备注。医疗气体（氧气O、负压V、正压A）均不配置；弱电设网络接口RJ45、电话接口RJ11（或综合布线），电视与呼叫接口无要求；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座5个五孔220 V/50 Hz，接地无特殊要求；给排水设1处上下水并安装混水器供洗手盆，地漏无要求；暖通湿度30～60%、温度冬季20～24℃/夏季23～26℃，机械排风，新风量满足规定要求。结合正文，该 room 用于推拿、针灸、理疗等中医治疗，一般一医一患、医患共用入口并需隐私保护（推断：机械排风与艾灸烟雾排放相关）。",
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求（类别+项目两子列）、数量、规格、备注”，类别列纵向合并。",
+        "evidence_ids": [
+          "0100-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.66
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O)、负压(V)、正压(A) 的数量与规格均为—。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口规格RJ45；电话接口规格RJ11、备注“或综合布线”；电视接口、呼叫接口为—。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "强电照明规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "强电电插座数量5，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "给排水上下水数量1，规格“安装混水器”，备注“洗手盆”；地漏为—。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      },
+      {
+        "statement": "暖通湿度/% 值“30～60”；温度/℃ 规格“冬季:20～24；夏季:23～26”、备注“机械排风”；净化“新风量满足规定要求”。",
+        "evidence_ids": [
+          "0100-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "中医理疗室是用于中医治疗操作的场所，可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "房间编号名称为“39. 中医理疗室”。",
+        "evidence_ids": [
+          "0099-0003"
+        ]
+      }
+    ]
+  }
+}

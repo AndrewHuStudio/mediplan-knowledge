@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "signature": "d4c0ea48003a5b98a6c4fe44ba036780957c2b6381b9298f220f0bc5d254c26e",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:16:28+00:00",
+  "id": "821f3359ce1a56bb527e-0162-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "2370471a12cb6593f01a845c",
+      "title": "口腔VIP 诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0162-0006",
+      "page": 162,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0162-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "82b187a3e70ad37a0fedb7b6611d32adf913be2ed6556e8ce33320324772cc70"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0162.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c32cd46e4b77fe1fcee0bd1785ecb15b0291b02fe5bef3bca285cd70dfe02279"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0161-0005",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.205,
+        0.231,
+        0.796,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。"
+    },
+    {
+      "id": "0161-0003",
+      "page": 161,
+      "unit_id": "2370471a12cb6593f01a845c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "68. 口腔 VIP 诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "7dce52210a8b833b3a4450fc668f2752faff53f140bfa1313235b7eec9987151",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/250272daf99c4e4591ff54737fee4a20",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "口腔VIP诊室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出口腔VIP诊室的医疗气体、弱电、强电、给排水、暖通等机电配置要求，包括数量、规格及备注，作为该功能房间机电设计与设备预留的依据。",
+    "applicability": "口腔专科针对特殊患者的VIP治疗诊室；按一名医生与一名护士共同四手操作、配置专业牙椅的使用场景考虑（依据关联正文说明）。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "机电要求",
+            "colspan": 2,
+            "note": "该表头下分为左侧专业分类列（合并单元格）与右侧具体项目列"
+          },
+          {
+            "text": "数量",
+            "colspan": 1
+          },
+          {
+            "text": "规格",
+            "colspan": 1
+          },
+          {
+            "text": "备注",
+            "colspan": 1
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "cells": [
+          {
+            "text": "（专业分类：医疗气体／弱电／强电／给排水／暖通）",
+            "parent": "机电要求"
+          },
+          {
+            "text": "（具体机电项目名称）",
+            "parent": "机电要求"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "牙科专用气体"
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "牙科专用气体"
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "2",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "note": "规格文字横向贯通规格与备注列区域，疑为合并单元格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "11",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "1",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "note": "数值“30～60”位于数量与规格列合并区域内"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "note": "数值“18～26”位于数量与规格列合并区域内"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": "新风量满足规定要求",
+        "note": "“—”位于数量与规格列合并区域内"
+      }
+    ],
+    "units": [
+      {
+        "indicator": "照度",
+        "unit": "lx"
+      },
+      {
+        "indicator": "色温",
+        "unit": "K"
+      },
+      {
+        "indicator": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "indicator": "电压",
+        "unit": "V"
+      },
+      {
+        "indicator": "频率",
+        "unit": "Hz"
+      },
+      {
+        "indicator": "湿度",
+        "unit": "%"
+      },
+      {
+        "indicator": "温度",
+        "unit": "℃"
+      },
+      {
+        "indicator": "数量",
+        "unit": "个/处（表中未标注单位）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "表底以横线结束，未见续表标签；页面上部内容未提供，无法确认本表是否为某页表格的下半部分"
+    },
+    "design_knowledge": [
+      "口腔VIP诊室医疗气体配置为负压(V)1处、正压(A)1处，均备注“牙科专用气体”；氧气(O)为“—”，即不配置。",
+      "弱电配置网络接口2个(RJ45)、电话接口1个(RJ11，备注“或综合布线”)；电视接口与呼叫接口均为“—”。",
+      "照明要求照度300 lx、色温3300～5300 K、显色指数不低于80。",
+      "强电配电插座11个，220 V、50 Hz，五孔；接地1处。",
+      "给排水设上下水1处，安装混水器，用于洗手盆；地漏为“—”。",
+      "暖通环境控制指标：相对湿度30～60%，温度18～26℃；备注“宜优先采用自然通风”；净化项规格为“—”，备注“新风量满足规定要求”。"
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“68. 口腔VIP诊室”的机电要求清单，服务于该房间牙椅及四手操作的设备预留。",
+        "evidence_ids": [
+          "0162-0006",
+          "0161-0003",
+          "0161-0005"
+        ]
+      },
+      {
+        "statement": "表中“—”表示该房间不设置或无该项要求（如氧气、电视接口、呼叫接口、地漏），而非数据缺失。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "负压与正压各1处对应牙椅所需的牙科专用负压吸引与正压动力气体，与正文“预留正压气体、负压气体”一致。",
+        "evidence_ids": [
+          "0162-0006",
+          "0161-0005"
+        ]
+      },
+      {
+        "statement": "暖通三行（湿度、温度、净化）的数量与规格列为合并单元格，指标值直接填写于合并区内。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“照明”行规格文字贯通规格与备注两列区域，是否为合并单元格无法完全确认；备注按空处理。",
+        "evidence_ids": [
+          "0162-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.845
+        ]
+      },
+      {
+        "statement": "“宜优先采用自然通风”位于“温度/℃”行的备注列，其约束对象（温度控制或整体通风方式）表内未明确。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "表格上方可能存在表题或同页其他表格内容，未提供图像证据，无法确认本表完整边界及是否属续表。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第162页“口腔VIP诊室”（编号68）的机电要求表，表头为“机电要求（含专业分类与项目两列）／数量／规格／备注”。医疗气体：氧气(O)为“—”，负压(V)1、正压(A)1，均注明牙科专用气体。弱电：网络接口2个RJ45，电话接口1个RJ11（或综合布线），电视接口与呼叫接口为“—”。强电：照明照度300 lx、色温3300～5300 K、显色指数不低于80；电插座11个，220 V、50 Hz，五孔；接地1。给排水：上下水1处，安装混水器，供洗手盆；地漏为“—”。暖通（数量与规格列合并）：湿度30～60%，温度18～26℃，备注“宜优先采用自然通风”；净化规格“—”，备注“新风量满足规定要求”。据关联正文，该诊室为口腔专科特殊患者治疗场所，按一名医生与护士四手操作考虑，需为牙椅预留电源、上下水、正负压气体与数据传输条件（此为正文说明，非表内数据）。推断：“—”表示不配置该项；负压、正压对应牙椅专用气体需求。该表可作为口腔VIP诊室机电点位数量、规格与环境参数的设计检索依据。",
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“机电要求”“数量”“规格”“备注”，其中“机电要求”下分为专业分类列与项目列。",
+        "evidence_ids": [
+          "0162-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体分类（纵向合并3行）：氧气(O)数量“—”、规格“—”；负压(V)数量1、规格“—”、备注“牙科专用气体”；正压(A)数量1、规格“—”、备注“牙科专用气体”。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "弱电分类（纵向合并4行）：网络接口2、RJ45；电话接口1、RJ11、备注“或综合布线”；电视接口“—”“—”；呼叫接口“—”“—”。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "强电分类（纵向合并3行）：照明数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；电插座11、220 V，50 Hz、备注“五孔”；接地1、规格“—”。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "给排水分类（纵向合并2行）：上下水1、规格“安装混水器”、备注“洗手盆”；地漏“—”“—”。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      },
+      {
+        "statement": "暖通分类（纵向合并3行）：湿度/%值“30～60”；温度/℃值“18～26”、备注“宜优先采用自然通风”；净化“—”、备注“新风量满足规定要求”；数值位于数量与规格列的合并区域。",
+        "evidence_ids": [
+          "0162-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "口腔VIP诊室是口腔专科针对特殊患者的治疗场所，医生一般需要借助专业牙椅对患者进行检查和治疗，空间一般考虑一名医生和护士共同参与检查治疗（四手操作）。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      },
+      {
+        "statement": "室内设置牙椅，需要考虑设备情况预留电源、上下水、正压气体、负压气体、数据传输等条件。",
+        "evidence_ids": [
+          "0161-0005"
+        ]
+      }
+    ]
+  }
+}

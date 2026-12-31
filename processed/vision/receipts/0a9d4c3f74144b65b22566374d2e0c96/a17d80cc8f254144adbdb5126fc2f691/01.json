@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.729567+00:00",
+    "elapsed_s": 29.45,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-38ef0dcb-de2d-98fe-a6b6-23f861cff8e1",
+    "usage": {
+      "prompt_tokens": 9442,
+      "total_tokens": 11033,
+      "completion_tokens": 1591,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2976,
+        "text_tokens": 6466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 409
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463975177610996e93ae3FGljbU6X",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a17d80cc8f254144adbdb5126fc2f691",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-38ef0dcb-de2d-98fe-a6b6-23f861cff8e1\",\"object\":\"chat.completion\",\"created\":1796557607,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item.\\n\\nS01: drawing, room plan 步态功能评估室 with dimensions, equipment layout → A, enhance.\\nS02: table header 空间类别/房间名称/房间编码 small merged header. Contains room code R1020703. Simple small table, merged but trivial. Grade B? It's an info card header with room code — modest value. Policy: same room info card if complete text exists can skip. The header table is simple, transcription matches thumbnail. Grade B, skip. Actually merged=true but content trivially readable. I'd give B skip.\\nS03: 建筑要求 table with net dimensions 4100×5000, area 20m², height ≥2.6m, finishes → A (key indicators/constraints), enhance.\\nS04: 装备清单 furniture/equipment list with sizes → A, enhance.\\nS05: 机电要求 table with lighting, outlets, HVAC → A, enhance.\\nS06: header table for 儿童营养诊室 → B skip.\\nS07: drawing plan → A enhance.\\nS08: header → B skip.\\nS09: 建筑要求 → A enhance.\\nS10: 装备清单 → A enhance.\\nS11: 机电要求 → A enhance.\\nS12: header → B skip.\\nS13: drawing single病房 plan → A enhance.\\nS14: header → B skip.\\nS15: 建筑要求 → A enhance.\\nS16: 装备清单 → A enhance.\\nS17: 机电 → A enhance.\\nS18: header → B skip.\\n\\nNote S03 建筑要求 has merged cells; enhance appropriate.\\n\\nFor header tables, could argue C? They carry room code and classification — modest design info, B skip is fine.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"步态功能评估室平面详图，含4100×5000净尺寸、20㎡、诊查区与步行区分区及洗手盆、检查床、地面感应区域、监控等设备定位与距地高度，属核心功能房间详图，需高清提取标注。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别、房间名称、编码R1020703），缩略图文字清晰且与转录一致，无额外尺寸或布置信息。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出开间×进深4100×5000、面积20㎡、净高不小于2.6m及墙地面、顶棚吸声等设计约束，含合并单元格，需高清复核。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单逐项列出家具设备数量与规格（诊桌700×1400、诊床1850×700、洗手盆500×450×800等）及备注，是装备配置关键指标表，合并表头需复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含照度300lx、色温3300~5300K、显色指数≥80、插座数量、温湿度30~60%/18~26℃等设计指标，合并单元格多，需高清提取。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"儿童营养诊室信息卡表头，仅空间类别与编码R1030301，图像清晰、转录可核对，无实质布置或指标内容。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"儿童营养诊室平面详图，标注2700×4100、11㎡、诊查区与展示区分区及洗手盆、打印机、宣教挂图、标本展示柜等定位，属优先保留的功能房间详图。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"房间信息卡表头（装备及环境、编码R1030301），内容简单且缩略图与转录一致，无需二次识别。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表载明2700×4100、11㎡、净高≥2.6m及非透视窗、U形门把手、自然采光通风等约束，含合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单给出诊桌、诊椅、洗手盆、标本展示柜、工作站等数量与规格尺寸，是装备配置依据表，需高清提取合并表头行。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含接口数量、照度与色温指标、插座7个、冬夏季温度20~24/23~26℃及机械排风、新风量要求，属关键机电设计约束。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"普通病房（单人）信息卡表头，仅类别与编码R1110104，图像清晰、无尺寸或设备信息，可跳过。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"单人病房平面详图，3650×6800、护理区/陪护区/卫生间分区，标注医疗带组成、插座距地800、呼叫距地700、夜灯距地1200等安装高度，信息密度高需高清提取。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"信息卡表头重复房间名称与编码R1110104，缩略图与转录一致，无新增设计信息。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3650×6800、24㎡、净高≥2.8m及非透视窗、隔帘保护隐私等约束，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含陪床沙发700×1800、病床900×2100（含升降桌）、床头柜500×500×700、U形帘轨与输液吊轨、医疗带等配置规格，是病房装备关键表。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电表列出氧气/负压各2、网络3、呼叫3、照度100lx、插座11、接地小于1Ω设于卫生间与治疗带、上下水3与地漏2等指标，需高清提取复核。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"监护岛型单床病房信息卡表头，仅空间类别与编码R1110108，文字清晰且转录可核对，无实质设计数据。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9442,\"total_tokens\":11033,\"completion_tokens\":1591,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":2976,\"text_tokens\":6466},\"completion_tokens_details\":{\"reasoning_tokens\":409}}}",
+  "prompt_hash": "4c94c8780acec867d11dc8b097917599141088c214125884167d96bde70ae732",
+  "request_model": "qwen4-max"
+}

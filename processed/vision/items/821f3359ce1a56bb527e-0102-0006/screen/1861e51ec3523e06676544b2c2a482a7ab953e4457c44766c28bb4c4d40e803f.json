@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "1861e51ec3523e06676544b2c2a482a7ab953e4457c44766c28bb4c4d40e803f",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:38+00:00",
+  "id": "821f3359ce1a56bb527e-0102-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "title": "VIP 输液室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0102-0006",
+      "page": 102,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0102-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "66b490181ae9db7c4b88052446335073fbc8c6e053d847bdff8363b8a9caed7f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0102.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "30eb5415bba45c69502a56b18528aa2c976275846093ea604b9e46f7034b17e8"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0101-0005",
+      "page": 101,
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "bbox": [
+        0.205,
+        0.231,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:该室用于VIP患者的输液治疗，房间基本要求与输液大厅单元相同，座椅及输液床间距需满足治疗车通过、护士静脉注射等操作所需空间。应注意房间的隐私和安静，可设置在距护士站较近的角落。"
+    },
+    {
+      "id": "0101-0003",
+      "page": 101,
+      "unit_id": "5e54328d9e63e0c0b05fa667",
+      "bbox": [
+        0.15,
+        0.123,
+        0.267,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "40.VIP 输液室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电表列氧气/负压各1、6个五孔插座、接地<1Ω、照度与温湿度指标，是输液室关键机电约束；需高清复核合并表头。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dbb7230376384f6eb633238cc06bb7fe",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

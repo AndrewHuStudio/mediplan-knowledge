@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:06.034624+00:00",
+    "elapsed_s": 27.103,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-e335d3c2-26fd-99b2-9c8b-8d42b4c11296",
+    "usage": {
+      "prompt_tokens": 9859,
+      "total_tokens": 11586,
+      "completion_tokens": 1727,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2976,
+        "text_tokens": 6883
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 463
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611470484390422696e93ae3kdGqXSU7",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d5715ca8e394362b8670e43a72eec3e",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-e335d3c2-26fd-99b2-9c8b-8d42b4c11296\",\"object\":\"chat.completion\",\"created\":1796557628,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item. These are room detail cards from a medical functional room detail book. Pattern: header table (空间类别/房间名称/房间编码) = low value identification card, simple, B or C? The header tables contain room code and category — minimal design info. Typically grade C skip? But policy: \\\"相同房间信息卡若已有完整文字可跳过\\\" — header cards are simple identification, could be B skip since transcription visible and matches. Let's decide: header tables (S01, S05, S07, S11, S13, S17) — simple merged header with room code; little design substance. Grade B? They give room code mapping which is catalog info. I'd say B skip: simple table fully legible in thumbnail, no complex content. Actually reason must be clear low value if C. Header card only category/name/code — no design constraints; could be C skip. Hmm. Room code is useful for catalog linkage but not design. I'll grade B with skip since transcription readable and complete (simple merged header but content trivial and legible). The instruction: \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". Header has merged cells but professional content minimal (just code). So skip fine. I'll use B skip for headers, reason: 仅房间类别/名称/编码的标识表头，缩略图文字完整可读，无额外设计指标。\\n\\n建筑要求 tables (S02, S08, S14): dimensions, area, height, decoration, doors/windows, safety — key design constraints, merged cells, A enhance.\\n\\n装备清单 (S03, S09, S15): equipment lists with quantities and sizes — A enhance (merged, professional).\\n\\n机电要求 (S04, S10, S16): MEP requirements with illuminance, outlets, HVAC negative pressure — A enhance.\\n\\nDrawings (S06, S12, S18): plans with dimensions — A enhance.\\n\\nS14 建筑要求 for 结构化教室 has mostly \\\"—\\\" for 门窗/安全私密 but still dimensions; A enhance.\\n\\nAll good.\",\"content\":\"{\\\"items\\\": [\\n{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为空间类别、房间名称与编码R1120705的标识表头，缩略图文字完整清晰、可与转录对上，无尺寸或工艺等实质设计指标。\\\"},\\n{\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表含开间×进深4350×8100、面积34㎡、净高≥2.8m及门窗、隔帘隐私等关键约束，合并单元格表头需高清复核。\\\"},\\n{\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"单人隔离病房家具设备清单含床头柜500×500×700、卫浴浴、医疗带等配置与数量，属装备布置核心证据，合并表头需高清提取。\\\"},\\n{\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表给出照度300lx、色温3300~5300K、插座16个、负压区域机械排风及消毒方式等关键指标，合并单元格复杂表需enhance复核。\\\"},\\n{\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅房间类别、名称与编码R1210108的标识表头，缩略图文字完整可读，无额外设计约束信息。\\\"},\\n{\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"核医学单人候诊室平面布局图标注2500×6100、卫生间4㎡、候诊区11㎡、辐射防护墙及洗手盆、呼叫按钮等设备定位，属功能房间详图核心证据。\\\"},\\n{\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页的类别/名称/编码标识表头，内容简单且缩略图转录完整，无实质设计指标。\\\"},\\n{\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表含2500×6100、15㎡、净高≥2.6m及墙地顶门窗辐射防护、卫生间排水需汇入衰变池等关键约束，合并表头需高清复核。\\\"},\\n{\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"核医学候诊室装备清单列三人沙发、洗手盆2、垃圾桶2、坐便器、电视机、饮水机等数量配置，合并单元格表需enhance提取。\\\"},\\n{\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表给出照度300lx、插座7个、上下水3处、湿度30~60%、自然通风优先等指标，复杂合并表头需高清复核。\\\"},\\n{\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅空间类别、结构化教室名称与编码R1220108的标识表头，缩略图文字完整，无设计实质信息。\\\"},\\n{\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"结构化教室平面布局图标注8000×6500、53㎡及小组区、学习区、量表区、游戏区分区与家具布置、门宽1500，属功能拓扑与尺寸核心图纸。\\\"},\\n{\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"装备及环境页标识表头，仅类别、名称、编码，简单内容缩略图已完整可读。\\\"},\\n{\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求表含8000×6500、53㎡、净高≥2.6m及墙地面易清洁、顶棚吸声等约束，合并表头需高清复核其余项是否为空。\\\"},\\n{\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"结构化教室装备清单含玩具架、长条桌椅2、学习座椅8、儿童座椅7、洗手盆500×450×800、工作站600×500×950等配置尺寸，合并表需enhance。\\\"},\\n{\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表给出照度300lx、色温、显色指数≥80、插座3、上下水1、湿度30~60%及自然通风等指标，复杂合并表头需高清复核。\\\"},\\n{\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅空间类别、患者活动室名称与编码R1230103的标识表头，缩略图转录完整，无实质设计信息。\\\"},\\n{\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"患者活动室平面布局图标注8000×3500、28㎡、活动区与营养站分区、可移动长桌、无障碍位及380V电源与给水排水预留，属功能布局与设备布置核心图纸。\\\"}\\n]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9859,\"total_tokens\":11586,\"completion_tokens\":1727,\"prompt_tokens_details\":{\"cached_tokens\":0,\"image_tokens\":2976,\"text_tokens\":6883},\"completion_tokens_details\":{\"reasoning_tokens\":463}}}",
+  "prompt_hash": "a8dd436791d1b5edf3afda59d6efbd4b1fedafc9526b127e0545e75829a89b71",
+  "request_model": "qwen4-max"
+}

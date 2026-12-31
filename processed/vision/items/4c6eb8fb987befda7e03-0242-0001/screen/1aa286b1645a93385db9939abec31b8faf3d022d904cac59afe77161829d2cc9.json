@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "1aa286b1645a93385db9939abec31b8faf3d022d904cac59afe77161829d2cc9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:26+00:00",
+  "id": "4c6eb8fb987befda7e03-0242-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "21b3633d134f72cdf170c60c",
+      "title": "鲁基诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0242-0001",
+      "page": 242,
+      "bbox": [
+        0.036,
+        0.062,
+        0.638,
+        0.31
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0242-0001.png",
+        "dpi": 216,
+        "width": 1076,
+        "height": 627,
+        "sha256": "ca1061ea0043b0931b02890dd1f08953e070bed5786fb0ab6041bfb4fa87d8b7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0242.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "9351dce9b11d05438ab39fa2b12a013c4363c9c7584ba88903f850d930831507"
+      },
+      "captions": [
+        "乌塞拉立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "乌塞拉立面线图展示金色铝网模数化分格与体量错动，属标准化立面策略图纸，应增强提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/fea68d69453b4f788da063b106a5b39e",
+  "screen_slot": "S11",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

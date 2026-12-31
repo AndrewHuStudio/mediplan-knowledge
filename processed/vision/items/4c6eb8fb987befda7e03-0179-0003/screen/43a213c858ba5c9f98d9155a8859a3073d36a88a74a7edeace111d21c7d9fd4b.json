@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "43a213c858ba5c9f98d9155a8859a3073d36a88a74a7edeace111d21c7d9fd4b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:42+00:00",
+  "id": "4c6eb8fb987befda7e03-0179-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0179-0003",
+      "page": 179,
+      "bbox": [
+        0.668,
+        0.405,
+        0.959,
+        0.654
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0179-0003.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 630,
+        "sha256": "68954af8be3d0ad4b8485a59a10219364cb31bd84eaad930616aa4ac504291c8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0179.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "901d53326f482ab8843954a8b843227d52d0e12d16723abf973235cbce19a1db"
+      },
+      "captions": [
+        "带楼梯的采光大厅 | 医院花园对面的建筑 | 宽敞的流通空间连接楼层 | 等候区"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0179-0007",
+      "page": 179,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.666,
+        0.716,
+        0.963,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "镜检查科、职业医学科、门诊皮肤诊所以及中央外科，共有8个手术室。三至五层设有单人病房与双人病房，可以欣赏周边景色，员工工作间则面向庭院景观。建筑的灵活性通过模块化布局实现，可以适应各种变化。首席设计师汉斯·尼克尔（Hans Nickl）和他的合伙人专注于他们所称的“治疗架构”，包括改善病人的健康状况，甚至缩短住院时间的策略。尼克尔认为光是整个建筑的主题:绿色庭院确保光线能穿透"
+    },
+    {
+      "id": "0179-0005",
+      "page": 179,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.36,
+        0.716,
+        0.655,
+        0.813
+      ],
+      "origin": "source_transcription",
+      "text": "能和空间上都延伸到城市层面，分隔原有大楼和城市环境的墙被拆除，社区居民可以享受开放花园带来的好处。在竞赛的推动下，医疗流程将融入日常生活，并成为医院城市化战略的一部分。"
+    },
+    {
+      "id": "0179-0006",
+      "page": 179,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.36,
+        0.819,
+        0.656,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "为消除医疗设施的低效碎片化，新建筑整合了戈特弗里德·冯·普雷耶儿童医院（Gottfried von Preyer'sches Kinderspital）。门诊部位于首层。二层为产科病房、儿科和妇科病房、麻醉科、泌尿科、中央内窥"
+    },
+    {
+      "id": "0179-0004",
+      "page": 179,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.053,
+        0.716,
+        0.351,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "合体的主轴线一致，与街道垂直。在未来阶段，剩余的历史建筑可能会被一个类似于母婴和外科中心的新街区所取代。旧建筑位于它的一侧，且为绿色庭院预留了位置，综合体的方向与特里斯特大街平行。该中心一层的主要交通干线将直接连接到未来的扩建部分。中心向历史环境致敬，重建原有医院结构，地面及屋顶花园恢复了往日的绿色。医院被整合在一个复杂场地中，同时提供绿化和阳光。新建筑在功"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "候诊区家具与护士台布置实景，属装修层面表达，无尺寸或功能分区信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/654bee987e9a46339f6997166bc32ba5",
+  "screen_slot": "S16",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

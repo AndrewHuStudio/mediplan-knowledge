@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "9feaa047727ba15871d1014a470585a07e2724e7020a6a5f3427bdbaf02175bb",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0098-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "df9a6aca57137055a53ac718",
+      "title": "空间差异性（特定任务的专用空间）对工艺流程、污染和感染风险以及周转时间的影响",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0098-0009",
+      "page": 98,
+      "bbox": [
+        0.671,
+        0.577,
+        0.85,
+        0.713
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0098-0009.png",
+        "dpi": 216,
+        "width": 320,
+        "height": 344,
+        "sha256": "2966c5af4aba984b7eaa7d54749ee9a8bcfe2931cf9446a627641fc7a7aecf55"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0098.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "2a50093386edd84e6a114c9bd87a8141897fc8e71101fa27d2e829bcb0573f92"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0098-0001",
+      "page": 98,
+      "unit_id": "df9a6aca57137055a53ac718",
+      "bbox": [
+        0.036,
+        0.168,
+        0.33,
+        0.195
+      ],
+      "origin": "source_transcription",
+      "text": "空间差异性（特定任务的专用空间）对工艺流程、污染和感染风险以及周转时间的影响"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "D方案人流、无菌材料进入与废弃物排出三向流线示意，属感染控制工艺图，小字需增强复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

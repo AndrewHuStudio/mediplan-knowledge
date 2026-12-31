@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "signature": "12502a8256c1b4676b26d6e241cc05984b5eff995e3361aa2e8660f353bcfa0f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:09:30+00:00",
+  "id": "821f3359ce1a56bb527e-0128-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "title": "VIP 超声检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0128-0004",
+      "page": 128,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0128-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "aa30a99aa7a06fff4134df71a14d9f4aa52adf27732aa513f4e2e8214a40dc9a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0128.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8018ed448cb264d084c031f6286a115564b5a5173b6c5ec34d17840827c75c36"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0127-0004",
+      "page": 127,
+      "unit_id": "29aaa8db95a9ef4b75788f3a",
+      "bbox": [
+        0.205,
+        0.231,
+        0.8,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:超声检查室是利用超声设备进行检查的医疗功能房间。患者应就近上检查床，医生右手位操作超声检查仪对患者进行检查。超声设备对电源有特殊要求，建议使用纯净电源。由于病人检查时可能需要脱去衣服，因此需要考虑保护病人隐私的设施。VIP检查室专门设置单独等候区，方便患者或家属休息、等候。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d21d8b144c81396289ce321fcf827cc572a2b9c2f540c5671174b2293bbafedd",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/e1e9f450456743a5808ad98ea022f0a4",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "VIP 超声检查室建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "规定 VIP 超声检查室的建筑要求（净尺寸、装修、门窗、安全私密）及其对应规格指标，作为该功能房间的建筑设计与装修依据。",
+    "applicability": "适用于医疗建筑中的 VIP 超声检查室（含单独等候区的超声检查功能房间）；表中尺寸为净尺寸要求。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行"
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "净尺寸",
+        "category_rowspan": 2,
+        "items": [
+          {
+            "sub_row": 1,
+            "value": "开间×进深：3000×6600",
+            "unit": "mm（推断，原表未标注单位）"
+          },
+          {
+            "sub_row": 2,
+            "value": "面积：20 m²，高度：不小于2.6 m",
+            "unit": "m²（面积）；m（高度）"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "装修",
+        "category_rowspan": 2,
+        "items": [
+          {
+            "sub_row": 1,
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null
+          },
+          {
+            "sub_row": 2,
+            "value": "顶棚应采用吸声材料",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "category": "门窗",
+        "category_rowspan": 1,
+        "items": [
+          {
+            "sub_row": 1,
+            "value": "—",
+            "unit": null,
+            "note": "原表以破折号表示，未给出具体门窗要求"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "category": "安全私密",
+        "category_rowspan": 1,
+        "items": [
+          {
+            "sub_row": 1,
+            "value": "需设置隔帘保护患者隐私",
+            "unit": null
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "原表未标注单位，按建筑制图惯例推断为 mm",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "请求提供的 table_structure.continuation 为 false，本表未见跨页续表标记。"
+    },
+    "design_knowledge": [
+      "VIP 超声检查室净开间×进深为 3000×6600，面积约 20 m²，净高不小于 2.6 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料，以满足超声检查室的清洁与声学环境要求。",
+      "安全私密要求：需设置隔帘保护患者隐私。",
+      "门窗一栏为“—”，本表未提出专门门窗指标。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”与“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（跨两子行）规格为“开间×进深：3000×6600”。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二子行规格为“面积：20 m²，高度：不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（跨两子行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.325
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“装修”第二子行为“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.32,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏内容为“—”。",
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护患者隐私”。",
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”“装修”两个类别单元格各纵向合并跨越两条规格子行。",
+        "region": [
+          0.212,
+          0.26,
+          0.32,
+          0.34
+        ],
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "超声检查室是利用超声设备进行检查的医疗功能房间；患者应就近上检查床，医生右手位操作超声检查仪对患者进行检查。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "超声设备对电源有特殊要求，建议使用纯净电源。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "由于病人检查时可能需要脱去衣服，因此需要考虑保护病人隐私的设施。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "VIP 检查室专门设置单独等候区，方便患者或家属休息、等候。",
+        "evidence_ids": [
+          "0127-0004"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深 3000×6600 的单位应为 mm，与面积 20 m² 相符（3.0 m×6.6 m=19.8 m²，取整为 20 m²）。",
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "表中“需设置隔帘保护患者隐私”与正文“需要考虑保护病人隐私的设施”对应，隔帘为该房间落实隐私保护的具体设施。",
+        "evidence_ids": [
+          "0128-0004",
+          "0127-0004"
+        ]
+      },
+      {
+        "statement": "3000×6600 的狭长净尺寸可支持正文所述患者就近上检查床、医生右手位操作设备以及 VIP 单独等候区的布置需求（属推断，图面未给出平面布局）。",
+        "evidence_ids": [
+          "0128-0004",
+          "0127-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值“3000×6600”原表未标注单位，mm 为按惯例推断，需核对原书说明确认。",
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”栏为“—”，无法确认是表示无特殊要求还是内容在其他表格中给出。",
+        "evidence_ids": [
+          "0128-0004"
+        ]
+      },
+      {
+        "statement": "本表未见表号与表题，标题依据所属功能房间单元“VIP 超声检查室”命名，非图面原文。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为 VIP 超声检查室的建筑要求与规格对照表，两列表头为“建筑要求”和“规格”。净尺寸要求：开间×进深 3000×6600（单位未标注，推断为 mm），面积 20 m²，高度不小于 2.6 m；装修要求：墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗栏为“—”，未给出专门要求；安全私密要求：需设置隔帘保护患者隐私。关联正文说明超声检查室应使患者就近上检查床、医生右手位操作设备，建议使用纯净电源，并因患者可能脱衣而需隐私保护设施；VIP 检查室另设单独等候区供患者或家属休息等候。推断内容：尺寸单位为 mm、面积 20 m² 为 3.0×6.6 m 的取整值、隔帘即正文所指隐私保护设施，以及狭长平面可容纳检查与等候功能分区，均为依据图文的解释性推断而非图面标注。"
+  }
+}

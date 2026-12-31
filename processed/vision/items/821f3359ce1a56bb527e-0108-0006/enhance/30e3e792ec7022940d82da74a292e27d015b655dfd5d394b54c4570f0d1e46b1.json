@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "signature": "30e3e792ec7022940d82da74a292e27d015b655dfd5d394b54c4570f0d1e46b1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:06:12+00:00",
+  "id": "821f3359ce1a56bb527e-0108-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "title": "新生儿重症监护病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0108-0006",
+      "page": 108,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0108-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "baeb377d489c6928af608a2a8272ba1fa5d53c15710c4a35380266293cda5846"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0108.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "97b309ee2ea0b217e6fcb2efd1cb111256e6b9bff2b5417def96e0a96042d784"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0107-0003",
+      "page": 107,
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "bbox": [
+        0.149,
+        0.122,
+        0.351,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "43. 新生儿重症监护病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b784f95c917cdf832e979357a211223fa948a3c7a41701697bd16220d0197947",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/54e6e5e226ec4b4b9aa9ed80e355ef30",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "新生儿重症监护病房 机电要求表（房间信息卡机电部分）",
+    "table_number": null,
+    "table_purpose": "列出新生儿重症监护病房所需的医疗气体、弱电、强电、给排水及暖通机电配置数量、规格与备注，作为该功能房间机电设计与装备配置的指标依据。",
+    "applicability": {
+      "room": "新生儿重症监护病房（NICU）",
+      "scope": "catalog",
+      "conditions": "适用于医疗功能房间详图中的新生儿重症监护病房机电配置；净化要求为推荐性表述“宜为III级洁净用房”，新风量需满足规定要求。",
+      "evidence_ids": [
+        "0107-0003",
+        "0108-0006"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "name": "机电要求",
+        "colspan": 2,
+        "children": [
+          {
+            "level": 2,
+            "name": "类别（医疗气体/弱电/强电/给排水/暖通）",
+            "merged_rows": true
+          },
+          {
+            "level": 2,
+            "name": "项目（氧气、负压、正压、网络接口等）"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "name": "数量"
+      },
+      {
+        "level": 1,
+        "name": "规格"
+      },
+      {
+        "level": 1,
+        "name": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "5",
+        "spec": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "18",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "1",
+        "spec": "小于1 Ω",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "55～65",
+        "remark": null,
+        "cell_note": "该行“数量”与“规格”列合并为一个单元格，数值55～65居中显示",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "24～26",
+        "remark": "独立的机械排风系统",
+        "cell_note": "该行“数量”与“规格”列合并为一个单元格",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "宜为III级洁净用房",
+        "remark": "新风量满足规定要求",
+        "cell_note": "该行“数量”与“规格”列合并为一个单元格",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "接地电阻": "Ω",
+      "湿度": "%",
+      "温度": "℃",
+      "数量": "个/处（表内未注明具体量词）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "页面标记 continuation=false，本表未见续表标签；表中“—”表示原表未给出数值或未作要求，非缺页。"
+    },
+    "design_knowledge": [
+      "新生儿重症监护病房医疗气体终端按氧气(O)、负压(V)、正压(A)各2处配置。",
+      "弱电配置网络接口5个（RJ45）、呼叫接口1个；电话接口（RJ11）与电视接口数量未给出。",
+      "照明照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座18个，220 V/50 Hz，五孔形式；接地1处，接地电阻小于1 Ω。",
+      "给排水设上下水1处并安装混水器，用于洗手盆；地漏数量与规格未给出。",
+      "暖通控制湿度55～65%、温度24～26℃，并设独立的机械排风系统。",
+      "净化要求表述为“宜为III级洁净用房”，新风量应满足规定要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表格表头为“机电要求 | 数量 | 规格 | 备注”，其中“机电要求”下分“类别”与“项目”两列，类别列按医疗气体、弱电、强电、给排水、暖通竖向合并。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.66
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O) 数量2、规格—；负压(V) 数量2、规格—；正压(A) 数量2、规格—；备注列均为空。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口 数量5、规格RJ45；电话接口 数量—、规格RJ11；电视接口 数量—、规格—；呼叫接口 数量1、规格—。",
+        "region": [
+          0.212,
+          0.67,
+          0.816,
+          0.73
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "强电行：照明 数量—、规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”；电插座 数量18、规格“220 V，50 Hz”、备注“五孔”；接地 数量1、规格“小于1 Ω”。",
+        "region": [
+          0.212,
+          0.72,
+          0.816,
+          0.78
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "给排水行：上下水 数量1、规格“安装混水器”、备注“洗手盆”；地漏 数量—、规格—。",
+        "region": [
+          0.212,
+          0.77,
+          0.816,
+          0.81
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "暖通行：湿度/% 值“55～65”；温度/℃ 值“24～26”、备注“独立的机械排风系统”；净化 值“宜为III级洁净用房”、备注“新风量满足规定要求”。",
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.844
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行中“数量”与“规格”之间的竖线消失，数值居中跨列显示，属合并单元格。",
+        "region": [
+          0.3,
+          0.8,
+          0.62,
+          0.844
+        ],
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文标题为“43. 新生儿重症监护病房”，表明该机电要求表所属功能房间为新生儿重症监护病房，序号43。",
+        "evidence_ids": [
+          "0107-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“43. 新生儿重症监护病房”房间信息卡中的机电要求部分，表内数量为该房间的机电终端配置指标而非面积或尺寸指标。",
+        "evidence_ids": [
+          "0107-0003",
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "“独立的机械排风系统”虽标注在温度行备注，推断其为该病房暖通系统的整体配置要求，用于维持温湿度与气流控制。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "“宜为III级洁净用房”为推荐性（宜）表述，推断NICU可按III级洁净用房标准设计，同时新风量须满足相关规范规定。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”推断为原表未规定数量或不作要求（如电话、电视接口、地漏），而非数据缺失。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "本表未见表号与表题，表名依据相邻正文房间标题推定。",
+        "evidence_ids": [
+          "0107-0003",
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "暖通“湿度/%”“温度/℃”“净化”三行的数量列为合并单元格，无法确认是否存在独立数量值。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "“宜为III级洁净用房”中的等级字符在图面为罗马数字样式，读作III级；若原文为其他等级字符需核对原页。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "氧气(O)、负压(V)、正压(A)括号内字母为原表标注的气体代号，其完整定义未在本表给出。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      },
+      {
+        "statement": "各类“数量”的计量单位（个/处/套）表内未注明。",
+        "evidence_ids": [
+          "0108-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“43. 新生儿重症监护病房”房间信息卡的机电要求表，表头为机电要求（类别+项目）、数量、规格、备注四列，类别列竖向合并。医疗气体：氧气(O)、负压(V)、正压(A)各2处，规格未注。弱电：网络接口5个（RJ45）、电话接口（RJ11，数量—）、电视接口（—）、呼叫接口1个。强电：照明照度300 lx、色温3300～5300 K、显色指数不低于80；电插座18个，220 V/50 Hz，五孔；接地1处，小于1 Ω。给排水：上下水1处，安装混水器，用于洗手盆；地漏未注。暖通：湿度55～65%，温度24～26℃，备注独立的机械排风系统；净化“宜为III级洁净用房”，备注新风量满足规定要求。暖通三行的数量与规格列为合并单元格。推断部分：本表数量为该房间机电终端配置指标；“独立的机械排风系统”推断为暖通系统整体要求；“宜为III级洁净用房”为推荐性等级；表内“—”推断为未作规定而非缺漏。表号与表题未在图面出现，系依据正文房间标题推定。"
+  }
+}

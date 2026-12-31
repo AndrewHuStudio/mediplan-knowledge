@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "928d02ce207df540e071944c8413c591978cd8df8c5f9a4bb0bbac7b88740b5a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:09+00:00",
+  "id": "4c6eb8fb987befda7e03-0147-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0147-0002",
+      "page": 147,
+      "bbox": [
+        0.054,
+        0.405,
+        0.655,
+        0.687
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0147-0002.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 714,
+        "sha256": "e0890fd58240764c68c5bdd10b7bd7ad97095e339d5872350eab52019a9c1281"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0147.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "27223ab8ef3293f94238f23b535456f331ae8dd27a5d477fb4371d13a7f087c1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0147-0004",
+      "page": 147,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.053,
+        0.716,
+        0.351,
+        0.938
+      ],
+      "origin": "source_transcription",
+      "text": "入的梳状结构进行重新改造（特别是在哥本哈根附近著名的哈维德夫医院），并在20世纪70年代开始流行。这些低层建筑缺乏20世纪五六十年代典型的楼板和塔楼的高耸与敦实的特质。相反，它们效仿有机生长的历史城市中公共空间和区块之间的互动，这种互动的优势之一是具有高度灵活性，指导建筑师确定类似布局。虽然场地缺乏城市特色，但结构主义建筑依然能与城市联系。该医院只有3层，与周围环境无缝过渡。来自法国Group-6的丹尼"
+    },
+    {
+      "id": "0147-0005",
+      "page": 147,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.36,
+        0.716,
+        0.658,
+        0.938
+      ],
+      "origin": "source_transcription",
+      "text": "斯·布维耶（Denis Bouvier）和来自瑞士GD建筑设计事务的Laurent Geninasca设计了一个具有中央脊柱的内向结构。服务设施并非设置在地下室，而是在屋顶层。通过相同的深色矿物石材包层，区分顶层与病房的同时，隐藏在人们视野之中。屋顶还设有直升机停机坪。住院区被设计成4个矩形体块，它位于中央脊柱两侧，还带有一个宽敞的庭院；中间的空间作为屋顶花园，病房因此带有凉亭的特征。许多屋顶花园都设有贯穿建筑的采光井，能兼顾"
+    },
+    {
+      "id": "0147-0006",
+      "page": 147,
+      "unit_id": "1720de72da01979a60459a54",
+      "bbox": [
+        0.666,
+        0.716,
+        0.964,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "下面楼层的采光。患者从病房内可以看到阿尔卑斯山（Alpine）的优美景色。（屋顶花园）下面的两层楼设置医疗功能；建筑立面的一个显著特点是设置的大片玻璃幕，这让工作人员、患者以及访客能使用采光充足的走廊。建筑内部还设有一条直通二层急诊科以及急症护理中心的坡道，需要经常补充库存的门诊部与设施则设置在一层。该医院布局十分紧凑，扩建相对容易。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "主门厅实景仅一般性表现玻璃幕墙采光氛围，未提供可量化的空间组织或设施信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/85b5a8487bfa4993abde61035d72c558",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

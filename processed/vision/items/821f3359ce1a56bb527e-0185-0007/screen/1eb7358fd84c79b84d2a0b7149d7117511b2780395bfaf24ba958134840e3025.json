@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "1eb7358fd84c79b84d2a0b7149d7117511b2780395bfaf24ba958134840e3025",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:40+00:00",
+  "id": "821f3359ce1a56bb527e-0185-0007",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "title": "PI 实验室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0185-0007",
+      "page": 185,
+      "bbox": [
+        0.313,
+        0.849,
+        0.625,
+        0.882
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0185-0007.png",
+        "dpi": 216,
+        "width": 555,
+        "height": 83,
+        "sha256": "e72f4b498b7c33e7e99cd6cc657c2c4760659fe630707c57647e7fbbc5a5fe70"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0185.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e26ddfc4cba4109d38b259603249fc67b8749a84c617dfb8bb19642ce3b54b63"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0185-0005",
+      "page": 185,
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "bbox": [
+        0.205,
+        0.231,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:PI制是现代科学技术活动的一种组织形式，它以某个学术带头人为核心，适度配备人力、装备、资金等资源。在这个组织单元中，学术带头人处于至高地位，负有保持单元存在、持续与发展的责任。"
+    },
+    {
+      "id": "0185-0003",
+      "page": 185,
+      "unit_id": "f6e0c313d51b0e9d8142c1c9",
+      "bbox": [
+        0.151,
+        0.123,
+        0.259,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "79.PI 实验室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "图例说明电源插座、呼叫、地漏、感应龙头等符号含义，辅助读图但符号与文字在缩略图中已清晰完整，无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/aa3c117c616e4ea5a4f2c76ac9226f0e",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

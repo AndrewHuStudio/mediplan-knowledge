@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "signature": "0aac1907907fa3dd008b951f2f2395d969a404c899baed3b6067df506f9380ea",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:12:29+00:00",
+  "id": "821f3359ce1a56bb527e-0143-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "title": "DR 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0143-0005",
+      "page": 143,
+      "bbox": [
+        0.197,
+        0.326,
+        0.8,
+        0.504
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0143-0005.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 442,
+        "sha256": "d0395f8b43b6f5fc664f72e5bd7b28810869bfeab1ce00179f3be3ff8e89d336"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0143.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cf8b82adf707a99a55dc2c1f7835bfbcfebf1338893b4bc8e208bc27732d9b5"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "f25644333edfc457946e610be91fd008f02aa4324aec4fb508b795edcbb23375",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/f0ec6e11dab6460eb5607f36af7734eb",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "DR 室机电要求与技术指标表（表题未在图面显示，按内容归纳）",
+    "table_number": null,
+    "table_purpose": "规定 DR（数字化 X 射线摄影）室在强电供电、曝光条件（设备功率与管电压/管电流）及电气安装方面的机电技术指标与补充要求，供设备选型、供配电设计与机房电气施工参考。",
+    "applicability": {
+      "unit": "DR 室",
+      "unit_id": "d2d55020382036bdad99e4b9",
+      "scope": "catalog",
+      "conditions": [
+        "适用于配置 65 kW 或 80 kW 曝光功率档位的 DR 设备机房",
+        "供电条件为 380 V±10%、50±3 Hz、三相五线制",
+        "辐射防护须咨询当地相关部门并遵从相应法规要求"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "text": "机电要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "技术指标",
+        "span": "第2—3列合并表头，下设两个并列子列（无子表头文字）"
+      },
+      {
+        "level": 2,
+        "text": null,
+        "span": "技术指标下左子列：参数/数值列"
+      },
+      {
+        "level": 2,
+        "text": null,
+        "span": "技术指标下右子列：说明/对应条件列"
+      }
+    ],
+    "rows": [
+      {
+        "row_group": "强电要求",
+        "row_group_merge": "左侧“强电要求”单元格纵向合并 2 行",
+        "cells": [
+          {
+            "col_left": "380 V±10%，50±3 Hz",
+            "col_right": "三相五线制（三相动力电，零线，接地线）"
+          },
+          {
+            "col_left": "最高功率：125 kVA",
+            "col_right": "建议专线供电，推荐变压器容量 150 kVA"
+          }
+        ]
+      },
+      {
+        "row_group": "曝光条件",
+        "row_group_merge": "左侧“曝光条件”单元格纵向合并 3 行",
+        "cells": [
+          {
+            "col_left": "65 kW",
+            "col_right": "最大管电压：80 kV，管电流：800 mA"
+          },
+          {
+            "col_left": "80 kW",
+            "col_right": "最大管电压：80 kV，管电流：1000 mA"
+          },
+          {
+            "col_left": null,
+            "col_right": "辐射防护必须咨询当地相关部门并遵从相应法规要求",
+            "merge": "该行技术指标两个子列横向合并为一整行文字"
+          }
+        ]
+      },
+      {
+        "row_group": "补充说明",
+        "row_group_merge": "左侧“补充说明”单元格对应右侧整块合并单元格",
+        "cells": [
+          {
+            "col_left": null,
+            "col_right": "1. 控制室需安装一个连接到配电柜的紧急开关，便于切断系统电源；\n2. 空调、洗片机、照明及电源插座等用电必须与设备用电分开回路；\n3. 系统设备设专用电缆槽，必须做到表面平整，防水防油，远离发热源，避免温度剧烈变化。金属电缆槽必须接地",
+            "merge": "技术指标两个子列横向合并"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "电源电压",
+        "value": "380 V±10%",
+        "unit": "V"
+      },
+      {
+        "item": "电源频率",
+        "value": "50±3 Hz",
+        "unit": "Hz"
+      },
+      {
+        "item": "最高功率",
+        "value": "125 kVA",
+        "unit": "kVA"
+      },
+      {
+        "item": "推荐变压器容量",
+        "value": "150 kVA",
+        "unit": "kVA"
+      },
+      {
+        "item": "曝光功率档位",
+        "value": "65 kW / 80 kW",
+        "unit": "kW"
+      },
+      {
+        "item": "最大管电压",
+        "value": "80 kV（两档位相同）",
+        "unit": "kV"
+      },
+      {
+        "item": "管电流",
+        "value": "800 mA（65 kW）/ 1000 mA（80 kW）",
+        "unit": "mA"
+      }
+    ],
+    "footnotes": [
+      "辐射防护必须咨询当地相关部门并遵从相应法规要求（列于“曝光条件”行内）",
+      "补充说明 1：控制室需安装一个连接到配电柜的紧急开关，便于切断系统电源",
+      "补充说明 2：空调、洗片机、照明及电源插座等用电必须与设备用电分开回路",
+      "补充说明 3：系统设备设专用电缆槽，必须做到表面平整，防水防油，远离发热源，避免温度剧烈变化。金属电缆槽必须接地"
+    ],
+    "continuation": {
+      "is_continuation": false,
+      "note": "图面未见“续表”标签；元数据 continuation=false，但本页仅显示机电要求部分，是否与其他页表格相连无法从本图确认。"
+    },
+    "design_knowledge": [
+      "DR 室强电按 380 V±10%、50±3 Hz 三相五线制（三相动力电、零线、接地线）供电。",
+      "设备最高功率 125 kVA，建议专线供电，推荐变压器容量 150 kVA。",
+      "曝光条件分两档：65 kW 对应最大管电压 80 kV、管电流 800 mA；80 kW 对应最大管电压 80 kV、管电流 1000 mA。",
+      "辐射防护必须咨询当地相关部门并遵从相应法规要求。",
+      "控制室需设置连接配电柜的紧急开关以切断系统电源。",
+      "空调、洗片机、照明及电源插座用电必须与设备用电分开回路。",
+      "系统设备须设专用电缆槽，表面平整、防水防油、远离发热源、避免温度剧烈变化，金属电缆槽必须接地。"
+    ],
+    "inferences": [
+      {
+        "statement": "推荐变压器容量 150 kVA 高于设备最高功率 125 kVA，体现供配电容量预留余量的做法。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.42,
+          0.8,
+          0.46
+        ]
+      },
+      {
+        "statement": "65 kW 与 80 kW 应为同一 DR 系统的两种高压发生器功率配置档位，管电流随功率提高由 800 mA 增至 1000 mA，而最大管电压均为 80 kV。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.46,
+          0.8,
+          0.55
+        ]
+      },
+      {
+        "statement": "本表属 DR 室装备/机电要求信息卡的机电部分，用于配合 DR 机房平面详图进行电气专业设计。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.326,
+          0.8,
+          0.504
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未显示表格名称与编号，table_title 为按内容归纳，非原文表题。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "cell": "表题区域（图面缺失）"
+      },
+      {
+        "statement": "“最高功率：125 kVA”原文以 kVA（视在功率单位）表述功率，未换算为 kW，保持原样记录。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "cell": "强电要求 / 第2行左子列"
+      },
+      {
+        "statement": "“技术指标”表头下两个子列无独立子表头文字，列名按内容推断为“参数值”与“说明/对应条件”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "cell": "表头第2—3列"
+      },
+      {
+        "statement": "本表是否为跨页表格的一部分（如 preceding 建筑要求表）无法从本图确认。",
+        "evidence_ids": []
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“机电要求”与“技术指标”，其中“技术指标”横向覆盖右侧两个并列子列。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.326,
+          0.8,
+          0.36
+        ]
+      },
+      {
+        "statement": "“强电要求”行组第1行：左子列“380 V±10%，50±3 Hz”，右子列“三相五线制（三相动力电，零线，接地线）”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.36,
+          0.8,
+          0.41
+        ]
+      },
+      {
+        "statement": "“强电要求”行组第2行：左子列“最高功率：125 kVA”，右子列“建议专线供电，推荐变压器容量150 kVA”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.41,
+          0.8,
+          0.45
+        ]
+      },
+      {
+        "statement": "“曝光条件”行组第1行：左子列“65 kW”，右子列“最大管电压：80 kV，管电流：800 mA”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.45,
+          0.8,
+          0.5
+        ]
+      },
+      {
+        "statement": "“曝光条件”行组第2行：左子列“80 kW”，右子列“最大管电压：80 kV，管电流：1000 mA”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.5,
+          0.8,
+          0.55
+        ]
+      },
+      {
+        "statement": "“曝光条件”行组第3行为横向合并单元格，文字为“辐射防护必须咨询当地相关部门并遵从相应法规要求”。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.55,
+          0.8,
+          0.6
+        ]
+      },
+      {
+        "statement": "“补充说明”行右侧为整块合并单元格，含三条编号说明：控制室紧急开关连接配电柜；空调、洗片机、照明及电源插座用电必须与设备用电分开回路；系统设备设专用电缆槽，表面平整、防水防油、远离发热源、避免温度剧烈变化，金属电缆槽必须接地。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.6,
+          0.8,
+          0.97
+        ]
+      },
+      {
+        "statement": "左侧“机电要求”列中“强电要求”纵向合并2行，“曝光条件”纵向合并3行，“补充说明”对应1个整块行。",
+        "evidence_ids": [
+          "0143-0005"
+        ],
+        "region": [
+          0.197,
+          0.36,
+          0.32,
+          0.97
+        ]
+      }
+    ],
+    "text_facts": [],
+    "semantic_summary": "本表为医疗建筑 DR 室（数字化 X 射线摄影机房）的机电要求与技术指标表，图面未显示表题与编号。表头分“机电要求”和“技术指标”两大部分，技术指标下再分参数值与说明两个子列。强电要求：电源 380 V±10%、50±3 Hz，采用三相五线制（三相动力电、零线、接地线）；最高功率 125 kVA，建议专线供电，推荐变压器容量 150 kVA。曝光条件分两档：65 kW 对应最大管电压 80 kV、管电流 800 mA；80 kW 对应最大管电压 80 kV、管电流 1000 mA；并强调辐射防护必须咨询当地相关部门并遵从相应法规要求。补充说明三条：控制室需安装连接到配电柜的紧急开关以切断系统电源；空调、洗片机、照明及电源插座等用电必须与设备用电分开回路；系统设备设专用电缆槽，必须表面平整、防水防油、远离发热源、避免温度剧烈变化，金属电缆槽必须接地。推断部分：150 kVA 变压器容量相对 125 kVA 最高功率为容量预留；65 kW/80 kW 应为同一系统的两种发生器功率配置档位。该表可作为 DR 机房供配电容量计算、回路划分、电缆敷设与辐射防护管理的设计依据。"
+  }
+}

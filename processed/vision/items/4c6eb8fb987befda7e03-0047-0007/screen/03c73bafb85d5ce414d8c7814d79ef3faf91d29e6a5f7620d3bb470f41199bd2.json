@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "03c73bafb85d5ce414d8c7814d79ef3faf91d29e6a5f7620d3bb470f41199bd2",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0047-0007",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "11734598df5528e47594ae81",
+      "title": "作为慈善机构的医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0047-0007",
+      "page": 47,
+      "bbox": [
+        0.66,
+        0.178,
+        0.953,
+        0.297
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0047-0007.png",
+        "dpi": 216,
+        "width": 524,
+        "height": 302,
+        "sha256": "7b3ca6f45079739d895d6301e65656dbc2d4109d9f80a5d6b60ec0b4d8bac06c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0047.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "c85f56c72e680631047a97a6808adec06874f81eea35d01a6b3cff98ede8ac7b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0047-0008",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.353,
+        0.487,
+        0.955,
+        0.544
+      ],
+      "origin": "source_transcription",
+      "text": "到神职人员所能提供的有限范围之外。值得注意的是，在那段时间里，菲拉雷特同时注意到了建筑物的卫生状况。在此期间，城市中的一些地方通常用作照顾患有传染性疾病的人，在建筑密集区之外为他们架设简单的营房，以防止疾病进一步传播。"
+    },
+    {
+      "id": "0047-0009",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.354,
+        0.549,
+        0.955,
+        0.606
+      ],
+      "origin": "source_transcription",
+      "text": "在18世纪，政府作为医院建设的拥护者加入了教堂和城市的队伍。政府将其人口视为其繁荣与军事力量的主要支柱之一，因此主要集中于军事医院的建设。这一战略让人回想起罗马建造的病所。"
+    },
+    {
+      "id": "0047-0010",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.354,
+        0.611,
+        0.956,
+        0.709
+      ],
+      "origin": "source_transcription",
+      "text": "克里斯托弗·雷恩爵士设计的伦敦切尔西医院（The Chelsea Hospital）（1682年）和格林尼治皇家海军医院（Greenwich Royal Naval Hospital）（1694年）为医院设计铺平了道路。皇家海军医院的侧翼分为两个独立的病房，两个病房在两侧相连。亚历山大·罗夫海德（Alexander Rovehead）通过将侧翼分成独立的部分，使得普利茅斯附近的石屋皇家海军医院（建于1756年至1764年）的设计更迈进了一步，医院的庭院面向大海敞开。"
+    },
+    {
+      "id": "0047-0011",
+      "page": 47,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.354,
+        0.713,
+        0.958,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "建设民用医院逐渐成为地方一级卫生政策的手段。与军用医院不同，民用医院把重点放在穷人身上。在某些情况下，他们不得不将街上闲散的贫民收容至收容所内。这些机构不仅为慈善事业服务，更是为了保障社会的安全和经济。在短短的几十年中，建造了数十座医院，特别是在德语国家，侧廊医院在这里首次出现。尽管后者通常较小，但它们的设计却与其他有代表性的建筑物相呼应。瑞士伯尔尼的小岛医院（Inselspital）是此类设计中的第一个案例。由弗朗兹·比尔（Franz Beer）设计，建于1718年至1724年之间。病房位于长走廊的两侧。开放的空间使这座相对较小的建筑物只能容纳45名患者，外观友好且通风。 $^{78}$ 柏林的一所慈善机构效仿这种形式，可容纳200名患者。该机构成立于1727年，面积很大，并以大量方形平面为设计基础。机构的走廊环绕着一个开放庭院，并连接病房，病房的外面各有10～12张床。这种模"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "医院建筑外观透视版画，仅呈现立面与周边园林，无平面、尺寸或功能组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

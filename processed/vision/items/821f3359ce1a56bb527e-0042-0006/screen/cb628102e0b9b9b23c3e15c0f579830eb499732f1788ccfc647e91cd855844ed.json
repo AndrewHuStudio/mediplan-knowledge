@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "cb628102e0b9b9b23c3e15c0f579830eb499732f1788ccfc647e91cd855844ed",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:12+00:00",
+  "id": "821f3359ce1a56bb527e-0042-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "9958924916a82f8be6469494",
+      "title": "妇科诊室（双床）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0042-0006",
+      "page": 42,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0042-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "255a2825127b616557ac7b15765528a4fb2422bd5b7de8d2dbca888c5efd34a8"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0042.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1f10c39fa32001710f927b9d9d24f327975ffc2032c900d787a41bb1c7918244"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0041-0005",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:妇科诊室适用于妇科、产科、计划生育科。医生在问诊区了解患者的病情，必要时进入检查区对患者进行检查，患者卧于妇科检查床上，医生对患者进行检查和取液、刮片等处置。室内环境应柔和舒适，房间内应设置隔帘以保护患者隐私。"
+    },
+    {
+      "id": "0041-0003",
+      "page": 41,
+      "unit_id": "9958924916a82f8be6469494",
+      "bbox": [
+        0.151,
+        0.122,
+        0.321,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "10. 妇科诊室（双床）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表含10个五孔插座、照度300lx与色温显色指标、湿度30~60%、机械排风及新风要求，是双床诊室的关键机电指标，需高清复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/919d867c594f49b1a5ac1cb4380dd88c",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

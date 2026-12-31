@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:47:55.425525+00:00",
+    "elapsed_s": 29.87,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-d3b2e324-4fd1-9131-86a1-3e9237339b3f",
+    "usage": {
+      "prompt_tokens": 9027,
+      "total_tokens": 10790,
+      "completion_tokens": 1763,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2585,
+        "text_tokens": 6442
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 483
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611475416622961196e93ae3itHN7D4Y",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/1cb0bb3ae38f406a859f5a22d3d5a742",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-d3b2e324-4fd1-9131-86a1-3e9237339b3f\",\"object\":\"chat.completion\",\"created\":1796557683,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me evaluate each item.\\n\\nS01: Header table 空间类别/房间名称/房间编码 — just room classification header, minimal design info. But it's part of room info card. Grade C? It carries room code R3330206 and classification 装备及环境. This is metadata, low design value. C skip. Similar headers S05, S08, S12, S15, S17 — C skip.\\n\\nS02: 建筑要求 table with dimensions 2700×4100, area 11m², height ≥2.6m, radiation shielding, door radiation protection. A grade, merged cells, enhance.\\n\\nS03: 装备清单 furniture equipment list with dimensions. A, enhance.\\n\\nS04: 机电要求 with lighting, sockets, HVAC etc. A, enhance.\\n\\nS05: header C skip.\\n\\nS06: CT室平面布局图 with dimensions — A enhance.\\n\\nS07: 图例 legend — B? It's a legend for symbols, simple, transcription matches image. B skip? Legend explains symbols used in plan; supplementary. Grade B, action skip since simple and fully readable. Actually could be C? It has design info (symbol meanings) but generic. B skip reasonable.\\n\\nS08: header C skip.\\n\\nS09: 建筑要求 CT dimensions, door sizes, observation window — A enhance.\\n\\nS10: 装备清单 CT with equipment sizes and weights — A enhance.\\n\\nS11: 机电要求 CT — A enhance.\\n\\nS12: header continuation C skip.\\n\\nS13: 场地要求 table with floor flatness, cable trench, transport dimensions — A enhance (merged, complex).\\n\\nS14: 冷却水要求 technical indicators — A enhance (key constraints). Merged cells. Could be B but it's key指标 table → A enhance.\\n\\nS15: header C skip.\\n\\nS16: 制水设备室平面布局图 — A enhance.\\n\\nS17: header C skip.\\n\\nS18: 建筑要求 制水 dimensions 3500×4500, 16m², acoustic ceiling — A enhance.\",\"content\":\"{\\\"items\\\": [{\\\"id\\\": \\\"S01\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"仅为房间信息卡表头（空间类别、房间名称、编码R3330206），无尺寸、布局或装备等实质设计信息，缩略图已可完整读取。\\\"}, {\\\"id\\\": \\\"S02\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"给出净尺寸2700×4100、面积11㎡、净高≥2.6m及防辐射墙面、放射线防护专用门等关键约束；含合并单元格且未与页面核对，需高清复核。\\\"}, {\\\"id\\\": \\\"S03\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"家具与设备装备清单含数量、规格尺寸（诊桌700×1400、储物柜900×450×1850、工作站等）及备注，属核心装备数据；合并表头需高清提取。\\\"}, {\\\"id\\\": \\\"S04\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求表载明照度300lx、色温、插座数量、温湿度与机械排风高空排放等设计指标；多层合并单元格，需高清复核数值。\\\"}, {\\\"id\\\": \\\"S05\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"CT室信息卡表头，仅空间类别与房间编码R3330404，无设计实质内容，缩略图文字已完整可辨。\\\"}, {\\\"id\\\": \\\"S06\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"CT室平面布局图标注5500×7200轴尺寸、检查区40㎡/控制区15㎡/设备间10㎡分区及配电箱、电缆沟、防辐射门、观察窗与插座高度，属核心功能详图。\\\"}, {\\\"id\\\": \\\"S07\\\", \\\"grade\\\": \\\"B\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"平面图图例（插座、呼叫、电话、地漏、感应龙头等符号释义），辅助读图；符号与文字简单且缩略图已完全对应，无需二次识别。\\\"}, {\\\"id\\\": \\\"S08\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"与前页重复的CT室装备及环境卡表头，仅类别与编码，无尺寸或配置信息。\\\"}, {\\\"id\\\": \\\"S09\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"CT室建筑要求含5500×7200净尺寸、40㎡、净高≥2.8m、防辐射门窗及检查室门1300×2100、观察窗1500×800等硬性约束；合并单元格需高清核对。\\\"}, {\\\"id\\\": \\\"S10\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"装备清单给出CT主机2380×931×1980/2230kg、检查床与电源柜尺寸重量等荷载与布置关键数据；合并表头，需高清提取。\\\"}, {\\\"id\\\": \\\"S11\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"机电要求含气体接口、6个网络口、14个插座、接地<2Ω、照度200lx、湿度40~45%及空调净化要求，为关键设计指标；复杂合并表需复核。\\\"}, {\\\"id\\\": \\\"S12\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"续表表头，仅重复房间类别与编码R3330404，无新增设计信息。\\\"}, {\\\"id\\\": \\\"S13\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"场地要求表给出地面平整度≤2mm、检查区降板-200mm、电缆沟300×200、最大运输设备3190×931×1987及通道1500×2100等结构与运输约束；多层合并需高清复核。\\\"}, {\\\"id\\\": \\\"S14\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"冷却水系统技术指标（水温2~16℃、压力1MPa、流速700~5500L/h、温度梯度0.5℃/min）及密闭水冷系统要求，是设备配套关键约束；合并单元格需复核。\\\"}, {\\\"id\\\": \\\"S15\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"制水设备室信息卡表头，仅空间类别与编码R3450503，无实质设计数据。\\\"}, {\\\"id\\\": \\\"S16\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"制水设备室平面标注3500×4500、16㎡、纯水储罐与水处理设备位置、380V配电箱、给排水管、地漏及1500门洞与挡水条，属功能房间详图。\\\"}, {\\\"id\\\": \\\"S17\\\", \\\"grade\\\": \\\"C\\\", \\\"action\\\": \\\"skip\\\", \\\"reason\\\": \\\"重复的制水设备室装备及环境卡表头，仅类别与编码，无设计信息。\\\"}, {\\\"id\\\": \\\"S18\\\", \\\"grade\\\": \\\"A\\\", \\\"action\\\": \\\"enhance\\\", \\\"reason\\\": \\\"建筑要求给出3500×4500净尺寸、16㎡、净高≥2.6m、易清洁墙地面及吸声顶棚（对应设备噪声控制）；含合并单元格，需高清复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9027,\"total_tokens\":10790,\"completion_tokens\":1763,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2585,\"text_tokens\":6442},\"completion_tokens_details\":{\"reasoning_tokens\":483}}}",
+  "prompt_hash": "0be670d34321bf7ea87af4675afac9398ede8df7eca9da86fee84e54cbcca21e",
+  "request_model": "qwen4-max"
+}

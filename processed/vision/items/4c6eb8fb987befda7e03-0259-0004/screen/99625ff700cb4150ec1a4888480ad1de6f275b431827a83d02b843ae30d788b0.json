@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "99625ff700cb4150ec1a4888480ad1de6f275b431827a83d02b843ae30d788b0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0259-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "title": "一层平面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0259-0004",
+      "page": 259,
+      "bbox": [
+        0.052,
+        0.404,
+        0.651,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0259-0004.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 711,
+        "sha256": "82c2846965100a1840a0a45d44795deb37da64718b2411001c8d7e1ae10903d3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0259.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "69b484dc2b05cedaed4be8aa31cbdc096b22d13c3cef32194483a826c2a68db6"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0259-0009",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.357,
+        0.714,
+        0.655,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "常简洁的建筑里，包括了35个治疗轻症的地方和65个治疗重症的地方，并由专业的医疗人员照顾。该诊所最显著的特点是设计师决定将其设计成一个小型地标建筑，专门用于净化水，因为被污染的水是霍乱传播的主要原因。整栋楼高出地面1米，下面有一个水池。带雕刻的屋顶不仅是诊所的一项美丽资产，它还将水引导到一个中央采集器，然后将其过滤干净；其中一部分用于诊所本身，同时相邻的社区也受"
+    },
+    {
+      "id": "0259-0006",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.052,
+        0.715,
+        0.159,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "市留下了痕迹。"
+    },
+    {
+      "id": "0259-0010",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.664,
+        0.714,
+        0.96,
+        0.874
+      ],
+      "origin": "source_transcription",
+      "text": "益匪浅。部分外墙采用了手工制作的金属遮阳系统，经过计算，可以增强隐私、提供日光和确保通风。它是由当地的金属工人制作的，他们在屏幕上切割了不少于36000个孔。当地生产的还有压缩、稳定的土方块，用作主要的建筑材料。最后，MASS还与当地工匠合作，为该设施生产适合霍乱患者需要的家具。"
+    },
+    {
+      "id": "0259-0007",
+      "page": 259,
+      "unit_id": "29d74fb54deecb443cdbf745",
+      "bbox": [
+        0.05,
+        0.735,
+        0.346,
+        0.894
+      ],
+      "origin": "source_transcription",
+      "text": "霍乱治疗中心同时在两个层面上与霍乱做斗争:它为那些患者提供医疗援助（在大多数情况下，霍乱是可以治愈的），同时采取预防措施，解决导致霍乱流行的一些环境问题，例如，它包含了一个现场废水处理设施，以防止地下水的再污染而导致疾病蔓延，其每年处理废水多达950立方米。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "室内照片显示候诊座椅与种植池分隔空间，可补充空间组织印象但无量化信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

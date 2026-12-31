@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "49ea8c64210c4cda359639836a53b6e49f5d7e24b901e564776cb81ee5c44863",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0059-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1d4058087e7c55aebd49ea88",
+      "title": "交通",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0059-0003",
+      "page": 59,
+      "bbox": [
+        0.362,
+        0.472,
+        0.96,
+        0.912
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0059-0003.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 1112,
+        "sha256": "f673caa8fcc55a9623fe2dd6edc797a22b96822344288f571d9f9554f8dfe22c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0059.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0dc7bb4960cbf9d8c9d1d6a9b3593e038416fa3243fda24c75530ab08099c64f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0059-0002",
+      "page": 59,
+      "unit_id": "1d4058087e7c55aebd49ea88",
+      "bbox": [
+        0.362,
+        0.261,
+        0.967,
+        0.442
+      ],
+      "origin": "source_transcription",
+      "text": "大多数医院程序按固定的时间表进行，但在急诊医疗部门，由于不可预测性患者的到来和护理要求，想要按照固定时间表来操作是不可能的。因此，结合可预测和不可预测的患者流程，我们需要优先考虑急性患者而后考虑非急性患者，也就不可能对整体的治疗过程进行详细计划。从具有可预测护理路径的患者角度来看，这种情况意味着增加等待时间。从医院的角度来看，预定医疗程序的紊乱会导致整体护理流程放缓。因此，医务人员可能会因超出预期的病人护理而过度工作，以及没有咨询时间。分离可预测和不可预测的交通流线可以提高医疗过程的连续性，并防止中断和干扰。住院和门诊区域也需要分离，因为入院的患者通常比仅需要门诊和日间治疗服务的患者有更严重的疾病。由于难以推着病床通过拥挤的走廊，并且卧床不起的患者和预治"
+    },
+    {
+      "id": "0059-0004",
+      "page": 59,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.059,
+        0.76,
+        0.15,
+        0.774
+      ],
+      "origin": "source_transcription",
+      "text": "典型医院布局"
+    },
+    {
+      "id": "0059-0001",
+      "page": 59,
+      "unit_id": "1d4058087e7c55aebd49ea88",
+      "bbox": [
+        0.362,
+        0.178,
+        0.965,
+        0.256
+      ],
+      "origin": "source_transcription",
+      "text": "混乱，为患者和员工创造更私密、舒适的医疗体验。将易受污染的路线与无菌路线分离可以降低污染和感染的风险，而将特定治疗单元的患者分开有助于避免病人交叉感染。最后，根据医学治疗的紧急程度对患者进行分组可以消除不必要的流动交叉，即住院患者与门诊患者分开并且所有患者与后勤服务人员分开，从而提高效率和安全性。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "“典型医院布局”A—D功能叠合图解，标明病房、医技部、门诊部、公共空间与后勤供应区的竖向功能拓扑，需高清提取各层标注与箭头关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

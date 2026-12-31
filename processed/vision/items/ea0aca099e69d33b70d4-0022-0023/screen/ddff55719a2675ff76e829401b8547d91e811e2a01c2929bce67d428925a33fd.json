@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "ddff55719a2675ff76e829401b8547d91e811e2a01c2929bce67d428925a33fd",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:36+00:00",
+  "id": "ea0aca099e69d33b70d4-0022-0023",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "357a0d3a06af7060c93dbcfa",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0022-0023",
+      "page": 22,
+      "bbox": [
+        0.698,
+        0.644,
+        0.822,
+        0.762
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0022-0023.png",
+        "dpi": 144,
+        "width": 148,
+        "height": 200,
+        "sha256": "7ab82b2aa54de429d2b08be053ee0580f361ff6de5a155dd9873dc652ef6671b"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0022.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "0d1070e8f9098876b437b05178af5f5ddcc7af772e579a77fccc0c937a214d37"
+      },
+      "captions": [
+        "图 D.9"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0022-0026",
+      "page": 22,
+      "unit_id": "357a0d3a06af7060c93dbcfa",
+      "bbox": [
+        0.146,
+        0.842,
+        0.73,
+        0.857
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.2.2 解开袖带，塞入袖袢内，充分暴露双手，进行手消毒，如图 D.11。"
+    },
+    {
+      "id": "0022-0013",
+      "page": 22,
+      "unit_id": "357a0d3a06af7060c93dbcfa",
+      "bbox": [
+        0.146,
+        0.442,
+        0.793,
+        0.457
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.1.8 向一侧折叠，一手按住折叠处，另一手将腰带拉至背后折叠处，如图 D.8。"
+    },
+    {
+      "id": "0022-0028",
+      "page": 22,
+      "unit_id": "357a0d3a06af7060c93dbcfa",
+      "bbox": [
+        0.146,
+        0.886,
+        0.625,
+        0.902
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.2.4 右手伸入左手腕部袖内，拉下袖子过手，如图 D.13。"
+    },
+    {
+      "id": "0022-0012",
+      "page": 22,
+      "unit_id": "357a0d3a06af7060c93dbcfa",
+      "bbox": [
+        0.146,
+        0.42,
+        0.809,
+        0.436
+      ],
+      "origin": "source_transcription",
+      "text": "D.1.1.7 双手在背后将衣边对齐或将一边遮盖住另一边，将背部完全覆盖，如图 D.7。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "图D.9为前面系腰带动作示意，属隔离衣穿戴收尾步骤，不含医疗建筑设计参考内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c007ba65bd9f4fe9874297405aece42c",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

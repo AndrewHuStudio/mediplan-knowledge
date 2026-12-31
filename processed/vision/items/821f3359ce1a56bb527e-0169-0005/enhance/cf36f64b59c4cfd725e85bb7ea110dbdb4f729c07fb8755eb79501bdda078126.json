@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "signature": "cf36f64b59c4cfd725e85bb7ea110dbdb4f729c07fb8755eb79501bdda078126",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:17:51+00:00",
+  "id": "821f3359ce1a56bb527e-0169-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "ef47e809a44ab53bd4f83f2a",
+      "title": "回旋加速器室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0169-0005",
+      "page": 169,
+      "bbox": [
+        0.197,
+        0.407,
+        0.8,
+        0.481
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0169-0005.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 184,
+        "sha256": "808bfee8f8da468807a460d39d1a014bb29182ad761fbf758a92c20f30d1bd7c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0169.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e7ee42e2f133f46c63bd99c3885c817322519adcd7bd844170d4847538dcd818"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e89538bc944440bf1dfab5d15fc1885323e2e77c256f48360e0f4d1a3706d6f4",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/073012a9346942d29ddab1500af35440",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "给出回旋加速器室及其配套设备间的室内温湿度控制要求与室内散热量技术指标，供暖通空调（温湿度控制与冷负荷计算）及工艺房间环境设计取值使用。",
+    "applicability": {
+      "scope": "回旋加速器室（含其设备间）功能房间详图配套的室内环境技术指标",
+      "conditions": [
+        "表中数值按房间分列：回旋加速器室、设备间",
+        "温湿度为区间控制要求（温度18~25 ℃、相对湿度30%~60%）",
+        "室内散热量按房间分别给出，单位kW"
+      ],
+      "source_unit": "回旋加速器室（unit_id: ef47e809a44ab53bd4f83f2a，kind: room，scope: catalog）"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "column_index": 1,
+          "text": "温湿度要求",
+          "row_span": 2,
+          "col_span": 1,
+          "note": "竖向合并单元格，作为房间名称列的表头"
+        },
+        {
+          "level": 1,
+          "column_index": "2-4",
+          "text": "技术指标",
+          "row_span": 1,
+          "col_span": 3,
+          "note": "横向合并单元格，统领温度要求、湿度要求、室内散热量三列"
+        },
+        {
+          "level": 2,
+          "column_index": 2,
+          "text": "温度要求",
+          "parent": "技术指标"
+        },
+        {
+          "level": 2,
+          "column_index": 3,
+          "text": "湿度要求",
+          "parent": "技术指标"
+        },
+        {
+          "level": 2,
+          "column_index": 4,
+          "text": "室内散热量",
+          "parent": "技术指标"
+        }
+      ],
+      "flat_headers": [
+        "温湿度要求（房间名称列）",
+        "技术指标 / 温度要求",
+        "技术指标 / 湿度要求",
+        "技术指标 / 室内散热量"
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "room_name": "回旋加速器室",
+        "cells": {
+          "温湿度要求": "回旋加速器室",
+          "技术指标/温度要求": "18~25 ℃",
+          "技术指标/湿度要求": "30%~60%",
+          "技术指标/室内散热量": "1.85 kW"
+        },
+        "values": {
+          "temperature": {
+            "raw": "18~25 ℃",
+            "min": 18,
+            "max": 25,
+            "unit": "℃"
+          },
+          "relative_humidity": {
+            "raw": "30%~60%",
+            "min": 30,
+            "max": 60,
+            "unit": "%"
+          },
+          "indoor_heat_gain": {
+            "raw": "1.85 kW",
+            "value": 1.85,
+            "unit": "kW"
+          }
+        }
+      },
+      {
+        "row_index": 2,
+        "room_name": "设备间",
+        "cells": {
+          "温湿度要求": "设备间",
+          "技术指标/温度要求": "18~25 ℃",
+          "技术指标/湿度要求": "30%~60%",
+          "技术指标/室内散热量": "3.05 kW"
+        },
+        "values": {
+          "temperature": {
+            "raw": "18~25 ℃",
+            "min": 18,
+            "max": 25,
+            "unit": "℃"
+          },
+          "relative_humidity": {
+            "raw": "30%~60%",
+            "min": 30,
+            "max": 60,
+            "unit": "%"
+          },
+          "indoor_heat_gain": {
+            "raw": "3.05 kW",
+            "value": 3.05,
+            "unit": "kW"
+          }
+        }
+      }
+    ],
+    "units": [
+      {
+        "indicator": "温度要求",
+        "unit": "℃",
+        "note": "区间值，原文使用波浪号“~”连接"
+      },
+      {
+        "indicator": "湿度要求",
+        "unit": "%",
+        "note": "原文以百分数区间表示，表内未另行注明“相对湿度”字样"
+      },
+      {
+        "indicator": "室内散热量",
+        "unit": "kW"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "请求标注 continuation=false，图面截取范围内未见“续表”标签"
+    },
+    "design_knowledge": [
+      "回旋加速器室与设备间的温湿度控制要求相同：温度18~25 ℃、湿度30%~60%。",
+      "室内散热量按房间区分：回旋加速器室1.85 kW，设备间3.05 kW，设备间散热量高于回旋加速器室。",
+      "该类核医学/放射治疗工艺房间的环境指标以“温湿度要求＋室内散热量”成组给出，可直接用于空调系统温湿度控制参数设定与房间冷负荷估算。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头第一列为“温湿度要求”，竖向跨两行合并，作为房间名称列表头。",
+        "region": [
+          0.197,
+          0.407,
+          0.36,
+          0.455
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "表头右侧一级表头为“技术指标”，横向合并覆盖“温度要求”“湿度要求”“室内散热量”三列。",
+        "region": [
+          0.36,
+          0.407,
+          0.8,
+          0.43
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "二级表头依次为“温度要求”“湿度要求”“室内散热量”。",
+        "region": [
+          0.36,
+          0.43,
+          0.8,
+          0.452
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "第1数据行房间名为“回旋加速器室”，温度要求18~25 ℃，湿度要求30%~60%，室内散热量1.85 kW。",
+        "region": [
+          0.197,
+          0.452,
+          0.8,
+          0.468
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "第2数据行房间名为“设备间”，温度要求18~25 ℃，湿度要求30%~60%，室内散热量3.05 kW。",
+        "region": [
+          0.197,
+          0.468,
+          0.8,
+          0.481
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "表内温度单位标注为℃，湿度以百分数表示，室内散热量单位标注为kW；温、湿度均以“~”表示区间。",
+        "region": [
+          0.36,
+          0.452,
+          0.8,
+          0.481
+        ],
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      }
+    ],
+    "text_facts": [],
+    "inferences": [
+      {
+        "statement": "该表应为“回旋加速器室”功能房间详图的配套室内环境技术指标表（表内首行房间名与请求给出的房间单元名称一致）。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "若两房间由同一空调系统承担，仅按表列室内散热量估算，合计约4.90 kW（1.85+3.05），可作为冷负荷校核的下限参考；表未说明是否已包含照明、人员及围护结构负荷。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "“湿度要求30%~60%”按常规暖通表意应为相对湿度控制区间，但表中未明确标注“相对湿度”。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "设备间散热量大于回旋加速器室，推断主要散热源集中于设备间（电气/电源/控制柜等），其空调送风量与排热措施宜按3.05 kW单独核算。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格名称与表格编号未在图面截取范围内出现，请求 captions 为空，无法确认。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "表注、附注及例外条件在给定截取区域内不可见，无法判断原表是否带有注释。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "“室内散热量”的统计口径（是否含设备工艺散热、照明、人员，是否为设备额定或同时使用值）表中未说明。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "“设备间”所指的具体配套设备类型（加速器电源/控制/水冷等）表中未注明，无法确认。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      },
+      {
+        "statement": "温湿度要求是否区分冬夏工况或有无精度等级（如±1 ℃）要求，表内未体现。",
+        "evidence_ids": [
+          "0169-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为回旋加速器室功能房间详图的室内环境技术指标表（表名、表号未给出）。表头采用两级结构：首列“温湿度要求”竖向合并作为房间名称列，右侧一级表头“技术指标”横向合并，下设“温度要求”“湿度要求”“室内散热量”三列。数据共两行：回旋加速器室，温度18~25 ℃、湿度30%~60%、室内散热量1.85 kW；设备间，温度18~25 ℃、湿度30%~60%、室内散热量3.05 kW。温度单位为℃，湿度以百分数区间表示，散热量单位为kW。表内未出现表注或续表标签。设计参考价值在于：两类房间温湿度控制区间一致，可统一设定空调控制参数；散热量按房间分列，设备间散热量高于加速器室，应分别核算冷负荷与送风量。推断部分：两室散热量算术合计约4.90 kW可作同一系统冷负荷下限参考；湿度按常规理解为相对湿度；主要散热源集中于设备间。以上推断及散热量统计口径、设备间具体用途等均无表内文字直接支持，需结合原书正文核实。"
+  }
+}

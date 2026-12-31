@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "signature": "6f161e7303ad0d261d5ea3117c8097d4deafb5d50e9cbc8ddf97199dfa837714",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:10+00:00",
+  "id": "821f3359ce1a56bb527e-0003-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "430509ed10a7cee83e4e5d71",
+      "title": "",
+      "kind": "page_context",
+      "scope": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0003-0006",
+      "page": 3,
+      "bbox": [
+        0.115,
+        0.522,
+        0.71,
+        0.891
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0003-0006.png",
+        "dpi": 216,
+        "width": 1058,
+        "height": 914,
+        "sha256": "4a6ff9040dc973487753f6cc6078527007d841bb6dd41b25658e8db832f6974f"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0003.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f712857d70d02c14be6e51ac4910e4016f5eab5d23187086f591302650a105bf"
+      },
+      "captions": [
+        "医疗功能房间详图集Ⅲ"
+      ],
+      "footnotes": [
+        "图书如有印装质量问题，可随时向销售部调换（电话:022-87893668）。"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0003-0005",
+      "page": 3,
+      "unit_id": "430509ed10a7cee83e4e5d71",
+      "bbox": [
+        0.146,
+        0.308,
+        0.465,
+        0.322
+      ],
+      "origin": "source_transcription",
+      "text": "中国版本图书馆CIP数据核字(2021)第078746号"
+    },
+    {
+      "id": "0003-0004",
+      "page": 3,
+      "unit_id": "430509ed10a7cee83e4e5d71",
+      "bbox": [
+        0.125,
+        0.259,
+        0.521,
+        0.29
+      ],
+      "origin": "source_transcription",
+      "text": "Ⅰ. ①医… Ⅱ. ①杨… Ⅲ. ①医院-建筑设计-图集Ⅳ. ①TU246.1-64"
+    },
+    {
+      "id": "0003-0003",
+      "page": 3,
+      "unit_id": "430509ed10a7cee83e4e5d71",
+      "bbox": [
+        0.147,
+        0.227,
+        0.34,
+        0.24
+      ],
+      "origin": "source_transcription",
+      "text": "ISBN 978-7-5713-1893-2"
+    },
+    {
+      "id": "0003-0002",
+      "page": 3,
+      "unit_id": "430509ed10a7cee83e4e5d71",
+      "bbox": [
+        0.116,
+        0.195,
+        0.497,
+        0.224
+      ],
+      "origin": "source_transcription",
+      "text": "医疗功能房间详图集. Ⅲ / 杨磊编著. -- 南京 :江苏凤凰科学技术出版社, 2021.6"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "版权页出版信息（CIP、出版社、ISBN、定价），属出版信息无设计价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e593842b9d4b42039ea7f348d7386e62",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

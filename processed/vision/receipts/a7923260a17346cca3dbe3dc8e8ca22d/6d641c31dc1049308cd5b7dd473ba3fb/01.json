@@ -1,0 +1,21 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:59:05.650214+00:00",
+    "elapsed_s": 120.753,
+    "status": null,
+    "ok": false,
+    "failure": "ReadTimeout",
+    "response_model": null,
+    "response_id": null,
+    "usage": null,
+    "finish_reason": null,
+    "provider_cost": null,
+    "request": "receipts/a7923260a17346cca3dbe3dc8e8ca22d/6d641c31dc1049308cd5b7dd473ba3fb",
+    "stage": "review",
+    "model": "gemini-4-carbon",
+    "attempt": 1
+  },
+  "response": null,
+  "prompt_hash": "9381268796c2686fba6757277be36a4fc7ee0ccc9aa5ad67f92fce5bd86969d2",
+  "request_model": "gemini-4-carbon"
+}

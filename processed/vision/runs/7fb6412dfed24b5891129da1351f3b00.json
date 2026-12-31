@@ -1,0 +1,95 @@
+{
+  "run_id": "7fb6412dfed24b5891129da1351f3b00",
+  "started": "2026-12-06T13:43:48+00:00",
+  "ended": "2026-12-06T13:44:32+00:00",
+  "wall_seconds": 44.337,
+  "models": {
+    "main": "qwen4-max",
+    "review": "gemini-4-carbon"
+  },
+  "prompt_sha256": {
+    "value": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "documents": {
+    "books/医院建筑设计指南.pdf": {
+      "drawing": {
+        "grade_B": 1,
+        "failed": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "4c6eb8fb987befda7e03-0191-0001",
+      "document": "books/医院建筑设计指南.pdf",
+      "kind": "drawing",
+      "status": "failed",
+      "grade": "B",
+      "evidence_ids": [
+        "0191-0001"
+      ],
+      "screen": "items/4c6eb8fb987befda7e03-0191-0001/screen/f745fd2cd468b9d4955f7a9e4abf01f18f1f446913a7a4a87fbba6bc3b02612a.json",
+      "enhancement": "items/4c6eb8fb987befda7e03-0191-0001/enhance/542b1668400dde73355615a799d395eb8601263ecffb4b4c8fd76f4523ea6a20.json",
+      "review": null
+    }
+  ],
+  "attempts": [
+    {
+      "started_utc": "2026-12-06T13:43:48.215206+00:00",
+      "elapsed_s": 20.76,
+      "status": null,
+      "ok": false,
+      "failure": "ConnectionError",
+      "response_model": null,
+      "response_id": null,
+      "usage": null,
+      "finish_reason": null,
+      "provider_cost": null,
+      "request": "receipts/7fb6412dfed24b5891129da1351f3b00/39e65bcd7c764364b77fb69a9615b34e",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 1
+    },
+    {
+      "started_utc": "2026-12-06T13:44:11.132582+00:00",
+      "elapsed_s": 20.793,
+      "status": null,
+      "ok": false,
+      "failure": "ConnectionError",
+      "response_model": null,
+      "response_id": null,
+      "usage": null,
+      "finish_reason": null,
+      "provider_cost": null,
+      "request": "receipts/7fb6412dfed24b5891129da1351f3b00/39e65bcd7c764364b77fb69a9615b34e",
+      "stage": "enhance",
+      "model": "qwen4-max",
+      "attempt": 2
+    }
+  ],
+  "usage": {
+    "pricing_source": "https://api.apiyi.com/api/pricing",
+    "pricing_fetched_utc": "2026-12-06T09:55:48.918163+00:00",
+    "per_model": {
+      "qwen4-max": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cached_tokens": 0,
+        "usage_receipts": 0,
+        "attempts": 2,
+        "costed_attempts": 0,
+        "estimated_usd": null
+      }
+    }
+  },
+  "grades": {
+    "B": 1
+  },
+  "statuses": {
+    "failed": 1
+  },
+  "review_statuses": {}
+}

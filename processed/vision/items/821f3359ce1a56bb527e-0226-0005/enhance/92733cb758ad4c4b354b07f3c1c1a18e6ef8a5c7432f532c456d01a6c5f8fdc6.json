@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "92733cb758ad4c4b354b07f3c1c1a18e6ef8a5c7432f532c456d01a6c5f8fdc6",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:28:47+00:00",
+  "id": "821f3359ce1a56bb527e-0226-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "title": "精子库",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0226-0005",
+      "page": 226,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0226-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a18d513ba5a6f038c4660f0940c2ec04e027d03999b91782f3c3cb0862a8a027"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0226.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c17a87bf251797b76579e514138834ae4d7d1f665e85f6f0bb437bc38ec5910f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0225-0005",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.794,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明: 精子库是用于精液低温储存的医疗辅助用房。精液冷藏技术是在精液中加入保护介质以保护精子，校正pH值到7.2～7.4后贮藏于-196℃液氮罐中，能长时间贮藏，需要时融化供人工受精。精子库可用于因病导致绝育预先贮藏、少精症预先多次收集、志愿者供精与人工受精，同时满足志愿者与受精者隔离和双盲的保密要求。"
+    },
+    {
+      "id": "0225-0003",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "99. 精子库"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "39b0fc88a013514fa612f208bc5b2fdc9804adfb6319f6d9707f080b7fd2e4f9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/26e9632c020848b6af2fe2e335871697",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "needs_review",
+  "reason": "invalid_uncertain_items",
+  "knowledge": null
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "e0aa9aa5f4f6e7310f6dad28da7280a8be2f8147e140f7eb70e7639724f7bbf5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:23+00:00",
+  "id": "821f3359ce1a56bb527e-0088-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "title": "注射室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0088-0003",
+      "page": 88,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0088-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "bcdc3c0c40a99b8bfce27186480e70b4b26a73fa5d3a60d927a2aada3b16ff30"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0088.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a0906e6636e3f1088e3cb32072a039aeb65b5b3db39968de9803e5b9d11e3b61"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0087-0005",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.204,
+        0.231,
+        0.783,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:注射室用于门急诊注射针剂药品。患者自己或在其他人的帮助下进入注射室，护士根据医嘱按照规范要求对患者进行药品注射治疗。"
+    },
+    {
+      "id": "0087-0003",
+      "page": 87,
+      "unit_id": "cb8cd24101b00c6ffe12e4d3",
+      "bbox": [
+        0.15,
+        0.122,
+        0.241,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "33. 注射室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "续页“装备及环境”表头，仅重复房间名称与编码，无可加工的设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9cca1fc3413d4ed986621bcade5e5b4e",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

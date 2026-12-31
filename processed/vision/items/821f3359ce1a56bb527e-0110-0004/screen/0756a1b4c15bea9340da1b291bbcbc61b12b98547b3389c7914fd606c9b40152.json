@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "0756a1b4c15bea9340da1b291bbcbc61b12b98547b3389c7914fd606c9b40152",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:43+00:00",
+  "id": "821f3359ce1a56bb527e-0110-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "title": "早产儿护理间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0110-0004",
+      "page": 110,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0110-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "0fec457736470d4c1a0642f8ba7236ba3819082a7be748bd5222f9346e252788"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0110.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "bb2c1771d07def4672ece9f5ad1432692e3047650c36b018b43781ee5d91b58a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0109-0005",
+      "page": 109,
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:早产儿护理间用于对早产儿的照管、看护。房间对私密性没有要求，宜采用大空间方式，便于监护和管理。需设置监控、门禁设备，并配合腕带等方式，确保患儿安全。"
+    },
+    {
+      "id": "0109-0003",
+      "page": 109,
+      "unit_id": "b5b2d7c10fde5cae1a16c709",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "44. 早产儿护理间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "早产儿护理间建筑要求表，含7500×7450、56㎡、高度≥2.6m、顶棚吸声及门窗隔声约束；合并表未核对需复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d7c3fd7a99b401f9f3257d80a974f8b",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

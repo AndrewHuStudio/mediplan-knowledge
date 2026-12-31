@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "signature": "df29a73371ce39ec9c298319556575bf7f541dba3bd58c9944a4bcc59dd8facb",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:00:31+00:00",
+  "id": "821f3359ce1a56bb527e-0078-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "title": "儿童活动室（含宣讲）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0078-0004",
+      "page": 78,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0078-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "ba4b17a2e5808c10011da034ff42070abd33be6c3e40561d5eac516f68aa2501"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0078.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "a9eaf068a02e80f924f80a94d1d30ff0bab80372f1dc1cbe19d81cfc221144fb"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0077-0005",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童活动室一般设置在儿科候诊区附近，为候诊期间的儿童患者提供游戏、活动的场所。可以吸引患儿注意力，减轻患儿家属候诊压力。活动区设置单出入口便于安全管理，并设置监控。外围设置沙发供家长休息和看护幼儿。室内应保证良好的通风，根据需要可采取一定的空气消毒措施。"
+    },
+    {
+      "id": "0077-0003",
+      "page": 77,
+      "unit_id": "e73a8068968675ce7bd0cbb9",
+      "bbox": [
+        0.15,
+        0.122,
+        0.359,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "28. 儿童活动室（含宣讲）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d9130c6959540636ecc80efb8b41322b090fedd9e724b1c31bf39bf81376193f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/b52cafa59a5142e48e48a85cbc148e63",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "儿童活动室（含宣讲）建筑要求",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照表形式规定儿童活动室（含宣讲）的净尺寸、装修、门窗及安全私密等建筑设计要求，作为该功能房间详图的建筑专业指标依据。",
+    "applicability": "适用于医疗建筑中儿童活动室（含宣讲）功能房间的建筑设计；房间一般设置在儿科候诊区附近，供候诊期间儿童患者游戏、活动使用（依据关联说明）。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，纵跨表头行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列（数据列），表头居中"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged": "行标签“净尺寸”纵向合并，对应2条规格行",
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深：10000×6500",
+            "unit": "mm（表中未标注单位，按建筑详图惯例推断为mm）"
+          },
+          {
+            "column": "规格",
+            "value": "面积：65 m²，高度：不小于2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged": "行标签“装修”纵向合并，对应2条规格行",
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null
+          },
+          {
+            "column": "规格",
+            "value": "顶棚应采用吸声材料",
+            "unit": null
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "unit": null,
+            "note": "以破折号占位，表中未列出具体门窗要求"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—",
+            "unit": null,
+            "note": "以破折号占位，表中未列出具体安全私密要求"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深（10000×6500）",
+        "unit": "mm",
+        "status": "原表未书写单位，按建筑尺寸标注惯例推断"
+      },
+      {
+        "item": "面积（65）",
+        "unit": "m²",
+        "status": "原表明确标注"
+      },
+      {
+        "item": "高度（不小于2.6）",
+        "unit": "m",
+        "status": "原表明确标注"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "table_structure 标记 continuation=false，本表为该房间建筑要求表的完整片段，未见跨页续表标签。"
+    },
+    "design_knowledge": [
+      "儿童活动室（含宣讲）参考净尺寸：开间×进深 10000×6500（mm），面积 65 m²，室内净高不小于 2.6 m。",
+      "装修约束性表述：墙地面材料“应”便于清扫、擦洗，不污染环境；顶棚“应”采用吸声材料，体现儿童活动空间的易清洁与噪声控制要求。",
+      "本表“门窗”“安全私密”两栏为“—”，即建筑要求表未对该两项提出专门指标；相关安全管理措施见关联说明（单出入口、监控）。",
+      "房间定位（来自关联说明）：宜靠近儿科候诊区，缓解候诊压力；活动区单出入口便于安全管理并设监控；外围设沙发供家长休息看护；室内应保证良好通风，根据需要可采取空气消毒措施。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“10000×6500”未注单位，推断为毫米（mm）；10.0 m×6.5 m=65 m² 与表中面积 65 m² 一致，可交叉验证。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“门窗”“安全私密”栏的“—”推断为该项无专门建筑要求或未作规定，而非数据缺失；安全管理相关内容在关联说明中以单出入口与监控形式给出。",
+        "evidence_ids": [
+          "0078-0004",
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "顶棚采用吸声材料的要求与儿童活动、宣讲功能产生的噪声相关，属声学控制的设计经验性解释。",
+        "evidence_ids": [
+          "0078-0004",
+          "0077-0003"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值 10000×6500 的单位在原表中未书写，mm 为推断单位，需以图册凡例或同章其他表格确认。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "cell": "净尺寸 / 规格：开间×进深：10000×6500"
+      },
+      {
+        "statement": "“高度：不小于2.6 m”未明确为净高或层高，按“净尺寸”行归类推断为室内净高，原表未直接说明。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "cell": "净尺寸 / 规格：面积：65 m²，高度：不小于2.6 m"
+      },
+      {
+        "statement": "本表无表号与独立表题，表题依据关联正文标题“28. 儿童活动室（含宣讲）”与表头“建筑要求”组合命名。",
+        "evidence_ids": [
+          "0077-0003",
+          "0078-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”（居中）。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行标签纵向合并两行，规格分别为“开间×进深：10000×6500”和“面积：65 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "“装修”行标签纵向合并两行，规格分别为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”，均使用约束词“应”。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“门窗”行规格值为“—”。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.325,
+          0.816,
+          0.34
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格值为“—”。",
+        "evidence_ids": [
+          "0078-0004"
+        ],
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：儿童活动室一般设置在儿科候诊区附近，为候诊期间的儿童患者提供游戏、活动的场所；可以吸引患儿注意力，减轻患儿家属候诊压力。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "说明：活动区设置单出入口便于安全管理，并设置监控；外围设置沙发供家长休息和看护幼儿。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      },
+      {
+        "statement": "说明：室内应保证良好的通风，根据需要可采取一定的空气消毒措施（保留“应”“可”原始措辞）。",
+        "evidence_ids": [
+          "0077-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第78页“儿童活动室（含宣讲）”（第28项，见第77页标题）的建筑要求表，采用“建筑要求—规格”两列结构，净尺寸与装修行标签各纵向合并两条规格。净尺寸：开间×进深10000×6500（单位未标注，推断为mm，与面积65 m²交叉吻合），面积65 m²，高度不小于2.6 m（推断为净高）；装修：墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料；门窗、安全私密两栏均为“—”，即本表未列专门要求。关联说明补充：房间一般设于儿科候诊区附近，活动区单出入口并设监控便于安全管理，外围设沙发供家长看护，室内应保证良好通风、根据需要可采取空气消毒措施。该表为儿童活动室提供尺寸、易清洁装修与吸声顶棚等可检索的建筑设计指标；其中尺寸单位mm与净高属性为标注推断。"
+  }
+}

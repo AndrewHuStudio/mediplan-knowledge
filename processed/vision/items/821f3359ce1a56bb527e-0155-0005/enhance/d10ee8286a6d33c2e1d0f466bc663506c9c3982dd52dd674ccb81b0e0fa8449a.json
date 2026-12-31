@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "signature": "d10ee8286a6d33c2e1d0f466bc663506c9c3982dd52dd674ccb81b0e0fa8449a",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:14:54+00:00",
+  "id": "821f3359ce1a56bb527e-0155-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "041b684076db13c6ef71cce6",
+      "title": "CT 室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0155-0005",
+      "page": 155,
+      "bbox": [
+        0.189,
+        0.391,
+        0.791,
+        0.552
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0155-0005.png",
+        "dpi": 216,
+        "width": 1071,
+        "height": 400,
+        "sha256": "bfcdaf3bde02c87bd289b1e58e7c62799c84a7114c9dab9938d23d021a3041e2"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0155.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c9fdc689b06b1abac3cf0662e5bc9cf3a877d10d0f5ae1a4eeabb2f440c0c35a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0154-0004",
+      "page": 154,
+      "unit_id": "041b684076db13c6ef71cce6",
+      "bbox": [
+        0.229,
+        0.23,
+        0.816,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明:电子计算机断层扫描是利用X射线源围绕病人迅速旋转扫描得到数字图像的检查方法。房间布置中需考虑到设备的尺度、患者摆位，应能够通过控制室观察窗清晰地观察到正在接受检查的患者。房间的射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "984c67e1e798a26735d967381be10b4acd1256ba1b58ca0e90f7b28b55f63202",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/19fabddea1354003ad834e4ba2c9fd8b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "CT室装备清单",
+    "table_number": null,
+    "table_purpose": "列出CT室所需家具与医疗设备的名称、数量、规格尺寸及配置备注，作为CT室装备配置与房间布置的依据",
+    "applicability": {
+      "scope": "医疗建筑CT（电子计算机断层扫描）检查室",
+      "conditions": [
+        "工作台等CT配套设备尺寸随产品型号变化",
+        "工作站尺寸根据产品型号确定",
+        "房间射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工"
+      ]
+    },
+    "headers": [
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span_columns": 2,
+        "note": "该表头下分为类别列（家具/设备，纵向合并单元格）与具体装备名称列"
+      },
+      {
+        "level": 2,
+        "label": "类别（家具/设备）",
+        "parent": "装备清单"
+      },
+      {
+        "level": 2,
+        "label": "装备名称",
+        "parent": "装备清单"
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "item": "工作台",
+        "quantity": 2,
+        "specification": "700×1400",
+        "remark": "CT配套设备，尺寸据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": 2,
+        "specification": "526×526",
+        "remark": "带靠背，可升降"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": 1,
+        "specification": "500×450",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "设备",
+        "item": "工作站",
+        "quantity": 1,
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": "LED",
+        "quantity": 1,
+        "specification": "—",
+        "remark": "排队叫号使用"
+      },
+      {
+        "category": "设备",
+        "item": "警示灯",
+        "quantity": 1,
+        "specification": "—",
+        "remark": "检查期间，警示灯处于开启状态"
+      },
+      {
+        "category": "设备",
+        "item": "CT主机",
+        "quantity": 1,
+        "specification": "2380×931×1980",
+        "remark": "质量2230 kg"
+      },
+      {
+        "category": "设备",
+        "item": "CT检查床",
+        "quantity": 1,
+        "specification": "2430×750×850",
+        "remark": "质量500 kg"
+      },
+      {
+        "category": "设备",
+        "item": "电源柜",
+        "quantity": 1,
+        "specification": "900×691×1950",
+        "remark": "质量550 kg"
+      }
+    ],
+    "units": {
+      "specification_dimensions": "表中未标注单位（推断为mm）",
+      "mass": "kg",
+      "quantity": "件/台（表中未标注单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": null,
+      "note": "表结构标记continuation=false；页面未见续表标签"
+    },
+    "design_knowledge": [
+      "CT室家具配置：工作台2件（700×1400，属CT配套设备，尺寸据产品型号）、座椅2把（526×526，带靠背、可升降）、洗手盆1件（500×450，配防水板、纸巾盒、洗手液，镜子可选）",
+      "CT室设备配置：工作站1台（尺寸根据产品型号）、LED 1套（排队叫号使用）、警示灯1套（检查期间处于开启状态）",
+      "CT主机1台，规格2380×931×1980，质量2230 kg；CT检查床1台，规格2430×750×850，质量500 kg；电源柜1台，规格900×691×1950，质量550 kg",
+      "CT主机、检查床、电源柜质量较大（合计约3280 kg），房间布置与结构设计需考虑设备荷载与尺度",
+      "检查期间警示灯开启、LED用于排队叫号，体现CT室辐射警示与患者候诊管理要求"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，其中“装备清单”列下含纵向合并的类别列“家具”“设备”与装备名称列",
+        "evidence_ids": [
+          "0155-0005"
+        ],
+        "region": [
+          0.189,
+          0.391,
+          0.791,
+          0.552
+        ]
+      },
+      {
+        "statement": "家具类：工作台，数量2，规格700×1400，备注“CT配套设备，尺寸据产品型号”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "家具类：座椅，数量2，规格526×526，备注“带靠背，可升降”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "家具类：洗手盆，数量1，规格500×450，备注“防水板、纸巾盒、洗手液、镜子（可选）”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：工作站，数量1，规格“—”，备注“尺寸根据产品型号”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：LED，数量1，规格“—”，备注“排队叫号使用”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：警示灯，数量1，规格“—”，备注“检查期间，警示灯处于开启状态”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：CT主机，数量1，规格2380×931×1980，备注“质量2230 kg”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：CT检查床，数量1，规格2430×750×850，备注“质量500 kg”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "设备类：电源柜，数量1，规格900×691×1950，备注“质量550 kg”",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "电子计算机断层扫描是利用X射线源围绕病人迅速旋转扫描得到数字图像的检查方法",
+        "evidence_ids": [
+          "0154-0004"
+        ]
+      },
+      {
+        "statement": "房间布置中需考虑到设备的尺度、患者摆位，应能够通过控制室观察窗清晰地观察到正在接受检查的患者",
+        "evidence_ids": [
+          "0154-0004"
+        ]
+      },
+      {
+        "statement": "房间的射线防护设计应符合《放射诊断放射防护要求》GBZ130的相关规定，并需经国家相关部门审核，满足要求后方可进行施工",
+        "evidence_ids": [
+          "0154-0004"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为CT室装备清单，服务于CT室功能房间详图；表题依据所属单元标题“CT 室”及关联正文推断，图面本身无表题",
+        "evidence_ids": [
+          "0155-0005",
+          "0154-0004"
+        ]
+      },
+      {
+        "statement": "规格数值（如700×1400、2380×931×1980）推断为毫米（mm）单位的平面/三维尺寸，符合家具设备尺寸标注惯例；表中未明确标注单位",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "两维规格（工作台、座椅、洗手盆）推断为宽×深或长×宽的平面尺寸，三维规格（CT主机、检查床、电源柜）推断为长×宽×高；具体维度顺序表中未说明",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "CT主机、检查床、电源柜合计质量约3280 kg，推断房间布置及楼板荷载设计需考虑设备集中荷载；此为对表格数据的计算与解释",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "警示灯与LED叫号配置结合正文射线防护要求，推断用于检查期间的辐射警示与候诊秩序管理",
+        "evidence_ids": [
+          "0155-0005",
+          "0154-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列尺寸单位未在表中明示，mm为专业惯例推断，无法从图面直接确认",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "三维规格的维度顺序（长×宽×高或其他）无法确认",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      },
+      {
+        "statement": "表格无编号与独立表题，table_title依据单元标题推断；是否存在跨页续表无法从本页确认",
+        "evidence_ids": [
+          "0155-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为CT室（电子计算机断层扫描检查室）装备清单（表题为依据单元标题的推断），按“家具”“设备”两类列出装备名称、数量、规格与备注。家具包括：工作台2件（700×1400，CT配套设备，尺寸据产品型号）、座椅2把（526×526，带靠背、可升降）、洗手盆1件（500×450，配防水板、纸巾盒、洗手液，镜子可选）。设备包括：工作站1台（尺寸根据产品型号）、LED 1套（排队叫号使用）、警示灯1套（检查期间处于开启状态）、CT主机1台（2380×931×1980，质量2230 kg）、CT检查床1台（2430×750×850，质量500 kg）、电源柜1台（900×691×1950，质量550 kg）。尺寸单位表中未标注，推断为mm。关联正文要求：房间布置需考虑设备尺度与患者摆位，应能通过控制室观察窗清晰观察受检患者；射线防护设计应符合GBZ130相关规定并经国家相关部门审核合格后方可施工。大型设备合计质量约3280 kg（推断计算），提示房间需考虑设备荷载。该表可作为CT室装备配置、空间尺度校核与设备荷载设计的检索依据。"
+  }
+}

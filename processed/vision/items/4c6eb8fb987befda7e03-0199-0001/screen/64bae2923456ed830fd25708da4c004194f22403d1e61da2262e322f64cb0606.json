@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "64bae2923456ed830fd25708da4c004194f22403d1e61da2262e322f64cb0606",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0199-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "title": "圣奥拉夫医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0199-0001",
+      "page": 199,
+      "bbox": [
+        0.136,
+        0.141,
+        0.489,
+        0.226
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0199-0001.png",
+        "dpi": 216,
+        "width": 632,
+        "height": 215,
+        "sha256": "fdfdd1f5f7d5b01fca88be7b9daaca6022a49d840a2b40b632b83025cdffdacd"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0199.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "26927254a56f03018696b61890f069d64f39a08b46c97776b6b55b25405083b4"
+      },
+      "captions": [
+        "知识中心剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0199-0005",
+      "page": 199,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.052,
+        0.715,
+        0.349,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "人旅馆”，于2002—2005年间建成。“病人旅馆”展现了将综合体设计成通用建筑的设计策略，从房地产角度看这种策略具有优势，同时也有助于防止典型的医院氛围与压倒性的负面联想。二期工程于2010年竣工，加建急症中心结合心肺中心（Accident and Emergency Center Combined with a Heart and Lung Center, AHL）、活动能力中心、腹部中心以及供应中心的剩余部分。知识中心于2013年建成，包括医院"
+    },
+    {
+      "id": "0199-0006",
+      "page": 199,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.36,
+        0.715,
+        0.655,
+        0.75
+      ],
+      "origin": "source_transcription",
+      "text": "礼堂、图书馆、教学与研究设施以及临床科室。"
+    },
+    {
+      "id": "0199-0007",
+      "page": 199,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.36,
+        0.757,
+        0.656,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师建造了一座城中之城。该项目位于挪威大西洋海岸的繁荣小镇特隆赫姆的中心，相对密集的城镇网格结构需要被尊重，并在设计中进行回应。圣奥拉夫医院被设想为一个独特的参与城市生活的医疗区。在设计阶段，医院未来的使用者（包括医护人员和病人）参与“包容性设计”，以病人为中心的护理"
+    },
+    {
+      "id": "0199-0009",
+      "page": 199,
+      "unit_id": "e55e55bb701bcda976ad2c2f",
+      "bbox": [
+        0.668,
+        0.716,
+        0.775,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "理念得到实现。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "知识中心剖面以编号4/6/7/8标示礼堂、教学与研究楼层的竖向功能叠合关系，是空间组织关键图；编号图例与层高需高清提取核对。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c008b9b19a954ab1a1ef67202221ea72",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

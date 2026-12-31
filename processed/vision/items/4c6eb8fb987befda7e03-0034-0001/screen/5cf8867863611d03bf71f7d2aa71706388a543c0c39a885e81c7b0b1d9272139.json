@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "signature": "5cf8867863611d03bf71f7d2aa71706388a543c0c39a885e81c7b0b1d9272139",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0034-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "01f52a0c3262397b5b7f2cdf",
+      "title": "医院建筑规划",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0034-0001",
+      "page": 34,
+      "bbox": [
+        0.068,
+        0.139,
+        0.27,
+        0.212
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0034-0001.png",
+        "dpi": 216,
+        "width": 362,
+        "height": 185,
+        "sha256": "0b465230c9af4be89b39a837114c7e56304e483106bd95e00622cdb7ef7ed2dc"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0034.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "33883034c9f04b445d0cc05d76a80a8fb4af6bc44787e28c8174ce37abfbb8ae"
+      },
+      "captions": [
+        "图表的符号与颜色",
+        "病床"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "制图图例中的病床符号，轮廓简单且缩略图已完整呈现，无尺寸标注，无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

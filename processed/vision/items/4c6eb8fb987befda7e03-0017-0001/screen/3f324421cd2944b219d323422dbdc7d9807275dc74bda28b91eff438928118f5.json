@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "3f324421cd2944b219d323422dbdc7d9807275dc74bda28b91eff438928118f5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:17+00:00",
+  "id": "4c6eb8fb987befda7e03-0017-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "title": "范式转变？患者视角",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0001",
+      "page": 17,
+      "bbox": [
+        0.051,
+        0.172,
+        0.955,
+        0.671
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0017-0001.png",
+        "dpi": 216,
+        "width": 1615,
+        "height": 1261,
+        "sha256": "ab8c2b8490906ed55ae4ac1ba3444eae06016ec79962411856e5ca8f5fc7a009"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0017.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ef5d2b628ece3d312fdfc9e0a54280aa181bd3aa8128fcd5a91bea6be770269b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0002",
+      "page": 17,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.05,
+        0.694,
+        0.346,
+        0.782
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿姆斯特丹的拜尔默梅尔（Bijlmermeer）住宅区（1968—1975年）。“笛卡儿二分法”在20世纪受到了越来越大的挑战。20世纪50年代，在许多医学会议上讨论了压力现象，它与心理和身体健康问题有关。像拜尔默梅尔这样的新住宅区被认为特别不利于人们的健康"
+    },
+    {
+      "id": "0017-0003",
+      "page": 17,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.357,
+        0.694,
+        0.96,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "知。在治疗方法上给予患者发言权，这显然触及了医疗实践的本质，而且很难实现。马丁·麦基（Martin McKee）和朱迪思·希利（Judith Healy）在联合委员会（一个非营利性组织，负责评估美国的健康计划和组织 $^{13}$ ）的报告中总结道，“在理想的情况下，医院会对患者的需求做出高度响应。实际上很少如此，因为患者处于弱势地位。他们身处一个陌生环境，由于疾病与信息的缺乏而更易受到伤害且依赖他人”。尽管护理工作确实应该关注患者的需求，但在现实中，许多医院更多的是为了方便医护人员。 $^{14}$ 显然，要让医院成为一个提供治疗、安慰、支持以及要求患者承担责任的护理机构，而非个人的“治疗机器”，这协调起来是非常困难的。"
+    },
+    {
+      "id": "0017-0004",
+      "page": 17,
+      "unit_id": "d8abb5425d6f2ef6cbd7794d",
+      "bbox": [
+        0.357,
+        0.859,
+        0.96,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "这一范式转变与世界卫生组织（WTO）广泛倡导的健康新定义不谋而合:人们只要能做任何想做的事情，而不受身体状况的困扰，他们就可以认为自己是健康的。显然，这种定义以个人经验为中心，脱离了人们患病的事实。因此从客观、科学的角度"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "拜尔默梅尔住宅区历史航拍，为城市居住区背景照片，不含医院功能布局或设计指标。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/a2b7b56fc338465582b94f98d665996e",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

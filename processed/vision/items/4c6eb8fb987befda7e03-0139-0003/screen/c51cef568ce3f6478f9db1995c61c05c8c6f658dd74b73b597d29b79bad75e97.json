@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "c51cef568ce3f6478f9db1995c61c05c8c6f658dd74b73b597d29b79bad75e97",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:06+00:00",
+  "id": "4c6eb8fb987befda7e03-0139-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1ccf0c0149c052c63a696e6c",
+      "title": "科灵医院扩建工程",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0139-0003",
+      "page": 139,
+      "bbox": [
+        0.207,
+        0.407,
+        0.918,
+        0.854
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0139-0003.png",
+        "dpi": 216,
+        "width": 1271,
+        "height": 1130,
+        "sha256": "587215afa1c58a873d7a0d3279cd384499f1013c826df57b71b18425219f4cd9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0139.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "bd88a340415c2b40a2512910f821f848de379f86b3d7cf0a266af2a664faf640"
+      },
+      "captions": [
+        "标准层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "带100m比例尺的标准层平面，完整呈现四翼加中央医技部的功能拓扑与走廊系统。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c744c4e3a6c6413bb6d1f1c7609a6bcc",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

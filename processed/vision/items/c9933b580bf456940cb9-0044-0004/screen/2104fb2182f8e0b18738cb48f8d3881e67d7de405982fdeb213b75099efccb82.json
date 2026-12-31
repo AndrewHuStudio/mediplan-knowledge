@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "signature": "2104fb2182f8e0b18738cb48f8d3881e67d7de405982fdeb213b75099efccb82",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:36+00:00",
+  "id": "c9933b580bf456940cb9-0044-0004",
+  "source": {
+    "path": "guidelines/建筑防火通用规范.pdf",
+    "document_id": "c9933b580bf456940cb9",
+    "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+    "foundation_build": "814f72e16429-e8ca8b00389c",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "4a89d0cba139885f008ff020",
+      "title": "7.4.1",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0044-0004",
+      "page": 44,
+      "bbox": [
+        0.118,
+        0.297,
+        0.862,
+        0.511
+      ],
+      "crop": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/0044-0004.png",
+        "dpi": 144,
+        "width": 2460,
+        "height": 1027,
+        "sha256": "0dece85b33e579e52afb8bb800c39b8b2fde371607989fcdf2ab2661e489eeea"
+      },
+      "page_image": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/page-0044.png",
+        "dpi": 144,
+        "width": 3306,
+        "height": 4794,
+        "sha256": "fd77dac55861bf375b87560ebc67aaafd33105bea582c302767b71bccf6296cc"
+      },
+      "captions": [
+        "表 7.4.1 仅设置 1 个安全出口或 1 部疏散楼梯的公共建筑"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0044-0003",
+      "page": 44,
+      "unit_id": "4a89d0cba139885f008ff020",
+      "bbox": [
+        0.116,
+        0.217,
+        0.865,
+        0.266
+      ],
+      "origin": "source_transcription",
+      "text": "2 除医疗建筑、老年人照料设施、儿童活动场所、歌舞娱乐放映游艺场所外，符合表7.4.1规定的公共建筑。"
+    },
+    {
+      "id": "0044-0002",
+      "page": 44,
+      "unit_id": "4a89d0cba139885f008ff020",
+      "bbox": [
+        0.116,
+        0.162,
+        0.865,
+        0.211
+      ],
+      "origin": "source_transcription",
+      "text": "1 除托儿所、幼儿园外,建筑面积不大于 $200 \\mathrm{~m}^{2}$ 且人数不大于 50 人的单层公共建筑或多层公共建筑的首层;"
+    },
+    {
+      "id": "0044-0001",
+      "page": 44,
+      "unit_id": "4a89d0cba139885f008ff020",
+      "bbox": [
+        0.116,
+        0.107,
+        0.864,
+        0.156
+      ],
+      "origin": "source_transcription",
+      "text": "安全出口不应少于 2 个;仅设置 1 个安全出口或 1 部疏散楼梯的公共建筑应符合下列条件之一:"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 建筑的耐火等级或类型 | 最多层数 | 每层最大建筑面积(m2) | 人数 |\n| --- | --- | --- | --- |\n| 一、二级 | 3层 | 200 | 第二、三层的人数之和不大于50人 |\n| 三级、木结构建筑 | 3层 | 200 | 第二、三层的人数之和不大于25人 |\n| 四级 | 2层 | 200 | 第二层人数不大于15人 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "skip",
+  "reason": "表7.4.1给出仅设1个安全出口公共建筑的层数、面积与人数限值，属约束性指标；但为无合并的简单网格，完整转录与缩略图逐格一致（3层/200/50、25、15人），无需再识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

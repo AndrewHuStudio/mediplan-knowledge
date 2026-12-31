@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "signature": "a879ca654302b28ea013a5c49ad38bc84d5b33576f14bed7c3da0341ff9304ed",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:54+00:00",
+  "id": "4de68d24a8376caebcfb-0167-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "086310cfb7512d01e042a5ac",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0167-0001",
+      "page": 167,
+      "bbox": [
+        0.146,
+        0.142,
+        0.849,
+        0.879
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0167-0001.png",
+        "dpi": 144,
+        "width": 838,
+        "height": 1242,
+        "sha256": "1befa99c15c2138ffd70f4df9a2e7ebb4524e078c53ee70c068d9cb8d68b1eef"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0167.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "a6f4e811a7d7546e71bbef252c9454eaa0d5e0d21318228754b62e995e334bae"
+      },
+      "captions": [
+        "续表5"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": {
+    "merged": true,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "续表5跨页合并表，规定病房、卫生间插座数量与分机号码、内外网用途等约束，单元格文字密集需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5a76d7926b8940bb9fbafb445de68150",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

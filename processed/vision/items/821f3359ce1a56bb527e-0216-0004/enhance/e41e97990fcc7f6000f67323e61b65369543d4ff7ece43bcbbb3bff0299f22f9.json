@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "signature": "e41e97990fcc7f6000f67323e61b65369543d4ff7ece43bcbbb3bff0299f22f9",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:26:33+00:00",
+  "id": "821f3359ce1a56bb527e-0216-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "title": "核素废物暂存间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0216-0004",
+      "page": 216,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.336
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0216-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 256,
+        "sha256": "bf368329c48e20c40a9289560f63fb48d9b132c14f426edb0d599bc6224ef5fa"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0216.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "ca74a538aecca426c1d350e5708d26f3146e248b7c85fa641fdd4252b997797e"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0215-0005",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:核素废物暂存间是暂存医用放射性核素废物的场所。房间需具备防护条件，内设专用容器用于盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需要分批存放至衰变周期。房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施，并建立相应的管理制度。接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施，并佩戴个人剂量计。"
+    },
+    {
+      "id": "0215-0003",
+      "page": 215,
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "bbox": [
+        0.15,
+        0.122,
+        0.314,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "94. 核素废物暂存间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "cb33f01a9b9f62a190b2fb420f731f7c3a0aed05b6694b5531e7ca0773356e2d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/eb883fb654c74ef18970c4ae827318df",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”两列形式给出核素废物暂存间的净尺寸、装修、门窗与安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": {
+      "room_name": "核素废物暂存间",
+      "unit_id": "bdec7ccab11f5ccf689b0c60",
+      "unit_number": "94",
+      "scope": "医疗建筑中暂存医用放射性核素废物的房间（catalog 级房间条目）",
+      "conditions": [
+        "房间需具备防护条件，房间应满足放射防护要求（表内“安全私密”行）",
+        "面积与高度为最小控制指标：面积 8 m²，高度不小于 2.6 m",
+        "门禁为可选项（“可设置门禁”）"
+      ],
+      "source_page": 216,
+      "related_text_page": 215
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "col_id": "C1",
+          "label": "建筑要求",
+          "parent": null,
+          "role": "row_header"
+        },
+        {
+          "col_id": "C2",
+          "label": "规格",
+          "parent": null,
+          "role": "value"
+        }
+      ],
+      "notes": "表头仅一行两列；左列为要求类别，右列为对应规格内容。左列“净尺寸”为跨两行的合并单元格。"
+    },
+    "rows": [
+      {
+        "row_id": "R1",
+        "row_header": "净尺寸",
+        "row_header_merged": true,
+        "row_span": 2,
+        "cells": [
+          {
+            "col_id": "C2",
+            "sub_row": 1,
+            "raw": "开间×进深:2500×3000",
+            "parameter": "开间×进深",
+            "value": "2500×3000",
+            "unit": null,
+            "unit_inferred": "mm",
+            "constraint": null
+          },
+          {
+            "col_id": "C2",
+            "sub_row": 2,
+            "raw": "面积:8 m²，高度:不小于2.6 m",
+            "parameters": [
+              {
+                "parameter": "面积",
+                "value": "8",
+                "unit": "m²",
+                "constraint": null
+              },
+              {
+                "parameter": "高度",
+                "value": "2.6",
+                "unit": "m",
+                "constraint": "不小于"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "row_header": "装修",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "col_id": "C2",
+            "raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "value_type": "text",
+            "constraint": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "row_header": "门窗",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "col_id": "C2",
+            "raw": "可设置门禁",
+            "value_type": "text",
+            "constraint": "可"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "row_header": "安全私密",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "col_id": "C2",
+            "raw": "房间应满足放射防护要求",
+            "value_type": "text",
+            "constraint": "应"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "parameter": "面积",
+        "unit": "m²",
+        "stated_in_table": true
+      },
+      {
+        "parameter": "高度",
+        "unit": "m",
+        "stated_in_table": true
+      },
+      {
+        "parameter": "开间×进深",
+        "unit": null,
+        "stated_in_table": false,
+        "note": "表中 2500×3000 未标注单位"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "本页表格为完整单表，未见续表标签。"
+    },
+    "design_knowledge": [
+      "核素废物暂存间净尺寸控制指标：开间×进深 2500×3000，面积 8 m²，净高不小于 2.6 m。",
+      "装修要求：墙、地面材料应便于清扫、擦洗，且不污染环境，以适应放射性废物暂存的去污与清洁需求。",
+      "门窗要求：可设置门禁，属可选安全措施而非强制要求。",
+      "安全私密要求：房间应满足放射防护要求（屏蔽防护为强制性表述“应”）。",
+      "表格采用“建筑要求／规格”统一房间指标卡格式，左列“净尺寸”合并两行分别给出平面尺寸与面积、高度。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”与“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.254
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行“规格”列内容为“开间×进深:2500×3000”，未标注单位。",
+        "region": [
+          0.212,
+          0.254,
+          0.816,
+          0.272
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行“规格”列内容为“面积:8 m²，高度:不小于2.6 m”，其中面积单位为 m²、高度单位为 m，高度带“不小于”限定。",
+        "region": [
+          0.212,
+          0.272,
+          0.816,
+          0.289
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "左列“净尺寸”单元格纵向跨越上述两个规格子行，为合并单元格。",
+        "region": [
+          0.212,
+          0.254,
+          0.29,
+          0.289
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行内容为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "region": [
+          0.212,
+          0.289,
+          0.816,
+          0.304
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行内容为“可设置门禁”。",
+        "region": [
+          0.212,
+          0.304,
+          0.816,
+          0.319
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行内容为“房间应满足放射防护要求”。",
+        "region": [
+          0.212,
+          0.319,
+          0.816,
+          0.336
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "表格共 1 行表头 + 4 类建筑要求（净尺寸、装修、门窗、安全私密），无表注行、无表格编号与表题文字。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.336
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明指出：核素废物暂存间是暂存医用放射性核素废物的场所。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "房间需具备防护条件，内设专用容器用于盛放废弃药品器皿、接触唾液的餐盒、接触体液的被服，需要分批存放至衰变周期。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施，并建立相应的管理制度。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施，并佩戴个人剂量计。",
+        "evidence_ids": [
+          "0215-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该表为第 94 项功能房间“核素废物暂存间”的建筑要求指标表，表题未在图面出现，房间归属依据同单元正文标题与 unit_id 判定。",
+        "evidence_ids": [
+          "0216-0004",
+          "0215-0003"
+        ]
+      },
+      {
+        "statement": "“开间×进深:2500×3000”未标单位，按建筑净尺寸惯例推断为毫米（mm），即约 2.5 m×3.0 m。",
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "表内“可设置门禁”与正文“应具有预防废物丢失、被盗……的安全措施”相呼应，门禁属实现防盗管理目标的可选技术手段，而非唯一强制做法。",
+        "evidence_ids": [
+          "0216-0004",
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "表内“墙地面材料应便于清扫、擦洗，不污染环境”与正文专用容器盛放废弃药品器皿、被服等要求共同指向可去污、防渗漏污染的表面构造做法。",
+        "evidence_ids": [
+          "0216-0004",
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "“房间应满足放射防护要求”的具体屏蔽厚度、材料及分区未在表中量化，需结合核素种类、活度与衰变周期另行计算确定。",
+        "evidence_ids": [
+          "0216-0004",
+          "0215-0005"
+        ]
+      },
+      {
+        "statement": "8 m² 可理解为按 2.5 m×3.0 m 平面取整后的面积控制值，属房间最小面积指标而非精确计算面积。",
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表内数值存在算术不一致：开间×进深 2500×3000 按毫米计为 7.5 m²，而表面积记为 8 m²，原文未说明取整或计入其他空间，按原值保留不作修改。",
+        "region": [
+          0.212,
+          0.254,
+          0.816,
+          0.289
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“2500×3000”的尺寸单位在表中缺失，毫米为推断而非原始标注。",
+        "region": [
+          0.29,
+          0.254,
+          0.816,
+          0.272
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "“高度:不小于2.6 m”未明确为结构净高或吊顶下净高，表内无进一步限定。",
+        "region": [
+          0.29,
+          0.272,
+          0.816,
+          0.289
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "表格无表题与表号，无法确认原书是否为其编号（如“表94”），table_title 与 table_number 置空。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.336
+        ],
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      },
+      {
+        "statement": "本页仅含建筑要求表，未见装备清单、家具设备与平面详图内容，相关房间装备信息无法从本次证据确认。",
+        "evidence_ids": [
+          "0216-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间“核素废物暂存间”（第94项，见第216页）的建筑要求指标表，采用“建筑要求／规格”两列格式，无表题、表号与表注，非续表。净尺寸行为合并单元格，分两子行给出：开间×进深 2500×3000（单位未标注，推断为毫米），面积 8 m²，高度不小于 2.6 m；装修要求墙地面材料应便于清扫、擦洗，不污染环境；门窗为“可设置门禁”（可选项）；安全私密要求房间应满足放射防护要求。关联正文（第215页说明）指出该房间用于暂存医用放射性核素废物，需具备防护条件，内设专用容器盛放废弃药品器皿、接触唾液的餐盒与接触体液的被服，需分批存放至衰变周期；房间设置应具有预防废物丢失、被盗、容器破损和灾害事故的安全措施并建立管理制度；接触放射性废物的工作人员必须使用个人防护用具或采取屏蔽防护措施并佩戴个人剂量计。推断部分：尺寸单位为毫米、门禁为落实防盗管理目标的可选手段、8 m² 为按 2.5 m×3.0 m 取整的最小面积控制值、放射屏蔽厚度需另行计算。存在的不确定项：2500×3000 按毫米计得 7.5 m² 与表记 8 m² 不一致（按原值保留）、高度未区分结构净高或吊顶净高、表题表号缺失、本页未提供装备清单与平面详图。"
+  }
+}

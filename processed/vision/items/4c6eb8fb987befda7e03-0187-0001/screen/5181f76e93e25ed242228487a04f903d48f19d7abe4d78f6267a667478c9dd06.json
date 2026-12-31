@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "5181f76e93e25ed242228487a04f903d48f19d7abe4d78f6267a667478c9dd06",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0187-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e080549bf7d839306fe0de92",
+      "title": "典型急诊室",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0187-0001",
+      "page": 187,
+      "bbox": [
+        0.128,
+        0.114,
+        0.92,
+        0.817
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0187-0001.png",
+        "dpi": 216,
+        "width": 1415,
+        "height": 1777,
+        "sha256": "95bdc954797a00fd7508a821ec0209c49848b3363e4677fe572858c89dbfe13d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0187.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "33d5e7d3d741dcecb0c004142091e78c4c8191b0e8305557e99b1eb9d0f767e3"
+      },
+      "captions": [
+        "立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "仅为皇家儿童医院立面网格图，无房间划分、尺寸或功能信息，属普通外观表达。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S01",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

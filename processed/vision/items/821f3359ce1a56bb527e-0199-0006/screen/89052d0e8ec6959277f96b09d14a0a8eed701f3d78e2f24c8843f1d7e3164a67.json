@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "89052d0e8ec6959277f96b09d14a0a8eed701f3d78e2f24c8843f1d7e3164a67",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "821f3359ce1a56bb527e-0199-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "title": "医生休息室（沙发）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0199-0006",
+      "page": 199,
+      "bbox": [
+        0.156,
+        0.315,
+        0.799,
+        0.793
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0199-0006.png",
+        "dpi": 216,
+        "width": 1144,
+        "height": 1184,
+        "sha256": "00c795a7fbee9c39a3a8b9edef2c8370cc30d2ca94af2668016a24d44bdf47da"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0199.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "b4faf4e9c1d1e80ae5f78730b0cca649fe62a5c3c29286ba36f540c98637f410"
+      },
+      "captions": [
+        "医生休息室（沙发）平面布局图"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0199-0005",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.205,
+        0.23,
+        0.785,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:手术室的医生休息室，专供医生在每台手术间隙休息。可设在手术区，需严格控制污染，房间需经过消毒，医生只需脱掉最外层的外科消毒衣即可。房间内设置咖啡机、饮水机，以及各种饮料、点心、汉堡等，可以为医生补充能量，并设有质地柔软舒适的沙发，可以让医生稍作休息和调整。"
+    },
+    {
+      "id": "0199-0003",
+      "page": 199,
+      "unit_id": "dd09149a0524d3f7e518964b",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "86. 医生休息室（沙发）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "医生休息室平面布局图，含2700×4100净尺寸、11㎡面积、800门洞及水槽、边台、沙发、冰箱定位与距地900/300插座标高，属功能房间详图核心证据，需高清提取标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0aa80650bac047af9c743f63b1027548",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

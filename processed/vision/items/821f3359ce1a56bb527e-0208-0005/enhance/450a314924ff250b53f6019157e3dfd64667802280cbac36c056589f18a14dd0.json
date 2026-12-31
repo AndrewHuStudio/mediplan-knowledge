@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "signature": "450a314924ff250b53f6019157e3dfd64667802280cbac36c056589f18a14dd0",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:25:09+00:00",
+  "id": "821f3359ce1a56bb527e-0208-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "title": "亲子卫生间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0208-0005",
+      "page": 208,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0208-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "bc7e735c81238f0effd867518fb79b0d9275f2f6bed60f4f2a6562fe685b763e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0208.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "1a7c4b2e54c4c4afd1a1ba14c20c1a02fee76b72d90e75ce6ee84d47708f282b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0207-0005",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:亲子卫生间是供儿童及家长共同使用的卫生间，内设成人和儿童用洁具，供家长协助儿童如厕。可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作，为儿童及家长提供方便。此房型主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助。"
+    },
+    {
+      "id": "0207-0003",
+      "page": 207,
+      "unit_id": "d798571a5fc4f48b88cb3dae",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "90. 亲子卫生间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "4afb130a5da0081fe9bc3dde1d02e8e6468038d1c282d100766ca259dd807318",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/eb799a9ce2fb4dfcb615fb739dccd850",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "亲子卫生间装备清单",
+    "table_number": null,
+    "table_purpose": "列出亲子卫生间房型内应配置的家具与设备名称、数量、规格及备注，作为该功能房间装备配置与选型依据",
+    "applicability": {
+      "scope": "医疗建筑功能房间详图中的“亲子卫生间”房型（房间编号90，见正文标题）",
+      "conditions": [
+        "供儿童及家长共同使用，内设成人和儿童用洁具",
+        "主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助",
+        "可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作"
+      ],
+      "evidence_ids": [
+        "0207-0005",
+        "0207-0003",
+        "0208-0005"
+      ]
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "index": 1,
+          "title": "装备清单",
+          "span_columns": 2,
+          "sub_columns": [
+            {
+              "index": "1a",
+              "title": null,
+              "meaning": "类别（家具／设备），纵向合并单元格"
+            },
+            {
+              "index": "1b",
+              "title": null,
+              "meaning": "装备名称"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "数量",
+          "span_columns": 1
+        },
+        {
+          "index": 3,
+          "title": "规格",
+          "span_columns": 1
+        },
+        {
+          "index": 4,
+          "title": "备注",
+          "span_columns": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "description": "表头“装备清单”横向跨越类别列与装备名称列",
+          "region": [
+            0.212,
+            0.362,
+            0.44,
+            0.42
+          ]
+        },
+        {
+          "description": "“家具”纵向合并，覆盖洗手台、洗手盆、儿童坐便器、蹲便器、婴儿护理台及其后5个空行",
+          "region": [
+            0.212,
+            0.42,
+            0.31,
+            0.79
+          ]
+        },
+        {
+          "description": "“设备”纵向合并，覆盖烘手器及其后2个空行",
+          "region": [
+            0.212,
+            0.79,
+            0.31,
+            0.995
+          ]
+        }
+      ],
+      "evidence_ids": [
+        "0208-0005"
+      ]
+    },
+    "rows": [
+      {
+        "row": 1,
+        "category": "家具",
+        "item": "洗手台",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 2,
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 3,
+        "category": "家具",
+        "item": "儿童坐便器",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 4,
+        "category": "家具",
+        "item": "蹲便器",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 5,
+        "category": "家具",
+        "item": "婴儿护理台",
+        "quantity": "2",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 6,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 7,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 8,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 9,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 10,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 11,
+        "category": "设备",
+        "item": "烘手器",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号",
+        "state": "filled",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 12,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "row": 13,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "state": "empty_row",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      }
+    ],
+    "units": {
+      "quantity": "件／台（表中仅列数字，未标注计量单位）",
+      "spec": "未给出（原表以“—”表示）",
+      "dimension": "未给出具体尺寸，备注为“尺寸根据产品型号”"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "notes": null
+    },
+    "design_knowledge": [
+      "亲子卫生间家具配置为：洗手台1、洗手盆2、儿童坐便器1、蹲便器1、婴儿护理台2。",
+      "亲子卫生间设备配置为：烘手器1。",
+      "全部装备的“规格”栏均为“—”，备注统一为“尺寸根据产品型号”，即尺寸由所选产品型号确定，表格不给定固定规格。",
+      "洁具同时包含儿童坐便器与蹲便器，体现成人与儿童洁具并设的房型特征。",
+      "装备清单按“家具”“设备”两类分区，并预留空行以便按工程需要增补。"
+    ],
+    "inferences": [
+      {
+        "statement": "洗手台1处配洗手盆2个，推断为成人与儿童各用一盆（高低或大小分设），与正文“内设成人和儿童用洁具”相符；表中未直接说明两盆的使用对象。",
+        "evidence_ids": [
+          "0208-0005",
+          "0207-0005"
+        ],
+        "type": "inference"
+      },
+      {
+        "statement": "婴儿护理台数量为2，推断该房型按较大量婴儿护理需求或双位护理考虑；正文仅表述“可设婴儿护理台或婴儿椅”，未规定数量，故数量2属本房型详图的具体配置而非通用要求。",
+        "evidence_ids": [
+          "0208-0005",
+          "0207-0005"
+        ],
+        "type": "inference"
+      },
+      {
+        "statement": "表中“家具”类下的洁具（儿童坐便器、蹲便器、洗手盆）被归入家具而非设备，推断该图册将固定洁具与家具统一列于“家具”栏，仅机电类末端（烘手器）列入“设备”栏。",
+        "evidence_ids": [
+          "0208-0005"
+        ],
+        "type": "inference"
+      },
+      {
+        "statement": "空行推断为清单模板预留行，供具体工程补充装备，非遗漏数据。",
+        "evidence_ids": [
+          "0208-0005"
+        ],
+        "type": "inference"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图像区域内未见表格编号与表题文字，表名依据房间标题“90. 亲子卫生间”与表头“装备清单”组合而成，非原文表题。",
+        "cell": "表题／表号",
+        "evidence_ids": [
+          "0208-0005",
+          "0207-0003"
+        ]
+      },
+      {
+        "statement": "“家具”类下5个空行、“设备”类下2个空行内容全空，无法确认是否原有内容被省略或为预留行。",
+        "cell": "第6—10行、第12—13行全部单元格",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "数量列未标注计量单位（件／台／个），单位由常规理解补足，原表未给出。",
+        "cell": "数量列",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "表内未给出房间面积、净尺寸及洁具间距等建筑要求，无法从本表确认。",
+        "cell": "全表",
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头自左至右为“装备清单”“数量”“规格”“备注”，其中“装备清单”横跨类别列与名称列两列。",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "类别列纵向合并为“家具”与“设备”两组。",
+        "region": [
+          0.212,
+          0.42,
+          0.31,
+          0.995
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手台，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.42,
+          0.816,
+          0.46
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量2，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.46,
+          0.816,
+          0.5
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "家具行：儿童坐便器，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.5,
+          0.816,
+          0.545
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "家具行：蹲便器，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.545,
+          0.816,
+          0.585
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "家具行：婴儿护理台，数量2，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.585,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "设备行：烘手器，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "region": [
+          0.31,
+          0.79,
+          0.816,
+          0.86
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "“婴儿护理台”行之后有5个空白行仍属“家具”合并范围；“烘手器”行之后有2个空白行属“设备”合并范围。",
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.995
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      },
+      {
+        "statement": "所有已填写行的“规格”列均为破折号“—”，未给出数值或单位。",
+        "region": [
+          0.44,
+          0.42,
+          0.6,
+          0.86
+        ],
+        "evidence_ids": [
+          "0208-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明:亲子卫生间是供儿童及家长共同使用的卫生间，内设成人和儿童用洁具，供家长协助儿童如厕。",
+        "evidence_ids": [
+          "0207-0005"
+        ]
+      },
+      {
+        "statement": "可设婴儿护理台或婴儿椅，用于安置婴儿或护理操作，为儿童及家长提供方便。",
+        "evidence_ids": [
+          "0207-0005"
+        ]
+      },
+      {
+        "statement": "此房型主要服务于低龄儿童，对性别保护、隐私保护要求低，便于异性家长辅助。",
+        "evidence_ids": [
+          "0207-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间详图中“90. 亲子卫生间”的装备清单（表题、表号未在图面出现，名称据房间标题与表头组合）。表头为装备清单（含类别列与名称列）、数量、规格、备注，类别纵向合并为“家具”和“设备”。家具类列出洗手台1、洗手盆2、儿童坐便器1、蹲便器1、婴儿护理台2；设备类列出烘手器1。所有条目规格栏均为“—”，备注统一为“尺寸根据产品型号”，即不给定固定尺寸，由选型确定；数量列未标单位。家具组后留5个空行、设备组后留2个空行（推断为模板预留行）。正文说明该房型供儿童与家长共同使用，内设成人和儿童洁具，可设婴儿护理台或婴儿椅，主要服务低龄儿童，对性别与隐私保护要求低，便于异性家长辅助。推断：洗手台1配洗手盆2应为成人与儿童分设；婴儿护理台2为本详图具体配置，非正文通用要求；固定洁具被归入“家具”栏，仅烘手器归入“设备”栏。表内不含面积、净尺寸与洁具间距等建筑要求。"
+  }
+}

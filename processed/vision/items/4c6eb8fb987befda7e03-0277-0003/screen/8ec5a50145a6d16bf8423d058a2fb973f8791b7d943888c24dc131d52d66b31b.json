@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "8ec5a50145a6d16bf8423d058a2fb973f8791b7d943888c24dc131d52d66b31b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0277-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "title": "图片来源",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0277-0003",
+      "page": 277,
+      "bbox": [
+        0.068,
+        0.699,
+        0.359,
+        0.768
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0277-0003.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 175,
+        "sha256": "424b1cd15e2fb6c61e2125f720399317d105f4eedc8b10cfdb93ce967b992a71"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0277.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "368032ed5f7efbab03b13c87f3e7e2df470bccf2797a9b9d213fea411304045b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0277-0004",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.067,
+        0.784,
+        0.367,
+        0.796
+      ],
+      "origin": "source_transcription",
+      "text": "经销单位:各地新华书店/建筑书店（扫描上方二维码）"
+    },
+    {
+      "id": "0277-0005",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.067,
+        0.797,
+        0.404,
+        0.808
+      ],
+      "origin": "source_transcription",
+      "text": "网络销售:中国建筑工业出版社官网 http://www.cabp.com.cn"
+    },
+    {
+      "id": "0277-0006",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.128,
+        0.809,
+        0.37,
+        0.818
+      ],
+      "origin": "source_transcription",
+      "text": "中国建筑出版在线 http://www.cabplink.com"
+    },
+    {
+      "id": "0277-0007",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.128,
+        0.819,
+        0.314,
+        0.829
+      ],
+      "origin": "source_transcription",
+      "text": "中国建筑工业出版社旗舰店（天猫）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "二维码与防伪标，属出版销售信息，无建筑设计参考价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

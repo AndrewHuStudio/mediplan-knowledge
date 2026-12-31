@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.693568+00:00",
+    "elapsed_s": 29.287,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-27d0296d-1cfa-9d68-8d4c-8f8594f4f687",
+    "usage": {
+      "prompt_tokens": 10000,
+      "total_tokens": 11378,
+      "completion_tokens": 1378,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 3033,
+        "text_tokens": 6967
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 300
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463968758553796e93ae3IVDL2FFy",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9c9dcfa293e040f09d6178981c3bd192",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-27d0296d-1cfa-9d68-8d4c-8f8594f4f687\",\"object\":\"chat.completion\",\"created\":1796557608,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We need to judge each of 18 items. Pattern: header tables (空间类别/空间及行为/房间编码) are simple header info cards — low incremental value but contain room code. These are small header tables with merged cells but trivial content, fully legible in image. Grade B or C? They contain room code and classification — minimal design info. Policy: 相同房间信息卡若已有完整文字可跳过. These header tables are essentially identification; grade B skip? Let's think: they carry room code R1010132 and category — modest. I'd assign B with skip since content fully readable and duplicated in text. Actually C requires clear low-value basis; header card is basically publication/identification info, little design substance. But room code is a key identifier... I'll grade B, action skip, reason: 表头信息卡内容简单完整可读，房间编码与名称已在正文，无新增设计指标。\\n\\nDrawings S02, S08, S14: A, enhance (dimensioned plans with equipment layout).\\n\\nS04, S10, S16 建筑要求 tables: A (key dimensions/constraints), merged cells, enhance.\\n\\nS05, S11, S17 装备清单: A, enhance (merged categories, complex).\\n\\nS06, S12, S18 机电要求: A, enhance.\\n\\nAll good.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别、空间及行为、房间编码R1010132），字形清晰且名称已见正文，无尺寸或工艺等实质设计指标。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"急诊诊室（含值班床）带尺寸平面详图，标注2900×5000、15㎡、诊床靠入口、1500回转及各家具设备点位与安装高度，需高清提取。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头信息卡，仅房间类别与编码，内容简单可读且与正文重复，无新增设计约束。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出开间×进深2900×5000、面积15㎡、净高≥2.6m及装修、隔帘隐私等关键约束，含合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备装备清单含数量与规格（诊桌700×1400、值班床2050×900×1900、洗手盆500×450×800等），左侧家具/设备合并表头，需高清提取。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表载照度300lx、色温3300~5300K、显色≥80、插座8个、温湿度及机械排风等指标，多级合并表头需复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"中医传承诊室表头信息卡，仅分类与编码R1010133，文字清晰且无尺寸设备信息。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"中医传承诊室6000×4500、27㎡平面详图，示带教观摩、诊问、检查、交流分区与学生位、推车位的拓扑与尺寸，价值高。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，内容与正文房间名称编码重复，无实质设计数据。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含6000×4500、27㎡、净高≥2.6m及非透视窗、U形门把手、自然采光通风与隔帘隐私等设计约束，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单列出中医特色家具（中式屏风、交流桌椅1套、医生圆凳3）及尺寸规格，体现带教诊室配置，合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表给出网络接口3、插座10、照度色温显色指标、温湿度18~26℃与优先自然通风策略，复杂合并表头需复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"肛肠科诊室表头信息卡，仅类别与编码R1010134，清晰可读且无设计指标。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"肛肠科诊室3500×6500平面详图，检查区与诊查区各11㎡、双门900、检查床/治疗车/器械柜布置及距地300点位，需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头卡，内容简单且与正文重复，无新增设计信息。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3500×6500、22㎡、净高≥2.6m及易清洁装修、吸声顶棚、隔帘隐私等约束，合并单元格需高清复核。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单含检查诊床1850×700、器械柜与储物柜900×450×1850、L形帘轨、边台水池、治疗车等专科配置，需高清提取。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含插座7、照度300lx、色温显色指标、给排水与温湿度18~26℃、优先自然通风（关联除异味需求），复杂表头需复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":10000,\"total_tokens\":11378,\"completion_tokens\":1378,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":3033,\"text_tokens\":6967},\"completion_tokens_details\":{\"reasoning_tokens\":300}}}",
+  "prompt_hash": "60beba3435c9fb3ee431e7eb848afa6d829f229e2b34d58d31a484cb7cd3df25",
+  "request_model": "qwen4-max"
+}

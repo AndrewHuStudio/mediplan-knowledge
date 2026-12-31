@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f55c995ea7ff4fc7661cac3ede3b4fbc2d144a03664a434e06957a15f3d70368",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0099-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "3dbe9111b7bb1e45f5b0b6c2",
+      "title": "通用手术室布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0099-0003",
+      "page": 99,
+      "bbox": [
+        0.36,
+        0.179,
+        0.703,
+        0.487
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0099-0003.png",
+        "dpi": 216,
+        "width": 614,
+        "height": 778,
+        "sha256": "3429556cfaf5211d3e96f22f0c7e8cf74b4960e2023f3c32371e33026d2cce8a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0099.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "19294d2cb1d138cf38ecbdcbfc0478204dde98788c8355fd7f621cbc2dd05382"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0099-0002",
+      "page": 99,
+      "unit_id": "3dbe9111b7bb1e45f5b0b6c2",
+      "bbox": [
+        0.053,
+        0.194,
+        0.348,
+        0.282
+      ],
+      "origin": "source_transcription",
+      "text": "手术台的位置靠近患者入口，平行于进入手术室的病床方向，以便在麻醉师离开房间（麻醉后）再次进入时最大限度地减少空气扰动的影响（结束麻醉管理）。麻醉师停留在患者头部前方，设备位于助手侧（通常是右侧）。手术团队的位置取决于操作台，通常朝向手术台的中间。"
+    },
+    {
+      "id": "0099-0004",
+      "page": 99,
+      "unit_id": "fdd0350c0bd01f9c767b69a1",
+      "bbox": [
+        0.718,
+        0.18,
+        0.756,
+        0.19
+      ],
+      "origin": "source_transcription",
+      "text": "手术室"
+    },
+    {
+      "id": "0099-0008",
+      "page": 99,
+      "unit_id": "843b10a6b3ccb5d555b64c2e",
+      "bbox": [
+        0.72,
+        0.551,
+        0.756,
+        0.562
+      ],
+      "origin": "source_transcription",
+      "text": "手术室"
+    },
+    {
+      "id": "0099-0001",
+      "page": 99,
+      "unit_id": "3dbe9111b7bb1e45f5b0b6c2",
+      "bbox": [
+        0.054,
+        0.18,
+        0.153,
+        0.192
+      ],
+      "origin": "source_transcription",
+      "text": "通用手术室布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "手术室平面详图，含7m×7.5m等尺寸、风压系统范围、手术台与编号设备布置，属核心房间详图，需高清提取尺寸与编号注释。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/12929168f253403297f0c05f7b06f548",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

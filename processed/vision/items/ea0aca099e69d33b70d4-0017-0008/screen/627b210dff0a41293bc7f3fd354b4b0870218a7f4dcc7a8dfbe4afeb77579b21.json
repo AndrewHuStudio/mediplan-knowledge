@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "627b210dff0a41293bc7f3fd354b4b0870218a7f4dcc7a8dfbe4afeb77579b21",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "ea0aca099e69d33b70d4-0017-0008",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0008",
+      "page": 17,
+      "bbox": [
+        0.687,
+        0.327,
+        0.776,
+        0.398
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0017-0008.png",
+        "dpi": 144,
+        "width": 107,
+        "height": 121,
+        "sha256": "f49814fcdae3ca31a4384fd2c9a06a420950c2f87613fe1a132fdec0ddae520d"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0017.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "adb50eb9a7e4cf326e2874fffa30437e31013b038c66ad674de5b54d589f0b4a"
+      },
+      "captions": [
+        "图 A.1"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0007",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.387,
+        0.672,
+        0.428
+      ],
+      "origin": "source_transcription",
+      "text": "A.1.2 将双手指尖放在鼻夹上，从中间位置开始，用手指向内按压，并逐步向两侧移动，根据鼻梁形状塑造鼻夹。"
+    },
+    {
+      "id": "0017-0006",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.256,
+        0.852,
+        0.309
+      ],
+      "origin": "source_transcription",
+      "text": "A.1.1 检查口罩，区分上下内外，有鼻夹的一侧朝上，鼻夹明显的一侧朝外，将口罩罩住鼻、口及下巴，系带式口罩下方带系于颈后,上方带系于头顶中部，如图 A.1；挂耳式口罩将两侧系带直接挂于耳后。"
+    },
+    {
+      "id": "0017-0011",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.145,
+        0.507,
+        0.599,
+        0.523
+      ],
+      "origin": "source_transcription",
+      "text": "A.2.1 一手托住防护口罩，有鼻夹的一面向外，如图 A.2。"
+    },
+    {
+      "id": "0017-0015",
+      "page": 17,
+      "unit_id": "ff3f99be3c1d9cf17a6632e1",
+      "bbox": [
+        0.725,
+        0.644,
+        0.784,
+        0.659
+      ],
+      "origin": "source_transcription",
+      "text": "图 A.2"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "系带式口罩佩戴示意线描图，属个人防护操作步骤，不含空间、尺寸或设备布置等建筑设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

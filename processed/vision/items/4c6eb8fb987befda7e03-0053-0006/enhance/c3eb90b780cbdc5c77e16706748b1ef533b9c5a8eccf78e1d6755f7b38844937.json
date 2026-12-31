@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "signature": "c3eb90b780cbdc5c77e16706748b1ef533b9c5a8eccf78e1d6755f7b38844937",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:31:00+00:00",
+  "id": "4c6eb8fb987befda7e03-0053-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "fa07360358597b73ee4b1214",
+      "title": "高层医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0053-0006",
+      "page": 53,
+      "bbox": [
+        0.524,
+        0.426,
+        0.967,
+        0.651
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0053-0006.png",
+        "dpi": 216,
+        "width": 792,
+        "height": 570,
+        "sha256": "077557777caeee6ca8d83582bd8e56cbcbe82ed7b475d965aed108a5e70ef6e8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0053.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e71fe87b4ccfeada14a0dd0174c7707f668750c74eeb27c90582357bace913b0"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0053-0008",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.83,
+        0.662,
+        0.972,
+        0.808
+      ],
+      "origin": "source_transcription",
+      "text": "瑞典斯德哥尔摩的南方医院，赫赫马尔·塞斯特斯壮和古斯塔夫·比尔奇-林德格伦设计，1944年。建筑师的主要设计原则是配置“医技部”。门诊部和病房之间有明显区别，他们通常因引入了护理单元而备受赞誉"
+    },
+    {
+      "id": "0053-0002",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.06,
+        0.425,
+        0.356,
+        0.484
+      ],
+      "origin": "source_transcription",
+      "text": "法国巴黎克里希市博乔恩医院，让·沃尔特（Jean Walter），乌尔班·卡桑（Urbain Cassan）设计，1932—1935年。这所医院是美国高层紧凑型医院的欧洲版本，使得沃尔特成为医疗健康体系的专家"
+    },
+    {
+      "id": "0053-0005",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.266,
+        0.844,
+        0.513,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "美国加利福尼亚州旧金山的迈蒙尼德斯医院，埃里希·门德尔松设计，1946—1950年。这家医院将加利福尼亚州开放的充满阳光的建筑与欧洲现代主义的抽象建筑特征相互结合"
+    },
+    {
+      "id": "0053-0004",
+      "page": 53,
+      "unit_id": "fa07360358597b73ee4b1214",
+      "bbox": [
+        0.064,
+        0.776,
+        0.358,
+        0.819
+      ],
+      "origin": "source_transcription",
+      "text": "瑞士巴塞尔的公民医院，赫尔曼·鲍尔设计，1937—1946年。这是最早综合现代主义的H型医院实例之一"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "screen_signature": "bb0aa8d2c32b8a0866aa8012024616d0d1d584fe21e8881ace054d06af79d985",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/48db3f3c2f5746a8a44f63fda69f1adc",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "建筑实体模型照片（历史医院总体布局模型，非平面图）",
+    "title": "瑞典斯德哥尔摩南方医院（Södersjukhuset）总体布局模型照片，1944年",
+    "spatial_functions": [
+      {
+        "name": "病房楼（sängbyggnad）",
+        "function": "住院病区，模型后部的高层长板楼",
+        "source": "图面瑞典文标注 + 关联正文",
+        "evidence_ids": [
+          "0053-0006",
+          "0053-0008"
+        ]
+      },
+      {
+        "name": "医技/治疗楼（Behandlingsbyggnad）",
+        "function": "医技诊疗功能集中设置的低层长条体量，位于病房楼前方并与之平行",
+        "source": "图面标注",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "X线（放射）科及相关科室（Röntgen avd. och …avd.）",
+        "function": "标注指向治疗楼一段，具体后半词不可辨认",
+        "source": "图面标注（部分不可辨）",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "入院/收治部（intagningsavd.）",
+        "function": "标注箭头指向病房楼与治疗楼之间的连接体处",
+        "source": "图面标注（部分不可辨）",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "精神病人与传染病病区（Avd. för psykiskt sjuka och infektions avd.）",
+        "function": "位于总体右侧、与主楼群分开的独立体量",
+        "source": "图面标注",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "职工宿舍（Personalbostäder）",
+        "function": "场地最左端独立小体量",
+        "source": "图面标注",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "护士（楼/宿舍）（Sjuksköterske…）",
+        "function": "右侧独立建筑，标注被截断",
+        "source": "图面标注（不完整）",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "蒸汽动力中心（Ångcentral）",
+        "function": "位于模型右下角场地边缘的独立动力设施",
+        "source": "图面标注",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "name": "厨房类辅助功能（Kök …）",
+        "function": "左上部标注，后半词不可辨认",
+        "source": "图面标注（部分不可辨）",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "dimensions": null,
+    "equipment_and_furniture": [],
+    "spatial_layout": "模型呈现分栋式总体：后部为一栋（或多栋相连的）高层长板病房楼，前部为一栋较低矮的长条治疗楼（医技部），两者大致平行布置，中间由若干垂直于长轴的短翼/连接体相连，形成H型或梳型的平面骨架。治疗楼前方另有一条更低的长条裙房沿场地边缘展开。场地为起伏的岩石地形并临水，辅助与后勤建筑（职工宿舍、护士楼、动力中心）以及精神病与传染病病区分散布置在主楼群外围。照片前景为一位正在用手势讲解模型的人物。",
+    "spatial_relationships": [
+      {
+        "from": "病房楼（sängbyggnad）",
+        "to": "治疗楼（Behandlingsbyggnad）",
+        "relation": "平行前后并置，通过垂直短翼连接",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "from": "精神病与传染病病区",
+        "to": "主医疗楼群",
+        "relation": "分栋脱离，位于总体右侧外围",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "from": "蒸汽动力中心（Ångcentral）",
+        "to": "主医疗楼群",
+        "relation": "独立设置于场地右下角边缘，与医疗主体分离",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "from": "职工宿舍（Personalbostäder）",
+        "to": "主医疗楼群",
+        "relation": "位于场地最左端，独立于医疗区",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "circulation": [
+      {
+        "type": "院区总体可达关系（推断）",
+        "description": "病房楼与治疗楼之间的垂直连接体承担两大功能区之间的水平联系；入院部标注指向连接体附近，提示入院流线由连接部位进入并分流至病房或医技。模型未绘制流线箭头，属基于体量与标注位置的推断。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "type": "洁污/感染分区（推断）",
+        "description": "传染病与精神病病区独立成栋并置于外围，动力中心亦独立布置，体现感染隔离与后勤动力外置的分区分栋策略；未见专用污物通道标注。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "design_knowledge": [
+      {
+        "statement": "该案例的核心设计原则是集中配置“医技部”，门诊部与病房之间有明显区别，并因引入护理单元而受到赞誉（正文表述，属案例经验而非强制规范要求）。",
+        "source": "associated_text 0053-0008",
+        "evidence_ids": [
+          "0053-0008"
+        ]
+      },
+      {
+        "statement": "模型显示“高层病房板楼 + 低层医技长条楼 + 垂直连接翼”的分栋集中式组织方式，可作为20世纪中期大型综合医院总体功能分区的参考原型。",
+        "source": "图面判读",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "感染性/精神病区、职工生活区与动力设施均从医疗主体中剥离并布置于院区边缘，反映按使用性质与卫生隔离要求分栋的总体布局思路。",
+        "source": "图面判读",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "长板楼顺应岩石地形与岸线走向布置，长轴方向有利于病房单元重复排列与采光朝向组织（朝向为推断，图中无指北针）。",
+        "source": "图面判读＋推断",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "visible_text": [
+      "sängbyggnad",
+      "Behandlingsbyggnad",
+      "Röntgen avd. och …avd.",
+      "…och intagningsavd.",
+      "Avd. för psykiskt sjuka och infektions avd.",
+      "Personalbostäder",
+      "Sjuksköterske…",
+      "Ångcentral",
+      "Kök …",
+      "Vaktmästar…（右下角标注，字迹不清）"
+    ],
+    "image_facts": [
+      {
+        "statement": "照片为实体建筑模型，模型后部为高层长板体量，其上方标注瑞典文“sängbyggnad”（病房楼）。",
+        "region": "图中上部中央",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "模型前部较低长条体量下方标注“Behandlingsbyggnad”（治疗/医技楼），并有长横线指示该体量范围。",
+        "region": "图中下部偏左至中部",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "中部标注“Röntgen avd. och …avd.”指向治疗楼靠右一段；其后半词字迹模糊无法确认。",
+        "region": "图中下部中央",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "图右侧标注“Avd. för psykiskt sjuka och infektions avd.”（精神病人与传染病病区），对应右侧独立体量。",
+        "region": "图右中部",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "图最左侧独立小楼标注“Personalbostäder”（职工宿舍）。",
+        "region": "图左侧边缘",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "图右下角标注“Ångcentral”（蒸汽动力中心），对应场地边缘的独立建筑及烟囱状构件。",
+        "region": "图右下角",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "病房楼与治疗楼之间可见多处垂直于长轴的短连接体量，其中一处附近有含“intagningsavd.”（入院部）的标注及斜向指示线。",
+        "region": "图中部",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "模型底座为起伏岩石地形，前缘有水面/岸线表现，未见比例尺、指北针或任何尺寸数字标注。",
+        "region": "图下部整体",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文记载：瑞典斯德哥尔摩的南方医院，由赫赫马尔·塞斯特斯壮和古斯塔夫·比尔奇-林德格伦设计，1944年。",
+        "evidence_ids": [
+          "0053-0008"
+        ]
+      },
+      {
+        "statement": "正文表述建筑师的主要设计原则是配置“医技部”，门诊部和病房之间有明显区别，他们通常因引入了护理单元而备受赞誉。",
+        "evidence_ids": [
+          "0053-0008"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该照片所示模型即正文所述斯德哥尔摩南方医院方案，图面瑞典文标注与正文的“医技部集中配置”原则相互印证（治疗楼独立成栋且与病房楼平行连接）。",
+        "evidence_ids": [
+          "0053-0006",
+          "0053-0008"
+        ]
+      },
+      {
+        "statement": "病房楼与治疗楼之间的垂直连接体推断为主要医疗联系通道，入院部可能设于连接体附近以实现门诊/入院与住院、医技的分流；模型未绘流线箭头。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "长板病房楼推断由重复的标准护理单元沿长轴排列组成，与正文“引入护理单元”的评价一致，但模型未显示单元内部划分。",
+        "evidence_ids": [
+          "0053-0006",
+          "0053-0008"
+        ]
+      },
+      {
+        "statement": "传染病与精神病区独立分栋推断出于隔离与分区管理考虑；动力中心外置推断出于卫生、噪声与安全间距考虑。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“Röntgen avd. och …avd.”后半词（疑为手术部或生产/供应类科室）字迹模糊，无法确认。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "中部含“intagningsavd.”的标注前半部分被遮挡，无法完整辨读，其指向的具体连接体位置存在歧义。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "右侧“Sjuksköterske…”标注被画面边缘截断，无法确认是护士宿舍还是护士学校。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "左上部“Kök …”及右下部“Vaktmästar…”类标注字迹不清，功能归属无法确认。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "模型无比例尺与尺寸标注，无法获取任何面积、层高、床位数或间距数值；亦无指北针，朝向不可确认。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      },
+      {
+        "statement": "模型未表达房间级平面、设备家具及洁污通道，相关信息缺失。",
+        "evidence_ids": [
+          "0053-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本件为历史医院建筑实体模型照片（非平面图），对应正文所述瑞典斯德哥尔摩南方医院（Södersjukhuset，1944年，塞斯特斯壮与比尔奇-林德格伦设计）。模型以瑞典文标注分栋功能：后部高层长板为病房楼（sängbyggnad），前部低层长条为治疗/医技楼（Behandlingsbyggnad），二者平行布置并由多处垂直短翼连接，形成H型/梳型总体骨架；另有放射科（Röntgen avd.）、入院部（intagningsavd.）、精神病与传染病病区（Avd. för psykiskt sjuka och infektions avd.）、职工宿舍（Personalbostäder）、护士楼（Sjuksköterske…）与蒸汽动力中心（Ångcentral）等分栋标注。模型底座为临水岩石地形，无比例尺、尺寸与指北针。正文指出其设计原则为集中配置“医技部”、门诊部与病房明显区分，并以引入护理单元著称（属案例经验，非强制规范）。推断内容：连接体承担病房与医技的主要联系、入院流线在连接部位分流、长板楼由重复护理单元构成、感染病区与动力设施外置出于隔离与卫生安全考虑——模型未绘制流线箭头，以上均为基于体量关系与标注位置的专业推断。部分瑞典文标注模糊或被截断，房间级布局、面积与设备信息缺失。"
+  }
+}

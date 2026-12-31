@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "e14e44b13801236fdd22e5254138483887e3f73fca8ceb727e0ab65f1923f1de",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:43+00:00",
+  "id": "4c6eb8fb987befda7e03-0050-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "title": "作为医疗机器的医院——疗愈机器",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0050-0003",
+      "page": 50,
+      "bbox": [
+        0.347,
+        0.167,
+        0.638,
+        0.434
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0050-0003.png",
+        "dpi": 216,
+        "width": 521,
+        "height": 676,
+        "sha256": "81126d349f021f1299f4bc018c3f3128622030ccc694955e5e3b01625a0ac291"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0050.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "280ee37570cc306b6f83af1c53319624f8345c3a9aa6a3fbccacb06c688e8550"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0050-0004",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.343,
+        0.443,
+        0.64,
+        0.501
+      ],
+      "origin": "source_transcription",
+      "text": "法国巴黎的Lariboisière医院，马丁-皮埃尔·高泰尔设计，1839—1854年。在阁式医院的概念产生很多年之后，这家医院代表了第一个实际建造的重要例子"
+    },
+    {
+      "id": "0050-0006",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.65,
+        0.335,
+        0.946,
+        0.393
+      ],
+      "origin": "source_transcription",
+      "text": "英国伍尔维奇的皇家赫伯特军事医院，道格拉斯·加尔顿设计，1859—1864年。类似于走廊的阁式医院布局，各个翼楼用花园进行隔开，通过中央走廊相连"
+    },
+    {
+      "id": "0050-0002",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.037,
+        0.503,
+        0.333,
+        0.59
+      ],
+      "origin": "source_transcription",
+      "text": "为法国巴黎的主宫医院而设计，让-巴蒂斯特·勒·罗伊（Jean-Baptiste Le Roy）和查尔斯-弗朗索瓦·维尔（Charles-François Viel）设计，1773年。选择阁式医院代替圆形医院。该类型已经在英格兰进行了试验并成为主导形式"
+    },
+    {
+      "id": "0050-0008",
+      "page": 50,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.039,
+        0.801,
+        0.334,
+        0.844
+      ],
+      "origin": "source_transcription",
+      "text": "英国伦敦圣托马斯医院，亨利·柯里（Henry Currey）设计，1866—1871年。梳状布局结构，结合了多个相对较大的多层阁状建筑"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "Lariboisière医院平面与立面组合图，清晰显示中央走廊连接双侧病房阁及花园间隔，是阁式医院建成范例的核心图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/709de125de8f48cdac7457d4304b3474",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

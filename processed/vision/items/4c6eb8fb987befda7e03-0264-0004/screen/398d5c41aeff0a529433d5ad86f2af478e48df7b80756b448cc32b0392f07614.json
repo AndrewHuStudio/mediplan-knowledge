@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "398d5c41aeff0a529433d5ad86f2af478e48df7b80756b448cc32b0392f07614",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0264-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5426b480fcc766daf94529af",
+      "title": "癌症治疗中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0264-0004",
+      "page": 264,
+      "bbox": [
+        0.344,
+        0.393,
+        0.945,
+        0.676
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0264-0004.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 716,
+        "sha256": "b079a6f18ef8778b2479eb8c6ca48f9992a5ed220ca3ff82fa3f7d915f6affc6"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0264.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "0cc16729a745d84bde22368ed8cd1ea42c73def0475d560e4a885e6594bf3061"
+      },
+      "captions": [
+        "从东面看 | 北立面和东立面 | 庭院 | 从里面往阳台看"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0264-0012",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.65,
+        0.705,
+        0.947,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "很少有疾病比癌症更具有不祥的预兆。癌症治疗通常需要艰苦的化疗、积极的放射治疗和复杂的外科手术，还需要肿瘤学家与来自不同领域的专家一起工作，因此越来越成为多学科团队的领域。但是只有大型肿瘤科才能提供这些服务，这些科本身已经成为专科医院。然而，近年来，规模较小的癌症中心也有所发展，为患者提供了一个压力较小的环境。癌症患者保健中心就是这种趋势的一个例子。与"
+    },
+    {
+      "id": "0264-0008",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.344,
+        0.719,
+        0.516,
+        0.733
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Nord Architects"
+    },
+    {
+      "id": "0264-0009",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.345,
+        0.75,
+        0.51,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 哥本哈根市政府"
+    },
+    {
+      "id": "0264-0010",
+      "page": 264,
+      "unit_id": "04edd295d4c8b8de030ed90d",
+      "bbox": [
+        0.345,
+        0.781,
+        0.461,
+        0.794
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2009年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "树荫下的东向外景照片，偏氛围表现，未提供可核对的空间组织或构造信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/04a69ed8bac940bd9a9bf9ea9bb32f5c",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

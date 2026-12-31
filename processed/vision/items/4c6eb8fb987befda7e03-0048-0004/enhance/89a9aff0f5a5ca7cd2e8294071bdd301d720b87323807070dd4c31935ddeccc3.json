@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "signature": "89a9aff0f5a5ca7cd2e8294071bdd301d720b87323807070dd4c31935ddeccc3",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:22:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0048-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "11734598df5528e47594ae81",
+      "title": "作为慈善机构的医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0048-0004",
+      "page": 48,
+      "bbox": [
+        0.049,
+        0.593,
+        0.323,
+        0.824
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0048-0004.png",
+        "dpi": 216,
+        "width": 490,
+        "height": 585,
+        "sha256": "eac7f96ce982de975d77f9bdbcd7e67376ed2957f9018f5793f818c9be84e5a8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0048.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3829d3db4bfb549934fe5aefc8e010ccb5eed5f59d60ce5d78aa255aa4fbc10d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0048-0005",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.039,
+        0.833,
+        0.334,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "法国巴黎的主宫医院，18世纪中叶（大火之前）。经过无数次扩建，该医院已成为穿越塞纳河的迷宫般建筑群。即使如此，它的容纳量仍然达不到要求，导致人满为患，加上生活条件恶劣，导致死亡率很高"
+    },
+    {
+      "id": "0048-0003",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.037,
+        0.523,
+        0.333,
+        0.581
+      ],
+      "origin": "source_transcription",
+      "text": "奥地利维也纳的综合医院，约瑟夫·盖尔（Josef Gerl）设计，1784年。大型医院的早期案例，该医院由围绕花园的长方形建筑物组成，病房位于中央走廊的两侧"
+    },
+    {
+      "id": "0048-0008",
+      "page": 48,
+      "unit_id": "11734598df5528e47594ae81",
+      "bbox": [
+        0.344,
+        0.462,
+        0.949,
+        0.643
+      ],
+      "origin": "source_transcription",
+      "text": "在文艺复兴时期，科学家开始质疑医学相关的传统观念。这些观念反映了中世纪对宇宙神圣秩序的宗教理念。与此同时，实证研究却发展缓慢，教学医院试图在人体解剖学领域对学生进行教育。大多数教学医院的核心是解剖学剧院（Anatomical Theater）。“剧院”一词并非巧合:在大多数进行解剖的教学医院中，座椅或长凳分层排列，学生们在舞台的四面八方围坐。在这里，学生们看到医生如何解剖尸体并检查人体的内部器官。最古老的教学医院建于1594年的帕多瓦（Padua），至今仍然存在。几个世纪以来，解剖是找出人体运作方式的唯一途径。特定器官的标本存储在玻璃瓶中，最终积累下来的标本通常充满整个房间。鲁道夫·威周（Rudolf Virchow）在柏林的慈善机构工作，19世纪中叶，他革新了病理解剖学，将这一领域确立为医学研究的先锋。"
+    },
+    {
+      "id": "0048-0010",
+      "page": 48,
+      "unit_id": "800dea53950c0818eb7e6c0f",
+      "bbox": [
+        0.345,
+        0.684,
+        0.949,
+        0.803
+      ],
+      "origin": "source_transcription",
+      "text": "直到18世纪，医院仍是慈善机构，而不是现代意义上的医疗机构，人们也从未期待医生在医院中扮演重要角色，直到18世纪末，治愈疾病才成为医生的主要任务。后来医院逐渐发展，拥有了技术先进的设施为患者提供洁净的空气。当时普遍认为疾病是由所谓的瘴气，即有害气体引起的。统计分析和医学制图是两项重要的科学创新，一方面显示了疾病的发生频率和严重程度，另一方面显示了患者居住区域和身体状况之间的联系。维也纳的综合医院（1784年）最早使用技术改善新鲜空气供应和处理患者接触过的污染空气。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "449b7d0884b3b313aa520c5ba4661f500e06ffc7c3e6d6656f738a4f4dc76b3c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "drawing": "a7ae1bf0fc9be1d9aa35e638c950b9e82e05f9c581c64fa021df9333ba37db48",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/d8404c8f8a684e58b6cb2fe60ff0f589",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "drawing_type": "历史医院建筑总平面图（历史图版影印，街区/院区级平面，含编号图例与周边街道名称）",
+    "title": "L'HÔTEL-DIEU DE PARIS（巴黎主宫医院）——大火之前的现状平面，并附建于 St Julien le pauvre 修道院旧址的疗养院（hôpital de convalescents）拟建方案；图版编号 Pl.1（火灾年份字迹模糊，疑为 1772）",
+    "spatial_functions": [
+      {
+        "name": "以圣徒命名的病室（Salles，如 Salle St Thomas 等）",
+        "function": "住院病房单元，图例中以编号逐间列出",
+        "source": "图面图例（LÉGENDE）+ 平面长条形大厅",
+        "certainty": "图例中 'Salle St Thomas' 等字迹部分可辨，其余名称模糊"
+      },
+      {
+        "name": "Pharmacie（药房）",
+        "function": "药品制备与储存",
+        "source": "图例可辨条目",
+        "certainty": "条目名称可辨，对应房间位置未能确认"
+      },
+      {
+        "name": "Salle des morts（停尸/亡者厅）",
+        "function": "遗体暂存与告别",
+        "source": "图例可辨条目",
+        "certainty": "名称可辨，具体房间位置未确认"
+      },
+      {
+        "name": "Bâtiment des religieux / Bâtiment des religieuses（修士楼 / 修女楼）",
+        "function": "宗教团体居住与护理服务用房",
+        "source": "图例可辨条目",
+        "certainty": "名称可辨，位置未确认"
+      },
+      {
+        "name": "Eglise St Julien le pauvre（圣朱利安穷人教堂/修道院）",
+        "function": "宗教建筑；其旧址被规划为疗养院建设用地",
+        "source": "图例与图题副标题",
+        "certainty": "副标题字迹较小，关键词可辨"
+      },
+      {
+        "name": "hôpital de convalescents（康复/疗养院）拟建方案",
+        "function": "拟新建的康复期患者院区，图面以方案形式与现状并置",
+        "source": "图题副标题 + 图例末条 'Projet d'un hôpital de convalescents'",
+        "certainty": "方案范围在图上的具体轮廓未能明确区分"
+      },
+      {
+        "name": "庭院、Galerie（长廊/廊道）",
+        "function": "院区内部开放空间与串联通道",
+        "source": "北侧地块内标注 'Galerie' 及多个方形院落轮廓",
+        "certainty": "标注可辨，功能为图面判读"
+      },
+      {
+        "name": "跨塞纳河的带建筑的桥体",
+        "function": "连接河两岸院区的通行与建筑空间",
+        "source": "图中横跨 'LA SEINE FLEUVE' 的条状建筑",
+        "certainty": "桥名标注不可辨"
+      },
+      {
+        "name": "周边城市要素：EGLISE NOTRE DAME（巴黎圣母院）、PETIT CHATELET（小堡）、Rue Neuve Notre Dame、la Bucherie 等街道",
+        "function": "院区所处的密集城市肌理与外部到达条件",
+        "source": "图面街道与建筑名称标注",
+        "certainty": "部分街道名字迹模糊"
+      }
+    ],
+    "dimensions": {
+      "area": null,
+      "length": null,
+      "clear_width": null,
+      "scale": null,
+      "unit": null,
+      "note": "图面未见可辨认的比例尺、尺寸标注或面积数据；历史图版仅表达相对空间关系，不能据此推算房间面积"
+    },
+    "equipment_and_furniture": [
+      {
+        "item": "病床（成排布置于长条形病室内）",
+        "basis": "南侧沿河长条大厅内可见成排重复的小矩形分隔，符合历史大病房（salle）床位列特征",
+        "type": "图面判读/专业推断",
+        "certainty": "低—中，具体床位数量不可辨"
+      }
+    ],
+    "spatial_layout": "图面由塞纳河（LA SEINE FLEUVE）分为两部分：河北（右上）为一大块带多个方形内院的院区，院内以房间沿院周布置，并标注 'Galerie'；河南（下方）为紧贴河岸、由多条相互平行的长条形大厅（病室）与狭窄小院组成的密集建筑群，建筑一直延伸至圣母院前的城市街区。一条带建筑的桥体横跨塞纳河，将两岸院区直接连成一体。左端河面处有深色阴影带并附文字说明（内容不可辨，疑为拟填河/利用河面土地扩建的示意）。整体上建筑密度极高、院落狭小，院区被城市街道与河流切割成不连续的多个片段。",
+    "spatial_relationships": [
+      {
+        "relation": "医院建筑群跨塞纳河两岸布置，通过带建筑的桥梁相连",
+        "evidence": "图面中部河面与跨河条状建筑"
+      },
+      {
+        "relation": "南侧病室长条群紧邻河岸，并与 Rue Neuve Notre Dame、la Bucherie 等城市街道贴邻",
+        "evidence": "图面下部街道名与建筑轮廓关系"
+      },
+      {
+        "relation": "院区与 Eglise St Julien le pauvre、EGLISE NOTRE DAME 等宗教建筑直接相邻，医疗空间嵌入宗教与城市肌理",
+        "evidence": "图例与图面左下圣母院标注"
+      },
+      {
+        "relation": "河北院区以庭院为核心组织房间，房间沿院周排列",
+        "evidence": "图面右上地块的院落与房间轮廓"
+      },
+      {
+        "relation": "PETIT CHATELET 位于河右端，构成院区东侧的城市边界要素",
+        "evidence": "图面右侧河岸标注"
+      }
+    ],
+    "circulation": [
+      {
+        "type": "外部到达流线（推断）",
+        "description": "人流经 Rue Neuve Notre Dame、la Bucherie 等周边街道进入院区各入口；图面未绘制流线箭头",
+        "basis": "街道标注与建筑出入口临街关系"
+      },
+      {
+        "type": "跨河联系流线（推断）",
+        "description": "两岸院区之间的人员往来须经跨塞纳河的带建筑桥体完成，形成明显的通行瓶颈",
+        "basis": "图面唯一跨河连接体"
+      },
+      {
+        "type": "院区内部流线（推断）",
+        "description": "河北院区经庭院与 'Galerie' 廊道串联各房间；河南院区经狭长院落与病室之间的通道联系",
+        "basis": "院落、廊道标注与房间排列方式"
+      },
+      {
+        "type": "洁污流线",
+        "description": "图面未表达洁污分流；图例中虽有 Pharmacie、Salle des morts 等污物/遗体相关功能，但其位置与运输路径无法确认",
+        "basis": "图例条目 + 图面无相应流线表达"
+      }
+    ],
+    "design_knowledge": [
+      {
+        "knowledge": "18世纪中叶的巴黎主宫医院是长期自发扩建形成的、跨越塞纳河的迷宫式建筑群，容纳量仍不足，人满为患、生活条件恶劣并导致高死亡率——说明缺乏总体控制的渐进扩建会牺牲通风、采光与卫生条件。",
+        "source": "关联正文 0048-0005（图册叙述，非规范条文）",
+        "value": "作为大型医院'分散多院区+无控制扩建'的反面历史案例"
+      },
+      {
+        "knowledge": "早期医院以宗教团体（修士/修女楼、教堂）为运营主体，医疗空间由若干以圣徒命名的大病室（salles）并列组成，药房、停尸厅等辅助功能穿插其中，尚未形成现代科室分区体系。",
+        "source": "图面图例条目 + 平面形态",
+        "value": "理解医院从慈善收容机构向医疗技术机构演进的空间原型"
+      },
+      {
+        "knowledge": "在用地极度紧张的老城中心医院中，出现了跨河建桥建屋、利用/填占河面土地以及占用修道院旧址新建康复院区的扩张策略，反映出'急性期主院区 + 另址康复院区'的早期分址思路。",
+        "source": "图题副标题（疗养院拟建方案）+ 图面跨河建筑与河面阴影带",
+        "value": "对高密度的城市中心医院改扩建与功能外迁具有历史参考价值"
+      },
+      {
+        "knowledge": "病室紧贴河岸、彼此平行且院落狭小的布局，限制了穿堂通风与新鲜空气供给；同页正文指出直至18世纪末医院才开始以技术手段改善新鲜空气供应与污染空气排除（以维也纳综合医院1784年为例），可用于对照理解通风导向的病房布局演进。",
+        "source": "图面布局判读 + 关联正文 0048-0010（该正文描述的是维也纳案例，非本图）",
+        "value": "病房通风/朝向组织的历史对照"
+      }
+    ],
+    "visible_text": [
+      "L'HÔTEL-DIEU DE PARIS",
+      "PL.1",
+      "avant l'incendie de 1772 avec le plan projeté d'un hôpital de convalescents à construire sur l'emplacement du cloître St Julien le pauvre（字迹模糊，年份与个别词不确定）",
+      "LÉGENDE",
+      "Vestige de la place du Parvis N. Dame（部分可辨）",
+      "Eglise St Julien le pauvre",
+      "Salle St Thomas",
+      "Salle St Antoine（存疑）",
+      "Bâtiment des religieux",
+      "Bâtiment des religieuses",
+      "Pharmacie",
+      "Salle des morts",
+      "Projet d'un hôpital de convalescents（图例末条，部分可辨）",
+      "Galerie",
+      "LA SEINE FLEUVE",
+      "PETIT CHATELET",
+      "EGLISE NOTRE DAME",
+      "Rue Neuve Notre Dame",
+      "la Bucherie",
+      "Rue ... St Jacques（右侧竖向街道名，部分不可辨）",
+      "Rue ... Petit ...（右侧竖向街道名，不可辨）",
+      "ANCIENNES ...（南侧建筑上方长条标注，不可辨）"
+    ],
+    "image_facts": [
+      {
+        "statement": "图版顶部图名为 'L'HÔTEL-DIEU DE PARIS'，右上角标注图版号 'PL.1'。",
+        "region": [
+          0.1,
+          0.0,
+          0.95,
+          0.06
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图名下方副标题记述该平面为大火之前的状态，并包含在 St Julien le pauvre 修道院旧址上新建 'hôpital de convalescents'（疗养/康复院）的拟建方案；火灾年份字迹模糊，疑为 1772。",
+        "region": [
+          0.05,
+          0.03,
+          0.95,
+          0.07
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图面左上为编号图例 'LÉGENDE'，分两栏列出约 20 余条房间/建筑名称，其中可辨者包括 Eglise St Julien le pauvre、Salle St Thomas、Bâtiment des religieux、Bâtiment des religieuses、Pharmacie、Salle des morts。",
+        "region": [
+          0.02,
+          0.06,
+          0.32,
+          0.22
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图面中部横向为塞纳河，标注 'LA'、'SEINE'、'FLEUVE'，河右端标有 'PETIT CHATELET'。",
+        "region": [
+          0.02,
+          0.5,
+          0.98,
+          0.72
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "一条带建筑的条状桥体自南侧建筑群跨越塞纳河连接北岸院区，是图面上唯一的跨河连接。",
+        "region": [
+          0.4,
+          0.5,
+          0.58,
+          0.78
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "河北（图面右上）院区为一个大街块，内含多个方形庭院，房间沿院周排列，并标注 'Galerie'。",
+        "region": [
+          0.33,
+          0.08,
+          0.95,
+          0.5
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "河南（图面下部）建筑群由多条相互平行的长条形大厅与狭长小院组成，紧贴河岸并向城市街区延伸，大厅内可见成排重复的小矩形分隔。",
+        "region": [
+          0.15,
+          0.5,
+          0.95,
+          0.95
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图面左下标注 'EGLISE NOTRE DAME'，其旁有 'Parvis' 与 'Rue Neuve Notre Dame' 街道标注；中部沿河建筑北侧标有 'la Bucherie'。",
+        "region": [
+          0.08,
+          0.78,
+          0.65,
+          0.99
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图面左侧河面处有一条深色阴影带并附多行文字说明，文字内容不可辨认。",
+        "region": [
+          0.0,
+          0.4,
+          0.22,
+          0.62
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "图面未见可辨认的比例尺、尺寸线或面积标注。",
+        "region": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文记述：法国巴黎的主宫医院，18世纪中叶（大火之前），经过无数次扩建已成为穿越塞纳河的迷宫般建筑群。",
+        "evidence_ids": [
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "正文记述：即使如此，该医院容纳量仍达不到要求，导致人满为患，加上生活条件恶劣，导致死亡率很高（图册对该历史案例的评述，非规范要求）。",
+        "evidence_ids": [
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "同页正文（描述的是另一案例）：奥地利维也纳综合医院由约瑟夫·盖尔设计，1784年，是大型医院的早期案例，由围绕花园的长方形建筑物组成，病房位于中央走廊两侧。",
+        "evidence_ids": [
+          "0048-0003"
+        ]
+      },
+      {
+        "statement": "同页正文（背景论述）：直到18世纪医院仍是慈善机构而非现代意义上的医疗机构，18世纪末治愈疾病才成为医生主要任务；后来医院逐渐发展出为患者提供洁净空气的技术先进设施；维也纳综合医院（1784年）最早使用技术改善新鲜空气供应和处理患者接触过的污染空气。",
+        "evidence_ids": [
+          "0048-0010"
+        ]
+      },
+      {
+        "statement": "同页正文（背景论述）：文艺复兴时期教学医院多以解剖学剧院为核心，座椅或长凳分层排列、学生四面围坐；最古老的教学医院建于1594年的帕多瓦。",
+        "evidence_ids": [
+          "0048-0008"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "图面长条形大厅内成排的小矩形分隔应为病床床位，反映历史大通铺式病室（salle）而非现代小病室；依据为大厅比例与重复分隔的排列方式，图例中亦以 'Salle + 圣徒名' 命名。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "confidence": "中"
+      },
+      {
+        "statement": "图面未画箭头，推断患者与探视人流由 Rue Neuve Notre Dame、la Bucherie 等临街面进入，两岸院区之间的往来必须通过跨河桥体，形成单一联系通道与潜在瓶颈。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "confidence": "中"
+      },
+      {
+        "statement": "河北院区推断以庭院+Galerie 廊道作为内部交通骨架，河南院区则以狭长院落与病室间通道联系，整体缺乏统一的主通道体系，与正文所述'迷宫般建筑群'相印证。",
+        "evidence_ids": [
+          "0048-0004",
+          "0048-0005"
+        ],
+        "confidence": "中"
+      },
+      {
+        "statement": "副标题中的疗养院拟建方案表明当时已尝试将康复期患者从拥挤的主院区分离到另址（修道院旧址），可视为功能分址/分级设置的早期雏形；图上方案范围与现状轮廓难以完全区分。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "confidence": "低—中"
+      },
+      {
+        "statement": "病室平行紧贴河岸、院落狭小的布局限制穿堂通风与采光，可作为正文所述人满为患、死亡率高的空间成因解释；此为专业推断，图面未标注通风或卫生指标。",
+        "evidence_ids": [
+          "0048-0004",
+          "0048-0005"
+        ],
+        "confidence": "中"
+      },
+      {
+        "statement": "左侧河面深色阴影带推断为拟利用/填占的河面土地或权属范围示意，用于院区扩建；依据为其位置与附图说明文字的存在，但文字不可辨。",
+        "evidence_ids": [
+          "0048-0004"
+        ],
+        "confidence": "低"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图例（LÉGENDE）绝大多数条目字迹模糊，编号与房间名称的对应关系、以及各编号在平面中的具体位置无法确认。",
+        "region": [
+          0.02,
+          0.06,
+          0.32,
+          0.22
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "副标题中的火灾年份疑为 1772，但字迹不清；正文仅称'18世纪中叶（大火之前）'，二者表述精度不一致，无法据图确认具体年份。",
+        "evidence_ids": [
+          "0048-0004",
+          "0048-0005"
+        ]
+      },
+      {
+        "statement": "跨塞纳河桥体的名称标注不可辨（历史上有 Pont au Double、Petit Pont 等），不能确认其为哪一座桥。",
+        "region": [
+          0.4,
+          0.5,
+          0.58,
+          0.78
+        ],
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "南侧建筑上方 'ANCIENNES ...' 长条标注及右侧多条竖向街道名不可辨，相关空间命名无法确认。",
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "疗养院拟建方案在图面上的具体轮廓、与现状建筑的区别（是否以不同填充或线型表示）无法确认。",
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "全图无比例尺与尺寸标注，任何面积、床位数、走廊净宽等数值均无法从本图获得。",
+        "evidence_ids": [
+          "0048-0004"
+        ]
+      },
+      {
+        "statement": "同页正文中关于维也纳综合医院（1784年，中央走廊双侧病房）、解剖学剧院与病理解剖学的内容描述的是其他案例/背景，不能直接归为本图（巴黎主宫医院）的图面信息。",
+        "evidence_ids": [
+          "0048-0003",
+          "0048-0008",
+          "0048-0010",
+          "0048-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本图为历史图版 Pl.1『L'HÔTEL-DIEU DE PARIS』，表现巴黎主宫医院在大火之前（副标题年份疑为1772，字迹模糊）的街区级总平面，并附在 St Julien le pauvre 修道院旧址新建康复疗养院（hôpital de convalescents）的拟建方案。图面以塞纳河（LA SEINE FLEUVE）为界：北岸为含多个方形内院、标注 'Galerie' 的大院区，房间沿院周布置；南岸为紧贴河岸、由多条平行长条形病室大厅与狭长院落组成的高密度建筑群，延伸至巴黎圣母院（EGLISE NOTRE DAME）前街区，周边标注 Rue Neuve Notre Dame、la Bucherie、PETIT CHATELET 等城市要素；一条带建筑的桥体横跨塞纳河，是两岸院区唯一的连接体。左上编号图例可辨条目包括 Salle St Thomas 等以圣徒命名的病室、Pharmacie（药房）、Salle des morts（停尸厅）、Bâtiment des religieux / des religieuses（修士楼/修女楼）与 Eglise St Julien le pauvre，显示医院由宗教团体运营、以大通铺病室为单元、辅助功能穿插的组织方式。关联正文指出该院经无数次扩建成为穿越塞纳河的迷宫般建筑群，容量仍不足、人满为患、生活条件恶劣、死亡率很高。图面无比例尺与尺寸标注，图例多数字迹模糊，房间定位、桥梁名称与拟建方案范围均不确定。【推断部分】长条大厅内成排小矩形应为病床；人流由临街面进入、跨河往来依赖单一桥体而形成瓶颈；内部交通依托庭院与廊道，缺乏统一主通道；平行贴河、院落狭小的布局限制通风采光，可解释正文所述卫生恶化；疗养院另址方案可视为康复功能与急性期主院区分址的早期雏形。同页关于维也纳综合医院（1784年，中央走廊双侧病房）与解剖学剧院的正文属其他案例，不可混作本图信息。本图内容为历史案例经验，不构成任何强制性规范要求。"
+  }
+}

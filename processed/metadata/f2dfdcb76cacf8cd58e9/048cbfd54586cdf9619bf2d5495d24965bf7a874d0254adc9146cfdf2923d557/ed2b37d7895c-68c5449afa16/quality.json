@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "pages_expected": 24,
+  "pages_parsed": 24,
+  "pages_with_evidence": 24,
+  "pages_with_blocks": 24,
+  "blocks": 297,
+  "units_by_kind": {
+    "page_context": 24,
+    "clause": 142
+  },
+  "visual_blocks": {
+    "table": 2
+  },
+  "room_codes_from_index": 0,
+  "room_code_status_counts": {},
+  "visually_reviewed_recoveries": [],
+  "review_counts": {},
+  "blocking": [],
+  "review_items": []
+}

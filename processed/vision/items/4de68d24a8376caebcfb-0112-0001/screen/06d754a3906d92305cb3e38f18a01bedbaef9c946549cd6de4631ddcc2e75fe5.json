@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "signature": "06d754a3906d92305cb3e38f18a01bedbaef9c946549cd6de4631ddcc2e75fe5",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0112-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0112-0001",
+      "page": 112,
+      "bbox": [
+        0.162,
+        0.139,
+        0.862,
+        0.401
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0112-0001.png",
+        "dpi": 144,
+        "width": 835,
+        "height": 442,
+        "sha256": "7d4a6a90b83dc6509d0dd932b6ec17650e418c4232222d8b5fe520719788077a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0112.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "172c7fcc2f87850f3b7c8412f89b1a5ac670fe308839d6cc0fa1e979d759bba4"
+      },
+      "captions": [
+        "续表1C"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0112-0002",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.161,
+        0.41,
+        0.866,
+        0.486
+      ],
+      "origin": "source_transcription",
+      "text": "每护理单元床位数不宜超过 50 床, 每护理单元床均综合建筑面积可按  $40 \\, m^{2}/床 \\sim 50 \\, m^{2}/床$  测算, 宜确定每护理单元学科设置和诊疗科目。"
+    },
+    {
+      "id": "0112-0003",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.212,
+        0.492,
+        0.544,
+        0.513
+      ],
+      "origin": "source_transcription",
+      "text": "(3)放射科诊疗量参数参考值。"
+    },
+    {
+      "id": "0112-0004",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.209,
+        0.519,
+        0.73,
+        0.54
+      ],
+      "origin": "source_transcription",
+      "text": "放射科诊疗量参数有统计数据时可按下式测算:"
+    },
+    {
+      "id": "0112-0006",
+      "page": 112,
+      "unit_id": "6e96ee7aa8a7ea4056f4e60c",
+      "bbox": [
+        0.213,
+        0.6,
+        0.712,
+        0.621
+      ],
+      "origin": "source_transcription",
+      "text": "单项设备为 CT、MRI、DR 等某一种影像设备；"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": true,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "续表1C给出外科、妇儿、五官等各科床位占比，是护理单元与病区规模划分依据；跨页续表且无转录，需高清提取并与前页拼接。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

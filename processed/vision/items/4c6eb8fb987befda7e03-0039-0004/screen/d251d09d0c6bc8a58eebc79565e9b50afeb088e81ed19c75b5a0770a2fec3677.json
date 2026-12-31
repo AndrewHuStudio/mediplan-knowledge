@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "d251d09d0c6bc8a58eebc79565e9b50afeb088e81ed19c75b5a0770a2fec3677",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:18+00:00",
+  "id": "4c6eb8fb987befda7e03-0039-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "eeb9fe03c2b65b85f17ebdbe",
+      "title": "分娩过程和产科空间",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0039-0004",
+      "page": 39,
+      "bbox": [
+        0.353,
+        0.38,
+        0.919,
+        0.655
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0039-0004.png",
+        "dpi": 216,
+        "width": 1012,
+        "height": 696,
+        "sha256": "2b61a95699170ee36f0df9691fc8340e361193d03e1ea11271cabdcfb699ab1d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0039.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "7167c6618decc2e1342c6cf48c4c312de8423eb98c118a8b302f9cb109813792"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0039-0003",
+      "page": 39,
+      "unit_id": "eeb9fe03c2b65b85f17ebdbe",
+      "bbox": [
+        0.046,
+        0.381,
+        0.34,
+        0.424
+      ],
+      "origin": "source_transcription",
+      "text": "产科/典型的新生儿套房:母婴同室区（绿色）、病人区（黄色）、医务人员区（棕黄色）、病人浴室（蓝色）"
+    },
+    {
+      "id": "0039-0002",
+      "page": 39,
+      "unit_id": "eeb9fe03c2b65b85f17ebdbe",
+      "bbox": [
+        0.354,
+        0.197,
+        0.955,
+        0.336
+      ],
+      "origin": "source_transcription",
+      "text": "新生儿科与产科的整合，体现了医院配置在空间和组织方面发生重大转变，尽量减少母亲和孩子（以及母亲的陪护者）分离。该模式重视患者在护理过程中的参与，因为制定决策、影响环境、目睹和理解医疗流程有助于患者的身心健康。例如，如果婴儿需要复苏、插管或其他挽救生命的医疗干预，最好是有父母在场的情况下进行。但是有些医院把婴儿复苏室和产房分开。然而，对于父母而言，为防止婴儿意外死亡或剧烈持续的伤痛，让其知道医院正不遗余力地降低伤痛或挽救婴儿生命显得尤为重要，因为这可以帮助他们度过哀伤的过程。"
+    },
+    {
+      "id": "0039-0001",
+      "page": 39,
+      "unit_id": "eeb9fe03c2b65b85f17ebdbe",
+      "bbox": [
+        0.355,
+        0.176,
+        0.915,
+        0.191
+      ],
+      "origin": "source_transcription",
+      "text": "她们送到分娩套房就可以恢复健康，因为分娩套房已经完全有能力应对这种情况。"
+    },
+    {
+      "id": "0039-0005",
+      "page": 39,
+      "unit_id": "d01cb117c0472f23d98e2319",
+      "bbox": [
+        0.049,
+        0.712,
+        0.2,
+        0.726
+      ],
+      "origin": "source_transcription",
+      "text": "产妇/新生儿套房的布局"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "新生儿套房分区图，标出母婴同室、病人、医务人员与浴室分区及0.9m/1.2m操作净距，属带尺寸的功能布置图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/742e59c44a3549fdaf8f984d71df5508",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

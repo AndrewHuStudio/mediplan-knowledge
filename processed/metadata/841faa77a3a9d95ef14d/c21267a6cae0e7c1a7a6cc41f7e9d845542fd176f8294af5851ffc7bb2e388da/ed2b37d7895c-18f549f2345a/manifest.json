@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "status": "processed",
+  "built_at": "2026-12-06T09:13:04+00:00",
+  "build_signature": "ed2b37d7895c0a2206562fa088bef14e705d54e41203a817d52dbc20a88c984c",
+  "source": {
+    "document_id": "841faa77a3a9d95ef14d",
+    "relative_path": "standards/医疗机构门急诊医院感染管理标准.pdf",
+    "sha256": "c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da",
+    "pages": 11,
+    "size": 361164,
+    "profile": "clause",
+    "tier": "standard",
+    "pdf_metadata": {
+      "format": "PDF 1.7",
+      "title": "标准名称",
+      "author": "CNIS",
+      "subject": "",
+      "keywords": "",
+      "creator": "WPS 文字",
+      "producer": "",
+      "creationDate": "D:20260714114726+08'00'",
+      "modDate": "D:20261206150209+08'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "edition": {
+    "label": null,
+    "effective_from": null,
+    "status": "source_identity_only",
+    "revision_notice": null,
+    "primary_source": null,
+    "body_pages": null,
+    "commentary_pages": null,
+    "native_evidence": {
+      "1": "ICS 11.020\nCCS C 05\nWS\n中华人民共和国卫生行业标准\nWS/T 591—2026\n代替WS/T 591-2018\n医疗机构门急诊医院感染管理标准\nStandard for prevention and control of healthcare associated infection in outpatient\ndepartment and emergency department in healthcare facilities\n2026 - 06 - 29 发布\n2026 - 12 - 01 实施\n中华人民共和国国家卫生健康委员会\n发布",
+      "2": "WS/T 591—2026\nI\n前  言\n本标准为推荐性标准。\n本标准代替WS/T 591-2018《医疗机构门急诊医院感染管理规范》，与WS/T 591-2018相比，除结构\n调整和编辑性改动外，主要技术变化如下：\n——更改了培训和宣教的内容（见5.1、5.2，2018年版的5.1、5.2）；\n——更改了医疗保健相关感染暴发或疑似暴发的流行病学调查内容（见6.2，2018年版的6.2）；\n——更改了需要隔离的传染病患者或者疑似患者的分诊流程（见7.7、7.8，2018年版的7.7、7.8）；\n——更改了门急诊风险区域的划分标准（见8.5.1，2018年版的8.5.1）；\n——更改了普通诊室的空气净化措施（见8.6，2018年版的8.6）；\n——更改了经空气传播疾病的隔离和预防措施（见9.2.c)，2018年版的9.2.c)）；\n——增加了其他传播疾病的隔离与预防措施（见9.2.d)）；\n——删除了特殊科室如采血室、注射室等患者可能丢弃医疗废物的区域应放置医疗废物桶，内装黄\n色医疗废物袋（见2018年版的10.2）；\n——更改了个人防护用品的选用指征（见附录B，2018年版的附录B）。\n本标准由国家卫生健康标准委员会医院感染控制标准专业委员会负责技术审查和技术咨询，由国家\n卫生健康委医疗管理服务指导中心负责协调性和格式审查，由国家卫生健康委医政司负责业务管理、法\n规司负责统筹管理。\n本标准起草单位：四川大学华西医院、北京大学第一医院、复旦大学附属中山医院、中国人民解放\n军总医院、中南大学湘雅医院、中国医科大学附属盛京医院、江苏大学附属澳洋医院。\n本标准主要起草人：宗志勇、尹维佳、乔甫、申文武、李六亿、高晓东、刘运喜、吴安华、张秀月、\n江佳佳。\n本标准于2018年首次发布，本次为第一次修订。",
+      "3": "WS/T 591—2026\n1\n医疗机构门急诊医院感染管理标准\n1\n范围\n本标准规定了医疗机构门诊和急诊科（部、室）（以下简称门急诊）医院感染管理的要求，门急诊\n医院感染的关键措施包括宣教和培训、监测与报告、预检分诊、预防和控制感染的基本措施、基于传播\n途径的预防措施、医疗废物处置等。\n本标准适用于提供门急诊服务的各级各类医疗机构。\n2\n规范性引用文件\n下列文件中的内容通过文中的规范性引用而构成本标准必不可少的条款。其中，注日期的引用文件，\n仅该日期对应的版本适用于本标准；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本\n标准。\nGB 15982\n医院消毒卫生标准\nWS/T 311\n医院隔离技术标准\nWS/T 312\n医院感染监测标准\nWS/T 313\n医务人员手卫生规范\nWS/T 367\n医疗机构消毒技术规范\nWS/T 368\n医院空气净化管理标准\nWS/T 512\n医疗机构环境表面清洁与消毒管理标准\nWS/T 524\n医院感染暴发控制标准\n3\n术语和定义\n下列术语和定义适用于本标准。\n3.1\n医疗保健相关感染healthcare-associated infection\n患者或就诊者在诊断、治疗和预防等医疗保健活动中所获得的感染。\n3.2\n呼吸道卫生respiratory hygiene\n呼吸道感染患者佩戴医用外科口罩、在咳嗽或打喷嚏时用纸巾盖住口鼻、接触呼吸道分泌物后实施\n手卫生，并与其他人保持1m以上距离的一组措施。\n[来源：WS/T 313—2019，3.16]\n3.3\n安全注射safe injection\n对接受注射者无害，使实施注射操作的医护人员不暴露于可避免的危险，注射后的废弃物不对环境\n和他人造成危害。\n3.4"
+    },
+    "reported_identifiers": {
+      "WS/T 591—2026": {
+        "page": 1,
+        "origin": "source_native_text"
+      },
+      "WS/T 313—2019": {
+        "page": 3,
+        "origin": "source_native_text"
+      },
+      "WS/T 591-2018": {
+        "page": 1,
+        "origin": "source_transcription"
+      }
+    }
+  },
+  "engine": {
+    "mineru_version": "4.3.0",
+    "python_version": "3.12.7",
+    "manifests": {
+      "models/MinerU-4_models_onnx/.mineru_files.json": "727b2158309cafa083c2020fcacf8ea806bf633e6551dc585af23e04858f3eba",
+      "models/MinerU2.5-Pro-2605-1.2B-GGUF/.mineru_complete": "930df68c1ff9406a3c19b1049ae8d1ed60aac70cdaaf694a60458309487b5e8b"
+    }
+  },
+  "backends": {
+    "small_model": "onnx",
+    "vlm": "llama-cpp",
+    "weights": "local"
+  },
+  "evidence_renderer": {
+    "name": "PyMuPDF",
+    "version": "2.1"
+  },
+  "source_snapshot": "metadata/cache/sources/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/source.pdf",
+  "products": {
+    "chunks": "chunks/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/units.jsonl",
+    "tables": "tables/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/tables.jsonl",
+    "markdown": "markdown/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/mineru.md",
+    "page_evidence": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/pages.jsonl",
+    "quality": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/quality.json",
+    "assets": "metadata/841faa77a3a9d95ef14d/c21267a6cae0e7c1a7a6cc41f7e9d845542fd176f8294af5851ffc7bb2e388da/ed2b37d7895c-18f549f2345a/assets.json"
+  },
+  "quality": {
+    "passed": true,
+    "pages_expected": 11,
+    "pages_parsed": 11,
+    "pages_with_evidence": 11,
+    "pages_with_blocks": 11,
+    "blocks": 202,
+    "units_by_kind": {
+      "page_context": 11,
+      "clause": 63
+    },
+    "visual_blocks": {
+      "table": 1
+    },
+    "room_codes_from_index": 0,
+    "room_code_status_counts": {},
+    "visually_reviewed_recoveries": [],
+    "review_counts": {},
+    "blocking": []
+  }
+}

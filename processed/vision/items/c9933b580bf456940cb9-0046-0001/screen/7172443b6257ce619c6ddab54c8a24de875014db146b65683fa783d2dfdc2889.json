@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "signature": "7172443b6257ce619c6ddab54c8a24de875014db146b65683fa783d2dfdc2889",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "c9933b580bf456940cb9-0046-0001",
+  "source": {
+    "path": "guidelines/建筑防火通用规范.pdf",
+    "document_id": "c9933b580bf456940cb9",
+    "sha256": "76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d",
+    "foundation_build": "814f72e16429-e8ca8b00389c",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "88e1e996f91154231091add9",
+      "title": "7.4.7",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0046-0001",
+      "page": 46,
+      "bbox": [
+        0.119,
+        0.158,
+        0.862,
+        0.455
+      ],
+      "crop": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/0046-0001.png",
+        "dpi": 144,
+        "width": 2457,
+        "height": 1425,
+        "sha256": "37dab53b60ebd7bf4592a4d39697a4b1a801863358a01fdf611864b23fa9ac1d"
+      },
+      "page_image": {
+        "path": "figures/c9933b580bf456940cb9/76aa2039077570bbbcdb7e942379886d8f9b52551585abfcc45a82e1a0f14e5d/814f72e16429-e8ca8b00389c/page-0046.png",
+        "dpi": 144,
+        "width": 3306,
+        "height": 4794,
+        "sha256": "bf0ba2a0743361259046e3a3794190241e99d0f6b3b9cd09378de19a66b64adc"
+      },
+      "captions": [
+        "表 7.4.7 疏散出口、疏散走道和疏散楼梯每 100 人所需最小疏散净宽度 (m/100 人)"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0046-0002",
+      "page": 46,
+      "unit_id": "88e1e996f91154231091add9",
+      "bbox": [
+        0.116,
+        0.463,
+        0.865,
+        0.541
+      ],
+      "origin": "source_transcription",
+      "text": "2 除不用作其他楼层人员疏散并直通室外地面的外门总净宽度,可按本层的疏散人数计算确定外,首层外门的总净宽度应按该建筑疏散人数最大一层的人数计算确定。"
+    },
+    {
+      "id": "0046-0003",
+      "page": 46,
+      "unit_id": "88e1e996f91154231091add9",
+      "bbox": [
+        0.115,
+        0.546,
+        0.868,
+        0.651
+      ],
+      "origin": "source_transcription",
+      "text": "3 歌舞娱乐放映游艺场所中录像厅的疏散人数,应根据录像厅的建筑面积按不小于1.0人/ $m^{2}$ 计算;歌舞娱乐放映游艺场所中其他用途房间的疏散人数,应根据房间的建筑面积按不小于0.5人/ $m^{2}$ 计算。"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "表7.4.7为每100人最小疏散净宽度的强制指标，含双层表头与地上/地下楼层合并单元格，且无完整转录，需高清图复核数值与适用范围。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

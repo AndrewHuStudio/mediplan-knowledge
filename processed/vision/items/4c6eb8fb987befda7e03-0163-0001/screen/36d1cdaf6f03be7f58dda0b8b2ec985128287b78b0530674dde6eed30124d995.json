@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "36d1cdaf6f03be7f58dda0b8b2ec985128287b78b0530674dde6eed30124d995",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:22+00:00",
+  "id": "4c6eb8fb987befda7e03-0163-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "title": "阿布扎比克利夫兰诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0163-0001",
+      "page": 163,
+      "bbox": [
+        0.069,
+        0.104,
+        0.847,
+        0.276
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0163-0001.png",
+        "dpi": 216,
+        "width": 1390,
+        "height": 436,
+        "sha256": "f81507e6964825b47d5701651a11bce3f672dfffaa2e32339006b19d32ceffa3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0163.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "26c1e2fd50193e713d712e4d0bcb451fbdc62c11c7a03600f4f0532997b84013"
+      },
+      "captions": [],
+      "footnotes": [
+        "病房楼标准层平面"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0163-0003",
+      "page": 163,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.053,
+        0.715,
+        0.349,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "比克利夫兰诊所设有364张床位，由6个矩形体块、楼板组成，包括画廊（一个公共空间）、诊室与治疗区、重症监护室、行政楼与门诊楼。而门诊诊所由243间检查室组成。最上方的楼板覆盖着双层玻璃幕墙，内部包含独立的急性护理病房（ICU位于其下的悬臂翼中）。该建筑可以被看作一个20世纪60年代“松饼上的火柴盒”或者塔台式类型的现代诠释。低层体量划分代表着在一些特定体量中，医院正逐渐"
+    },
+    {
+      "id": "0163-0004",
+      "page": 163,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.36,
+        0.715,
+        0.655,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "向“以病人为中心”转变。病房塔楼的规模显示出患者住院时间正在逐渐减少。寻路系统基于楼层与体块功能以及人流组织，并借助外部环境实现运行。水是医院的重要元素，建筑坐落于一个岛上，围绕着中心水景，从这可以俯瞰阿拉伯海湾。"
+    },
+    {
+      "id": "0163-0006",
+      "page": 163,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.667,
+        0.715,
+        0.962,
+        0.793
+      ],
+      "origin": "source_transcription",
+      "text": "缓解焦虑情绪。阿布扎比的克利夫兰诊所高度超过20层，为城市的新商业区阿尔马耶岛（Al Maryah）中心新增一个地标性建筑，同时也象征着最高的医疗水平。"
+    },
+    {
+      "id": "0163-0005",
+      "page": 163,
+      "unit_id": "6e73a0dd5ce21eb126869658",
+      "bbox": [
+        0.361,
+        0.839,
+        0.655,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "建筑内部的景观、屋顶花园和绿化给人们提供直接接触自然的条件。这些空间品质反映循证设计的原则，在各个层面激发项目的灵感。零售画廊为患者以及访客"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "病房楼标准层平面显示单人间排列、核心支持区与双廊流线，是护理单元设计的关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f06c513bf7d0450db3579c49916cef61",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "521a2f9080babf8d5b3822939a7f8fd6d3810d87ac4cd3d65031f822b20f3486",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0249-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "title": "格拉诺勒斯阿西洛门诊医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0249-0003",
+      "page": 249,
+      "bbox": [
+        0.67,
+        0.405,
+        0.962,
+        0.55
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0249-0003.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 368,
+        "sha256": "5841a5bf129b6cbae39612c4449e135abf3f9c2857a5faff0615390e70d5bf5a"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0249.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "37b88a94c85358f213f0f2e8cbfb16401a48e8b3340d780739e7850e11f03cec"
+      },
+      "captions": [],
+      "footnotes": [
+        "朝向历史建筑的新楼立面 | 扩建部分与历史建筑间的连廊"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0249-0006",
+      "page": 249,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.669,
+        0.715,
+        0.965,
+        0.813
+      ],
+      "origin": "source_transcription",
+      "text": "补了医院因随意扩容而失去的功能连贯性。入口大厅可以通过位于原入口左侧的连接空间到达。新建的医院有4层，比历史建筑高度略高。原历史建筑有2层，其顶部是陡峭的阁楼。"
+    },
+    {
+      "id": "0249-0005",
+      "page": 249,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.362,
+        0.715,
+        0.66,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "Manuel Garcia）、卡洛斯·弗劳卡（Carlos Frauca）、杰拉尔多·索莱拉（Gerardo Solera）和佩德罗·庞比尼奥（Pedro Pombinho）决定保持原有较大的垂直医院分区，并清理新旧建筑之间的场地。历史建筑现多用于行政办公，新的日间医院形成一个矩形体，与U形的历史建筑底部相平行，并通过入口大厅和庭院相连接。扩建部分可以通往所有科室的核心区域，是整个医院的后勤枢纽，弥"
+    },
+    {
+      "id": "0249-0007",
+      "page": 249,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.67,
+        0.818,
+        0.967,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "地下室共2层，下层置有供应医疗气体的平台管道、维修区和连接到新楼的检修坑。上面一层是通往停尸房的车辆通道、脏衣出口、供应和储存区以及病理科，有一条通道连接了这层楼和老"
+    },
+    {
+      "id": "0249-0004",
+      "page": 249,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.055,
+        0.715,
+        0.354,
+        0.917
+      ],
+      "origin": "source_transcription",
+      "text": "那般生动，但仍然是一栋宝贵的建筑遗产。U形的历史建筑围合着一个庭院，庭院的中央是古树，位于两栋塔楼之间，形成整栋建筑的中轴线。主入口最初位于两栋塔楼的正中，随着时间推移，原建筑右侧与后侧都加盖了房屋，安置了医院大部分功能。建于历史建筑后侧的2层建筑，体量稍大，略微倾斜，被称为“历史之家”（Historical Home）。Pinearq的建筑师胡安·曼努埃尔·加西亚（Juan"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "图注明确为扩建部分与历史建筑间的连廊及庭院，直接对应正文所述入口大厅连接与后勤枢纽策略，值得高清提取连接界面关系。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S02",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

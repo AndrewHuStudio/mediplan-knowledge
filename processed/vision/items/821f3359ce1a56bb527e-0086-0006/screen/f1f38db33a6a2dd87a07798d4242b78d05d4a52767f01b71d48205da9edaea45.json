@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "signature": "f1f38db33a6a2dd87a07798d4242b78d05d4a52767f01b71d48205da9edaea45",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:23+00:00",
+  "id": "821f3359ce1a56bb527e-0086-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "48759b13a72815e671eaefa1",
+      "title": "高活性注射室（给药室）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0086-0006",
+      "page": 86,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0086-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "894130d0341558eb48b6e0f4795f69eff6cdb71fca7b7b6a401349590614b56a"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0086.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f298cbe6948ebfd0b02d7938adcd79bb1cdfc1b176b075b2c86e943d25e76566"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0085-0007",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.313,
+        0.849,
+        0.625,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "图例:电源插座 呼叫 电话 地漏"
+    },
+    {
+      "id": "0085-0008",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.361,
+        0.867,
+        0.622,
+        0.882
+      ],
+      "origin": "source_transcription",
+      "text": "感应龙头 电视 观片灯 网络"
+    },
+    {
+      "id": "0085-0005",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.205,
+        0.23,
+        0.797,
+        0.275
+      ],
+      "origin": "source_transcription",
+      "text": "说明:在核医学诊疗中，将放射性核素及其标记化合物通过注射方式引入人体。使用放射性同位素标记的药物，对某种物质进行定性或者定量的分析，以测定患者体内是否有某种物质或者某种物质的多少，提示是否可能患有某种疾病。"
+    },
+    {
+      "id": "0085-0003",
+      "page": 85,
+      "unit_id": "48759b13a72815e671eaefa1",
+      "bbox": [
+        0.15,
+        0.122,
+        0.379,
+        0.14
+      ],
+      "origin": "source_transcription",
+      "text": "32. 高活性注射室（给药室）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表含照度300lx、色温3300~5300K、显色指数≥80、插座4个220V、湿度30~60%、温度18~26℃等关键指标，多层合并表头需enhance。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/9cca1fc3413d4ed986621bcade5e5b4e",
+  "screen_slot": "S06",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

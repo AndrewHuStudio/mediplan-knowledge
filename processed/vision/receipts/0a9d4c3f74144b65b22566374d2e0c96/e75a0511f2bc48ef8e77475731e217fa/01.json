@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.700090+00:00",
+    "elapsed_s": 36.975,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-bae580bf-9781-9b77-bd35-0ac54db94d1f",
+    "usage": {
+      "prompt_tokens": 9696,
+      "total_tokens": 11058,
+      "completion_tokens": 1362,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2995,
+        "text_tokens": 6701
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 283
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463977052674496e93ae3KQAXpvND",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e75a0511f2bc48ef8e77475731e217fa",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-bae580bf-9781-9b77-bd35-0ac54db94d1f\",\"object\":\"chat.completion\",\"created\":1796557617,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"We have 18 items. Let me classify.\\n\\nHeader tables (空间类别/房间名称/房间编码): S01, S03, S07, S09, S13, S15 — these are simple identification headers with merged cells, minimal design info. Value low-ish but not decoration; they're room info cards headers. Grade B? They carry room code and category, simple. Policy: \\\"相同房间信息卡若已有完整文字可跳过\\\". These header tables are simple, transcription matches image. I'd grade B with skip (simple table, fully readable, matches thumbnail). Actually could be C? They contain room code identifier — modest value. I'll give B skip since simple and complete.\\n\\nDrawings S02, S08, S14: A enhance — dimensioned functional room plans with equipment layout.\\n\\n建筑要求 tables S04, S10, S16: A — key dimensions, area, height, finishes, privacy constraints. Merged cells, complex; enhance.\\n\\n装备清单 S05, S11, S17: A enhance — equipment list with dimensions, merged category column.\\n\\n机电要求 S06, S12, S18: A enhance — MEP indicators (illumination, sockets, temperature).\\n\\nAll A use enhance.\\n\\nHeader tables B skip.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间信息卡表头（空间类别/房间名称/编码R1020103），结构简单且缩略图文字与转录一致，无尺寸或设备信息。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"心理评估室带尺寸平面（2700×4100、11㎡），标注医患座位、洗手盆、储物柜及距地900/300点位，属功能房间详图核心证据。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头，仅重复空间类别与房间编码，简单合并表格已可完整核对，无实质设计指标。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出净尺寸2700×4100、面积11㎡、净高≥2.6m及吸声顶棚、隔帘隐私等约束，合并表头需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单含数量与规格（办公桌1000×700×760、储物柜900×400×1850等）及心理测评系统、LED配置，存在合并单元格需高清提取。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表承载照度300lx、色温3300~5300K、显色≥80、插座8个、温湿度与接口数量等关键指标，复杂合并表头应复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"皮肤科诊室信息卡表头，仅类别与编码R1020201，简单表格转录与图一致，无设计数据。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"皮肤科诊室尺寸平面2800×4600、13㎡，标示诊查床、T形桌工作站、帘轨、衣架及分区流线，是功能布局关键图纸。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头，内容仅空间类别与房间编码，简单可读，无补充设计信息。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求含2800×4600净尺寸、13㎡、净高≥2.6m及非透视窗、U形门把手、隔帘与安全栏杆等约束，需高清核对合并单元格。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"装备清单列出诊桌700×1400、诊床1850×700、观片灯402×506×110及L形帘轨等规格数量，专业内容密集且表头合并。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求给出网络/电话接口数、照度色温显色指标、插座6个、给排水与温湿度18~26℃等设计参数，需高清复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"皮肤镜检查室表头信息卡，仅类别与编码R1020205，简单表格已核对，无尺寸设备内容。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"皮肤镜检查室平面2700×4100、11㎡，标注皮肤镜、工作站、储物柜、帘轨及插座距地900/300，属功能房间详图。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"装备及环境页表头，重复房间名称与编码，结构简单且转录与缩略图一致，无实质设计信息。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表提供2700×4100、11㎡、净高≥2.6m及吸声顶棚、非透视窗、隔帘隐私等设计约束，合并表头需高清提取。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具设备清单含诊桌700×1400、储物柜900×450×1850、皮肤镜与工作站显示屏配置，规格数据关键且存在合并单元格。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求含照度300lx、显色≥80、插座7个、冬夏季温度20~24/23~26℃及机械排风与新风量要求，需高清复核指标。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9696,\"total_tokens\":11058,\"completion_tokens\":1362,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2995,\"text_tokens\":6701},\"completion_tokens_details\":{\"reasoning_tokens\":283}}}",
+  "prompt_hash": "43d68cbf658c16ad3133bada6797557e3ebee4a1eccf4a09327d8eb9ca480c32",
+  "request_model": "qwen4-max"
+}

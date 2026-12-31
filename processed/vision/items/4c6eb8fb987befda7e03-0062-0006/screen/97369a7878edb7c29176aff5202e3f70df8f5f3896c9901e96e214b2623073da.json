@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "97369a7878edb7c29176aff5202e3f70df8f5f3896c9901e96e214b2623073da",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0062-0006",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "title": "典型医院布局",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0062-0006",
+      "page": 62,
+      "bbox": [
+        0.342,
+        0.168,
+        0.94,
+        0.43
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0062-0006.png",
+        "dpi": 216,
+        "width": 1069,
+        "height": 663,
+        "sha256": "15dcffe571ce99ff48068364ff457b139884a5890be02d5a0d1f9c7a19e67d3c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0062.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "72a169f1fdf89f991a83fb6fd7923a8c7a2b45fa4179030ac20272c1d4685aa1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0062-0005",
+      "page": 62,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.033,
+        0.383,
+        0.328,
+        0.456
+      ],
+      "origin": "source_transcription",
+      "text": "美国圣莫尼卡的加利福尼亚大学洛杉矶分校门诊手术和医疗大楼，Michael W. Folonis建筑事务所设计，2012年。由于大多数游客乘车到达，停车场的路线经过精心设计。建筑师设计了紧凑的自动停车系统"
+    },
+    {
+      "id": "0062-0004",
+      "page": 62,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.033,
+        0.325,
+        0.326,
+        0.368
+      ],
+      "origin": "source_transcription",
+      "text": "奥地利因斯布鲁克的Kinder-und Herzzentrum, Nickl & Partner建筑事务所设计，2008年。利用低调但清晰可辨的入口来尊重建筑的规模"
+    },
+    {
+      "id": "0062-0007",
+      "page": 62,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.339,
+        0.456,
+        0.944,
+        0.719
+      ],
+      "origin": "source_transcription",
+      "text": "据报道，现代运动的开拓者之一路德维希·密斯·凡·德·罗（Ludwig Mies van der Rohe）曾说，医院应被安置在一座城市中最好最健康的区域。在空气最纯净的公园中，远离烟雾缭绕的城市……医院规划附属于城市规划的一部分。 $^{97}$ 医院甚至被描述为一个公共机构，它像过去的大教堂一样定义了城市！ $^{98}$ 不难看出医院和城市设计之间的紧密联系。大型建筑综合体通常被认为是拥有自主权的城市，具有城市规划问题。传统大型医疗设施的规模意味着它在更大尺度城市层级中作为特殊部门占据巨大面积。像火车站和百货商店一样，它们提供全天24小时开放的公共服务。 $^{99}$ 城市的哪些地区最适合容纳医院，很大程度上取决于医院的规模和特定医疗专业，以及医疗服务分布模式（参见“医疗设施的分布”第17～20页）。对于大型综合体来说，可达性至关重要。自20世纪40年代以来，规划者更愿意将医院放置在主要交通干线附近。现在，将医院重新融入城市环境中越来越重要，因为这可能有助于打破医疗机构与病人之间的物理与心理障碍。历史悠久的市中心医院的破坏可能是毁灭性的，扰乱了“记忆、地点和可持续发展的演变作用”。 $^{100}$"
+    },
+    {
+      "id": "0062-0008",
+      "page": 62,
+      "unit_id": "e4ffba235eb4aa2c4dcf3cd5",
+      "bbox": [
+        0.34,
+        0.724,
+        0.944,
+        0.76
+      ],
+      "origin": "source_transcription",
+      "text": "入口与外界联系紧密，是医院的重要组成部分。将医院城市化以及打破医院内外阻隔的目标似乎不会拆除现有边界。除了住院病人外，每个使用医院的人都肯定从外"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "UCLA门诊手术楼停车层与电梯厅内景，说明车行到达与入口衔接的设施配置，图中无可提取文字或尺寸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

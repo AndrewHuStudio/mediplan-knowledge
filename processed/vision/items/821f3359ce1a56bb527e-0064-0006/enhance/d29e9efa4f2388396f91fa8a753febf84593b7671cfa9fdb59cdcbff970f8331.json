@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "signature": "d29e9efa4f2388396f91fa8a753febf84593b7671cfa9fdb59cdcbff970f8331",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:58:07+00:00",
+  "id": "821f3359ce1a56bb527e-0064-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "41a11df804d392d045fb536e",
+      "title": "监护岛型单床病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0064-0006",
+      "page": 64,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0064-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "ca4869015d54e275b2cfa4923f22c3d0cf2ff40d8abfd3a694e388da2ed07116"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0064.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "7387b7fb527754482679681870ac61b95167d781b5760e0f8413b114334e268b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0063-0005",
+      "page": 63,
+      "unit_id": "41a11df804d392d045fb536e",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:监护岛型单床病房内分为护理区和休息区。病房内均设置独立的卫浴，要求无障碍设计，洗浴盥洗间和卫生间彼此隔离。基本的配套家具应包括壁橱（储物和悬挂衣物）、床头柜。"
+    },
+    {
+      "id": "0063-0003",
+      "page": 63,
+      "unit_id": "41a11df804d392d045fb536e",
+      "bbox": [
+        0.15,
+        0.122,
+        0.333,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "21. 监护岛型单床病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d280c959de25a8fde08e56e56fc66bbe278aec7472ad44d25e015bc732f028e9",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7315c8bc7d1b44e29f6b767f111186c4",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "监护岛型单床病房机电要求表（表题未在图面显示，依所属房间信息卡命名）",
+    "table_number": null,
+    "table_purpose": "列出监护岛型单床病房所需的机电（医疗气体、弱电、强电、给排水、暖通）配置项目、数量、规格及备注，作为该功能房间装备与机电设计清单。",
+    "applicability": "适用于医疗建筑中“监护岛型单床病房”功能房间的机电配置设计；房间内分护理区与休息区，设独立无障碍卫浴，洗浴盥洗间与卫生间彼此隔离（依关联正文说明）。",
+    "headers": [
+      {
+        "level": 1,
+        "cells": [
+          {
+            "text": "机电要求",
+            "colspan": 2,
+            "note": "第一列为专业分类（合并单元格），第二列为具体项目"
+          },
+          {
+            "text": "数量",
+            "colspan": 1
+          },
+          {
+            "text": "规格",
+            "colspan": 1
+          },
+          {
+            "text": "备注",
+            "colspan": 1
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "cells": [
+          {
+            "text": "专业分类（无表头文字，含医疗气体/弱电/强电/给排水/暖通）"
+          },
+          {
+            "text": "项目名称（无表头文字）"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "5",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "3",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:100 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "note": "规格与备注两列合并为一格"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "15",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "2",
+        "spec": "小于1 Ω",
+        "remark": "设在卫生间、治疗带"
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "4",
+        "spec": "安装混水器",
+        "remark": "洗手盆、坐便、淋浴"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "2",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "note": "数量与规格两列合并为一格，数值30～60"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:20～24；夏季:23～26",
+        "remark": "机械排风",
+        "note": "数量与规格两列合并为一格"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "新风量满足要求（有外窗，过渡季可采用自然通风）",
+        "remark": null,
+        "note": "数量、规格、备注三列合并为一格"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "显色指数",
+        "unit": "无量纲（不低于80）"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "接地电阻",
+        "unit": "Ω"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量",
+        "unit": "个/处（表内未注明）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格未见续表标签；表格上方内容不在本次图像证据范围内。"
+    },
+    "design_knowledge": [
+      "监护岛型单床病房医疗气体配置氧气1处、负压1处，正压数量为空（—）。",
+      "弱电配置网络接口5个（RJ45）、电视接口1个、呼叫接口3个；电话接口规格RJ11，数量为空，备注或综合布线。",
+      "照明照度100 lx，色温3300～5300 K，显色指数不低于80。",
+      "电插座15个，220 V、50 Hz，五孔；接地2处，接地电阻小于1 Ω，设在卫生间、治疗带。",
+      "上下水4处，安装混水器，对应洗手盆、坐便、淋浴；地漏2处。",
+      "室内湿度30～60%，温度冬季20～24℃、夏季23～26℃，设机械排风；净化要求新风量满足要求，有外窗时过渡季可采用自然通风。"
+    ],
+    "inferences": [
+      {
+        "statement": "该表为“21. 监护岛型单床病房”房间信息卡的机电要求部分，表题依所属房间命名。",
+        "evidence_ids": [
+          "0063-0003",
+          "0064-0006"
+        ]
+      },
+      {
+        "statement": "表中“—”表示该项数量或规格未配置/未规定，而非数据缺失。",
+        "evidence_ids": [
+          "0064-0006"
+        ]
+      },
+      {
+        "statement": "上下水4处与备注洗手盆、坐便、淋浴及独立卫浴的说明相对应，机电配置服务于无障碍独立卫浴。",
+        "evidence_ids": [
+          "0064-0006",
+          "0063-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "氧气项括号内字符图面显示为“0”，按医疗气体代号惯例应为字母O，已按O记录，原始字形存疑。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "cell": "医疗气体/氧气 项目名"
+      },
+      {
+        "statement": "正压(A)数量为“—”，无法确认是不设置还是待定。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "cell": "医疗气体/正压 数量"
+      },
+      {
+        "statement": "电话接口数量为“—”，无法确认是否不设或随综合布线确定。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "cell": "弱电/电话接口 数量"
+      },
+      {
+        "statement": "表格正式名称与编号未在图面出现。",
+        "evidence_ids": [
+          "0064-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（占两列宽）、数量、规格、备注；机电要求下分专业分类列与项目列。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O) 数量1 规格—；负压(V) 数量1 规格—；正压(A) 数量— 规格—；备注均空。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.7
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口 5 RJ45；电话接口 — RJ11 备注“或综合布线”；电视接口 1 —；呼叫接口 3 —。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.76
+        ]
+      },
+      {
+        "statement": "强电行：照明 数量—，规格与备注合并格“照度:100 lx，色温:3300～5300 K，显色指数:不低于80”；电插座 15 “220 V，50 Hz” 备注“五孔”；接地 2 “小于1 Ω” 备注“设在卫生间、治疗带”。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.81
+        ]
+      },
+      {
+        "statement": "给排水行：上下水 4 规格“安装混水器” 备注“洗手盆、坐便、淋浴”；地漏 2 规格—。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.84
+        ]
+      },
+      {
+        "statement": "暖通行：湿度/% 合并格“30～60”；温度/℃ 合并格“冬季:20～24；夏季:23～26” 备注“机械排风”；净化 合并格“新风量满足要求（有外窗，过渡季可采用自然通风）”。",
+        "evidence_ids": [
+          "0064-0006"
+        ],
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.845
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "监护岛型单床病房内分为护理区和休息区；病房内均设置独立的卫浴，要求无障碍设计，洗浴盥洗间和卫生间彼此隔离；基本配套家具应包括壁橱（储物和悬挂衣物）、床头柜。",
+        "evidence_ids": [
+          "0063-0005"
+        ]
+      },
+      {
+        "statement": "该房间信息卡编号为“21. 监护岛型单床病房”。",
+        "evidence_ids": [
+          "0063-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“21. 监护岛型单床病房”的机电要求清单（表题为推断命名），按医疗气体、弱电、强电、给排水、暖通五类列出项目、数量、规格与备注：氧气1、负压1、正压—；网络接口5（RJ45）、电话接口—（RJ11，或综合布线）、电视接口1、呼叫接口3；照明照度100 lx、色温3300～5300 K、显色指数不低于80，电插座15个（220 V/50 Hz，五孔），接地2处（小于1 Ω，设在卫生间、治疗带）；上下水4处（安装混水器，对应洗手盆、坐便、淋浴）、地漏2处；湿度30～60%，温度冬季20～24℃、夏季23～26℃，机械排风，新风量满足要求且有外窗时过渡季可自然通风。结合正文说明，该病房分护理区与休息区，设独立无障碍卫浴且洗浴与卫生间隔离，配套壁橱与床头柜。表中“—”按未配置/未规定理解（推断）。该表可作为监护岛型单床病房机电与装备设计的参考指标。"
+  }
+}

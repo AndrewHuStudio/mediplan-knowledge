@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "031b9052f0ac798e531d1f96c67246decf0ca3efffbcd8ab7cfcee85a6a28f7a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:11+00:00",
+  "id": "4c6eb8fb987befda7e03-0190-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "title": "皇家儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0190-0002",
+      "page": 190,
+      "bbox": [
+        0.041,
+        0.392,
+        0.947,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0190-0002.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 715,
+        "sha256": "0b01dbffbeb946aff368524a56773f7e6a7377397a751afd53e64eb636d61739"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0190.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "51f0fba9a1dbc17065bae5a661a45a17355f494c29be8f5f3ba2f52966631855"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0190-0003",
+      "page": 190,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.038,
+        0.703,
+        0.334,
+        0.863
+      ],
+      "origin": "source_transcription",
+      "text": "澳大利亚绿色建筑委员会（Green Building Council of Australia）倡导强调建筑的自然属性，该委员会发布了“绿色之星”的工具，力求将建筑对环境的影响降至最低。在医疗健康方面，绿色植物可以提高员工的工作效率并有利于健康。此外，生态设计原则可以降低成本。例如75%的屋顶用来收集雨水，医院设有生物质工厂。"
+    },
+    {
+      "id": "0190-0005",
+      "page": 190,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.344,
+        0.703,
+        0.64,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "分利用基地的斜坡，并在四层与公园连接。建筑布局的核心是一个长约100米、7层通高的中央廊道，连接主入口与景观花园，中庭的布置活跃整个空间氛围。标识系统由布罗·诺斯（Buro North）设计，部分基于标志性建筑，例如水族馆和亚历山大·诺克斯（Alexander Knox）设计的名为《生物》的雕塑作品。狭长的带天窗的医院街系统确保了建筑大部分区域拥有自然采光。病房离公园最近，儿童可以亲"
+    },
+    {
+      "id": "0190-0006",
+      "page": 190,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.652,
+        0.703,
+        0.948,
+        0.864
+      ],
+      "origin": "source_transcription",
+      "text": "近自然环境。虽然医院每年接待24万名患儿，而且他们通常由父母陪伴，但医院的总体气氛是相对平静的。医院设有八种维多利亚景观类型，精心的植被选配和开放的景观系统与户外公园呼应。85%的单人病房为父母预留空间，从而实现以家庭为中心的护理理念。面向城市的一侧使用了有大量自然颜色的树叶状遮阳防护膜。"
+    },
+    {
+      "id": "0190-0004",
+      "page": 190,
+      "unit_id": "b5ecd80d51f832bf039c0d3c",
+      "bbox": [
+        0.041,
+        0.867,
+        0.334,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "在公园内建造大型建筑并非易事。为了避让紧邻综合体一侧的道路，该设计充"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "中庭艺术装置与雕塑实景，主要说明标识与艺术氛围，空间组织信息已由剖面和医院街照片覆盖。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/016ae11310834000b80a465e18dc2a95",
+  "screen_slot": "S08",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

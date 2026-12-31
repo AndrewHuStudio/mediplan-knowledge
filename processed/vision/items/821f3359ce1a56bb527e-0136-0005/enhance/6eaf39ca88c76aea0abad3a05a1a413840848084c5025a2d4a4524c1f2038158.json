@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "signature": "6eaf39ca88c76aea0abad3a05a1a413840848084c5025a2d4a4524c1f2038158",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:11:07+00:00",
+  "id": "821f3359ce1a56bb527e-0136-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "title": "中药熏洗室（单人）",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0136-0005",
+      "page": 136,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0136-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "a414ed6d2626fdc1a2eacf6dc19f2c01fb151c269d0e4f6cdc872dfa39827597"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0136.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8f1dc9472689311d1dd180d1a7ea3e2321c542c0abbec35344ab5668da717504"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0135-0005",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.777,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中药熏洗室是进行局部或全身中药熏蒸治疗的场所。房间需设置机械排风设备，就近设置药品、物品及医疗垃圾的存放空间。房间内需设置隔帘保护患者隐私。"
+    },
+    {
+      "id": "0135-0003",
+      "page": 135,
+      "unit_id": "85fde747f7b213360c3aca8f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.34,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "57. 中药熏洗室（单人）"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "b701213a53a8faa1a9e0eeeb8c5c27438ad77c0ae3fa221520c03e56907aef5f",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/ce6c0361890e47ce948d682206a738be",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中药熏洗室（单人）装备清单",
+    "table_number": null,
+    "table_purpose": "列出单人中药熏洗室所需的家具与设备名称、数量、规格尺寸及配置备注，用于房间装备配置与选型",
+    "applicability": "适用于医疗建筑中的中药熏洗室（单人）功能房间；房间用于局部或全身中药熏蒸治疗，环境潮湿、有水蒸气",
+    "headers": [
+      {
+        "level": 1,
+        "label": "（类别列，无表头文字）",
+        "span_rows": 1,
+        "children": []
+      },
+      {
+        "level": 1,
+        "label": "装备清单",
+        "span_columns": 1,
+        "note": "该表头覆盖类别列右侧的装备名称列"
+      },
+      {
+        "level": 1,
+        "label": "数量",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "规格",
+        "span_columns": 1
+      },
+      {
+        "level": 1,
+        "label": "备注",
+        "span_columns": 1
+      }
+    ],
+    "rows": [
+      {
+        "category": "家具",
+        "category_rowspan": 10,
+        "item": "床头柜",
+        "quantity": "1",
+        "specification": "450×400×700",
+        "remark": "防潮、防水蒸气"
+      },
+      {
+        "category": "家具",
+        "item": "座椅",
+        "quantity": "1",
+        "specification": "526×526",
+        "remark": "带固定靠背，耐水防潮，稳固防滑"
+      },
+      {
+        "category": "家具",
+        "item": "坐便器",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "淋浴花洒",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "specification": "500×450×800",
+        "remark": "纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": "帘轨",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "U形"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行（预留行，共4行）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行"
+      },
+      {
+        "category": "设备",
+        "category_rowspan": 3,
+        "item": "熏蒸仓",
+        "quantity": "1",
+        "specification": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行（预留行，共2行）"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "cell_state": "空白行"
+      }
+    ],
+    "units": [
+      {
+        "field": "规格",
+        "unit": "未在表中标注单位",
+        "inferred_unit": "mm",
+        "basis": "建筑家具规格惯例（推断，非原表标注）"
+      },
+      {
+        "field": "数量",
+        "unit": "件/套（表中仅列数字）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null
+    },
+    "design_knowledge": [
+      "单人中药熏洗室家具基本配置为床头柜、座椅、坐便器、淋浴花洒、洗手盆、帘轨各1件。",
+      "核心治疗设备为熏蒸仓1台，其尺寸依产品型号确定。",
+      "因熏蒸环境潮湿并产生水蒸气，床头柜要求防潮、防水蒸气；座椅要求带固定靠背、耐水防潮、稳固防滑。",
+      "帘轨为U形，配合隔帘保护患者隐私。",
+      "洗手盆规格500×450×800，可配套纸巾盒、洗手液，镜子为可选项。",
+      "坐便器、淋浴花洒、熏蒸仓规格均标注“—”，按产品型号确定尺寸。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中规格数值（如450×400×700、500×450×800）单位应为毫米（mm），原表未标注单位。",
+        "evidence_ids": [
+          "0136-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "家具中同时配置坐便器与淋浴花洒，推断该单人熏洗室内含卫生间/冲洗功能，便于熏蒸治疗前后清洁。",
+        "evidence_ids": [
+          "0136-0005",
+          "0135-0005"
+        ]
+      },
+      {
+        "statement": "U形帘轨与说明中“设置隔帘保护患者隐私”对应，推断隔帘沿U形轨迹围合治疗区。",
+        "evidence_ids": [
+          "0136-0005",
+          "0135-0005"
+        ]
+      },
+      {
+        "statement": "防潮、耐水、防滑等备注要求与熏蒸治疗产生大量水蒸气的房间环境相对应。",
+        "evidence_ids": [
+          "0136-0005",
+          "0135-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "规格列单位未标注，mm为推断值，需核实。",
+        "cell": "规格列全部数值单元格",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "座椅规格“526×526”仅两个数值，未给出高度，含义（平面尺寸）无法完全确认。",
+        "cell": "家具-座椅-规格",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具类下4行、设备类下2行为空白预留行，是否为待补充内容无法确认。",
+        "cell": "家具/设备类别末尾空行",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“装备清单｜数量｜规格｜备注”，左侧另有竖向合并的类别列，分为“家具”“设备”两组。",
+        "evidence_ids": [
+          "0136-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "家具行：床头柜，数量1，规格450×400×700，备注“防潮、防水蒸气”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具行：座椅，数量1，规格526×526，备注“带固定靠背，耐水防潮，稳固防滑”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具行：坐便器，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具行：淋浴花洒，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格500×450×800，备注“纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具行：帘轨，数量1，规格“—”，备注“U形”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "设备行：熏蒸仓，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      },
+      {
+        "statement": "家具类别下另有4个空白行，设备类别下另有2个空白行，均无文字与数值。",
+        "evidence_ids": [
+          "0136-0005"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：中药熏洗室是进行局部或全身中药熏蒸治疗的场所。房间需设置机械排风设备，就近设置药品、物品及医疗垃圾的存放空间。房间内需设置隔帘保护患者隐私。",
+        "evidence_ids": [
+          "0135-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“57. 中药熏洗室（单人）”的装备清单表，采用类别（家具/设备）竖向合并单元格结构，表头为装备清单、数量、规格、备注。家具类含床头柜（1件，450×400×700，防潮防水蒸气）、座椅（1件，526×526，带固定靠背、耐水防潮、稳固防滑）、坐便器（1件，尺寸按产品型号）、淋浴花洒（1件，尺寸按产品型号）、洗手盆（1件，500×450×800，配纸巾盒、洗手液，镜子可选）、帘轨（1件，U形）；设备类含熏蒸仓（1台，尺寸按产品型号）。家具与设备类别下分别有4行和2行空白预留行。规格单位未标注，推断为毫米。配套说明要求房间设机械排风、就近设置药品物品及医疗垃圾存放空间、设隔帘保护隐私。推断：室内含冲洗/卫生功能，U形帘轨用于围合治疗区，防潮防滑要求源于熏蒸产生的潮湿水蒸气环境。该表可作为单人中药熏洗室装备配置、选型与防潮设计的参考依据。"
+  }
+}

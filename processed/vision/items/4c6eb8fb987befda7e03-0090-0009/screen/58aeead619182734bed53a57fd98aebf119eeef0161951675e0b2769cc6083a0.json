@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "58aeead619182734bed53a57fd98aebf119eeef0161951675e0b2769cc6083a0",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0090-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "9ac5a25fd2f57623d1bc6594",
+      "title": "功能的视角",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0090-0009",
+      "page": 90,
+      "bbox": [
+        0.036,
+        0.545,
+        0.327,
+        0.848
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0090-0009.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 766,
+        "sha256": "831d89125b6a6720d4bf2cbf998f32fe00fbd6d7400ae66a9da2026ef763214e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0090.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "d0a2d7c9319ad60a5b0b98dddadb5b64e4be2d1cd1b513338b9bf3daafc50084"
+      },
+      "captions": [],
+      "footnotes": [
+        "荷兰阿姆斯特丹学术医疗中心，丁格尔建筑师集团（Architectengroep Duintjer）与迪克·凡·穆里克合作设计，1981—1985年。手术室的走廊"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0090-0005",
+      "page": 90,
+      "unit_id": "9ac5a25fd2f57623d1bc6594",
+      "bbox": [
+        0.339,
+        0.517,
+        0.941,
+        0.594
+      ],
+      "origin": "source_transcription",
+      "text": "除了空气处理设备之外，还需要严格的卫生条件。手术室的卫生设计应侧重于降低病原体传播的风险。一些区域不断被大量人触摸，包括门把手、键盘、触摸屏、运输和后勤物品的把手、用于消毒剂或肥皂的分配器夹具等。在成功的卫生制度中，潜在的感染链必须被打断。通过最小化接触表面的方式实现“无接触”工作流程。"
+    },
+    {
+      "id": "0090-0006",
+      "page": 90,
+      "unit_id": "9ac5a25fd2f57623d1bc6594",
+      "bbox": [
+        0.339,
+        0.599,
+        0.942,
+        0.698
+      ],
+      "origin": "source_transcription",
+      "text": "近年来，从提高功能效率的角度出发，医学界已经开始讨论将用于门诊手术与复杂急性手术的手术室设施分开的利与弊。提供具有足够数量的转移区域，以及相应规模的手术室，同时有效利用关键的基础设施，能使该部门以有效的方式执行门诊手术和复杂的急性手术。整合了上述手术的手术区具有一定优势，其优势在于可以依据复杂急性手术的需求和时间而变化，为两类手术相互间的转移能力、动态使用提供了整体灵活性。"
+    },
+    {
+      "id": "0090-0007",
+      "page": 90,
+      "unit_id": "9ac5a25fd2f57623d1bc6594",
+      "bbox": [
+        0.339,
+        0.702,
+        0.942,
+        0.821
+      ],
+      "origin": "source_transcription",
+      "text": "手术室内复杂的技术环境需要人为设施的干预。建筑设计应通过解决诸如设备的可读性、空间清晰度和直观性等问题，帮助提高员工对技术设备的理解。近年来，我们探索了一系列手术室布局的替代方案。旨在实现协同效应，特别是麻醉方面（包括开放空间的概念），包括在一个大型开放式房间里将多个手术台结合的开放空间手术室概念。然而，这些概念在噪声和X射线保护方面暴露出了明显的缺陷。尽管如此，还是可以将现有的手术室转换为内部联通的手术室结构，并且结合个体和开放空间的优点。 $^{125}$"
+    },
+    {
+      "id": "0090-0008",
+      "page": 90,
+      "unit_id": "9ac5a25fd2f57623d1bc6594",
+      "bbox": [
+        0.339,
+        0.826,
+        0.942,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "通过允许重叠而不仅仅是以顺序工作流的做法，提高手术室整体效率，这在1999年导致了所谓的“伯纳集群手术室”（Berner-Cluster-OR）的发展。 $^{126}$ 这个概念现在已经在德国的各家医院实现，例如汉堡埃普多夫大学医院（Univer-sity Hospital Hamburg-Eppendorf）使用“伯纳集群”（Berner Cluster）模式。由于在手术室之外执行准备活动，净"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "手术部走廊普通实景，地面色带与门扇可见但无尺寸或组织信息，属一般辅助照片，暂不加工。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

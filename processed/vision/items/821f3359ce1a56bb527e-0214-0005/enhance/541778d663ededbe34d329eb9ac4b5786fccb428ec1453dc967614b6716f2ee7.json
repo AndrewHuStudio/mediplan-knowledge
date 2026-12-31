@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "signature": "541778d663ededbe34d329eb9ac4b5786fccb428ec1453dc967614b6716f2ee7",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:26:03+00:00",
+  "id": "821f3359ce1a56bb527e-0214-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "title": "缓冲间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0214-0005",
+      "page": 214,
+      "bbox": [
+        0.214,
+        0.362,
+        0.818,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0214-0005.png",
+        "dpi": 216,
+        "width": 1074,
+        "height": 548,
+        "sha256": "5218b24d1e0b2b03705bd6eca6a1c6b107dcee5ea58a799d3d5f7438fc234beb"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0214.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "0d05775b84cce42a22035c83cab30410f5a3516fe19eeaa82a088c661265ed0b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0213-0005",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.205,
+        0.23,
+        0.809,
+        0.289
+      ],
+      "origin": "source_transcription",
+      "text": "说明:缓冲间是为医护人员跨越不同洁污分区设置的过渡隔间小室。其有组织气流并形成安全屏障的作用，需设置机械通风系统。门具有互锁功能，不能同时处于开启状态。通过换鞋、更衣、洗手等控制措施，保证从非洁净区到洁净区的净化过程。房间面积不应小于 $3\\mathrm{m}^2$ ，若通行流量增大，需酌情增加面积。"
+    },
+    {
+      "id": "0213-0003",
+      "page": 213,
+      "unit_id": "5cdbc6ce1d449ec0054ee173",
+      "bbox": [
+        0.15,
+        0.122,
+        0.24,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "93. 缓冲间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e71c963829d2c3a4a284ca4a9056de4861e4a2d2e4ed0e79b47987ca840052ab",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/28893af0376b4e7c93e9d9febf80a3b4",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "缓冲间 装备清单",
+    "table_number": null,
+    "table_purpose": "列出医疗建筑缓冲间（洁污分区过渡小室）内应配置的家具与设备名称、数量、规格尺寸及配置备注，供功能房间详图设计与装备采购、装修配合使用。",
+    "applicability": "适用于医疗建筑中为医护人员跨越不同洁污分区设置的缓冲间（第93项功能房间）；表中规格为参考产品尺寸，污衣桶与洁衣柜尺寸需根据所选产品型号确定，洗手盆附属配件中镜子为可选项。",
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "text": "装备清单",
+              "colspan": 2,
+              "rowspan": 1
+            },
+            {
+              "text": "数量",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "text": "规格",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "text": "备注",
+              "colspan": 1,
+              "rowspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "note": "“装备清单”列在数据区被拆分为左侧类别列（家具、设备，纵向合并单元格）与右侧具体装备名称列；表头未给出该二列的独立文字标题。",
+          "cells": [
+            {
+              "text": "（类别：家具／设备）",
+              "parent": "装备清单"
+            },
+            {
+              "text": "（装备名称）",
+              "parent": "装备清单"
+            }
+          ]
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "家具",
+        "item": "污衣桶",
+        "quantity": "1",
+        "spec": "—",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "垃圾桶",
+        "quantity": "1",
+        "spec": "300",
+        "remark": "直径"
+      },
+      {
+        "category": "家具",
+        "item": "洁衣柜",
+        "quantity": "1",
+        "spec": "900×450×1850",
+        "remark": "尺寸根据产品型号"
+      },
+      {
+        "category": "家具",
+        "item": "洗手盆",
+        "quantity": "1",
+        "spec": "500×450×800",
+        "remark": "防水板、纸巾盒、洗手液、镜子（可选）"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      },
+      {
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "status": "空白预留行"
+      }
+    ],
+    "units": {
+      "quantity": "个／件（表中仅给数字，未标单位）",
+      "spec": "mm（表中未标注单位，按医疗建筑详图惯例推断为毫米）",
+      "area_in_associated_text": "m²"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本页表格为完整单页表，未见“续表”标签。"
+    },
+    "design_knowledge": [
+      "缓冲间家具基本配置为污衣桶、垃圾桶、洁衣柜、洗手盆各1件，构成换鞋—更衣—洗手的净化流程所需器具。",
+      "洁衣柜参考规格900×450×1850，洗手盆参考规格500×450×800，垃圾桶参考直径300，可用于缓冲间平面布置与净宽校核。",
+      "洗手盆处需配套防水板、纸巾盒、洗手液，镜子为可选配置，体现洗手设施的功能配套要求。",
+      "污衣桶与洁衣柜的尺寸随产品型号变化，设计时应按实际选型预留空间。",
+      "表中“设备”类别为空白，说明该缓冲间未列出必须配置的机电设备条目（通风等要求见正文说明）。"
+    ],
+    "inferences": [
+      {
+        "statement": "规格数值单位应为毫米（mm），如洁衣柜900×450×1850表示宽×深×高。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "basis": "表中未标单位，依据医疗建筑功能房间详图装备清单常用表达惯例推断。"
+      },
+      {
+        "statement": "洗手盆规格500×450×800中的800应为台面／盆上沿安装高度参考值。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "basis": "三向尺寸中第三值与常见洗手盆台面高度一致，属推断。"
+      },
+      {
+        "statement": "缓冲间需设置机械通风系统且门互锁，虽未列入“设备”行，仍属该房间的机电设计要求。",
+        "evidence_ids": [
+          "0213-0005",
+          "0214-0005"
+        ],
+        "basis": "正文说明提出通风与互锁要求，而表中设备栏空白，二者结合推断。"
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“家具”类别下空白预留行的确切行数（约5行）与“设备”类别下空白行数（约3行）依图面网格估读，可能有±1行误差。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "cell": "家具／设备类别空白行"
+      },
+      {
+        "statement": "污衣桶规格栏为“—”，未给出任何尺寸数值，无法确认其参考规格。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "cell": "家具-污衣桶-规格"
+      },
+      {
+        "statement": "表格无正式表号与表题文字，表名“缓冲间 装备清单”依据首列表头“装备清单”及所属房间标题推定。",
+        "evidence_ids": [
+          "0214-0005",
+          "0213-0003"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列为“装备清单”，其余依次为“数量”“规格”“备注”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.214,
+          0.362,
+          0.818,
+          0.4
+        ]
+      },
+      {
+        "statement": "数据区左侧为纵向合并的类别单元格“家具”与“设备”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.214,
+          0.4,
+          0.3,
+          0.583
+        ]
+      },
+      {
+        "statement": "家具行：污衣桶，数量1，规格“—”，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.3,
+          0.395,
+          0.818,
+          0.425
+        ]
+      },
+      {
+        "statement": "家具行：垃圾桶，数量1，规格300，备注“直径”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.3,
+          0.425,
+          0.818,
+          0.45
+        ]
+      },
+      {
+        "statement": "家具行：洁衣柜，数量1，规格900×450×1850，备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.3,
+          0.45,
+          0.818,
+          0.475
+        ]
+      },
+      {
+        "statement": "家具行：洗手盆，数量1，规格500×450×800，备注“防水板、纸巾盒、洗手液、镜子（可选）”。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.3,
+          0.475,
+          0.818,
+          0.5
+        ]
+      },
+      {
+        "statement": "“设备”类别所辖各行的名称、数量、规格、备注均为空白；家具类别在洗手盆之后亦为空白行。",
+        "evidence_ids": [
+          "0214-0005"
+        ],
+        "region": [
+          0.3,
+          0.5,
+          0.818,
+          0.583
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "缓冲间是为医护人员跨越不同洁污分区设置的过渡隔间小室。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "缓冲间具有组织气流并形成安全屏障的作用，需设置机械通风系统。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "门具有互锁功能，不能同时处于开启状态。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "通过换鞋、更衣、洗手等控制措施，保证从非洁净区到洁净区的净化过程。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      },
+      {
+        "statement": "房间面积不应小于3m²，若通行流量增大，需酌情增加面积。",
+        "evidence_ids": [
+          "0213-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第214页“93.缓冲间”的装备清单表，表头为装备清单（含家具／设备类别合并列与装备名称列）、数量、规格、备注。家具类列出污衣桶1个（规格“—”，尺寸根据产品型号）、垃圾桶1个（规格300，备注直径）、洁衣柜1个（900×450×1850，尺寸根据产品型号）、洗手盆1个（500×450×800，配防水板、纸巾盒、洗手液，镜子可选）；其余家具行与全部设备行为空白预留。表中未标尺寸单位，推断为毫米。关联正文（第213页）说明缓冲间为医护人员跨越洁污分区的过渡小室，需设机械通风系统，门具互锁功能不能同时开启，通过换鞋、更衣、洗手实现由非洁净区到洁净区的净化，房间面积不应小于3m²，通行流量增大时酌情增加面积。该表可用于缓冲间家具选型、洗手设施配套与平面空间校核；通风与互锁属正文提出的机电与门窗要求，未列入表中设备栏（此为图文结合的推断）。"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "8a3e18fdf23d9430050a41ee2bc287e54ed05f0a8f0fa3a8380c98a3b288d339",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0203-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0203-0003",
+      "page": 203,
+      "bbox": [
+        0.055,
+        0.404,
+        0.655,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0203-0003.png",
+        "dpi": 216,
+        "width": 1072,
+        "height": 711,
+        "sha256": "c6bbcc0b9f501897f55f2fd926412b0f457cf1c141b0a0b7f57216e4302d9556"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0203.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "44070716c5b67d0406476a055014e37eab8c220d7ddf1f8dfc34e97092236842"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0203-0004",
+      "page": 203,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.054,
+        0.714,
+        0.349,
+        0.771
+      ],
+      "origin": "source_transcription",
+      "text": "5层通高、玻璃覆盖的医院街连接整个建筑群，医院街从南侧主入口一直延伸至北侧主轴尽端的儿童病房。"
+    },
+    {
+      "id": "0203-0006",
+      "page": 203,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.36,
+        0.714,
+        0.657,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "加装了额外的窗户。病人可以通过平板电脑的集成控制面板调节室内的温度和光线。由于门诊部位于一层的医院街，来访者的交通流线都集中在这条内部干线上，医院街两侧的半围合空间被设计为等候区，产生近似城市街道的氛围。二层为急诊部。医技部围绕医院街另一侧的四个庭院布置。教学设施分散在建筑各个部分，增强学生与医院的互动，避免教学环境与医疗工作环境的分离。"
+    },
+    {
+      "id": "0203-0008",
+      "page": 203,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.667,
+        0.714,
+        0.964,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "并列式与庭院式的布局方式保证医院享有充足日照，对病人和医护人员都有益，是循证设计的特性之一。此外，提供与景观的视线联系，能避免给人留下身处密闭空间的印象。与有机发展的城市相似，这个建筑群呈现出各式各样的组成部分，虽然材料和色彩略有不同，但显然它们是一个整体。多样统一的效果通过使用木材、铝材、白漆正弦铝、铜锌合金和玻璃的色彩搭配来增强，由冰岛艺术家尔吉"
+    },
+    {
+      "id": "0203-0005",
+      "page": 203,
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "bbox": [
+        0.054,
+        0.776,
+        0.35,
+        0.915
+      ],
+      "origin": "source_transcription",
+      "text": "大多数病房分布在从医院街延伸出的四个体块中。病房分单人间和双人间，每5间病房共享一个社交空间（广场），护士站布置在病房的中心。每间病房设有阳台，病人可以享受阳光，而且可以看到公园、森林和远山。为了让儿童能与外部世界直接接触，在普通窗户的下方和上方都"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "主入口雨棚实景照片，仅外观形象，未提供可量化的入口组织或流线信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

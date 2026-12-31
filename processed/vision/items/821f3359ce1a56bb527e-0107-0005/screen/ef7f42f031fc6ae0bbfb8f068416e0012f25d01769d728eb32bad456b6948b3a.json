@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "signature": "ef7f42f031fc6ae0bbfb8f068416e0012f25d01769d728eb32bad456b6948b3a",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:43+00:00",
+  "id": "821f3359ce1a56bb527e-0107-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "title": "新生儿重症监护病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0107-0005",
+      "page": 107,
+      "bbox": [
+        0.154,
+        0.314,
+        0.8,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0107-0005.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1188,
+        "sha256": "6df7ad42f4106876d3da3f321658faf7feb58b5b126692e9e292adac1a3323e6"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0107.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "49ea7fa059e4cc67667ceed56eacc78ebaa38e5fc8beca8001b7d56d1ad9ceb5"
+      },
+      "captions": [
+        "新生儿重症监护病房平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 T电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0107-0003",
+      "page": 107,
+      "unit_id": "c678998954f97b89e3d4d81c",
+      "bbox": [
+        0.149,
+        0.122,
+        0.351,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "43. 新生儿重症监护病房"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "新生儿重症监护病房平面布局图，标注3100×3800、12㎡及集成床头柜、保温箱、洗手盆等设备布置与距地尺寸，属功能房间详图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/0d7c3fd7a99b401f9f3257d80a974f8b",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

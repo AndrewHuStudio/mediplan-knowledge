@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "signature": "44d1dab4eefbf443026274e607dd0724945749922f755f519019c903b8166f90",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T12:59:08+00:00",
+  "id": "821f3359ce1a56bb527e-0070-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "title": "单人隔离病房",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0070-0004",
+      "page": 70,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0070-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "39666736709209497f268e60c1e34c3317b8e49d36dadce221cbc66e2fc05dea"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0070.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "e0ccd91236a00857f2abe6e559298177528552d8003bb8373f9a320fea564b17"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0069-0005",
+      "page": 69,
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "bbox": [
+        0.205,
+        0.231,
+        0.793,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:单人隔离病房用于收治发热待查、呼吸道感染、尿路感染、皮肤软组织感染等患者。房间内布置旨在着重保护医护工作人员和防止患者之间交叉感染，病房需设独立通道，且医护进入过渡区需要更换防护服。"
+    },
+    {
+      "id": "0069-0003",
+      "page": 69,
+      "unit_id": "f49dca41d255f212f2e4689f",
+      "bbox": [
+        0.15,
+        0.123,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "24. 单人隔离病房"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "d22a3b233c243513237ced08125210c57ede3e0f93194d1d137f0cfaacb0f5ae",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/c62d2e7cd16546f2ba956dc8c463be8b",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "单人隔离病房 建筑要求与规格表",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定单人隔离病房的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计选用。",
+    "applicability": {
+      "unit": "单人隔离病房",
+      "scope": "catalog",
+      "conditions": "适用于收治发热待查、呼吸道感染、尿路感染、皮肤软组织感染等患者的单人隔离病房；病房需设独立通道，医护进入过渡区需更换防护服（据关联正文说明）。",
+      "source": "books/医疗功能房间详图3.pdf 第70页表格，关联第69页“24. 单人隔离病房”说明"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "左侧类别列，纵向跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "右侧内容列，横向合并覆盖全部规格内容"
+      }
+    ],
+    "rows": [
+      {
+        "row_id": 1,
+        "category": "净尺寸",
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "label": "开间×进深",
+            "value": "4350×8100",
+            "unit": null,
+            "raw_text": "开间×进深:4350×8100"
+          },
+          {
+            "sub_row": 2,
+            "label": "面积／高度",
+            "value": "面积:34 m²，高度:不小于2.8 m",
+            "unit": "m² / m",
+            "raw_text": "面积:34 m²， 高度:不小于2.8 m"
+          }
+        ]
+      },
+      {
+        "row_id": 2,
+        "category": "装修",
+        "category_rowspan": 2,
+        "cells": [
+          {
+            "sub_row": 1,
+            "label": "墙地面",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "sub_row": 2,
+            "label": "顶棚",
+            "value": "顶棚应采用吸声材料",
+            "unit": null,
+            "raw_text": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_id": 3,
+        "category": "门窗",
+        "category_rowspan": 1,
+        "cells": [
+          {
+            "sub_row": 1,
+            "label": "门窗",
+            "value": "门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要",
+            "unit": null,
+            "raw_text": "门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要"
+          }
+        ]
+      },
+      {
+        "row_id": 4,
+        "category": "安全私密",
+        "category_rowspan": 1,
+        "cells": [
+          {
+            "sub_row": 1,
+            "label": "安全私密",
+            "value": "需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全",
+            "unit": null,
+            "raw_text": "需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "未标注（表中数值4350×8100无单位符号）",
+        "note": "按建筑详图惯例应为mm，属推断"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "table_structure.continuation=false；本页仅见“建筑要求/规格”部分，未见续表标签"
+    },
+    "design_knowledge": [
+      "单人隔离病房净开间×进深为4350×8100，面积34 m²，净高度不小于2.8 m。",
+      "墙地面材料应便于清扫、擦洗且不污染环境，顶棚应采用吸声材料。",
+      "门应设置非通视窗与U形门把手；窗户设置应保证自然采光和通风需要。",
+      "需设置隔帘保护病患隐私；若为落地窗，应设置安全栏杆保护医患安全。",
+      "房间布置以保护医护人员和防止患者间交叉感染为目标，需设独立通道，医护进入过渡区需更换防护服（正文说明）。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”，“规格”横向合并覆盖右侧全部内容。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第一子行标注：开间×进深:4350×8100（未标单位）。",
+        "region": [
+          0.212,
+          0.26,
+          0.816,
+          0.29
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行标注：面积:34 m²，高度:不小于2.8 m。",
+        "region": [
+          0.212,
+          0.285,
+          0.816,
+          0.31
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“装修”类别纵向合并两子行：墙地面材料应便于清扫、擦洗，不污染环境；顶棚应采用吸声材料。",
+        "region": [
+          0.212,
+          0.3,
+          0.816,
+          0.335
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行标注：门应设置非通视窗、U形门把手。窗户设置应保证自然采光和通风的需要。",
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行标注：需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全。",
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "单人隔离病房用于收治发热待查、呼吸道感染、尿路感染、皮肤软组织感染等患者。",
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "房间内布置旨在着重保护医护工作人员和防止患者之间交叉感染，病房需设独立通道，且医护进入过渡区需要更换防护服。",
+        "evidence_ids": [
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“24. 单人隔离病房”。",
+        "evidence_ids": [
+          "0069-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深4350×8100的单位应为毫米（mm），即约4.35 m×8.10 m；表中未直接标注单位，按建筑详图惯例推断。",
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“高度不小于2.8 m”指房间净高要求，与“净尺寸”类别一致，属推断。",
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "门设非通视窗、U形门把手与正文“防止交叉感染、保护医护”要求相呼应，可推断为减少接触传播与视线干扰的措施；表中未说明理由。",
+        "evidence_ids": [
+          "0070-0004",
+          "0069-0005"
+        ]
+      },
+      {
+        "statement": "本表为图册推荐性房间做法（设计经验/详图指标），非规范强制条文，措辞“应/需”出自图册原文。",
+        "evidence_ids": [
+          "0070-0004",
+          "0069-0003"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "面积标注34 m²与开间×进深4350×8100（约35.2 m²）乘积不一致，原表数值照录，未作调整；是否为扣除墙体或过渡区后的使用面积无法确认。",
+        "cell": "净尺寸—面积:34 m²",
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行文字右端接近图像裁切边界，末字“安全”后是否还有内容无法确认。",
+        "cell": "安全私密—规格",
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      },
+      {
+        "statement": "本页截图未见表格编号与表题，表名依据所属房间单元“单人隔离病房”确定。",
+        "cell": null,
+        "evidence_ids": [
+          "0069-0003"
+        ]
+      },
+      {
+        "statement": "截图仅含“建筑要求/规格”部分，是否另有家具设备、机电等续表内容无法从本证据确认。",
+        "cell": null,
+        "evidence_ids": [
+          "0070-0004"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第70页“单人隔离病房”（图册编号24）的建筑要求表，两列结构为“建筑要求—规格”，含合并单元格。净尺寸：开间×进深4350×8100（单位未标，推断为mm），面积34 m²，高度不小于2.8 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：门应设置非通视窗、U形门把手，窗户设置应保证自然采光和通风的需要；安全私密：需设置隔帘保护病患隐私，房间如果为落地窗，应设置安全栏杆保护医患安全。关联正文说明该病房用于收治发热待查、呼吸道、尿路、皮肤软组织感染等患者，布置重点为保护医护与防止患者间交叉感染，需设独立通道且医护进入过渡区需更换防护服。需注意面积34 m²与开间进深乘积约35.2 m²存在差异，原值照录；尺寸单位为mm及净高含义均属推断。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "e09369660ea3853a9c4217182dbb08796190363e5ac2568b406e073f820ac810",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:46+00:00",
+  "id": "821f3359ce1a56bb527e-0198-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "title": "护士长办公室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0198-0006",
+      "page": 198,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0198-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "8378633f0f3780f8bc403c2645b2c5aaaa2b7a4363664e8f52f21d9405da01f5"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0198.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "3aec44556a29d0d0bc43a68a5d84d3d8576eccab1df0c60f5c651286485fe9e1"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0197-0005",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.793,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:护士长办公室应与护士站、主任办公室、医生办公室相邻或成组布置，便于工作联系。室内除工位外还需布置储物柜，用于储存物品。"
+    },
+    {
+      "id": "0197-0003",
+      "page": 197,
+      "unit_id": "bb965a21572c35e3e7f2e16f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "85. 护士长办公室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "机电要求表列网络2口、电话1口、插座7个、照度300lx、冬夏季温度20~24/23~26℃及自然通风建议，关键机电指标需高清提取复核。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/10988edca86f45e0b626eb302c0975c9",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

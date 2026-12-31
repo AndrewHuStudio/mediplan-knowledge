@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "signature": "33929599037084a3a0ec79535a402f1e32c2ed5793dedfa0f32f821f12c3d998",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:53:25+00:00",
+  "id": "4de68d24a8376caebcfb-0068-0001",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "da135252c98917718e0cb8bc",
+      "title": "7.2.2",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0068-0001",
+      "page": 68,
+      "bbox": [
+        0.138,
+        0.143,
+        0.84,
+        0.345
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0068-0001.png",
+        "dpi": 144,
+        "width": 837,
+        "height": 341,
+        "sha256": "c40a3936fd57d039fde755692d70df73e1d22cc9819327b166a70be2c89fc25d"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0068.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "20fd098c899e35e439ef35c94874ad7d73a2db758049c5a487d7259599f66ade"
+      },
+      "captions": [
+        "表 7.2.2 净化用房的分级标准 (空态或静态)"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0067-0012",
+      "page": 67,
+      "unit_id": "da135252c98917718e0cb8bc",
+      "bbox": [
+        0.164,
+        0.785,
+        0.872,
+        0.86
+      ],
+      "origin": "source_transcription",
+      "text": "7.2.2 净化用房(不含洁净手术部用房)应按表 7.2.2 空态或静态条件下以平板暴露法测得的室内空气菌落总数分级。在满足热湿负荷的条件下,换气次数不应超过表 7.2.2 规定上限的 1.2 倍。"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 用房等级 | 沉降法室内空气菌落总数[个/(30min·$\\phi$90III)] | 换气次数(次/h) |\n| --- | --- | --- |\n| I | $\\leqslant$0.2 | 截面风速根据房间功能确定,在具体条文中给出 |\n| II | $\\leqslant$1.5 | 17~20 |\n| III | $\\leqslant$4 | 10~13 |\n| IV | $\\leqslant$6 | 8~10 |"
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "343e3c6a63e86a908cc7a0e5ebe75c293205b33c74224aba16fd70decff9b47d",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d21679a52c614c589b9f88d917d37779/57c8e0eae1f048f49da4c49ac10cb251",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "净化用房的分级标准（空态或静态）",
+    "table_number": "表7.2.2",
+    "table_purpose": "规定净化用房按空态或静态条件下沉降法（平板暴露法）测得的室内空气菌落总数进行等级划分（Ⅰ～Ⅳ级），并给出各等级对应的换气次数指标，作为净化用房空气洁净度与通风设计的分级依据。",
+    "applicability": "适用于综合医院中的净化用房，不含洁净手术部用房；测试状态为空态或静态；菌落总数以沉降法（平板暴露法）测定，条件为30min、φ90皿。Ⅰ级用房不规定换气次数，改以截面风速控制，其数值由具体条文按房间功能确定。",
+    "headers": [
+      {
+        "level": 1,
+        "column_index": 1,
+        "text": "用房等级",
+        "unit": null,
+        "children": []
+      },
+      {
+        "level": 1,
+        "column_index": 2,
+        "text": "沉降法室内空气菌落总数[个/(30min·φ90皿)]",
+        "unit": "个/(30min·φ90皿)",
+        "children": []
+      },
+      {
+        "level": 1,
+        "column_index": 3,
+        "text": "换气次数（次/h）",
+        "unit": "次/h",
+        "children": []
+      }
+    ],
+    "rows": [
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "column": "用房等级",
+            "value": "Ⅰ",
+            "raw": "Ⅰ"
+          },
+          {
+            "column": "沉降法室内空气菌落总数[个/(30min·φ90皿)]",
+            "value": "≤0.2",
+            "raw": "≤0.2",
+            "unit": "个/(30min·φ90皿)"
+          },
+          {
+            "column": "换气次数（次/h）",
+            "value": "截面风速根据房间功能确定，在具体条文中给出",
+            "raw": "截面风速根据房间功能确定，在具体条文中给出",
+            "unit": null,
+            "note": "该单元格为文字说明，未给出换气次数数值"
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "column": "用房等级",
+            "value": "Ⅱ",
+            "raw": "Ⅱ"
+          },
+          {
+            "column": "沉降法室内空气菌落总数[个/(30min·φ90皿)]",
+            "value": "≤1.5",
+            "raw": "≤1.5",
+            "unit": "个/(30min·φ90皿)"
+          },
+          {
+            "column": "换气次数（次/h）",
+            "value": "17～20",
+            "raw": "17～20",
+            "unit": "次/h"
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "column": "用房等级",
+            "value": "Ⅲ",
+            "raw": "Ⅲ"
+          },
+          {
+            "column": "沉降法室内空气菌落总数[个/(30min·φ90皿)]",
+            "value": "≤4",
+            "raw": "≤4",
+            "unit": "个/(30min·φ90皿)"
+          },
+          {
+            "column": "换气次数（次/h）",
+            "value": "10～13",
+            "raw": "10～13",
+            "unit": "次/h"
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "column": "用房等级",
+            "value": "Ⅳ",
+            "raw": "Ⅳ"
+          },
+          {
+            "column": "沉降法室内空气菌落总数[个/(30min·φ90皿)]",
+            "value": "≤6",
+            "raw": "≤6",
+            "unit": "个/(30min·φ90皿)"
+          },
+          {
+            "column": "换气次数（次/h）",
+            "value": "8～10",
+            "raw": "8～10",
+            "unit": "次/h"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "沉降法室内空气菌落总数",
+        "unit": "个/(30min·φ90皿)",
+        "note": "暴露时间30min，培养皿直径φ90mm"
+      },
+      {
+        "indicator": "换气次数",
+        "unit": "次/h"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "单页完整表格，无跨页续表"
+    },
+    "design_knowledge": [
+      "净化用房（不含洁净手术部用房）划分为Ⅰ、Ⅱ、Ⅲ、Ⅳ四个等级，等级越高菌落总数限值越严：Ⅰ级≤0.2、Ⅱ级≤1.5、Ⅲ级≤4、Ⅳ级≤6个/(30min·φ90皿)。",
+      "分级检测状态为空态或静态，采用沉降法（平板暴露法），暴露30min、φ90皿。",
+      "Ⅱ级换气次数17～20次/h，Ⅲ级10～13次/h，Ⅳ级8～10次/h，可据此估算净化空调送风量。",
+      "Ⅰ级净化用房不以换气次数控制，而按截面风速控制，风速值由相应具体条文根据房间功能确定（如单向流洁净用房）。",
+      "在满足热湿负荷条件下，换气次数不应超过表7.2.2规定上限的1.2倍，属强制性约束语气。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表题为“表7.2.2 净化用房的分级标准（空态或静态）”。",
+        "evidence_ids": [
+          "0068-0001"
+        ],
+        "region": [
+          0.138,
+          0.143,
+          0.84,
+          0.345
+        ]
+      },
+      {
+        "statement": "表头共3列，分别为“用房等级”“沉降法室内空气菌落总数[个/(30min·φ90皿)]”“换气次数（次/h）”，为单级表头、无合并单元格。",
+        "evidence_ids": [
+          "0068-0001"
+        ],
+        "region": [
+          0.138,
+          0.143,
+          0.84,
+          0.2
+        ]
+      },
+      {
+        "statement": "第1行：用房等级Ⅰ，菌落总数≤0.2个/(30min·φ90皿)，换气次数栏为文字“截面风速根据房间功能确定，在具体条文中给出”。",
+        "evidence_ids": [
+          "0068-0001"
+        ]
+      },
+      {
+        "statement": "第2行：用房等级Ⅱ，菌落总数≤1.5个/(30min·φ90皿)，换气次数17～20次/h。",
+        "evidence_ids": [
+          "0068-0001"
+        ]
+      },
+      {
+        "statement": "第3行：用房等级Ⅲ，菌落总数≤4个/(30min·φ90皿)，换气次数10～13次/h。",
+        "evidence_ids": [
+          "0068-0001"
+        ]
+      },
+      {
+        "statement": "第4行：用房等级Ⅳ，菌落总数≤6个/(30min·φ90皿)，换气次数8～10次/h。",
+        "evidence_ids": [
+          "0068-0001"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "7.2.2 净化用房（不含洁净手术部用房）应按表7.2.2空态或静态条件下以平板暴露法测得的室内空气菌落总数分级。",
+        "evidence_ids": [
+          "0067-0012"
+        ]
+      },
+      {
+        "statement": "在满足热湿负荷的条件下，换气次数不应超过表7.2.2规定上限的1.2倍。",
+        "evidence_ids": [
+          "0067-0012"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "按正文1.2倍上限约束推算，Ⅱ级换气次数上限可为24次/h、Ⅲ级约15.6次/h、Ⅳ级12次/h；该数值为计算推断，非表中原值。",
+        "evidence_ids": [
+          "0068-0001",
+          "0067-0012"
+        ]
+      },
+      {
+        "statement": "Ⅰ级采用截面风速控制而非换气次数，推断其对应单向流（层流）洁净用房，具体风速需查相应条文，本表未给出。",
+        "evidence_ids": [
+          "0068-0001"
+        ]
+      },
+      {
+        "statement": "表头“沉降法”与正文“平板暴露法”应为同一测试方法的不同表述，二者在30min、φ90皿条件下一致。",
+        "evidence_ids": [
+          "0068-0001",
+          "0067-0012"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "Ⅰ级换气次数单元格无具体数值，仅指向“具体条文”，本表范围内无法确认其截面风速取值。",
+        "evidence_ids": [
+          "0068-0001"
+        ],
+        "region": [
+          0.55,
+          0.2,
+          0.84,
+          0.25
+        ]
+      },
+      {
+        "statement": "菌落总数单位括号内字符在图面为“[个/(30min·φ90皿)]”，其中分隔与括号形式因扫描略有模糊，按常规计量表达还原。",
+        "evidence_ids": [
+          "0068-0001"
+        ],
+        "region": [
+          0.2,
+          0.143,
+          0.55,
+          0.2
+        ]
+      }
+    ],
+    "semantic_summary": "表7.2.2“净化用房的分级标准（空态或静态）”为三列单级表头的简单表格，适用于综合医院净化用房（不含洁净手术部用房）。第一列为用房等级Ⅰ～Ⅳ；第二列为沉降法室内空气菌落总数，单位个/(30min·φ90皿)，限值依次为≤0.2、≤1.5、≤4、≤6；第三列为换气次数（次/h），Ⅱ级17～20、Ⅲ级10～13、Ⅳ级8～10，Ⅰ级不给数值而注明“截面风速根据房间功能确定，在具体条文中给出”。配套正文7.2.2规定应按空态或静态条件下以平板暴露法测得的室内空气菌落总数分级，且在满足热湿负荷条件下换气次数不应超过表规定上限的1.2倍。推断内容：由此1.2倍约束可得Ⅱ级约24次/h、Ⅲ级约15.6次/h、Ⅳ级12次/h的上限；Ⅰ级以截面风速控制推断为单向流洁净用房；表头“沉降法”与正文“平板暴露法”视为同一方法。表无附注、无跨页续表。"
+  }
+}

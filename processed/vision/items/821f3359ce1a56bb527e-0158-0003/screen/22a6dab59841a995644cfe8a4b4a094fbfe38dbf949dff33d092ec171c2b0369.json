@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "signature": "22a6dab59841a995644cfe8a4b4a094fbfe38dbf949dff33d092ec171c2b0369",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:48:25+00:00",
+  "id": "821f3359ce1a56bb527e-0158-0003",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "title": "制水设备室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0158-0003",
+      "page": 158,
+      "bbox": [
+        0.179,
+        0.163,
+        0.849,
+        0.22
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0158-0003.png",
+        "dpi": 216,
+        "width": 1191,
+        "height": 142,
+        "sha256": "7b7ac0b8198ecee3fd181911fcd57b7a6e1f7c52754bb26f0837a5fc6e0b0434"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0158.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c5573cbbb50933eeada56a8ad9bf701738977d9523581418dc9ed596911d9281"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0157-0005",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.205,
+        0.23,
+        0.799,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:制水设备室是用于制取医疗特殊用水的房间。房间宜设置在清洁区，避免污染。水处理设备应避免日光直射。设计中需考虑设备运行噪声对周围房间的影响。地面承重应符合结构要求。"
+    },
+    {
+      "id": "0157-0003",
+      "page": 157,
+      "unit_id": "8682d675f7a5cd85aa798294",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "66. 制水设备室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "重复的制水设备室装备及环境卡表头，仅类别与编码，无设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/1cb0bb3ae38f406a859f5a22d3d5a742",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

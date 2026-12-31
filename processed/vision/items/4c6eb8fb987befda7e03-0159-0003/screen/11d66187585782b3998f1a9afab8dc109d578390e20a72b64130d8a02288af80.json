@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "11d66187585782b3998f1a9afab8dc109d578390e20a72b64130d8a02288af80",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0159-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "title": "Meander Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0159-0003",
+      "page": 159,
+      "bbox": [
+        0.053,
+        0.404,
+        0.959,
+        0.685
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0159-0003.png",
+        "dpi": 216,
+        "width": 1619,
+        "height": 711,
+        "sha256": "191fd0a7bb316f2f775ed2a73d40ea856eaf21a925160747384114c2eaa84f61"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0159.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "b1ad1b7fe3a737aae9fa640b9ead1461b546de36b235ea48cb3ceb8b5e2bad4f"
+      },
+      "captions": [
+        "场地及首层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0159-0004",
+      "page": 159,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.052,
+        0.714,
+        0.348,
+        0.853
+      ],
+      "origin": "source_transcription",
+      "text": "当长的距离。医技部的设计取决于医疗流程，其他部分则参照医学领域以外的其他建筑类型:病房被视为豪华酒店的客房，而门诊则从办公空间中获取灵感。新医院强调一种私密氛围，单人病房因此成为新常态。这是荷兰第一家完全摒弃传统多床位布置的综合型医院。"
+    },
+    {
+      "id": "0159-0006",
+      "page": 159,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.359,
+        0.714,
+        0.655,
+        0.832
+      ],
+      "origin": "source_transcription",
+      "text": "客厅都有一个网咖。通过休息室的半私密空间，患者可以自由地从房间的私人领域过渡到宽敞流动空间的公共领域，这有望引导患者逐渐扩大自己的行走半径。内部简单的整体布局与外部的视觉联系使寻路变得更加便捷有效。"
+    },
+    {
+      "id": "0159-0008",
+      "page": 159,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.665,
+        0.714,
+        0.962,
+        0.854
+      ],
+      "origin": "source_transcription",
+      "text": "室内宁静平和的整体氛围，像木材这类温暖、自然的材料用在公共区域。大量玻璃的使用让病房光线充足。医院的照明设计旨在防止产生眩光效果，在低光条件下，它更有助于创造一个愉快的氛围。为缓解在医院治疗的压力感，建筑师亲自设计所有的家具——大约3000件。"
+    },
+    {
+      "id": "0159-0007",
+      "page": 159,
+      "unit_id": "15d2137193c3ce83d0b4c884",
+      "bbox": [
+        0.36,
+        0.838,
+        0.655,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "颜色进一步增强了建筑的导向性。例如，发光的绿色面板指明医院接待处的位置；诊所入口采用信号颜色标识，等候区则用绿色墙壁标识。色彩也被用于制造"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "图注虽标平面，实际区域为夜间建筑外观照片，无平面或空间组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/e47f35f151e44a8699d3ffd938553b53",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

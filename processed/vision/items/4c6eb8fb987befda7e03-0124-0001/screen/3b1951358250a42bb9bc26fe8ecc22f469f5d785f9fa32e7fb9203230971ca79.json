@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "signature": "3b1951358250a42bb9bc26fe8ecc22f469f5d785f9fa32e7fb9203230971ca79",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:28+00:00",
+  "id": "4c6eb8fb987befda7e03-0124-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0124-0001",
+      "page": 124,
+      "bbox": [
+        0.033,
+        0.061,
+        0.552,
+        0.373
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0124-0001.png",
+        "dpi": 216,
+        "width": 928,
+        "height": 789,
+        "sha256": "641b84bac15e690b4ab77de8615930ca065556499fd89a8a750bc6b0e97cce5d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0124.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ed7b838482b127e38def35ac2543e104920b91dac581515b520cf1219306c0fa"
+      },
+      "captions": [
+        "首层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0124-0003",
+      "page": 124,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.036,
+        0.714,
+        0.135,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "巴斯圆形医院 Circle Bath 英国巴斯"
+    },
+    {
+      "id": "0124-0005",
+      "page": 124,
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "bbox": [
+        0.647,
+        0.704,
+        0.944,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "巴斯圆形医院是一所规模极小的医疗机构，仅有28张非紧急医疗床位。其发起者——私人医疗健康供应商Circle，引领医疗领域的改革。预期会有大量来自英国国家医疗服务体系（National Health Service，NHS）的患者在此接受治疗。（前期建设医院的）部分投资将从公共资金中收回，这就要求服务提供者以类似成本提供符合公共系统标准的医疗服务。因此，相较于国家常规的大型医疗机构，未来的"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "巴斯圆形医院首层平面，带0-5-10m比例尺，可读取28床小型医疗设施的中庭式公共区与周边诊室/病房排布及停车场地关系；缩略图中房间标注不可辨，需高清提取功能布局与尺寸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/52a002993f4346fab946ebdeb14f3582",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

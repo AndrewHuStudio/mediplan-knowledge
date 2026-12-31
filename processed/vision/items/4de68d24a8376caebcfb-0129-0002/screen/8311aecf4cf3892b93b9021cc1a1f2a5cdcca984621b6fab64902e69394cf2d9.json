@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "8311aecf4cf3892b93b9021cc1a1f2a5cdcca984621b6fab64902e69394cf2d9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:52:53+00:00",
+  "id": "4de68d24a8376caebcfb-0129-0002",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "title": "",
+      "kind": "page_context",
+      "scope": "commentary"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0129-0002",
+      "page": 129,
+      "bbox": [
+        0.169,
+        0.161,
+        0.828,
+        0.402
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0129-0002.png",
+        "dpi": 144,
+        "width": 785,
+        "height": 406,
+        "sha256": "7b1ca4ccd374315c67d99f1caa259a005a2d034163c9aee902d47b67923b41d9"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0129.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "76c3e64133a11922ecf8458ff86b702b6b8abad87d308b04fbab8a3d673f79f9"
+      },
+      "captions": [
+        "图1 检验科的工作流程"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0129-0001",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.159,
+        0.136,
+        0.373,
+        0.152
+      ],
+      "origin": "source_transcription",
+      "text": "（1）血、尿、便常规检验:"
+    },
+    {
+      "id": "0129-0004",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.358,
+        0.765,
+        0.617,
+        0.785
+      ],
+      "origin": "source_transcription",
+      "text": "5.15 功能检查科用房"
+    },
+    {
+      "id": "0129-0005",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.132,
+        0.805,
+        0.84,
+        0.852
+      ],
+      "origin": "source_transcription",
+      "text": "5.15.1 大型医院中超声与电生理设置较多,常常独立分科设置。但小型医院仍是相对集中设置。"
+    },
+    {
+      "id": "0129-0006",
+      "page": 129,
+      "unit_id": "a4f647c30a4ddfaa3410286d",
+      "bbox": [
+        0.132,
+        0.858,
+        0.828,
+        0.879
+      ],
+      "origin": "source_transcription",
+      "text": "5.15.2、5.15.3 脑电图与肌电图应考虑设置铜网屏蔽门、窗等。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "检验科三类检验工作流程图体现标本—登记—处理—检验—报告的工艺流线及微生物镜检/药敏回路，是科室平面组织依据，需高清提取节点文字。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/198be207a45a4a038c0b708c34dd00d9",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

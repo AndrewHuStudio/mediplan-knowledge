@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "signature": "cfbfcdacc11e1c97e33c1f3ab6ef73f8183b91e15b2e9c0347909c19c8cab693",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:47:08+00:00",
+  "id": "821f3359ce1a56bb527e-0047-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "title": "儿童智力筛查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0047-0006",
+      "page": 47,
+      "bbox": [
+        0.154,
+        0.315,
+        0.8,
+        0.794
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0047-0006.png",
+        "dpi": 216,
+        "width": 1149,
+        "height": 1186,
+        "sha256": "f188b29157d86d9c3e8eacb29b722236017c9f6363e3c0ff1f26752344a42696"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0047.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8072418f2c9c779f5e46156aae5d76f24904c2d3d6b06e362c775aacc908853f"
+      },
+      "captions": [
+        "儿童智力筛查室平面布局图"
+      ],
+      "footnotes": [
+        "图例:电源插座 呼叫 电话 地漏",
+        "感应龙头 电视 观片灯 网络"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "0047-0005",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.303
+      ],
+      "origin": "source_transcription",
+      "text": "说明:儿童智力筛查，也称为智力残疾筛查，包含交流能力、运动能力、语言能力、精细动作能力等测试。使用标准化发育筛查量表，包括小儿智能发育筛查量表（DDST）或0～6岁儿童发育筛查量表（DST）、盖塞尔（Gesell）发展诊断量表等工具。房间内应设置测查桌子、椅子、测查床、小楼梯、测试设备等，环境需相对安静，四壁不进行过度装饰，避免分散儿童注意力。"
+    },
+    {
+      "id": "0047-0003",
+      "page": 47,
+      "unit_id": "935ee7762c5f16c6302303a3",
+      "bbox": [
+        0.151,
+        0.122,
+        0.315,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "13. 儿童智力筛查室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "儿童智力筛查室平面布局图，标注2700×4500、13㎡、门宽900及诊桌、儿童诊床、台阶训练器、洗手盆与插座距地尺寸，属功能房间详图，需高清提取标注。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/171952fbdb6047f1bfb572f3e0034e99",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

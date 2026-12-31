@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "15f243f9b68912f4e90feb04734600e46a1133c6614ad18cb78161b56f406bd6",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:19+00:00",
+  "id": "4c6eb8fb987befda7e03-0144-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1720de72da01979a60459a54",
+      "title": "Zaans Medisch Centrum",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0144-0004",
+      "page": 144,
+      "bbox": [
+        0.037,
+        0.658,
+        0.485,
+        0.863
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0144-0004.png",
+        "dpi": 216,
+        "width": 801,
+        "height": 519,
+        "sha256": "77ee1d2769458bb35d8d1db919ebdb74c83ea4dbdb4edcb474908446089413a8"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0144.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "387eedf28db57aa2407af7c31b179e78b59c58f15289eedf55c5688ca904ffba"
+      },
+      "captions": [
+        "接待处 | 玻璃面板与走廊中的艺术品 | 雕塑般的楼梯连接各层"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "走廊彩色墙板与灯光实景，属装饰性表现，无可提取的尺寸、设备或功能组织信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/94afdf3728db4653a9ed28223c52fed6",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

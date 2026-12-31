@@ -1,0 +1,34 @@
+{
+  "event": {
+    "started_utc": "2026-12-06T11:46:40.696592+00:00",
+    "elapsed_s": 31.891,
+    "status": 200,
+    "ok": true,
+    "failure": null,
+    "response_model": "qwen4-max",
+    "response_id": "chatcmpl-ab435fae-b98c-9db7-a1e9-2791cf7881b6",
+    "usage": {
+      "prompt_tokens": 9853,
+      "total_tokens": 11742,
+      "completion_tokens": 1889,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "image_tokens": 2957,
+        "text_tokens": 6896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 611
+      }
+    },
+    "finish_reason": "stop",
+    "provider_cost": null,
+    "request_id": "2026120611463970616772196e93ae3tOBI5Sze",
+    "request": "receipts/0a9d4c3f74144b65b22566374d2e0c96/919d867c594f49b1a5ac1cb4380dd88c",
+    "stage": "screen",
+    "model": "qwen4-max",
+    "attempt": 1
+  },
+  "response": "{\"id\":\"chatcmpl-ab435fae-b98c-9db7-a1e9-2791cf7881b6\",\"object\":\"chat.completion\",\"created\":1796557607,\"model\":\"qwen4-max\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"reasoning_content\":\"Let me analyze each item.\\n\\nS01: table header card \\\"空间类别/一般诊疗/空间及行为/房间名称/预约式妇科诊室/房间编码R1020302\\\". Merged cells, small header info card. Contains room code — minor info. Merged=true, simple_grid=false, reviewed=false. It's a simple header card with merged cells but low content. Policy: room info card if complete text exists can skip. The header card content is fully visible in thumbnail and simple. Grade B? It carries room code and classification — modest. Could grade B skip since transcription matches thumbnail. But merged cells rule says tables with merged cells and professional content should enhance. This header card is trivial; content fully legible. I'd say B skip with reason that it's a simple identification header fully readable. Hmm, but the guidance: \\\"带跨页、合并单元格、复杂表头或识别疑点且有专业内容的表格应进入 enhance\\\". The header has merged cells but content is trivial identification, not professional design content. I'll grade B skip. Actually maybe C? It's identification metadata, not publication info. Room code is useful for catalog. B skip seems fine.\\n\\nS02: plan drawing with dimensions 3000x3500, equipment labels, heights. A enhance.\\n\\nS03: header card page 40 \\\"装备及环境\\\" same as S01. B skip.\\n\\nS04: 建筑要求 table: net dimensions, area, height, finishes, doors/windows, privacy. Merged cells, key constraints. A enhance.\\n\\nS05: 装备清单 furniture/equipment with specs. A enhance.\\n\\nS06: 机电要求 table with lighting, outlets, HVAC. A enhance.\\n\\nS07: header card dual-bed. B skip.\\n\\nS08: plan 3300x5000 dual zone. A enhance.\\n\\nS09: header. B skip.\\n\\nS10: 建筑要求. A enhance.\\n\\nS11: 装备清单. A enhance.\\n\\nS12: 机电. A enhance.\\n\\nS13: header. B skip.\\n\\nS14: plan 2800x4000. A enhance.\\n\\nS15: header. B skip.\\n\\nS16: 建筑要求. A enhance.\\n\\nS17: 装备清单. A enhance.\\n\\nS18: 机电. A enhance.\\n\\nFor header cards, maybe grade C skip? They contain room code and classification which is catalog metadata, minimal design info. I'll use B skip — consistent reasoning: identification header, fully legible, no additional design info; skip. Actually to be safe, grade B with skip reason \\\"仅为房间标识表头，编码与名称已在正文/缩略图完整可读，无额外设计信息\\\". Fine.\",\"content\":\"{\\\"items\\\":[{\\\"id\\\":\\\"S01\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"仅为房间标识表头（空间类别、房间名称、编码R1020302），缩略图文字完整清晰且与房间标题一致，无尺寸或工艺信息，无需二次识别。\\\"},{\\\"id\\\":\\\"S02\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"预约式妇科诊室平面详图，标注3000×3500开间进深、11㎡、电动妇科诊床与医生位/患者椅关系及吊柜距地900、插座距地300等安装高度，需高清提取尺寸与设备定位。\\\"},{\\\"id\\\":\\\"S03\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"第40页“装备及环境”标识表头，内容与S01同构且编码一致，缩略图可完整核对，无独立设计信息。\\\"},{\\\"id\\\":\\\"S04\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表含净尺寸3000×3500、面积11㎡、净高不小于2.6m、吸声顶棚、半透视窗U形门把手及隔帘隐私等关键约束，合并单元格表头需高清复核。\\\"},{\\\"id\\\":\\\"S05\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"家具与设备装备清单，给出吊柜900×450×1850、洗手盆500×450×800、操作台700×1400、观片灯402×506×110等规格与数量，属核心装备指标，需高清逐行提取。\\\"},{\\\"id\\\":\\\"S06\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表列照度300lx、色温3300~5300K、显色指数≥80、8个五孔插座、温湿度20~24/23~26℃及新风换气要求，为关键设计指标，合并表头需复核。\\\"},{\\\"id\\\":\\\"S07\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"妇科诊室（双床）标识表头，仅空间类别与编码R1020304，缩略图文字完整可读，无附加设计内容。\\\"},{\\\"id\\\":\\\"S08\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"双床妇科诊室平面详图，3300×5000、16.5㎡，明确问诊区与检查区分区、帘轨位置、治疗车及多处插座距地300/900，功能拓扑与尺寸需高清提取。\\\"},{\\\"id\\\":\\\"S09\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"第42页“装备及环境”标识表头，与S07编码一致且文字清晰，无独立尺寸或配置信息。\\\"},{\\\"id\\\":\\\"S10\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表给出3300×5000净尺寸、16.5㎡、净高≥2.6m、易清洁墙地面、吸声顶棚与门窗采光通风及隔帘隐私要求，属设计约束需高清复核。\\\"},{\\\"id\\\":\\\"S11\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"双床诊室装备清单含T形圆角诊桌700×1400、诊床1850×700、帘轨3300、洗手盆500×450×800及圆凳2件等数量规格，合并分类单元格需高清逐行提取。\\\"},{\\\"id\\\":\\\"S12\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表含10个五孔插座、照度300lx与色温显色指标、湿度30~60%、机械排风及新风要求，是双床诊室的关键机电指标，需高清复核。\\\"},{\\\"id\\\":\\\"S13\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"妇科体检诊室标识表头，仅房间名称与编码R1020313，缩略图完整可读，无尺寸或装备信息。\\\"},{\\\"id\\\":\\\"S14\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"妇科体检诊室平面详图，2800×4000、11㎡，划出记录区与检查区，标注标本暂存台、工作站距地900、洗手盆与帘轨位置，工艺分区与尺寸需高清提取。\\\"},{\\\"id\\\":\\\"S15\\\",\\\"grade\\\":\\\"B\\\",\\\"action\\\":\\\"skip\\\",\\\"reason\\\":\\\"第44页“装备及环境”标识表头，与S13同编码且文字清晰，无额外设计信息。\\\"},{\\\"id\\\":\\\"S16\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"建筑要求表列2800×4000净尺寸、11㎡、净高≥2.6m、吸声顶棚、门窗为“—”及隔帘隐私要求，体现无窗诊室约束，需高清复核合并表头。\\\"},{\\\"id\\\":\\\"S17\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"体检诊室装备清单含诊桌700×1200、洗手盆500×450×800、帘轨1800及工作站、治疗车、妇科检查床配置，为核心装备指标，需高清逐行提取。\\\"},{\\\"id\\\":\\\"S18\\\",\\\"grade\\\":\\\"A\\\",\\\"action\\\":\\\"enhance\\\",\\\"reason\\\":\\\"机电要求表给出6个五孔插座、照度300lx、色温3300~5300K、显色≥80、温度18~26℃且宜优先自然通风、净化为“—”，与有窗诊室形成对比指标，需高清复核。\\\"}]}\"},\"finish_reason\":\"stop\",\"logprobs\":null}],\"usage\":{\"prompt_tokens\":9853,\"total_tokens\":11742,\"completion_tokens\":1889,\"prompt_tokens_details\":{\"cached_tokens\":256,\"image_tokens\":2957,\"text_tokens\":6896},\"completion_tokens_details\":{\"reasoning_tokens\":611}}}",
+  "prompt_hash": "cf13077a7053eee06196f879e897c8820cc81fccd86070efeebe3b480753bd9c",
+  "request_model": "qwen4-max"
+}

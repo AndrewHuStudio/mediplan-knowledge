@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "66fa3c80df95f3e74185cca13bfed792a44af02f923db5ef99c42d63bf797e56",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:05+00:00",
+  "id": "4c6eb8fb987befda7e03-0128-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "db5f352014aa4c9dd71879cf",
+      "title": "综合医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0128-0002",
+      "page": 128,
+      "bbox": [
+        0.498,
+        0.064,
+        0.945,
+        0.246
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0128-0002.png",
+        "dpi": 216,
+        "width": 799,
+        "height": 461,
+        "sha256": "222df42f632818ae64b24b783f38c4c90ad59d0bd330fe2ff016a450b63a1fb4"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0128.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "e9630d6e8847c045f6af9dd9517467fe88da9daf3d4e8b4da4576cf05641858d"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0128-0005",
+      "page": 128,
+      "unit_id": "36b7d0817ff67c87703e3dd0",
+      "bbox": [
+        0.501,
+        0.268,
+        0.56,
+        0.282
+      ],
+      "origin": "source_transcription",
+      "text": "二层平面"
+    },
+    {
+      "id": "0128-0003",
+      "page": 128,
+      "unit_id": "90e09350625a8d3780fc9eaf",
+      "bbox": [
+        0.039,
+        0.269,
+        0.097,
+        0.282
+      ],
+      "origin": "source_transcription",
+      "text": "一层平面"
+    },
+    {
+      "id": "0128-0013",
+      "page": 128,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.652,
+        0.703,
+        0.95,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "很难判断Butaro地方医院哪方面最具吸引力:是优雅的设计、人道主义理念还是社区参与？政府部门花费553800美元雇佣当地劳工挖掘基地并从事相关建筑工作，以提供4000多人的就业机会。该项目得到卫生合作伙伴（Partners In Health，PIH）的支持，该组织由保罗·法默（Paul Farmer）博士和奥菲利亚·达尔（Ophelia Dahl）于1987年创立。PIH起源于解放神学运动（Liberation Theology Movement），"
+    },
+    {
+      "id": "0128-0010",
+      "page": 128,
+      "unit_id": "39cbe0be769fd7c8f77b4d64",
+      "bbox": [
+        0.04,
+        0.733,
+        0.214,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Butaro District Hospital"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面显示各翼房间排布、庭院与外部台阶连接，属功能拓扑与流线核心图纸，需高清提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5c8241f8216b4514972a5d384268bbfc",
+  "screen_slot": "S10",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

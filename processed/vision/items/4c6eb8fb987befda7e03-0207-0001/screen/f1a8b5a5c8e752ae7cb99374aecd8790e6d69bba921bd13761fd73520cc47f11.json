@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f1a8b5a5c8e752ae7cb99374aecd8790e6d69bba921bd13761fd73520cc47f11",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0207-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0207-0001",
+      "page": 207,
+      "bbox": [
+        0.055,
+        0.075,
+        0.96,
+        0.686
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0207-0001.png",
+        "dpi": 216,
+        "width": 1617,
+        "height": 1544,
+        "sha256": "201dacde4f14f00ad727a33c8b3ba8fb69f10f98dc9dc36f9cc036ff51dd6fd7"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0207.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "bf8b4c2fed8bf030779142abd9ee2574a2e091ac426d7f15cadfc235aa9cc86f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0207-0002",
+      "page": 207,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.054,
+        0.715,
+        0.351,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "经过时，在过去15年里，对垂直板楼病房进行了翻修，并对其3层高的裙楼进行了全面翻新。第一阶段扩展了垂直于高层板楼的南北轴线，并贯穿其东侧。作为两条主要交通干线之一，它将裙楼的主要部分与新增东翼分隔开来。中央街道从一个延伸屋顶通向玻璃大厅；覆盖在中央通道的屋顶，为高层体量创造了空间与视觉平衡，形成均衡的建筑组合。随后，对北部边缘裙楼相连的三座现有"
+    },
+    {
+      "id": "0207-0003",
+      "page": 207,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.361,
+        0.715,
+        0.657,
+        0.813
+      ],
+      "origin": "source_transcription",
+      "text": "建筑进行了翻新，它们被用于研究与教学。在2012年，病房垂直板楼的改造完成，低层裙楼开始翻新。这部分容纳了从东到西贯穿整个综合体的第二条交通动脉。"
+    },
+    {
+      "id": "0207-0005",
+      "page": 207,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.667,
+        0.715,
+        0.964,
+        0.834
+      ],
+      "origin": "source_transcription",
+      "text": "没有保留原有结构。新建了保守医学系（Conservative Medicine）、进行内窥镜检查的实验室以及中央大礼堂，但最引人注目的是宽敞的入口大厅，大厅由一个延伸屋面引导，是中央通道的一部分，连接着大学的研究与教育设施。"
+    },
+    {
+      "id": "0207-0004",
+      "page": 207,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.361,
+        0.819,
+        0.658,
+        0.916
+      ],
+      "origin": "source_transcription",
+      "text": "建筑师成功地突出了20世纪60年代的建筑质量，为诊所提供了第二次生命。虽然高层建筑的重新设计主要集中在立面上，但基地的改造成就了一个几乎全新的建筑。除7.2米的网格结构外，几乎"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "区域上半为一层平面，表达两条交通动脉与裙楼科室分布，需高清提取平面细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

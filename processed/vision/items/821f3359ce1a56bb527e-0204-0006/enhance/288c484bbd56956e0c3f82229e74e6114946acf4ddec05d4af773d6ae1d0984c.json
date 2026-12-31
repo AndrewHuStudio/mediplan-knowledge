@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "signature": "288c484bbd56956e0c3f82229e74e6114946acf4ddec05d4af773d6ae1d0984c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:24:40+00:00",
+  "id": "821f3359ce1a56bb527e-0204-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "title": "联合会诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0204-0006",
+      "page": 204,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0204-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "06c72ca132fdc5a3b22e183fce3f9d4ef4600fa43db7d6050cc0f49cd082981d"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0204.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "85163844e9b2d00f690322b72b75f03fb06a549d52bfb15b74bbb3e6bfaa2fab"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0203-0005",
+      "page": 203,
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "bbox": [
+        0.205,
+        0.23,
+        0.793,
+        0.331
+      ],
+      "origin": "source_transcription",
+      "text": "说明:联合会诊室可用于各个临床科室对于患疑难病例的多科室、多专业的联合会诊和病例讨论。参加会诊人员一般为各专业专家或主治医师。会诊申请科室的医生先汇报病例（患者的临床症状、体征及检验、检查结果），该专业上一级医生做出分析，提出初步诊断，受邀请科室的医生再根据患者的临床症状、体征检验、检查结果，给出病情分析、做出诊断，对暂不能做出诊断的病例，提出进一步的检验、检查要求，供会诊提出科室的医生参考和安排。要求设计音像系统，预置电话端口，设足够的电源及接口。"
+    },
+    {
+      "id": "0203-0003",
+      "page": 203,
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "88. 联合会诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "abbe86a88f4ca71227343f34c2ad1965d41490d75ca81172993eecf3750deaae",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/fea4fe9c5af14f55bfec7ef2f96c403d",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "联合会诊室机电要求表",
+    "table_number": null,
+    "table_purpose": "列出联合会诊室各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注要求，作为该功能房间机电设计与装备配置的依据。",
+    "applicability": {
+      "unit": "联合会诊室",
+      "unit_id": "5aaab402a6dd44e93c0c0e9f",
+      "scope": "catalog",
+      "conditions": "适用于各临床科室开展疑难病例多科室、多专业联合会诊及病例讨论的联合会诊室；表中数值为该房间机电配置指标，非整栋建筑通用要求。"
+    },
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "span_columns": 2,
+        "note": "该表头下分为左侧专业分类列（合并单元格）与右侧具体项目列"
+      },
+      {
+        "level": 2,
+        "label": "专业分类（无表头文字，含医疗气体、弱电、强电、给排水、暖通）",
+        "parent": "机电要求"
+      },
+      {
+        "level": 2,
+        "label": "具体项目（无表头文字，如氧气(O)、网络接口、照明等）",
+        "parent": "机电要求"
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "4",
+        "specification": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "specification": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "cell_note": "规格内容横向跨越“规格”与“备注”两列（合并单元格）"
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "specification": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "remark": null,
+        "cell_note": "数值“30～60”位于“数量”与“规格”合并单元格内"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cell_note": "数值“18～26”位于“数量”与“规格”合并单元格内"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "—",
+        "remark": null,
+        "cell_note": "“—”位于“数量”与“规格”合并单元格内"
+      }
+    ],
+    "units": {
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃",
+      "接口/插座/上下水数量": "个（表中仅记数字，未标单位）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": null,
+      "note": "本页仅见机电要求表，未见续表标签；表格上方是否另有家具设备清单或平面图不在本次证据范围内。"
+    },
+    "design_knowledge": [
+      "联合会诊室不配置医疗气体（氧气、负压、正压均为“—”），属非治疗性讨论空间。",
+      "弱电以信息传输为主：网络接口4个（RJ45）、电话接口1个（RJ11，或采用综合布线）；电视接口与呼叫接口未设。",
+      "照明质量要求明确：照度300 lx，色温3300～5300 K，显色指数不低于80，利于影像资料与病例文字辨识。",
+      "强电配置五孔电插座6个，220 V、50 Hz，满足多科室会诊时笔记本、显示设备等用电需求。",
+      "给排水设1处上下水并安装混水器，用于洗手盆；不设地漏。",
+      "室内环境控制指标：相对湿度30%～60%，温度18～26 ℃；通风“宜优先采用自然通风”；无净化要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求｜数量｜规格｜备注”，其中“机电要求”横跨左侧专业分类列与具体项目列两列。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ],
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "左侧专业分类为纵向合并单元格，依次为医疗气体、弱电、强电、给排水、暖通。",
+        "region": [
+          0.212,
+          0.63,
+          0.32,
+          0.845
+        ],
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体行：氧气(O)、负压(V)、正压(A)的数量与规格均为“—”，备注列空白。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "弱电行：网络接口 数量4、规格RJ45；电话接口 数量1、规格RJ11、备注“或综合布线”；电视接口与呼叫接口数量、规格均为“—”。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量“—”，规格文字“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”，该行文字横跨规格与备注两列。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量6，规格“220 V，50 Hz”，备注“五孔”；接地行数量与规格为“—”。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量1，规格“安装混水器”，备注“洗手盆”；地漏行数量与规格为“—”。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行数值“30～60”，温度/℃行数值“18～26”且备注“宜优先采用自然通风”，净化行“—”；三行数值均置于数量与规格合并后的单元格内。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明指出：联合会诊室可用于各个临床科室对于患疑难病例的多科室、多专业的联合会诊和病例讨论，参加会诊人员一般为各专业专家或主治医师。",
+        "evidence_ids": [
+          "0203-0005"
+        ]
+      },
+      {
+        "statement": "说明要求设计音像系统，预置电话端口，设足够的电源及接口。",
+        "evidence_ids": [
+          "0203-0005"
+        ]
+      },
+      {
+        "statement": "说明描述会诊流程：申请科室医生先汇报病例，该专业上一级医生分析并提出初步诊断，受邀科室医生再给出分析、诊断，对暂不能诊断的病例提出进一步检验、检查要求。",
+        "evidence_ids": [
+          "0203-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "表中4个RJ45网络接口、1个电话接口与6个五孔插座，是对正文“设计音像系统、预置电话端口、设足够的电源及接口”要求的量化落实，可支持多科室专家同时接入终端与显示设备。",
+        "evidence_ids": [
+          "0204-0006",
+          "0203-0005"
+        ]
+      },
+      {
+        "statement": "医疗气体全部为“—”且无净化要求，推断该房间按普通办公/讨论类环境设计，不承担治疗与侵入性操作功能。",
+        "evidence_ids": [
+          "0204-0006",
+          "0203-0005"
+        ]
+      },
+      {
+        "statement": "表中“电视接口—”与正文要求音像系统并不矛盾，推断影像显示可通过网络接口（RJ45）实现，而非独立有线电视端口。",
+        "evidence_ids": [
+          "0204-0006",
+          "0203-0005"
+        ]
+      },
+      {
+        "statement": "洗手盆配混水器，推断用于会诊前后手卫生，提供冷热水混合而非仅冷水。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格未见表题与表号，房间归属依据同单元正文“88. 联合会诊室”及unit信息判定，非表内标注。",
+        "evidence_ids": [
+          "0204-0006",
+          "0203-0003"
+        ]
+      },
+      {
+        "statement": "“氧气(O)”括号内字符在原图中显示为“0”或“O”，无法确认是否为字母O（医疗气体代号）。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "数量列数字未标计量单位（个/处），单位系按项目性质理解。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行数值单元格是否同时合并了备注列，从图面竖线判断仅合并“数量+规格”，边界存在轻微不确定。",
+        "evidence_ids": [
+          "0204-0006"
+        ]
+      },
+      {
+        "statement": "本页是否存在上方家具设备清单、房间面积或平面详图，未提供证据，无法确认。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为“联合会诊室”机电要求表（书目《医疗功能房间详图3》第204页），按医疗气体、弱电、强电、给排水、暖通五类列出项目、数量、规格与备注。医疗气体的氧气(O)、负压(V)、正压(A)均为“—”；弱电设网络接口4个（RJ45）、电话接口1个（RJ11，备注“或综合布线”），电视接口与呼叫接口为“—”；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，电插座6个（220 V、50 Hz，五孔），接地“—”；给排水上下水1处、安装混水器、用于洗手盆，地漏“—”；暖通湿度30%～60%、温度18～26 ℃，备注“宜优先采用自然通风”，净化“—”。关联正文说明该房间用于多科室、多专业疑难病例联合会诊与病例讨论，参加人员一般为各专业专家或主治医师，并要求设计音像系统、预置电话端口、设足够电源及接口。推断：该房间为非治疗性讨论空间，其接口与插座数量是对正文音像与用电要求的量化落实，影像显示可经网络接口实现；表中未见房间面积与家具设备清单信息。"
+  }
+}

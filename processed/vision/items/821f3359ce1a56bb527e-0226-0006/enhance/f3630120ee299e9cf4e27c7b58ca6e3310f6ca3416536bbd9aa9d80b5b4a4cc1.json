@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "signature": "f3630120ee299e9cf4e27c7b58ca6e3310f6ca3416536bbd9aa9d80b5b4a4cc1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:28:31+00:00",
+  "id": "821f3359ce1a56bb527e-0226-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "title": "精子库",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0226-0006",
+      "page": 226,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.845
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0226-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 623,
+        "sha256": "c0a02af64c9ef50062b01a46b929eba0d3abf150361b25ae604974ea0745ecca"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0226.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c17a87bf251797b76579e514138834ae4d7d1f665e85f6f0bb437bc38ec5910f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0225-0005",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.205,
+        0.231,
+        0.794,
+        0.302
+      ],
+      "origin": "source_transcription",
+      "text": "说明: 精子库是用于精液低温储存的医疗辅助用房。精液冷藏技术是在精液中加入保护介质以保护精子，校正pH值到7.2～7.4后贮藏于-196℃液氮罐中，能长时间贮藏，需要时融化供人工受精。精子库可用于因病导致绝育预先贮藏、少精症预先多次收集、志愿者供精与人工受精，同时满足志愿者与受精者隔离和双盲的保密要求。"
+    },
+    {
+      "id": "0225-0003",
+      "page": 225,
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "bbox": [
+        0.15,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "99. 精子库"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "a07947efa0140e7d9346782cbe970669f82667364d71ead0a0dfc57a14647439",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/a18caeeef79f4030afeb1780f806b20f",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "精子库 机电要求表（表题未在图面标出，按所属功能房间命名）",
+    "table_number": null,
+    "table_purpose": "列出精子库房间的机电（医疗气体、弱电、强电、给排水、暖通）配置要求、数量、规格及备注，作为该功能房间机电设计与装备配置的指标依据。",
+    "applicability": {
+      "room": "精子库",
+      "unit_id": "4c4afd702695d9eb8c0ed2b2",
+      "scope": "catalog",
+      "conditions": "适用于医疗建筑中用于精液低温储存的医疗辅助用房（精子库）；房间用途与保密要求见关联正文说明。表内数值为该房间机电专业配置指标，非面积或尺寸指标。",
+      "evidence_ids": [
+        "0225-0003",
+        "0225-0005",
+        "0226-0006"
+      ]
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "cells": [
+            {
+              "label": "机电要求",
+              "colspan": 2,
+              "rowspan": 1
+            },
+            {
+              "label": "数量",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "label": "规格",
+              "colspan": 1,
+              "rowspan": 1
+            },
+            {
+              "label": "备注",
+              "colspan": 1,
+              "rowspan": 1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "cells": [
+            {
+              "label": "（专业分类，无表头文字，行向合并）",
+              "parent": "机电要求",
+              "values": [
+                "医疗气体",
+                "弱电",
+                "强电",
+                "给排水",
+                "暖通"
+              ]
+            },
+            {
+              "label": "（具体机电项目，无表头文字）",
+              "parent": "机电要求"
+            }
+          ]
+        }
+      ],
+      "merged_cells": [
+        {
+          "column": "机电要求-专业分类",
+          "value": "医疗气体",
+          "rowspan": 3
+        },
+        {
+          "column": "机电要求-专业分类",
+          "value": "弱电",
+          "rowspan": 4
+        },
+        {
+          "column": "机电要求-专业分类",
+          "value": "强电",
+          "rowspan": 3
+        },
+        {
+          "column": "机电要求-专业分类",
+          "value": "给排水",
+          "rowspan": 2
+        },
+        {
+          "column": "机电要求-专业分类",
+          "value": "暖通",
+          "rowspan": 3
+        },
+        {
+          "columns": [
+            "数量",
+            "规格"
+          ],
+          "rows": [
+            "湿度/%",
+            "温度/℃",
+            "净化"
+          ],
+          "note": "暖通三行的“数量”与“规格”两列合并为一个单元格，直接填写指标值"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "specification": "RJ45",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "specification": "RJ11",
+        "remark": "或综合布线",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "specification": "照度:100 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "—",
+        "specification": "220 V，50 Hz",
+        "remark": "五孔",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "—",
+        "specification": null,
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "specification": "—",
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "specification": "30～60",
+        "quantity_specification_merged": true,
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "specification": "21～25",
+        "quantity_specification_merged": true,
+        "remark": "机械排风",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "specification": "Ⅳ级洁净用房",
+        "quantity_specification_merged": true,
+        "remark": null,
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "照度",
+        "unit": "lx"
+      },
+      {
+        "indicator": "色温",
+        "unit": "K"
+      },
+      {
+        "indicator": "电压",
+        "unit": "V"
+      },
+      {
+        "indicator": "频率",
+        "unit": "Hz"
+      },
+      {
+        "indicator": "湿度",
+        "unit": "%"
+      },
+      {
+        "indicator": "温度",
+        "unit": "℃"
+      },
+      {
+        "indicator": "显色指数",
+        "unit": "无量纲（Ra）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "previous_page": null,
+      "next_page": null,
+      "note": "图面未见“续表”标签；表结构标记 continuation=false。"
+    },
+    "design_knowledge": [
+      "精子库机电表中医疗气体（氧气O、负压V、正压A）三项的数量与规格均标注“—”。",
+      "弱电配置：网络接口规格 RJ45；电话接口规格 RJ11，备注“或综合布线”；电视接口、呼叫接口规格为“—”。",
+      "照明指标：照度 100 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "电插座：220 V、50 Hz，备注为五孔插座。",
+      "暖通指标：相对湿度 30～60%，温度 21～25℃，温度行备注“机械排风”；净化要求为“Ⅳ级洁净用房”。",
+      "给排水列出上下水与地漏两项，数量均为“—”，地漏规格为“—”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头共四列：机电要求（下分专业分类与具体项目两栏）、数量、规格、备注。",
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.612
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "“医疗气体”为行向合并单元格，涵盖氧气(O)、负压(V)、正压(A)三行，三行的数量与规格均为“—”，备注列空白。",
+        "region": [
+          0.212,
+          0.612,
+          0.816,
+          0.659
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "“弱电”合并单元格涵盖网络接口、电话接口、电视接口、呼叫接口四行，数量列均为“—”。",
+        "region": [
+          0.212,
+          0.659,
+          0.816,
+          0.721
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "网络接口行：规格“RJ45”，备注空白。",
+        "region": [
+          0.212,
+          0.659,
+          0.816,
+          0.674
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "电话接口行：规格“RJ11”，备注“或综合布线”。",
+        "region": [
+          0.212,
+          0.674,
+          0.816,
+          0.69
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "电视接口、呼叫接口行：规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.721
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "“强电”合并单元格涵盖照明、电插座、接地三行，数量列均为“—”。",
+        "region": [
+          0.212,
+          0.721,
+          0.816,
+          0.768
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "照明行规格：“照度:100 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "region": [
+          0.32,
+          0.721,
+          0.6,
+          0.737
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "电插座行规格“220 V，50 Hz”，备注“五孔”。",
+        "region": [
+          0.212,
+          0.737,
+          0.816,
+          0.752
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "接地行：数量与规格均为“—”，备注空白。",
+        "region": [
+          0.212,
+          0.752,
+          0.816,
+          0.768
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "“给排水”合并单元格涵盖上下水、地漏两行；上下水行数量“—”、规格单元格为空白；地漏行数量与规格均为“—”。",
+        "region": [
+          0.212,
+          0.768,
+          0.816,
+          0.799
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "“暖通”合并单元格涵盖湿度/%、温度/℃、净化三行，该三行的“数量”与“规格”两列合并填写指标值。",
+        "region": [
+          0.212,
+          0.799,
+          0.816,
+          0.845
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "湿度/%行合并单元格值为“30～60”，备注空白。",
+        "region": [
+          0.212,
+          0.799,
+          0.816,
+          0.814
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "温度/℃行合并单元格值为“21～25”，备注“机械排风”。",
+        "region": [
+          0.212,
+          0.814,
+          0.816,
+          0.83
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "净化行合并单元格值为“Ⅳ级洁净用房”，备注空白。",
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.845
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：精子库是用于精液低温储存的医疗辅助用房。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "精液冷藏技术是在精液中加入保护介质以保护精子，校正 pH 值到 7.2～7.4 后贮藏于 -196℃ 液氮罐中，能长时间贮藏，需要时融化供人工受精。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "精子库可用于因病导致绝育预先贮藏、少精症预先多次收集、志愿者供精与人工受精，同时满足志愿者与受精者隔离和双盲的保密要求。",
+        "evidence_ids": [
+          "0225-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "该机电要求表对应“精子库”功能房间（图册第99项），表本身未印表题，归属依据为所属单元与相邻页房间说明。",
+        "evidence_ids": [
+          "0225-0003",
+          "0225-0005",
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "医疗气体三项及电视、呼叫接口标注“—”，可理解为该房间通常不设置相应终端；此为对符号含义的推断，图面未给出“—”的释义。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "数量列统一为“—”，推断为数量不作统一规定、由具体工程设计确定。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "温度行备注“机械排风”与净化“Ⅳ级洁净用房”并置，推断该房间需设置机械排风系统并按Ⅳ级洁净用房进行空调净化设计；液氮储存可能带来缺氧风险，但表与正文均未直接说明排风原因。",
+        "evidence_ids": [
+          "0226-0006",
+          "0225-0005"
+        ]
+      },
+      {
+        "statement": "电话接口备注“或综合布线”，推断可采用综合布线系统统一实现语音与数据接口。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“给排水—上下水”行的“规格”单元格为空白，未见“—”或数值，无法确认是漏印、合并还是留空。",
+        "region": [
+          0.32,
+          0.768,
+          0.6,
+          0.783
+        ],
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "图面未显示表格编号与表题，table_title 为按所属房间拟定，非原始标注。",
+        "evidence_ids": [
+          "0226-0006",
+          "0225-0003"
+        ]
+      },
+      {
+        "statement": "符号“—”的准确含义（不设置／不适用／由设计确定）在图表与正文中均未定义。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "显色指数“不低于80”未标注 Ra 符号，单位按无量纲一般表达处理。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      },
+      {
+        "statement": "表格未见附注、脚注及续表标记，是否存在本页外的补充说明无法确认。",
+        "evidence_ids": [
+          "0226-0006"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑功能房间图册中“精子库”（第99项）的机电要求表，位于第226页，表头为“机电要求／数量／规格／备注”，其中“机电要求”下按医疗气体、弱电、强电、给排水、暖通五类专业行向合并。原始数据为：医疗气体的氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电中网络接口规格 RJ45、电话接口规格 RJ11（备注“或综合布线”）、电视接口与呼叫接口规格“—”，数量均为“—”；强电中照明规格为照度 100 lx、色温 3300～5300 K、显色指数不低于 80，电插座 220 V、50 Hz（备注五孔），接地为“—”；给排水列出上下水（规格单元格空白）与地漏（规格“—”），数量均为“—”；暖通的“数量”“规格”两列合并，湿度 30～60%、温度 21～25℃（备注“机械排风”）、净化为“Ⅳ级洁净用房”。关联正文说明精子库为精液低温储存的医疗辅助用房，精液加保护介质并校正 pH 至 7.2～7.4 后贮存于 -196℃ 液氮罐，需满足志愿者与受精者隔离及双盲保密要求。推断部分：表题与房间归属由所属单元与相邻正文确定；“—”推断为不设置或数量由工程设计确定；机械排风与Ⅳ级洁净用房要求推断为该房间空调通风设计控制条件。上下水规格单元格空白、“—”的确切释义及表格编号表题均无法确认。"
+  }
+}

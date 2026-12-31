@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "signature": "feadef024590ef854c760bc35c902d41a2da5592c87f5cebe34c5a03cfbee719",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:44:21+00:00",
+  "id": "4de68d24a8376caebcfb-0017-0008",
+  "source": {
+    "path": "standards/综合医院建筑设计标准.pdf",
+    "document_id": "4de68d24a8376caebcfb",
+    "sha256": "55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f",
+    "foundation_build": "ba095ceb7d07-f7fbf0c6281e",
+    "build_signature": "ba095ceb7d07b1d8122ff92ab84589f0aa2376f2c67b5b3e529ddc7c706e1a6e",
+    "profile": "clause",
+    "edition": "GB 51039-2014（2024年版）"
+  },
+  "kind": "table",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "27161bc7e60fdb5dbce5773d",
+      "title": "3.1.5",
+      "kind": "clause",
+      "scope": "body"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0017-0008",
+      "page": 17,
+      "bbox": [
+        0.157,
+        0.511,
+        0.856,
+        0.773
+      ],
+      "crop": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/0017-0008.png",
+        "dpi": 144,
+        "width": 834,
+        "height": 442,
+        "sha256": "35fe17c440575da2197af04683d7fb0152bceae54674d0849004de4528ec594a"
+      },
+      "page_image": {
+        "path": "figures/4de68d24a8376caebcfb/55a48003917d9eaa2a56151b34012408e57d7599f422fd04378a8bede187b52f/ba095ceb7d07-f7fbf0c6281e/page-0017.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "acb17421cb0329abc8756845dd148d1e746756a2315a6cf5775105c113baa309"
+      },
+      "captions": [
+        "表 3.1.5 医疗功能单元分类划分表"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0017-0007",
+      "page": 17,
+      "unit_id": "27161bc7e60fdb5dbce5773d",
+      "bbox": [
+        0.153,
+        0.436,
+        0.858,
+        0.484
+      ],
+      "origin": "source_transcription",
+      "text": "3.1.5 医疗功能单元(简称科)为医院基本单位,宜按表 3.1.5 分类划分:"
+    }
+  ],
+  "table": {
+    "merged": false,
+    "continuation": false,
+    "simple_grid": true,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": "| 分类 | 门急诊 | 健康管理 | 临床科室 | 医技科室 |\n| --- | --- | --- | --- | --- |\n| 各功能单元 | 门诊部、急诊部 | 体检部、预防保健科 | 内科、外科、妇科、产科、儿科、眼科、耳鼻喉科、中医科、康复医学科、麻醉科、手术部、重症医学科、介入治疗科、放射治疗科等 | 药剂科、检验科、放射科、核医学科、超声科、功能检查科、病理科、中心(消毒)供应室、输血科等 |"
+  },
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "表3.1.5为医疗功能单元分类的简单网格表，无合并单元格与跨页，完整转录与缩略图逐项一致，可补充科室构成知识但无需二次识别。",
+  "model": "qwen4-max",
+  "receipt": "receipts/119171fd742c4ef0a4e2c776dc8ddbb5/83540ad5b85e4fd4a8fd125bbac5a191",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

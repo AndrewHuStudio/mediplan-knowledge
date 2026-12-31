@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "signature": "8dd2bee5b5aeadb08bf75852b7ff1db36b73d3de701ac47b66f38e5a15b48fb1",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:17:05+00:00",
+  "id": "821f3359ce1a56bb527e-0166-0005",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "title": "储镜室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0166-0005",
+      "page": 166,
+      "bbox": [
+        0.212,
+        0.362,
+        0.816,
+        0.583
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0166-0005.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 548,
+        "sha256": "f238f06a41fdf7fd27c341db43b0f067f8b07f5d11b8ab927909d1706579df34"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0166.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "314c025315801b180e76190b09c2a640435dc076a6434db904bd6043b676ba79"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0165-0005",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.204,
+        0.231,
+        0.766,
+        0.246
+      ],
+      "origin": "source_transcription",
+      "text": "说明:内镜储镜室用于存放内镜。内部设置清洁储镜柜，应邻近内镜洗消室设置。"
+    },
+    {
+      "id": "0165-0003",
+      "page": 165,
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "bbox": [
+        0.151,
+        0.123,
+        0.241,
+        0.138
+      ],
+      "origin": "source_transcription",
+      "text": "70. 储镜室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "68a53f76ba0f12b81df602ceb83bc2c4044b5c83a8ed070725833c7d2e01ac43",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/f780911807b54db38548679b6329ef13",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "储镜室装备清单",
+    "table_number": null,
+    "table_purpose": "列出内镜储镜室所需的家具与设备装备名称、数量、规格尺寸及备注要求，供房间装备配置与采购、设计选型参考。",
+    "applicability": {
+      "room": "储镜室（内镜储镜室）",
+      "unit_id": "58c4dc99da502802fffbd21f",
+      "conditions": "用于存放内镜的储镜房间；房间内部设置清洁储镜柜，应邻近内镜洗消室设置（见关联正文说明）。",
+      "scope_note": "本表仅为该功能房间的装备清单，不含房间面积、净尺寸及土建装修要求。"
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "level": 1,
+          "label": "装备清单",
+          "colspan": 2,
+          "children": [
+            {
+              "level": 2,
+              "label": "（类别列，无表头文字）",
+              "note": "纵向合并单元格，取值为“家具”“设备”"
+            },
+            {
+              "level": 2,
+              "label": "（装备名称列，无表头文字）",
+              "note": "填写具体装备名称"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "label": "数量",
+          "colspan": 1
+        },
+        {
+          "level": 1,
+          "label": "规格",
+          "colspan": 1
+        },
+        {
+          "level": 1,
+          "label": "备注",
+          "colspan": 1
+        }
+      ],
+      "merged_cells": [
+        "“装备清单”横跨类别列与名称列",
+        "类别列“家具”纵向合并约10行",
+        "类别列“设备”纵向合并约3行"
+      ]
+    },
+    "rows": [
+      {
+        "row_index": 1,
+        "category": "家具",
+        "item": "挂钩",
+        "quantity": "若干",
+        "specification": "—",
+        "remark": "尺寸根据产品型号",
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.42
+        ]
+      },
+      {
+        "row_index": 2,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 3,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 4,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 5,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 6,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 7,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 8,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 9,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 10,
+        "category": "家具",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 11,
+        "category": "设备",
+        "item": "双门储镜柜",
+        "quantity": "3",
+        "specification": "1120×550×2060",
+        "remark": "功率100 W，内设紫外线消毒",
+        "region": [
+          0.212,
+          0.53,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "row_index": 12,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      },
+      {
+        "row_index": 13,
+        "category": "设备",
+        "item": null,
+        "quantity": null,
+        "specification": null,
+        "remark": null,
+        "status": "空白行（预留填写行）"
+      }
+    ],
+    "units": {
+      "数量": "件/台（表内未标注单位，仅填数字或“若干”）",
+      "规格": "表内未标注单位；按家具设备外形尺寸惯例推断为 mm（长×宽×高）",
+      "功率": "W（瓦，备注列原文标注“功率100 W”）"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格未见“续表”标签，表头完整，判为独立完整表格。"
+    },
+    "design_knowledge": [
+      "储镜室装备按“家具”“设备”两类分列，家具类列出挂钩（数量若干，规格“—”，尺寸根据产品型号）。",
+      "设备类核心装备为双门储镜柜，数量3台，规格1120×550×2060，功率100 W，内设紫外线消毒。",
+      "储镜柜具备紫外线消毒功能且需供电（单台100 W），设计时应预留相应电源点位。",
+      "表格保留了大量空白行，属于通用装备清单模板，允许按具体工程补充装备。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头首列组为“装备清单”，其下分为无标题的类别列与装备名称列；其余表头依次为“数量”“规格”“备注”。",
+        "evidence_ids": [
+          "0166-0005"
+        ],
+        "region": [
+          0.212,
+          0.362,
+          0.816,
+          0.4
+        ]
+      },
+      {
+        "statement": "类别列纵向合并单元格“家具”下第一行为：挂钩 / 数量“若干” / 规格“—” / 备注“尺寸根据产品型号”。",
+        "evidence_ids": [
+          "0166-0005"
+        ],
+        "region": [
+          0.212,
+          0.4,
+          0.816,
+          0.43
+        ]
+      },
+      {
+        "statement": "类别列纵向合并单元格“设备”下第一行为：双门储镜柜 / 数量“3” / 规格“1120×550×2060” / 备注“功率100 W，内设紫外线消毒”。",
+        "evidence_ids": [
+          "0166-0005"
+        ],
+        "region": [
+          0.212,
+          0.53,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "“家具”类别下除挂钩行外另有约9行完全空白；“设备”类别下除双门储镜柜行外另有约2行完全空白。",
+        "evidence_ids": [
+          "0166-0005"
+        ],
+        "region": [
+          0.212,
+          0.42,
+          0.816,
+          0.583
+        ]
+      },
+      {
+        "statement": "规格列数值“1120×550×2060”在表内未标注计量单位；备注列功率明确标注单位 W。",
+        "evidence_ids": [
+          "0166-0005"
+        ],
+        "region": [
+          0.45,
+          0.53,
+          0.816,
+          0.57
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：内镜储镜室用于存放内镜。内部设置清洁储镜柜，应邻近内镜洗消室设置。",
+        "evidence_ids": [
+          "0165-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "规格“1120×550×2060”应为双门储镜柜的外形尺寸（宽×深×高），单位按建筑装备表惯例推断为毫米；表内未直接标注单位。",
+        "evidence_ids": [
+          "0166-0005"
+        ]
+      },
+      {
+        "statement": "表中“双门储镜柜”与正文所述“清洁储镜柜”应为同一类存放内镜的专用柜体，故储镜室应按3台柜位布置并预留电源与紫外线消毒所需条件。",
+        "evidence_ids": [
+          "0166-0005",
+          "0165-0005"
+        ]
+      },
+      {
+        "statement": "按单台100 W、共3台推算，储镜柜总用电负荷约300 W，可作为该房间电气负荷估算参考（推断值，非表内原文）。",
+        "evidence_ids": [
+          "0166-0005"
+        ]
+      },
+      {
+        "statement": "本表属于“70. 储镜室”房间的装备清单页，表题未在图面出现，房间归属依据同单元标题与说明确定。",
+        "evidence_ids": [
+          "0165-0003",
+          "0165-0005",
+          "0166-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "图面未见表格名称与表编号，table_title 依据房间名称与表内容归纳，非原文标注。",
+        "evidence_ids": [
+          "0166-0005",
+          "0165-0003"
+        ]
+      },
+      {
+        "statement": "规格列计量单位未在表中标注，mm 为推断；数量的计量单位（台/件）亦未标注。",
+        "evidence_ids": [
+          "0166-0005"
+        ]
+      },
+      {
+        "statement": "“家具”“设备”合并单元格覆盖的空白行数为按行线计数的近似值（家具约10行、设备约3行），如需精确行数应复核原页。",
+        "evidence_ids": [
+          "0166-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑“储镜室（内镜储镜室）”的装备清单表，表头为“装备清单（含类别列与名称列）—数量—规格—备注”，采用类别纵向合并的多级表头形式。家具类仅列出“挂钩”，数量“若干”，规格为“—”，备注“尺寸根据产品型号”；设备类列出“双门储镜柜”，数量3，规格1120×550×2060（单位未标注，推断为mm，宽×深×高），备注“功率100 W，内设紫外线消毒”。两类之下均保留多行空白，属可扩展的通用清单模板。关联正文说明指出：内镜储镜室用于存放内镜，内部设置清洁储镜柜，应邻近内镜洗消室设置。由此可提取的设计要点（含推断）为：储镜室宜紧邻内镜洗消室布置以缩短洁污流线；应按3台双门储镜柜的柜位与外形尺寸校核房间开间进深与通行净宽；储镜柜带紫外线消毒功能并需供电，单台100 W、合计约300 W（推算值），设计应预留电源插座与消毒安全条件；挂钩数量与尺寸随所选产品型号确定。表内未给出房间面积、净高、装修与温湿度等其他专业参数。"
+  }
+}

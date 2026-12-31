@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "signature": "a771ff4c79401db5e2cf1c68cb5fef04653327798b5cbad1cfde5f8f7dc85e5c",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:00:27+00:00",
+  "id": "821f3359ce1a56bb527e-0076-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "title": "患者活动室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0076-0006",
+      "page": 76,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0076-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "154349e461a0cd62b9263ccf54f49bc7d037ba284174b329e55aa2af3581fd5c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0076.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "f217caf5f5be62f60ddf9b2bb2e38bbbce10f5723ee06ef4d57bb47f4e3273cc"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0075-0005",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.205,
+        0.23,
+        0.807,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:患者活动室是病房区患者活动、交流谈话、餐饮休息的场所。需设置活动区、营养站(餐饮)、报刊架、电视等家具设施。房间内设置长桌以满足餐饮、游戏、治疗功能，区域内需做无障碍设置。"
+    },
+    {
+      "id": "0075-0003",
+      "page": 75,
+      "unit_id": "a1b73f484e1605e0381904ac",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "27. 患者活动室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "41a701b41d0c70b26987fe4bba8a7d719a2c566bf9764b0f7545d55dc7b21951",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/6caf583f2a3c4469864fd3f94a4f0be7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": null,
+    "table_number": null,
+    "table_purpose": "列出患者活动室房间的机电（医疗气体、弱电、强电、给排水、暖通）配置要求，包括接口/设施数量、技术规格与备注，供该功能房间的机电设计与设备配置核对使用。",
+    "applicability": "适用于医疗功能房间图册中“27. 患者活动室”（病房区患者活动、交流谈话、餐饮休息场所）的机电配置；表中“—”表示该项无要求或不设。",
+    "headers": [
+      {
+        "level": 1,
+        "label": "机电要求",
+        "spans_columns": 2,
+        "children": [
+          {
+            "level": 2,
+            "label": "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+            "note": "该子列无独立表头文字，为分类合并单元格"
+          },
+          {
+            "level": 2,
+            "label": "具体机电项目",
+            "note": "该子列无独立表头文字"
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "label": "数量"
+      },
+      {
+        "level": 1,
+        "label": "规格"
+      },
+      {
+        "level": 1,
+        "label": "备注"
+      }
+    ],
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "6",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "30～60",
+        "remark": null,
+        "cell_note": "“数量”与“规格”两列合并，数值 30～60 居中跨越两列"
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": null,
+        "remark": null,
+        "cell_note": "占位行，实际数据见上一条；避免重复计量"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "18～26",
+        "remark": "宜优先采用自然通风",
+        "cell_note": "“数量”与“规格”两列合并，数值 18～26 居中跨越两列"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": null,
+        "cell_note": "“数量”与“规格”两列合并显示“—”"
+      }
+    ],
+    "units": [
+      {
+        "item": "照度",
+        "unit": "lx"
+      },
+      {
+        "item": "色温",
+        "unit": "K"
+      },
+      {
+        "item": "电压",
+        "unit": "V"
+      },
+      {
+        "item": "频率",
+        "unit": "Hz"
+      },
+      {
+        "item": "湿度",
+        "unit": "%"
+      },
+      {
+        "item": "温度",
+        "unit": "℃"
+      },
+      {
+        "item": "数量（接口、插座、上下水）",
+        "unit": "个/处（表中未标注单位，仅为计数）"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图中无“续表”标签；表格首行为完整表头，末行“净化”下边框为粗线，视为本表结束。"
+    },
+    "design_knowledge": [
+      "患者活动室不设医疗气体终端（氧气、负压、正压均为“—”），亦不设呼叫接口，属非治疗性公共活动空间。",
+      "弱电配置以网络（RJ45）、电话（RJ11，或采用综合布线）为主，电视接口数量为 1，与房间内设置电视的活动/休闲功能对应。",
+      "照明标准：照度 300 lx，色温 3300～5300 K，显色指数不低于 80。",
+      "电源插座 6 个，规格 220 V、50 Hz，五孔型式。",
+      "给排水设 1 处上下水，用于洗手盆，并要求安装混水器；不设地漏。",
+      "室内环境控制：相对湿度 30%～60%，温度 18～26 ℃；通风“宜优先采用自然通风”；无净化要求。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求 | 数量 | 规格 | 备注”，其中“机电要求”跨两个子列（专业分类列与具体项目列）。",
+        "evidence_ids": [
+          "0076-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.63
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注列空白。",
+        "evidence_ids": [
+          "0076-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.69
+        ]
+      },
+      {
+        "statement": "弱电—网络接口行：数量“—”，规格“RJ45”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电话接口行：数量“—”，规格“RJ11”，备注“或综合布线”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "弱电—电视接口行：数量“1”，规格“—”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "弱电—呼叫接口行：数量“—”，规格“—”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量“6”，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "强电—接地行：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量“1”，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "给排水—地漏行：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：数量与规格列合并，显示“30～60”，备注空白。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：数量与规格列合并，显示“18～26”，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "暖通—净化行：数量与规格列合并显示“—”，备注空白。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "患者活动室是病房区患者活动、交流谈话、餐饮休息的场所。",
+        "evidence_ids": [
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "需设置活动区、营养站(餐饮)、报刊架、电视等家具设施。",
+        "evidence_ids": [
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "房间内设置长桌以满足餐饮、游戏、治疗功能，区域内需做无障碍设置。",
+        "evidence_ids": [
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "该功能房间编号与名称为“27. 患者活动室”。",
+        "evidence_ids": [
+          "0075-0003"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "本表为“患者活动室”的机电要求表（表题未在截取图像中出现，依据同一功能房间单元的正文标题与说明推定）。",
+        "evidence_ids": [
+          "0076-0006",
+          "0075-0003",
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "表中“电视接口 1”与正文要求设置电视相呼应，可理解为该房间预留 1 处电视信号接口。",
+        "evidence_ids": [
+          "0076-0006",
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "“上下水 1、安装混水器、备注洗手盆”可理解为房间内设置 1 处洗手盆给排水点位；正文提及营养站(餐饮)，其是否另需给排水表内未体现。",
+        "evidence_ids": [
+          "0076-0006",
+          "0075-0005"
+        ]
+      },
+      {
+        "statement": "表中“—”推断为该项不作要求/不设置，而非数据缺失。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "“氧气(O)”括号内字符在图中形似数字“0”，按医疗气体惯例应为字母 O（氧气），原字符无法完全确认。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "“机电要求”下两个子列无表头文字，子列名称（分类/项目）为结构化描述而非原表标注。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "暖通三行“数量/规格”是否为合并单元格，依据图中无竖分隔线判断；原始制表意图无法完全确认。",
+        "evidence_ids": [
+          "0076-0006"
+        ]
+      },
+      {
+        "statement": "本表所属房间面积、房间尺寸及家具布置等信息未在本表图像中出现，无法确认。",
+        "evidence_ids": []
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间图册中“27. 患者活动室”的机电要求表（表题未标注，房间归属为推断）。表头为“机电要求（含专业分类与具体项目两子列）、数量、规格、备注”。医疗气体：氧气(O)、负压(V)、正压(A)数量与规格均为“—”；弱电：网络接口规格 RJ45、电话接口规格 RJ11（备注“或综合布线”），数量均为“—”，电视接口数量 1、呼叫接口“—”；强电：照明规格为照度 300 lx、色温 3300～5300 K、显色指数不低于 80，电插座 6 个、220 V/50 Hz、备注“五孔”，接地“—”；给排水：上下水 1 处、安装混水器、备注“洗手盆”，地漏“—”；暖通：湿度 30～60 %、温度 18～26 ℃（数量与规格列合并显示），温度行备注“宜优先采用自然通风”，净化“—”。正文说明该房间为病房区患者活动、交流谈话、餐饮休息场所，需设活动区、营养站(餐饮)、报刊架、电视，设长桌满足餐饮、游戏、治疗功能并做无障碍设置。表中“—”推断为不设或无要求；本表不含房间面积与尺寸信息。"
+  }
+}

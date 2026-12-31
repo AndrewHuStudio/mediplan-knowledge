@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "04e7004d42743745529d2e716ff37a133c2f9d4ee368717a28a4f4fca656de31",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:57+00:00",
+  "id": "4c6eb8fb987befda7e03-0277-0016",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "title": "图片来源",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0277-0016",
+      "page": 277,
+      "bbox": [
+        0.736,
+        0.792,
+        0.868,
+        0.866
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0277-0016.png",
+        "dpi": 216,
+        "width": 237,
+        "height": 188,
+        "sha256": "13ea483315f387b63a34461900bb17fe339055a7fa27b8c8d6e46691e1d8beb1"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0277.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "368032ed5f7efbab03b13c87f3e7e2df470bccf2797a9b9d213fea411304045b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0277-0017",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.718,
+        0.875,
+        0.887,
+        0.889
+      ],
+      "origin": "source_transcription",
+      "text": "(38740)定价:238.00元"
+    },
+    {
+      "id": "0277-0015",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.715,
+        0.759,
+        0.842,
+        0.772
+      ],
+      "origin": "source_transcription",
+      "text": "封面设计:锋尚设计"
+    },
+    {
+      "id": "0277-0014",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.714,
+        0.745,
+        0.884,
+        0.758
+      ],
+      "origin": "source_transcription",
+      "text": "责任编辑:戚琳琳 孙书妍"
+    },
+    {
+      "id": "0277-0011",
+      "page": 277,
+      "unit_id": "e11ab5743e57f96a8c1ab0a2",
+      "bbox": [
+        0.128,
+        0.862,
+        0.447,
+        0.872
+      ],
+      "origin": "source_transcription",
+      "text": "博库图书专营店（天猫） 浙江新华书店图书专营店（天猫）"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "ISBN 条码，出版信息，无设计内容。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/5578f5cf83434c03839ad2ed12d00a33",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

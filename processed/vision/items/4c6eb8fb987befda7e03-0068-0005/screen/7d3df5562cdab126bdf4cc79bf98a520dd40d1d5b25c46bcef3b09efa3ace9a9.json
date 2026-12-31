@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "signature": "7d3df5562cdab126bdf4cc79bf98a520dd40d1d5b25c46bcef3b09efa3ace9a9",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:48+00:00",
+  "id": "4c6eb8fb987befda7e03-0068-0005",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "title": "医院内外的公共空间:街道、广场、庭院、候诊区、医疗花园",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0068-0005",
+      "page": 68,
+      "bbox": [
+        0.498,
+        0.168,
+        0.944,
+        0.436
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0068-0005.png",
+        "dpi": 216,
+        "width": 797,
+        "height": 678,
+        "sha256": "4498ec898754240afd4c6befc8915b66ff7e56e875add77584242b5c4475fac9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0068.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "24c54e9be4325a12acca172b2f017c530155509d22cf9f91b7d5c3dfb43af358"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0068-0002",
+      "page": 68,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.037,
+        0.655,
+        0.333,
+        0.728
+      ],
+      "origin": "source_transcription",
+      "text": "西班牙马德里的雷伊·胡安·卡洛斯医院（Rey Juan Carlos Hospital），拉斐尔·德·拉-霍兹（Rafael de LaHoz）设计，2012年。该设计结合了未来主义建筑特色，其中室内花园设计凸显了温馨的氛围"
+    },
+    {
+      "id": "0068-0003",
+      "page": 68,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.038,
+        0.743,
+        0.334,
+        0.831
+      ],
+      "origin": "source_transcription",
+      "text": "丹麦哈维德夫（Hvidovre）新医院扩建，施密特·哈默·拉森建筑事务所（Schmidt Hammer Lassen Architects）与奥胡斯·阿尔基泰克特梅（Aarhus Arkitekteme）合作设计，获奖方案，2013年。木地板营造温暖的氛围，舒适的休息室和绿色植物同时渲染室内的舒适感"
+    },
+    {
+      "id": "0068-0004",
+      "page": 68,
+      "unit_id": "aedc1fab185a0204bf271ab2",
+      "bbox": [
+        0.038,
+        0.847,
+        0.334,
+        0.904
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿姆斯特丹的学术医疗中心（AMC），杜因蒂尔建筑事务所（Architectengroep Duintjer）与迪克·范·穆里克合作设计，1981—1985年。白天的内部街道营造出宽敞的公共空间"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "雷伊·胡安·卡洛斯医院室内绿化庭院与圆形天窗采光实景，说明疗愈庭院策略，现有图像已足够说明。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f5c7f946d8104c9d82f7d86906ebca3f",
+  "screen_slot": "S13",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

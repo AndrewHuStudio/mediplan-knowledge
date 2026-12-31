@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "c115f2a2ad55d2407ab1a3124414f7700789308e7532b852eb0ccffbd9f997f4",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:40+00:00",
+  "id": "4c6eb8fb987befda7e03-0174-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "68577372e6e90e3907d3c0e1",
+      "title": "剖面",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0174-0002",
+      "page": 174,
+      "bbox": [
+        0.325,
+        0.066,
+        0.941,
+        0.334
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0174-0002.png",
+        "dpi": 216,
+        "width": 1101,
+        "height": 678,
+        "sha256": "246c5852c6997df5e9b6e7795dad3a41a95dad3b7a3b67fe110fe80185c33faa"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0174.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "3c095da76530944f88caf0d9b2eb97a8fdc63e6159131ea6bd17507a72f52e41"
+      },
+      "captions": [
+        "一层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0174-0012",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.647,
+        0.704,
+        0.944,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "朱莉安娜儿童医院是荷兰最大的医院哈加医院（Haga Ziekenhuis）的一部分。哈加医院以前分布在城市各处，现在将医院设施都集中起来。新建筑解决方案的特点是尊重和加强原设计的质量。K. L. Sijmons' Leyenburg医院于1971年开业，是荷兰最引人注目的经典Breitfuß医院之一。它由两部分组成:预制垂直混凝土板楼、雕塑般混凝土裙楼。改造项目的一部分是对高层板楼的彻底升级，由建筑师安"
+    },
+    {
+      "id": "0174-0007",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.341,
+        0.717,
+        0.636,
+        0.747
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 MVSA Architects事务所（隶属于 VolkerWessels-Haga consortium）"
+    },
+    {
+      "id": "0174-0008",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.342,
+        0.763,
+        0.521,
+        0.777
+      ],
+      "origin": "source_transcription",
+      "text": "业主 Haga Ziekenhuis"
+    },
+    {
+      "id": "0174-0009",
+      "page": 174,
+      "unit_id": "5b762655514030f30db8ae92",
+      "bbox": [
+        0.342,
+        0.794,
+        0.458,
+        0.807
+      ],
+      "origin": "source_transcription",
+      "text": "完成时间 2015年"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "一层平面家具级详图，含5m比例尺与Breitfuß裙楼各功能房间布置，需高清识别房间功能与流线。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/234671da43b8428388d3ed3cbf766dc5",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

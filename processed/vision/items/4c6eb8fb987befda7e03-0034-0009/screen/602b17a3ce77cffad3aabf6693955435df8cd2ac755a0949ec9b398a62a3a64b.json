@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "602b17a3ce77cffad3aabf6693955435df8cd2ac755a0949ec9b398a62a3a64b",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:08+00:00",
+  "id": "4c6eb8fb987befda7e03-0034-0009",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "01f52a0c3262397b5b7f2cdf",
+      "title": "医院建筑规划",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0034-0009",
+      "page": 34,
+      "bbox": [
+        0.631,
+        0.42,
+        0.673,
+        0.438
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0034-0009.png",
+        "dpi": 216,
+        "width": 76,
+        "height": 47,
+        "sha256": "fb92a118fc9d817e1e95df5243fed048383d8395b3561f5d5e1052e719524ef3"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0034.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "33883034c9f04b445d0cc05d76a80a8fb4af6bc44787e28c8174ce37abfbb8ae"
+      },
+      "captions": [
+        "淋浴头"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "淋浴头通用图例，圆形加支管符号，不含喷淋范围或安装尺寸等实质设计信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/f017368f2c954a2798ee89f651867dc9",
+  "screen_slot": "S07",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "signature": "b366c1a5b0d4f2e2d5b51e4046ae788be423c4d7b0ebc8ee1aa925d3231b6dc5",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:09:09+00:00",
+  "id": "821f3359ce1a56bb527e-0126-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "title": "阴道镜检查室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0126-0004",
+      "page": 126,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0126-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "2e3e9e07ab2dd987b2804c1e8f9a91ae466b7dcd4f59839abcda7ab0792b1e3e"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0126.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "cba939f528c0a0ae3ebb5ecc0e5ba13d5232cef2e4916290232e8b479de780ff"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0125-0005",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.204,
+        0.231,
+        0.798,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:阴道镜(colposcope) 是一种妇科临床诊断仪器，是妇科内窥镜之一。适用于各种宫颈疾病及生殖器病变的诊断，也是男女性疾病早期诊断的重要手段。"
+    },
+    {
+      "id": "0125-0003",
+      "page": 125,
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "bbox": [
+        0.15,
+        0.122,
+        0.296,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "52. 阴道镜检查室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "db36cd5a26618fbd505ce33379104541eb1052a6f9e4966044855ccff10f467c",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/226ada31484d4139b01c5e5b31840694",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "阴道镜检查室 建筑要求表（表题未在图面出现，依据所属房间信息卡命名）",
+    "table_number": null,
+    "table_purpose": "以“建筑要求—规格”对照方式规定阴道镜检查室的净尺寸、装修、门窗及安全私密等建筑设计要求，供功能房间详图设计与核查使用。",
+    "applicability": {
+      "scope": "医疗建筑妇科门诊/内镜检查区中的阴道镜检查室（房间信息卡第52项）",
+      "conditions": "表内数值为该房间的推荐/要求性建筑指标；装修与私密条款使用“应”“需”等约束性措辞；门窗栏为“—”，未提出具体要求。",
+      "unit_id": "35f0614aa95cb2b55534430a",
+      "unit_title": "阴道镜检查室"
+    },
+    "headers": {
+      "levels": 1,
+      "columns": [
+        {
+          "level": 1,
+          "label": "建筑要求",
+          "span": 1,
+          "role": "row_header"
+        },
+        {
+          "level": 1,
+          "label": "规格",
+          "span": 1,
+          "role": "value"
+        }
+      ],
+      "notes": "左侧“建筑要求”列中“净尺寸”“装修”为纵向合并单元格，各对应右侧两行内容。"
+    },
+    "rows": [
+      {
+        "row_id": "R1",
+        "row_header": "净尺寸",
+        "row_header_merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "开间×进深：3000×6700",
+            "parameter": "开间×进深",
+            "value": "3000×6700",
+            "unit": "未标注（按建筑详图惯例应为 mm）",
+            "qualifier": null
+          }
+        ]
+      },
+      {
+        "row_id": "R2",
+        "row_header": "净尺寸（合并续行）",
+        "row_header_merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "面积：20 m²，高度：不小于2.6 m",
+            "parameter": "面积",
+            "value": "20",
+            "unit": "m²",
+            "qualifier": null
+          },
+          {
+            "column": "规格",
+            "raw": "高度：不小于2.6 m",
+            "parameter": "高度（净高）",
+            "value": "2.6",
+            "unit": "m",
+            "qualifier": "不小于"
+          }
+        ]
+      },
+      {
+        "row_id": "R3",
+        "row_header": "装修",
+        "row_header_merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "parameter": "墙面、地面材料",
+            "value": "应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R4",
+        "row_header": "装修（合并续行）",
+        "row_header_merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "顶棚应采用吸声材料",
+            "parameter": "顶棚材料",
+            "value": "应采用吸声材料",
+            "unit": null,
+            "qualifier": "应"
+          }
+        ]
+      },
+      {
+        "row_id": "R5",
+        "row_header": "门窗",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "—",
+            "parameter": "门窗要求",
+            "value": "—",
+            "unit": null,
+            "qualifier": "原表以“—”表示无特定要求/未列出"
+          }
+        ]
+      },
+      {
+        "row_id": "R6",
+        "row_header": "安全私密",
+        "row_header_merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "raw": "需设置隔帘保护患者隐私",
+            "parameter": "隐私保护措施",
+            "value": "需设置隔帘保护患者隐私",
+            "unit": null,
+            "qualifier": "需"
+          }
+        ]
+      }
+    ],
+    "units": {
+      "开间×进深": "图面未标注单位，推断为 mm",
+      "面积": "m²",
+      "高度": "m"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_on_next_page": false,
+      "note": "图面仅截取“建筑要求/规格”部分，未见“续表”标签；同一房间信息卡的说明文字位于第125页，本表位于第126页，可能属同一房间信息卡的跨页组成部分（未经核对确认）。"
+    },
+    "design_knowledge": [
+      "阴道镜检查室推荐净开间×进深为3000×6700（mm），面积约20 m²，属狭长型单人检查房间。",
+      "房间净高不应小于2.6 m（原表述“不小于2.6 m”）。",
+      "墙面与地面材料应便于清扫、擦洗且不污染环境，符合妇科检查室的清洁与感染控制要求。",
+      "顶棚应采用吸声材料，控制检查室噪声并有利于私密性。",
+      "需设置隔帘保护患者隐私，是妇科检查类房间的强制性私密措施。",
+      "门窗栏为“—”，本表未对门窗提出专门指标。"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深“3000×6700”未标单位，按医疗建筑详图惯例推断为毫米，即3.0 m×6.7 m。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.31
+        ]
+      },
+      {
+        "statement": "3.0 m×6.7 m=20.1 m²，与表中“面积：20 m²”基本吻合，可判断20 m²为该净尺寸的取整面积指标。",
+        "evidence_ids": [
+          "0126-0004"
+        ]
+      },
+      {
+        "statement": "狭长平面（进深约为开间2.2倍）推断可容纳检查床/妇科检查台端部布置与医生操作区，但本图未提供家具布置证据。",
+        "evidence_ids": [
+          "0126-0004"
+        ]
+      },
+      {
+        "statement": "本表属“52. 阴道镜检查室”房间信息卡的建筑要求部分，用于妇科宫颈疾病及生殖器病变诊断用房。",
+        "evidence_ids": [
+          "0125-0003",
+          "0125-0005",
+          "0126-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "开间×进深数值未标注单位，mm为推断而非图面标注。",
+        "cell": "净尺寸 / 开间×进深：3000×6700",
+        "evidence_ids": [
+          "0126-0004"
+        ]
+      },
+      {
+        "statement": "表题与表编号在截取图面中不可见，房间归属依赖第125页正文标题。",
+        "cell": "表头上方区域",
+        "evidence_ids": [
+          "0126-0004",
+          "0125-0003"
+        ]
+      },
+      {
+        "statement": "“门窗：—”含义为无要求还是未填写无法确认。",
+        "cell": "门窗 / 规格",
+        "evidence_ids": [
+          "0126-0004"
+        ]
+      },
+      {
+        "statement": "是否存在同页其他部分（如装备清单、家具配置）被裁切，无法确认；table_structure 标记未经页面复核。",
+        "cell": "整表范围",
+        "evidence_ids": [
+          "0126-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：“建筑要求”与“规格”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（纵向合并两行）给出“开间×进深：3000×6700”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ]
+      },
+      {
+        "statement": "“净尺寸”第二行给出“面积：20 m²，高度：不小于2.6 m”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.295,
+          0.816,
+          0.32
+        ]
+      },
+      {
+        "statement": "“装修”行（纵向合并两行）第一行为“墙地面材料应便于清扫、擦洗，不污染环境”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.315,
+          0.816,
+          0.335
+        ]
+      },
+      {
+        "statement": "“装修”第二行为“顶棚应采用吸声材料”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.33,
+          0.816,
+          0.345
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列内容为“—”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.34,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列为“需设置隔帘保护患者隐私”。",
+        "evidence_ids": [
+          "0126-0004"
+        ],
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "阴道镜（colposcope）是一种妇科临床诊断仪器，是妇科内窥镜之一；适用于各种宫颈疾病及生殖器病变的诊断，也是男女性疾病早期诊断的重要手段。",
+        "evidence_ids": [
+          "0125-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为“52. 阴道镜检查室”。",
+        "evidence_ids": [
+          "0125-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第126页“阴道镜检查室”（图册第52项）房间信息卡中的建筑要求表，采用“建筑要求—规格”两列结构，左列“净尺寸”“装修”为纵向合并单元格。净尺寸：开间×进深3000×6700（单位未标注，推断为mm），面积20 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：—（未列要求）；安全私密：需设置隔帘保护患者隐私。第125页说明指出阴道镜为妇科内窥镜之一，用于宫颈疾病及生殖器病变诊断。推断内容：尺寸单位为mm、20 m²为3.0 m×6.7 m的取整面积、狭长平面利于检查床与操作区布置；表题与编号未在图面出现，房间归属依正文标题确定。本表可作为妇科检查类房间面积、净高、清洁装修与隐私隔帘配置的设计参考。"
+  }
+}

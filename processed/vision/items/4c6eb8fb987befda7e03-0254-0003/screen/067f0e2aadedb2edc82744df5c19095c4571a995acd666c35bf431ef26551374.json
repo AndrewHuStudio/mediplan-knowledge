@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "067f0e2aadedb2edc82744df5c19095c4571a995acd666c35bf431ef26551374",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0254-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "eddbf673fda11a6295cb2a4f",
+      "title": "康复和支持诊所",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0254-0003",
+      "page": 254,
+      "bbox": [
+        0.033,
+        0.394,
+        0.325,
+        0.555
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0254-0003.png",
+        "dpi": 216,
+        "width": 523,
+        "height": 407,
+        "sha256": "8d25ac98fe7eb39827f335a853074e05b2b5da859e8f998f6e119d231944e314"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0254.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "fa7f441c5f0518e0fe95677c0021feb2aac17eaaea930113dccef773d6986b54"
+      },
+      "captions": [
+        "庭院 | 郁郁葱葱的园林"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0254-0005",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.034,
+        0.716,
+        0.149,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "西伦敦麦琪中心"
+    },
+    {
+      "id": "0254-0007",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.34,
+        0.719,
+        0.621,
+        0.734
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 Rogers Stirk Harbour + Partners"
+    },
+    {
+      "id": "0254-0006",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.034,
+        0.735,
+        0.252,
+        0.765
+      ],
+      "origin": "source_transcription",
+      "text": "Maggie's Centre West London  \n英国伦敦"
+    },
+    {
+      "id": "0254-0008",
+      "page": 254,
+      "unit_id": "f3333fce80bf989b53951de2",
+      "bbox": [
+        0.341,
+        0.751,
+        0.464,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "业主 麦琪中心"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "带棚架庭院实景，说明半室外过渡空间策略，但无尺寸信息，缩略图已可辨识，无需增强。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S09",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

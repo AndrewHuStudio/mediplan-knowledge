@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "signature": "86c88c092aa5b3eb69529bb0fb289395219df7c5c2c35b9686d81fee81a86953",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:03:09+00:00",
+  "id": "821f3359ce1a56bb527e-0092-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "title": "婴儿洗澡间",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0092-0006",
+      "page": 92,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0092-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "3238af41687a18f057041267be9a6f3399c45972cc537cba6003ce7e41657530"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0092.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "109688600d13cae9f8129ad231a2ab4910a3a30c1a99d8b417376fe8f8850993"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0091-0005",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.205,
+        0.23,
+        0.797,
+        0.288
+      ],
+      "origin": "source_transcription",
+      "text": "说明:婴儿洗澡间用于为新生儿、婴儿定期洗澡，可进行量体称重、洗澡、按摩抚触等项目。为新生儿区的辅助功能房间，房间内恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜，婴儿洗澡池需设置温控装置，防止婴儿烫伤。此房型多为新生儿区集中洗澡时用。"
+    },
+    {
+      "id": "0091-0003",
+      "page": 91,
+      "unit_id": "60d2c8e445afdab42988d34c",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "35. 婴儿洗澡间"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "ac16e94def95e011f662ee303052c118a339c3bbf45994652e1a2c35fd99cb93",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/fd00847fb8474cb093c502903c597d2e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "婴儿洗澡间 机电要求表",
+    "table_number": null,
+    "table_purpose": "列出婴儿洗澡间各机电专业（医疗气体、弱电、强电、给排水、暖通）的配置项目、数量、规格及备注，作为该功能房间机电设计与装备配置依据。",
+    "applicability": "适用于新生儿区辅助功能房间——婴儿洗澡间（房间编号35），用于新生儿、婴儿定期集中洗澡、量体称重、按摩抚触等功能的机电配置。",
+    "headers": {
+      "level_1": [
+        {
+          "label": "机电要求",
+          "span_columns": 2,
+          "note": "第一列为专业分类，第二列为具体项目"
+        },
+        {
+          "label": "数量",
+          "span_columns": 1
+        },
+        {
+          "label": "规格",
+          "span_columns": 1
+        },
+        {
+          "label": "备注",
+          "span_columns": 1
+        }
+      ],
+      "level_2_under_机电要求": [
+        "专业分类（医疗气体/弱电/强电/给排水/暖通）",
+        "项目名称"
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "—",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "—",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:100 lx，色温:3300~5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "5",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "4",
+        "spec": "安装混水器",
+        "remark": "洗手盆、婴儿洗澡池"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "1",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": "50~80",
+        "remark": null,
+        "note": "数量列与规格列合并，数值50~80横跨填写"
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": "冬季:26~28；夏季:26~32",
+        "remark": "独立机械排风系统",
+        "note": "数量列与规格列合并，温度值横跨填写"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": "—",
+        "remark": null,
+        "note": "数量列与规格列合并，填写—"
+      }
+    ],
+    "units": {
+      "数量": "个/处（表中未标注单位，按接口、插座、上下水点、地漏计数）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "表结构标注 continuation=false，未见续表标签。"
+    },
+    "design_knowledge": [
+      "婴儿洗澡间不设医疗气体（氧气、负压、正压均为—）。",
+      "弱电预留网络接口（RJ45）、电话接口（RJ11，或综合布线）；电视接口、呼叫接口为—。",
+      "照明照度100 lx，色温3300~5300 K，显色指数不低于80。",
+      "设5个五孔电插座，220 V、50 Hz；接地项为—。",
+      "给排水设4处上下水并安装混水器，服务于洗手盆、婴儿洗澡池；设1个地漏。",
+      "暖通要求湿度50~80%，温度冬季26~28℃、夏季26~32℃，设独立机械排风系统；净化为—。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中上下水‘安装混水器’与正文‘婴儿洗澡池需设置温控装置，防止婴儿烫伤’相呼应，混水器即用于洗浴水温控制防烫。",
+        "evidence_ids": [
+          "0092-0006",
+          "0091-0005"
+        ]
+      },
+      {
+        "statement": "冬季26~28℃、夏季26~32℃的较高室温及50~80%湿度范围，与正文‘房间内恒温恒湿’的要求一致，服务于裸露婴儿洗浴时的热舒适。",
+        "evidence_ids": [
+          "0092-0006",
+          "0091-0005"
+        ]
+      },
+      {
+        "statement": "该表为‘35. 婴儿洗澡间’房间信息卡的机电要求部分，表本身未印表题，名称由所属房间卡片推定。",
+        "evidence_ids": [
+          "0092-0006",
+          "0091-0003"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "暖通三行（湿度、温度、净化）的数量列与规格列之间无分隔线，数值横跨填写，无法确认是否存在独立数量值。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.844
+        ]
+      },
+      {
+        "statement": "图像未显示表题与表编号，表格名称为依据所属房间卡的推断。",
+        "evidence_ids": [
+          "0092-0006"
+        ]
+      },
+      {
+        "statement": "多数备注单元格为空白，按原样保留为空值，未作补全。",
+        "evidence_ids": [
+          "0092-0006"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为四列：机电要求（含分类与项目两级）、数量、规格、备注。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.62
+        ]
+      },
+      {
+        "statement": "医疗气体分类下氧气(O)、负压(V)、正压(A)三行的数量与规格均为‘—’。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.62,
+          0.816,
+          0.68
+        ]
+      },
+      {
+        "statement": "弱电分类：网络接口规格RJ45；电话接口规格RJ11、备注‘或综合布线’；电视接口、呼叫接口数量与规格均为‘—’。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.68,
+          0.816,
+          0.75
+        ]
+      },
+      {
+        "statement": "强电照明行规格为‘照度:100 lx，色温:3300~5300 K，显色指数:不低于80’，数量为‘—’。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.75,
+          0.816,
+          0.775
+        ]
+      },
+      {
+        "statement": "电插座行数量5，规格‘220 V，50 Hz’，备注‘五孔’；接地行数量与规格为‘—’。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.77,
+          0.816,
+          0.8
+        ]
+      },
+      {
+        "statement": "给排水上下水行数量4，规格‘安装混水器’，备注‘洗手盆、婴儿洗澡池’；地漏行数量1，规格‘—’。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.79,
+          0.816,
+          0.815
+        ]
+      },
+      {
+        "statement": "暖通行：湿度/%为50~80；温度/℃为‘冬季:26~28；夏季:26~32’，备注‘独立机械排风系统’；净化为‘—’；三行数值横跨数量与规格列。",
+        "evidence_ids": [
+          "0092-0006"
+        ],
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.844
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：婴儿洗澡间用于为新生儿、婴儿定期洗澡，可进行量体称重、洗澡、按摩抚触等项目；为新生儿区的辅助功能房间，房间内恒温恒湿，内设洗婴池、抚触台、清洁物品储存柜，婴儿洗澡池需设置温控装置，防止婴儿烫伤；此房型多为新生儿区集中洗澡时用。",
+        "evidence_ids": [
+          "0091-0005"
+        ]
+      },
+      {
+        "statement": "该房间在图册中编号为‘35. 婴儿洗澡间’。",
+        "evidence_ids": [
+          "0091-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗功能房间详图册中‘35. 婴儿洗澡间’房间卡的机电要求表（表题为推断，图上未印），按医疗气体、弱电、强电、给排水、暖通五类专业列出配置。医疗气体（氧气、负压、正压）均无需求；弱电预留RJ45网络接口和RJ11电话接口（或综合布线），电视与呼叫接口为—；照明照度100 lx、色温3300~5300 K、显色指数不低于80，设5个220 V/50 Hz五孔插座；给排水设4处上下水并安装混水器（用于洗手盆、婴儿洗澡池）及1个地漏；暖通要求湿度50~80%、冬季26~28℃、夏季26~32℃，设独立机械排风系统，净化无要求。结合正文，该房间为新生儿区辅助用房，恒温恒湿，混水器与正文防烫伤温控要求对应（此为推断），温度湿度指标支撑婴儿洗浴热舒适（此为推断）。暖通行的数量与规格列合并填写，无独立数量值。"
+  }
+}

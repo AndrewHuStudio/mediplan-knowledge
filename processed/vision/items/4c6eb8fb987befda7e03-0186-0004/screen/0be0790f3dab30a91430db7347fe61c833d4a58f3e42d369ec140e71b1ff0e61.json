@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "signature": "0be0790f3dab30a91430db7347fe61c833d4a58f3e42d369ec140e71b1ff0e61",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0186-0004",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "e080549bf7d839306fe0de92",
+      "title": "典型急诊室",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0186-0004",
+      "page": 186,
+      "bbox": [
+        0.324,
+        0.356,
+        0.663,
+        0.607
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0186-0004.png",
+        "dpi": 216,
+        "width": 607,
+        "height": 635,
+        "sha256": "f2ad41c13b16279921f60e060776a8392ceac86484186e2ce75d90a3e2c2c9cf"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0186.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "072e961360cdf6fb4772ba027a68cab5d4d4368e477cd55fcbf61711c6a7eb9d"
+      },
+      "captions": [
+        "十四层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0186-0002",
+      "page": 186,
+      "unit_id": "e080549bf7d839306fe0de92",
+      "bbox": [
+        0.682,
+        0.269,
+        0.753,
+        0.281
+      ],
+      "origin": "source_transcription",
+      "text": "典型急诊室"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "十四层平面含病房单元与网格状立面/结构对位示意，具房间布置与构造参考价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S17",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

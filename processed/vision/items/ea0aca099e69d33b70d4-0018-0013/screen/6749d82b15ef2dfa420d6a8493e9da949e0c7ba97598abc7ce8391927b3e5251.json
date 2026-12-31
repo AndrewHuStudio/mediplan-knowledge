@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "6749d82b15ef2dfa420d6a8493e9da949e0c7ba97598abc7ce8391927b3e5251",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:37+00:00",
+  "id": "ea0aca099e69d33b70d4-0018-0013",
+  "source": {
+    "path": "standards/医院隔离技术标准.pdf",
+    "document_id": "ea0aca099e69d33b70d4",
+    "sha256": "2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c",
+    "foundation_build": "814f72e16429-911fb5af926a",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "clause",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖复杂表格、跨页表和有约束意义的规范附图。保留适用范围、单位和约束语气，区分正文与条文说明。",
+  "units": [
+    {
+      "unit_id": "8674ce0cbfcfa0ee6410d3ac",
+      "title": "",
+      "kind": "page_context",
+      "scope": "appendix"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0018-0013",
+      "page": 18,
+      "bbox": [
+        0.436,
+        0.487,
+        0.541,
+        0.563
+      ],
+      "crop": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/0018-0013.png",
+        "dpi": 144,
+        "width": 126,
+        "height": 128,
+        "sha256": "07c7fbec24b05b79886f22fcb9de5e5b4bdceebe5e620fd2496e339153cade7d"
+      },
+      "page_image": {
+        "path": "figures/ea0aca099e69d33b70d4/2181b4351cdfc02cdaf1547e5bd251e1a66614868fc76857b7b8430b806c802c/814f72e16429-911fb5af926a/page-0018.png",
+        "dpi": 144,
+        "width": 1191,
+        "height": 1684,
+        "sha256": "db92394933cb22b395770bd3f2eab7005c7a0a61b48d9cb96df9e7bef023a5e1"
+      },
+      "captions": [
+        "图 A.8"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0018-0011",
+      "page": 18,
+      "unit_id": "8674ce0cbfcfa0ee6410d3ac",
+      "bbox": [
+        0.146,
+        0.457,
+        0.599,
+        0.473
+      ],
+      "origin": "source_transcription",
+      "text": "A.4.3 用手仅捏住口罩的系带放入废物容器内，如图 A.8。"
+    },
+    {
+      "id": "0018-0010",
+      "page": 18,
+      "unit_id": "8674ce0cbfcfa0ee6410d3ac",
+      "bbox": [
+        0.145,
+        0.417,
+        0.852,
+        0.451
+      ],
+      "origin": "source_transcription",
+      "text": "A.4.2 系带式口罩先解开下面的系带，再解开上面的系带，如图 A.7；挂耳式口罩双手直接捏住耳后系带取下。"
+    },
+    {
+      "id": "0018-0009",
+      "page": 18,
+      "unit_id": "8674ce0cbfcfa0ee6410d3ac",
+      "bbox": [
+        0.146,
+        0.395,
+        0.444,
+        0.41
+      ],
+      "origin": "source_transcription",
+      "text": "A.4.1 不应接触口罩前面（污染面）。"
+    },
+    {
+      "id": "0018-0015",
+      "page": 18,
+      "unit_id": "8674ce0cbfcfa0ee6410d3ac",
+      "bbox": [
+        0.146,
+        0.646,
+        0.65,
+        0.662
+      ],
+      "origin": "source_transcription",
+      "text": "A.5.1 用手慢慢地将颈部的下头系带从脑后拉过头顶，如图 A.9；"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "C",
+  "action": "skip",
+  "reason": "图A.8为捏系带丢弃口罩的手部示意，仅为操作图解，无空间或设施设计价值。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dd772f5aee304ce9978a518be033e62b",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

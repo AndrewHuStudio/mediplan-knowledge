@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "76af5db276a87dae1e577506df71e9ceae29a6dffc6bfdd7637af653a96fd66d",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0250-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "title": "格拉诺勒斯阿西洛门诊医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0250-0002",
+      "page": 250,
+      "bbox": [
+        0.04,
+        0.174,
+        0.95,
+        0.314
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0250-0002.png",
+        "dpi": 216,
+        "width": 1626,
+        "height": 355,
+        "sha256": "cc3b255d1623ea7b53cf4e130a4dbbd1b3b51146e07d61a03c660c847457048c"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0250.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "a549deb899760ef8f42682d739f5647c2cf2619b28073d391fcf406411e4b060"
+      },
+      "captions": [
+        "西南立面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0250-0004",
+      "page": 250,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.04,
+        0.704,
+        0.337,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "年医疗楼。新楼的基础设施虽然不是门诊设施的一部分，但被用于重组整个医院。位于一层的新入口通往大厅和日间医院扩建部分。二层既可以从历史建筑的大厅进入，也可以从后院的地面入口进入。二层含有部分医技部，包括门诊手术室和内镜室。两个平行的附楼位于主体建筑后侧，是医疗支持中心。三层可从后院的水平通道进入。大部分治疗室及其辅助用房都位于三层和四层。这"
+    },
+    {
+      "id": "0250-0005",
+      "page": 250,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.347,
+        0.704,
+        0.643,
+        0.74
+      ],
+      "origin": "source_transcription",
+      "text": "两个楼层还与未翻新的历史建筑水平连接。五楼为服务设备。"
+    },
+    {
+      "id": "0250-0007",
+      "page": 250,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.654,
+        0.704,
+        0.951,
+        0.761
+      ],
+      "origin": "source_transcription",
+      "text": "的开放式庭院。在入口大厅，温暖的深色木材、白色裂纹地面以及灰色的柱体相互结合，创造出舒适的氛围。"
+    },
+    {
+      "id": "0250-0006",
+      "page": 250,
+      "unit_id": "3efbc7bbc4ac464d809fd6b3",
+      "bbox": [
+        0.347,
+        0.745,
+        0.646,
+        0.906
+      ],
+      "origin": "source_transcription",
+      "text": "新建筑被视为历史建筑的背景墙。立面以不规则间隔的木质板覆盖，竖向的开口标记了消防救援窗的位置。另一侧立面，下方的3层楼体使用深色石板，并重复前者的开洞规律。顶层的设备层则使用波纹铝板，并设置了更宽的通风格栅。两个平行的体量在景观中伸展开来，以较小的规模复现了这座历史建筑"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "西南立面带1—5层编号，可与正文各层入口、医技、治疗、设备分区对应，是竖向功能拓扑依据，需高清核对层号与标高。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/d68e7dceb9634ea095e74248dcd670b1",
+  "screen_slot": "S03",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

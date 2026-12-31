@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "signature": "34d883539671225f8ff2711db3f395521c438a2417105dcf5e24b4c8af88b442",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0184-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1259a288a1fe61ced9572352",
+      "title": "安与罗伯特·H. 卢里儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0184-0001",
+      "page": 184,
+      "bbox": [
+        0.03,
+        0.064,
+        0.939,
+        0.675
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0184-0001.png",
+        "dpi": 216,
+        "width": 1624,
+        "height": 1544,
+        "sha256": "9c3c787f922a94bb35b58bf0a1c0043f5766e71cd75989941ba3ebc138c95c15"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0184.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "ddf3192afe1916e412046771032464b0943c0a85d47596d49b6093a35e6fb61f"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0184-0002",
+      "page": 184,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.03,
+        0.702,
+        0.327,
+        0.903
+      ],
+      "origin": "source_transcription",
+      "text": "“天空花园”（Crown Sky Garden），为患者和来访者提供分散注意力的地方。他们在这里可以享受阳光，从精神上逃离医院环境。儿童是医院的主要服务对象，他们停留在医院的时间很长，因此儿童咨询委员会（Kids Advisory Board）提议将花园这一特定要素添加到项目中，这也是医院特殊的地方。十二层设有自助餐厅、会议中心、礼品店和小礼拜堂，是一个社交中心。从楼上的玻璃平台可以看到空中花园"
+    },
+    {
+      "id": "0184-0003",
+      "page": 184,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.337,
+        0.702,
+        0.633,
+        0.801
+      ],
+      "origin": "source_transcription",
+      "text": "的景色。建筑内部使用不同颜色帮助来访者寻找科室，无论是急症监护室、儿童急诊室、儿科或新生儿重症监护室，还是日间外科病房。建筑外部的色彩也很突出，立面上装饰了丰富的LED灯。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "空中花园、走廊导视色彩、病房与家庭室拼图，说明疗愈环境与色彩寻路策略，但为小画幅实景，无尺寸信息。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

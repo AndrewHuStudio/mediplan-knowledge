@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "signature": "2a8cd724eac8d2177eda54aef9775c4d78357ecd435afb7763b47cfaa72d7601",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:04:10+00:00",
+  "id": "821f3359ce1a56bb527e-0100-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "49794417713aa90e6907a946",
+      "title": "中医理疗室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0100-0004",
+      "page": 100,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0100-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "ccb2ba703ad860b754b9685bdd75aaa5f6119b4364cb45c502eabd3c0ab5a22c"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0100.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "2847ef07bb426734c5b8e68ac1d64be4b24614ec974bff914ea0b62f100fa94a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0099-0005",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.204,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医理疗室是用于中医治疗操作的场所。房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目。一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口。"
+    },
+    {
+      "id": "0099-0003",
+      "page": 99,
+      "unit_id": "49794417713aa90e6907a946",
+      "bbox": [
+        0.15,
+        0.122,
+        0.277,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "39. 中医理疗室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "69cb3ef4826c3f4e7f34749a82d33e8045d1e9b3976369262e8092afc55722b7",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/7af4e946ef3f4b62b0c53672b4b3bfba",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中医理疗室建筑要求表",
+    "table_number": null,
+    "table_purpose": "规定中医理疗室的净尺寸、装修、门窗及安全私密等建筑要求与规格指标",
+    "applicability": "适用于中医理疗室（可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目）的建筑设计；一般为一医一患，医患共用入口",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，跨全部数据行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，跨全部数据行"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深：2700×3800",
+            "unit": "mm（图中未标注单位，按惯例推断）"
+          },
+          {
+            "column": "规格",
+            "value": "面积：10 m²，高度：不小于2.6 m",
+            "unit": "m²；m"
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged": true,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境"
+          },
+          {
+            "column": "规格",
+            "value": "顶棚应采用吸声材料"
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "—"
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged": false,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "需设置隔帘保护患者隐私"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "indicator": "开间×进深",
+        "unit": "mm（推断，图中未标注）"
+      },
+      {
+        "indicator": "面积",
+        "unit": "m²"
+      },
+      {
+        "indicator": "高度",
+        "unit": "m"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "note": "本页表格未见续表标识"
+    },
+    "design_knowledge": [
+      "中医理疗室净尺寸开间×进深为2700×3800，面积约10 m²，净高不小于2.6 m",
+      "墙地面材料应便于清扫、擦洗且不污染环境；顶棚应采用吸声材料",
+      "需设置隔帘保护患者隐私",
+      "门窗栏为“—”，表中未给出具体门窗规格要求",
+      "房间一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口（来自正文说明）"
+    ],
+    "inferences": [
+      {
+        "statement": "开间×进深数值2700×3800的单位应为mm，与面积10 m²量级一致（2.7 m×3.8 m=10.26 m²，取整为10 m²）",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "门窗栏“—”表示该表未对门窗提出专门规格要求，而非无门窗",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "隔帘与吸声顶棚要求与正文所述隐私保护及一医一患治疗操作的使用特点相呼应",
+        "evidence_ids": [
+          "0100-0004",
+          "0099-0005"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格编号未在图面显示，无法确认",
+        "evidence_ids": [
+          "0100-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.35
+        ]
+      },
+      {
+        "statement": "开间×进深2700×3800未标注单位，mm为推断值",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行标签末字在图面截断处显示为“安全私密”，是否原为“安全私密性”无法确认",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为两列：左列“建筑要求”，右列“规格”",
+        "evidence_ids": [
+          "0100-0004"
+        ],
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.26
+        ]
+      },
+      {
+        "statement": "“净尺寸”行（合并两子行）规格为“开间×进深：2700×3800”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行第二子行规格为“面积：10 m²，高度：不小于2.6 m”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行（合并两子行）第一子行为“墙地面材料应便于清扫、擦洗，不污染环境”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行第二子行为“顶棚应采用吸声材料”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格栏为“—”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格为“需设置隔帘保护患者隐私”",
+        "evidence_ids": [
+          "0100-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "中医理疗室是用于中医治疗操作的场所，房间内可进行展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等治疗项目",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      },
+      {
+        "statement": "一般为一医一患，需要一定的活动空间，需注意隐私保护，医患共用入口",
+        "evidence_ids": [
+          "0099-0005"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》中“39. 中医理疗室”的建筑要求表，两列结构（建筑要求／规格）。净尺寸：开间×进深2700×3800（单位mm为推断），面积10 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗栏为“—”（推断为无专门规格要求）；安全私密：需设置隔帘保护患者隐私。正文说明该房间用于展筋丹揉药、点穴按摩（推拿）、针（艾）灸、理疗等中医治疗，一般一医一患，需活动空间与隐私保护，医患共用入口。表格无编号与表注，未见续表。"
+  }
+}

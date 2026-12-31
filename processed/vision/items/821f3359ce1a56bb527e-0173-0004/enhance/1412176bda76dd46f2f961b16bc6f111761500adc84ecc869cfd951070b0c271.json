@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "signature": "1412176bda76dd46f2f961b16bc6f111761500adc84ecc869cfd951070b0c271",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T13:18:26+00:00",
+  "id": "821f3359ce1a56bb527e-0173-0004",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "title": "储源室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0173-0004",
+      "page": 173,
+      "bbox": [
+        0.212,
+        0.233,
+        0.816,
+        0.35
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0173-0004.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 291,
+        "sha256": "d87ca5a959c613887fff18a31ec9833605232c52779c0af7bcaeb36d5c5e01b7"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0173.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "8cc7742b3351c5c7124dfb76d115583e1b385ba6cc0ef6ea06f7b6d37903344b"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0172-0005",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.229,
+        0.23,
+        0.818,
+        0.26
+      ],
+      "origin": "source_transcription",
+      "text": "说明:储源室是核医学检查或治疗中存储核素药品的房间。医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。"
+    },
+    {
+      "id": "0172-0003",
+      "page": 172,
+      "unit_id": "8b978dfe9ccfb016196e2d82",
+      "bbox": [
+        0.175,
+        0.122,
+        0.267,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "73. 储源室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "e28c9ce9674645de79ebefbd64e277be4437ef3ff35c69974f0126063ea09105",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/f40bf54305f146e78eb903805e34a33c/54afa4fc6bb341abbf4ad68ba488dde7",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "储源室建筑要求表（规格）",
+    "table_number": "73",
+    "table_purpose": "规定核医学科储源室（存储核素药品房间）的净尺寸、面积与高度、装修材料、门窗及安全防护等建筑要求与规格指标，供功能房间详图设计与审核使用。",
+    "applicability": "适用于医疗建筑核医学检查或治疗区域中用于存储医用核素药品的储源室；表中要求以放射防护、门禁管控和易清洁装修为前提条件。",
+    "headers": [
+      {
+        "level": 1,
+        "text": "建筑要求",
+        "span": "第1列，表头单行"
+      },
+      {
+        "level": 1,
+        "text": "规格",
+        "span": "第2列，表头单行"
+      }
+    ],
+    "rows": [
+      {
+        "row_label": "净尺寸",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "开间×进深:2200×3000",
+            "raw_text": "开间×进深:2200×3000",
+            "unit": "未标注（推断为mm）",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          },
+          {
+            "column": "规格",
+            "value": "面积:6 m²，高度:不小于2.6 m",
+            "raw_text": "面积:6 m²，高度:不小于2.6 m",
+            "unit": "面积 m²；高度 m",
+            "constraint": "高度不小于2.6 m",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "装修",
+        "merged_label": true,
+        "label_row_span": 2,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "raw_text": "墙地面材料应便于清扫、擦洗，不污染环境",
+            "unit": null,
+            "constraint": "应",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          },
+          {
+            "column": "规格",
+            "value": "顶棚应采用吸声材料",
+            "raw_text": "顶棚应采用吸声材料",
+            "unit": null,
+            "constraint": "应",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "门窗",
+        "merged_label": false,
+        "label_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "门需采用放射防护门，设置门禁系统管控",
+            "raw_text": "门需采用放射防护门，设置门禁系统管控",
+            "unit": null,
+            "constraint": "需",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          }
+        ]
+      },
+      {
+        "row_label": "安全私密",
+        "merged_label": false,
+        "label_row_span": 1,
+        "cells": [
+          {
+            "column": "规格",
+            "value": "房间需设置放射防护",
+            "raw_text": "房间需设置放射防护",
+            "unit": null,
+            "constraint": "需",
+            "evidence_ids": [
+              "0173-0004"
+            ]
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "item": "开间×进深",
+        "unit": "表中未标注单位（按建筑详图惯例推断为mm）",
+        "value": "2200×3000"
+      },
+      {
+        "item": "面积",
+        "unit": "m²",
+        "value": "6"
+      },
+      {
+        "item": "高度",
+        "unit": "m",
+        "value": "不小于2.6"
+      }
+    ],
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "has_continuation": false,
+      "note": "本表为单页完整表格，未见续表标签；表格结构存在左列纵向合并单元格（净尺寸、装修各占两行）。"
+    },
+    "design_knowledge": [
+      "储源室净尺寸参考值为开间2200×进深3000，面积指标6 m²，室内净高不小于2.6 m。",
+      "储源室墙面与地面材料应便于清扫、擦洗且不污染环境，以适应放射性药品存储的去污要求。",
+      "储源室顶棚应采用吸声材料。",
+      "储源室门需采用放射防护门，并设置门禁系统管控人员出入。",
+      "储源室房间整体需设置放射防护（屏蔽），属安全私密类要求。"
+    ],
+    "inferences": [
+      {
+        "statement": "表中“开间×进深:2200×3000”未标单位，按医疗建筑详图惯例推断为毫米（mm），即2.2 m×3.0 m。",
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "结合房间定义（存储核素药品）与“放射防护门+门禁+房间放射防护”要求，可推断储源室按辐射屏蔽与受控出入的专用库房设计，屏蔽厚度需由辐射防护计算另行确定，本表未给出。",
+        "evidence_ids": [
+          "0173-0004",
+          "0172-0005"
+        ]
+      },
+      {
+        "statement": "表号“73”来自同房间正文标题“73. 储源室”，推断该表为图册中第73号功能房间（储源室）的建筑要求表。",
+        "evidence_ids": [
+          "0172-0003",
+          "0173-0004"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "面积标注6 m²与开间×进深2200×3000（若为mm，则计算面积6.6 m²）不完全一致，原文数值均按图保留，未作修改；是否为取整或轴线/净尺寸口径差异无法确认。",
+        "cell": "净尺寸行 / 规格列（面积:6 m²）",
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "开间×进深数值未标注单位，mm为推断而非图上标注。",
+        "cell": "净尺寸行 / 规格列（开间×进深:2200×3000）",
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "表中未给出放射防护门的铅当量、墙体屏蔽厚度及门禁具体形式，无法从本表确认。",
+        "cell": "门窗行、安全私密行 / 规格列",
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      }
+    ],
+    "image_facts": [
+      {
+        "statement": "表格为两列结构，表头分别为“建筑要求”和“规格”。",
+        "region": [
+          0.212,
+          0.233,
+          0.816,
+          0.27
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行左列纵向合并两行，规格列第一子行为“开间×进深:2200×3000”（无单位标注）。",
+        "region": [
+          0.212,
+          0.27,
+          0.816,
+          0.3
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "“净尺寸”行规格列第二子行为“面积:6 m²，高度:不小于2.6 m”。",
+        "region": [
+          0.212,
+          0.29,
+          0.816,
+          0.315
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "“装修”行左列纵向合并两行，规格列分别为“墙地面材料应便于清扫、擦洗，不污染环境”和“顶棚应采用吸声材料”。",
+        "region": [
+          0.212,
+          0.31,
+          0.816,
+          0.34
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "“门窗”行规格列为“门需采用放射防护门，设置门禁系统管控”。",
+        "region": [
+          0.212,
+          0.335,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      },
+      {
+        "statement": "“安全私密”行规格列为“房间需设置放射防护”。",
+        "region": [
+          0.212,
+          0.345,
+          0.816,
+          0.35
+        ],
+        "evidence_ids": [
+          "0173-0004"
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "正文说明：储源室是核医学检查或治疗中存储核素药品的房间；医用核素药品的存储、出库应进行严格的登记，人员进入必须登记，并佩戴剂量计和报警仪。",
+        "evidence_ids": [
+          "0172-0005"
+        ]
+      },
+      {
+        "statement": "正文房间标题为“73. 储源室”，对应本表所属功能房间。",
+        "evidence_ids": [
+          "0172-0003"
+        ]
+      }
+    ],
+    "semantic_summary": "本表为医疗建筑图册第73号功能房间“储源室”的建筑要求（规格）表，两列结构（建筑要求／规格），左列“净尺寸”“装修”为纵向合并单元格。净尺寸：开间×进深2200×3000（未标单位，推断为mm），面积6 m²，高度不小于2.6 m；装修：墙地面材料应便于清扫、擦洗、不污染环境，顶棚应采用吸声材料；门窗：门需采用放射防护门并设置门禁系统管控；安全私密：房间需设置放射防护。据正文，储源室用于核医学检查或治疗中存储核素药品，药品存储出库应严格登记，人员进入必须登记并佩戴剂量计和报警仪。设计参考价值：储源室为小面积（约6 m²）、受控出入的放射防护专用存储房间，需屏蔽防护、防护门与门禁、易去污装修。推断部分：尺寸单位mm、屏蔽厚度需另行辐射防护计算；不确定项：面积6 m²与2200×3000计算值6.6 m²存在口径差异，表中未给出铅当量与屏蔽厚度。"
+  }
+}

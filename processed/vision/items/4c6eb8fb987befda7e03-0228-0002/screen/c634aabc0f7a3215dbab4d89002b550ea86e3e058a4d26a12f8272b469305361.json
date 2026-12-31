@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "signature": "c634aabc0f7a3215dbab4d89002b550ea86e3e058a4d26a12f8272b469305361",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:15+00:00",
+  "id": "4c6eb8fb987befda7e03-0228-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f2959064d7886569088df206",
+      "title": "国家肿瘤疾病中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0228-0002",
+      "page": 228,
+      "bbox": [
+        0.042,
+        0.106,
+        0.95,
+        0.906
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0228-0002.png",
+        "dpi": 216,
+        "width": 1622,
+        "height": 2022,
+        "sha256": "fe78cd05aec684d3e85276e4a040480fe11ea77b2dd79ee96626e3dd007e599e"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0228.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "01da1a28f2657e41757b83878cbf8a2fb020a902ff5625e35f855465c0bc042a"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0228-0001",
+      "page": 228,
+      "unit_id": "f2959064d7886569088df206",
+      "bbox": [
+        0.042,
+        0.085,
+        0.427,
+        0.097
+      ],
+      "origin": "source_transcription",
+      "text": "救护车接待处 | 餐厅 | 实验室 | 肿瘤日间医院治疗椅 | 病人走道"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "组图含救护车接待、实验室、日间医院治疗椅与面向庭院的病人走道，可补充设施配置与疗愈环境做法。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/b17b2710187e44af8e7cfa988e7ff7c3",
+  "screen_slot": "S15",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

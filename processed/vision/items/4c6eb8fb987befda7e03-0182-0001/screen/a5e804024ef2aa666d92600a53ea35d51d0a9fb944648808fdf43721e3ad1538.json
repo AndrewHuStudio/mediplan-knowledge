@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "a5e804024ef2aa666d92600a53ea35d51d0a9fb944648808fdf43721e3ad1538",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0182-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "5b762655514030f30db8ae92",
+      "title": "朱莉安娜儿童医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0182-0001",
+      "page": 182,
+      "bbox": [
+        0.036,
+        0.065,
+        0.34,
+        0.362
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0182-0001.png",
+        "dpi": 216,
+        "width": 544,
+        "height": 751,
+        "sha256": "547c2e9db6caa61ce6e1496b0ac932c68f06f7ed82ac4b8cdd4fd10e2dee63f0"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0182.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f6730fc208c33e3f320b2a4e3279c639db20e4254f2237135a5c8ff7afa38b0f"
+      },
+      "captions": [
+        "功能分区剖面分析"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0182-0005",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.036,
+        0.714,
+        0.252,
+        0.729
+      ],
+      "origin": "source_transcription",
+      "text": "安与罗伯特·H. 卢里儿童医院"
+    },
+    {
+      "id": "0182-0006",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.036,
+        0.733,
+        0.318,
+        0.749
+      ],
+      "origin": "source_transcription",
+      "text": "Ann & Robert H. Lurie Children's Hospital"
+    },
+    {
+      "id": "0182-0007",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.037,
+        0.751,
+        0.104,
+        0.763
+      ],
+      "origin": "source_transcription",
+      "text": "美国芝加哥"
+    },
+    {
+      "id": "0182-0010",
+      "page": 182,
+      "unit_id": "1259a288a1fe61ced9572352",
+      "bbox": [
+        0.648,
+        0.704,
+        0.945,
+        0.884
+      ],
+      "origin": "source_transcription",
+      "text": "安与罗伯特·H. 卢里儿童医院的前身是儿童纪念医院（Children's Memorial Hospital），曾为芝加哥的家庭服务了一个多世纪，广受赞誉。由于邻近其他医疗机构，例如普伦蒂斯妇女医院（Prentice Women's Hospital），很大程度上弥补了地块面积不大的劣势。新建筑要求的空间几乎是之前的两倍，地块面积狭小意味着建筑师必须设计一栋高层建筑。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "23层功能分区剖面分析图，标明住院部、设备层、诊断治疗、急诊门诊的垂直叠放关系与楼层编号，是高层医院功能拓扑关键图。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/cfd5bbc1919d4d16a79be383d37741e0",
+  "screen_slot": "S04",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

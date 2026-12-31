@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "f473d600778b5728caff50c161d78d453fb76de9756c872c2443410f7aae676e",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:36+00:00",
+  "id": "4c6eb8fb987befda7e03-0055-0003",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "1775739653cf81debe1deb74",
+      "title": "新型配置——T型、H型、K型",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0055-0003",
+      "page": 55,
+      "bbox": [
+        0.06,
+        0.672,
+        0.351,
+        0.831
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0055-0003.png",
+        "dpi": 216,
+        "width": 520,
+        "height": 402,
+        "sha256": "0efc01c849d737ebe77d2bab47fe847bef70450caaafe930b2aefef382139a64"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0055.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "7b011b2e729319b91036ea849e98849bf91c8d72dc22133460dc40a7f83a0b99"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0055-0004",
+      "page": 55,
+      "unit_id": "1775739653cf81debe1deb74",
+      "bbox": [
+        0.058,
+        0.841,
+        0.353,
+        0.914
+      ],
+      "origin": "source_transcription",
+      "text": "荷兰阿姆斯特丹学术医学中心，杜恩杰建筑事务所与迪克·范·穆里克设计，1981—1985年。这家医院是结构主义的一个突出例子，结合了永久性结构和半永久性结构以及允许移动的灵活构件"
+    },
+    {
+      "id": "0055-0010",
+      "page": 55,
+      "unit_id": "662f7a076b69dc00605c93af",
+      "bbox": [
+        0.364,
+        0.671,
+        0.966,
+        0.769
+      ],
+      "origin": "source_transcription",
+      "text": "类型是基于特定功能，适应特定建筑物的一种假设。当需快速扩张的医院部门邻近需更少空间的部门时，这种类型固有的清晰度便失去了吸引力。将区域划分为偏大的空间并增加灵活性的方法是明智的，因为这样可以使它们更容易适应原始设计目标以外的目的。这样做的目的是要克服完全符合其特定功能（功能主义的本质）定制建筑的局限性，因为它们会在功能需求改变时立即引起问题。 $^{91}$"
+    },
+    {
+      "id": "0055-0011",
+      "page": 55,
+      "unit_id": "662f7a076b69dc00605c93af",
+      "bbox": [
+        0.364,
+        0.774,
+        0.966,
+        0.913
+      ],
+      "origin": "source_transcription",
+      "text": "最近的研究支持以下观点，即小型医院产生的后勤问题少于大型医院，并且许多医院职能应外包。当今，在建筑师和医院管理者中，最广泛接受的理念之一是核心医院。根据该理念，只有那些真正特定的空间（即专门用于诊断和治疗的空间）才应量身定制，而其他部分可以根据其他建筑物类型模式进行设计。例如，可以将病房设计为酒店，而门诊部门的相当大一部分可以以具有前后双面办公的零售设施为模型。下一步可能是将现场不需要的所有服务外包，例如洗衣房、厨房、实验室，甚至病房的一部分以及门诊部，剩下的就是核心医院。因此，将来可能会出现全新的医院格局。"
+    },
+    {
+      "id": "0055-0009",
+      "page": 55,
+      "unit_id": "662f7a076b69dc00605c93af",
+      "bbox": [
+        0.365,
+        0.651,
+        0.502,
+        0.667
+      ],
+      "origin": "source_transcription",
+      "text": "医院类型的终结？"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "skip",
+  "reason": "阿姆斯特丹学术医学中心中庭内街照片可说明结构主义大空间与层廊组织，缩略图已表达该空间策略，无标注需提取。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/c432cf22dec048528f670a1bfd60ec95",
+  "screen_slot": "S12",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

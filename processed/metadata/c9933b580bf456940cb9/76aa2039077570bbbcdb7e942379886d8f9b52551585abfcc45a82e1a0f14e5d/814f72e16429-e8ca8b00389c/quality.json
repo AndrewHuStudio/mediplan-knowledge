@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "pages_expected": 66,
+  "pages_parsed": 66,
+  "pages_with_evidence": 66,
+  "pages_with_blocks": 66,
+  "blocks": 917,
+  "units_by_kind": {
+    "page_context": 66,
+    "clause": 241
+  },
+  "visual_blocks": {
+    "table": 4
+  },
+  "room_codes_from_index": 0,
+  "room_code_status_counts": {},
+  "visually_reviewed_recoveries": [],
+  "review_counts": {
+    "pdf_evidence_warning": 2
+  },
+  "blocking": [],
+  "review_items": [
+    {
+      "page": 65,
+      "reason": "pdf_evidence_warning",
+      "message": [
+        "MuPDF error: format error: cannot find object in xref (331 0 R)",
+        "format error: cannot find object in xref (331 0 R)",
+        "cannot load object (331 0 R) into cache"
+      ]
+    },
+    {
+      "page": 66,
+      "reason": "pdf_evidence_warning",
+      "message": [
+        "MuPDF error: format error: cannot find object in xref (336 0 R)",
+        "format error: cannot find object in xref (336 0 R)",
+        "cannot load object (336 0 R) into cache"
+      ]
+    }
+  ]
+}

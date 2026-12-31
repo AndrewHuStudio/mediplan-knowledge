@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "signature": "ac8bc8969c5ce3993af49e658bda54e03c88771875b6efcaa5e7a7e3cd9491f8",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:51:41+00:00",
+  "id": "4c6eb8fb987befda7e03-0258-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "f3333fce80bf989b53951de2",
+      "title": "西伦敦麦琪中心",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0258-0001",
+      "page": 258,
+      "bbox": [
+        0.033,
+        0.068,
+        0.792,
+        0.344
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0258-0001.png",
+        "dpi": 216,
+        "width": 1357,
+        "height": 698,
+        "sha256": "f74130f62c9354ac001031e5a50847177e3557026198cd01d5047e8a15e50c0d"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0258.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "f94041f8135fd281ee077313cafedf987171d14dabd74ed7465cb789ec350a98"
+      },
+      "captions": [
+        "B-B剖面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0258-0011",
+      "page": 258,
+      "unit_id": "72549e6abf9907c237bbb1c6",
+      "bbox": [
+        0.648,
+        0.704,
+        0.945,
+        0.905
+      ],
+      "origin": "source_transcription",
+      "text": "GHESKIO致力于抗击艾滋病毒/艾滋病，是世界上第一个专门从事这一工作的机构，但现在被迫需要解决海地（Haiti）的另一个问题——突然爆发的霍乱。矛盾的是，这种疾病是由2010年毁灭性地震后驻扎在岛上的联合国维和部队带来的。由于缺乏卫生基础设施，住房条件非常恶劣和拥挤，尤其是缺乏像样的污水系统和有效的垃圾处理服务，这些都为疾病的传播提供了理想的环境，使霍乱很快在整个城"
+    },
+    {
+      "id": "0258-0003",
+      "page": 258,
+      "unit_id": "72549e6abf9907c237bbb1c6",
+      "bbox": [
+        0.035,
+        0.714,
+        0.194,
+        0.73
+      ],
+      "origin": "source_transcription",
+      "text": "Gheskio霍乱治疗中心"
+    },
+    {
+      "id": "0258-0006",
+      "page": 258,
+      "unit_id": "72549e6abf9907c237bbb1c6",
+      "bbox": [
+        0.342,
+        0.717,
+        0.51,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "建筑设计 MASS设计团队"
+    },
+    {
+      "id": "0258-0004",
+      "page": 258,
+      "unit_id": "72549e6abf9907c237bbb1c6",
+      "bbox": [
+        0.036,
+        0.734,
+        0.287,
+        0.748
+      ],
+      "origin": "source_transcription",
+      "text": "Gheskio Cholera Treatment Center"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "A-A、B-B剖面显示折板屋顶集水、架空地面与通风百叶等关键构造与空间高度关系，需高清复核剖面细节。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/dce8acff0fe34b8ea2b002fb1b74ce2a",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

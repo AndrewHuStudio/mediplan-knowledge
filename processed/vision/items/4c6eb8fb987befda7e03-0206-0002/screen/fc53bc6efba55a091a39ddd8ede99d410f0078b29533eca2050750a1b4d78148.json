@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "signature": "fc53bc6efba55a091a39ddd8ede99d410f0078b29533eca2050750a1b4d78148",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0206-0002",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "6e00a12195fd9bf78fd5f257",
+      "title": "阿克斯胡斯大学医院",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0206-0002",
+      "page": 206,
+      "bbox": [
+        0.045,
+        0.394,
+        0.337,
+        0.605
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0206-0002.png",
+        "dpi": 216,
+        "width": 522,
+        "height": 534,
+        "sha256": "942c9ad49c3e5d510e43c2e4cf5a39631cde1a525b7703407dfbe14401f5d6f9"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0206.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "41876423a0de30286457a035b78f653e5b8df519bf83ff8faadb1973b23982ad"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0206-0004",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.043,
+        0.715,
+        0.305,
+        0.731
+      ],
+      "origin": "source_transcription",
+      "text": "约翰·沃尔夫冈·歌德大学医院重建"
+    },
+    {
+      "id": "0206-0005",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.043,
+        0.735,
+        0.337,
+        0.783
+      ],
+      "origin": "source_transcription",
+      "text": "Reconstruction of the Johann Wolfgang Goethe University Hospital  \n德国法兰克福"
+    },
+    {
+      "id": "0206-0007",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.795,
+        0.468,
+        0.809
+      ],
+      "origin": "source_transcription",
+      "text": "建成时间 2014年"
+    },
+    {
+      "id": "0206-0008",
+      "page": 206,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.351,
+        0.826,
+        0.512,
+        0.839
+      ],
+      "origin": "source_transcription",
+      "text": "建筑面积 197460平方米"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "B",
+  "action": "enhance",
+  "reason": "诊所间通道望向病房主楼的实景，体现中央玻璃厅与两翼的轴线视觉联系，可辅助空间组织理解。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S14",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

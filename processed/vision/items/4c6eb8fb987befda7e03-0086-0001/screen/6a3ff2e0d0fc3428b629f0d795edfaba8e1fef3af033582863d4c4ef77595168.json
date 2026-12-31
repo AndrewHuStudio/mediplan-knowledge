@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "signature": "6a3ff2e0d0fc3428b629f0d795edfaba8e1fef3af033582863d4c4ef77595168",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:49:38+00:00",
+  "id": "4c6eb8fb987befda7e03-0086-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "82359f13078191fd88c99f9f",
+      "title": "单人病室对集中和分散护士站的影响（取决于护理强度，每个护理单元的配置可以从2\\~8个病人不等；以下描述针对每个护理单元的8个病人）",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0086-0001",
+      "page": 86,
+      "bbox": [
+        0.046,
+        0.168,
+        0.778,
+        0.751
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0086-0001.png",
+        "dpi": 216,
+        "width": 1308,
+        "height": 1473,
+        "sha256": "e13c86046ac0267a9dc46e4ec3dbef889727e2e5d8ce734a45b1c6326f502c16"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0086.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "dfaa4df5b67542a93d1386ad0c02e5f9afbfb18234e33bc1a757df2169cf85a7"
+      },
+      "captions": [],
+      "footnotes": [
+        "住院部的程序流程聚集在三个功能区域:病房、病房辅助区和过渡区。从多个方向描述过程:患者、医疗人员、物流和信息流"
+      ]
+    }
+  ],
+  "context": [],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "住院部三大功能区（病房/辅助/过渡）的患者、医护、物流、信息流工艺矩阵图，文字密集且分区合并，需高清转录。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/317167f40d1f450f9721dfc743a0769e",
+  "screen_slot": "S05",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}

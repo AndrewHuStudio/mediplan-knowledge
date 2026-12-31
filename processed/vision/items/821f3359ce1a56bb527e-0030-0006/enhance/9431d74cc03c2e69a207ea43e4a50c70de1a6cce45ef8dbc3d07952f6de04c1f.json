@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "signature": "9431d74cc03c2e69a207ea43e4a50c70de1a6cce45ef8dbc3d07952f6de04c1f",
+  "stage": "enhance",
+  "updated_at": "2026-12-06T11:57:08+00:00",
+  "id": "821f3359ce1a56bb527e-0030-0006",
+  "source": {
+    "path": "books/医疗功能房间详图3.pdf",
+    "document_id": "821f3359ce1a56bb527e",
+    "sha256": "eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58",
+    "foundation_build": "6dffd82c0b13-1702fb17761e",
+    "build_signature": "6dffd82c0b13a25f0d89983539324e525a5e4918017a928ffb14d73133cd6bc2",
+    "profile": "room",
+    "edition": "医疗功能房间详图集 III"
+  },
+  "kind": "table",
+  "policy": "优先覆盖功能房间详图和装备清单。尺寸、家具设备、内部布局及建筑要求以图表证据为准。相同房间信息卡若已有完整文字可跳过。",
+  "units": [
+    {
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "title": "中医传承诊室",
+      "kind": "room",
+      "scope": "catalog"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0030-0006",
+      "page": 30,
+      "bbox": [
+        0.212,
+        0.594,
+        0.816,
+        0.844
+      ],
+      "crop": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/0030-0006.png",
+        "dpi": 216,
+        "width": 1075,
+        "height": 620,
+        "sha256": "e4ccef79599de0557ac1abfba57550e21b19639d0c485f0ffdeecbe098634fdd"
+      },
+      "page_image": {
+        "path": "figures/821f3359ce1a56bb527e/eb1ec073c7bee407b10fb6ec86d30d6873d891f5bade4ce6fe8f8d970e366c58/6dffd82c0b13-1702fb17761e/page-0030.png",
+        "dpi": 216,
+        "width": 1778,
+        "height": 2475,
+        "sha256": "c292b2d5e43181e9898a1bc5e58eeb1af37b751478063583a9584c91acc17ec3"
+      },
+      "captions": [],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0029-0005",
+      "page": 29,
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "bbox": [
+        0.198,
+        0.23,
+        0.79,
+        0.274
+      ],
+      "origin": "source_transcription",
+      "text": "说明:中医传承诊室用于中医诊查的房间，房间内需设置助手位或学生位，需基本满足3人以上开展工作的基本办公条件；诊断桌椅、文件柜等家具应体现中式风格、装饰装修应体现中医药传统文化特色。"
+    },
+    {
+      "id": "0029-0003",
+      "page": 29,
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "bbox": [
+        0.149,
+        0.122,
+        0.287,
+        0.139
+      ],
+      "origin": "source_transcription",
+      "text": "4. 中医传承诊室"
+    }
+  ],
+  "table": {
+    "merged": true,
+    "continuation": false,
+    "simple_grid": false,
+    "reviewed_against_page": false,
+    "empty_transcription": false,
+    "simple_table_transcription": null
+  },
+  "duplicate_of": null,
+  "grade": "A",
+  "screen_signature": "805c6fe8440ed6a98dacec4949f055d9a7b07289293aff047d901dd163b3510e",
+  "model": "qwen4-max",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 12000,
+    "reasoning_effort": "medium"
+  },
+  "prompts": {
+    "table": "b6dac37b57f7eeb7a811f749a1f30ec15f2f5591f7056f9e64274f630c2a781c",
+    "evidence": "6d2965018d0e281bb4f883a17a47d11351af5634363d47474a3c2d37a8cdec04"
+  },
+  "receipt": "receipts/d18f7987d4d740a88d67037ff63fad54/9783410e3928465d9b157a926fdfcc5e",
+  "format_repaired": false,
+  "verification": "unverified_model_observations",
+  "status": "enhanced",
+  "reason": null,
+  "knowledge": {
+    "table_title": "中医传承诊室 机电要求表",
+    "table_number": null,
+    "table_purpose": "规定中医传承诊室的医疗气体、弱电、强电、给排水、暖通等机电专业配置要求（数量、规格及备注），用于房间机电设计与装备配置核对。",
+    "applicability": {
+      "room": "中医传承诊室",
+      "unit_id": "27d7c1a042095a2d0188979b",
+      "scope": "catalog",
+      "conditions": "适用于中医诊查房间；据关联说明，房间内需设置助手位或学生位，需基本满足3人以上开展工作的基本办公条件。",
+      "source_document": "books/医疗功能房间详图3.pdf",
+      "page": 30
+    },
+    "headers": {
+      "levels": 2,
+      "structure": [
+        {
+          "column": "机电要求",
+          "colspan": 2,
+          "sub_columns": [
+            {
+              "name": "专业分类",
+              "note": "图面该子列无独立表头文字，为合并单元格分类列（医疗气体/弱电/强电/给排水/暖通）"
+            },
+            {
+              "name": "机电项目名称",
+              "note": "图面该子列无独立表头文字，如氧气(O)、网络接口、照明等"
+            }
+          ]
+        },
+        {
+          "column": "数量",
+          "colspan": 1
+        },
+        {
+          "column": "规格",
+          "colspan": 1
+        },
+        {
+          "column": "备注",
+          "colspan": 1
+        }
+      ],
+      "merged_cells": [
+        {
+          "row_group": "医疗气体",
+          "column": "专业分类",
+          "rowspan": 3
+        },
+        {
+          "row_group": "弱电",
+          "column": "专业分类",
+          "rowspan": 4
+        },
+        {
+          "row_group": "强电",
+          "column": "专业分类",
+          "rowspan": 3
+        },
+        {
+          "row_group": "给排水",
+          "column": "专业分类",
+          "rowspan": 2
+        },
+        {
+          "row_group": "暖通",
+          "column": "专业分类",
+          "rowspan": 3
+        },
+        {
+          "row": "湿度/%",
+          "columns": [
+            "数量",
+            "规格"
+          ],
+          "colspan": 2,
+          "value": "30～60"
+        },
+        {
+          "row": "温度/℃",
+          "columns": [
+            "数量",
+            "规格"
+          ],
+          "colspan": 2,
+          "value": "18～26"
+        },
+        {
+          "row": "净化",
+          "columns": [
+            "数量",
+            "规格"
+          ],
+          "colspan": 2,
+          "value": "—"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "category": "医疗气体",
+        "item": "氧气(O)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "负压(V)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "医疗气体",
+        "item": "正压(A)",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "网络接口",
+        "quantity": "3",
+        "spec": "RJ45",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "电话接口",
+        "quantity": "1",
+        "spec": "RJ11",
+        "remark": "或综合布线"
+      },
+      {
+        "category": "弱电",
+        "item": "电视接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "弱电",
+        "item": "呼叫接口",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "照明",
+        "quantity": "—",
+        "spec": "照度:300 lx，色温:3300～5300 K，显色指数:不低于80",
+        "remark": null
+      },
+      {
+        "category": "强电",
+        "item": "电插座",
+        "quantity": "10",
+        "spec": "220 V，50 Hz",
+        "remark": "五孔"
+      },
+      {
+        "category": "强电",
+        "item": "接地",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "给排水",
+        "item": "上下水",
+        "quantity": "1",
+        "spec": "安装混水器",
+        "remark": "洗手盆"
+      },
+      {
+        "category": "给排水",
+        "item": "地漏",
+        "quantity": "—",
+        "spec": "—",
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "湿度/%",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "30～60",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": null
+      },
+      {
+        "category": "暖通",
+        "item": "温度/℃",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "18～26",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": "宜优先采用自然通风"
+      },
+      {
+        "category": "暖通",
+        "item": "净化",
+        "quantity": null,
+        "spec": null,
+        "merged_value": "—",
+        "merged_columns": [
+          "数量",
+          "规格"
+        ],
+        "remark": null
+      }
+    ],
+    "units": {
+      "数量": "个/处（表内未标注单位，按接口、插座、上下水计数）",
+      "照度": "lx",
+      "色温": "K",
+      "显色指数": "无量纲（不低于80）",
+      "电压": "V",
+      "频率": "Hz",
+      "湿度": "%",
+      "温度": "℃"
+    },
+    "footnotes": [],
+    "continuation": {
+      "is_continuation": false,
+      "continued_from": null,
+      "continued_to": null,
+      "note": "图面未见“续表”标签，表_structure 标记 continuation=false。"
+    },
+    "design_knowledge": [
+      "中医传承诊室不设置氧气、负压、正压等医疗气体终端（表中均为“—”）。",
+      "弱电配置：网络接口3个（RJ45）、电话接口1个（RJ11，备注“或综合布线”）；电视接口、呼叫接口不设。",
+      "照明标准：照度300 lx，色温3300～5300 K，显色指数不低于80。",
+      "强电配置：五孔电插座10个，220 V、50 Hz；接地项为“—”。",
+      "给排水：设1处上下水，安装混水器，用于洗手盆；不设地漏。",
+      "室内环境：相对湿度30～60%，温度18～26℃；备注“宜优先采用自然通风”；净化要求为“—”。"
+    ],
+    "image_facts": [
+      {
+        "statement": "表头为“机电要求”“数量”“规格”“备注”四列，其中“机电要求”下分为分类列与项目列两个子列。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.64
+        ]
+      },
+      {
+        "statement": "医疗气体分类下三行：氧气(O)、负压(V)、正压(A)，数量与规格均为“—”，备注列空白。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.63,
+          0.816,
+          0.7
+        ]
+      },
+      {
+        "statement": "弱电—网络接口行：数量3，规格RJ45，备注空白。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.69,
+          0.816,
+          0.715
+        ]
+      },
+      {
+        "statement": "弱电—电话接口行：数量1，规格RJ11，备注“或综合布线”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.712,
+          0.816,
+          0.735
+        ]
+      },
+      {
+        "statement": "弱电—电视接口、呼叫接口两行数量与规格均为“—”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.73,
+          0.816,
+          0.765
+        ]
+      },
+      {
+        "statement": "强电—照明行：数量“—”，规格“照度:300 lx，色温:3300～5300 K，显色指数:不低于80”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.762,
+          0.816,
+          0.79
+        ]
+      },
+      {
+        "statement": "强电—电插座行：数量10，规格“220 V，50 Hz”，备注“五孔”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.785,
+          0.816,
+          0.805
+        ]
+      },
+      {
+        "statement": "强电—接地行：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.8,
+          0.816,
+          0.82
+        ]
+      },
+      {
+        "statement": "给排水—上下水行：数量1，规格“安装混水器”，备注“洗手盆”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.815,
+          0.816,
+          0.835
+        ]
+      },
+      {
+        "statement": "给排水—地漏行：数量与规格均为“—”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.83,
+          0.816,
+          0.85
+        ]
+      },
+      {
+        "statement": "暖通—湿度/%行：数值“30～60”位于跨“数量”“规格”两列的合并单元格内，备注空白。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.845,
+          0.816,
+          0.87
+        ]
+      },
+      {
+        "statement": "暖通—温度/℃行：数值“18～26”位于跨列合并单元格内，备注“宜优先采用自然通风”。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.865,
+          0.816,
+          0.89
+        ]
+      },
+      {
+        "statement": "暖通—净化行：跨列合并单元格内为“—”，备注空白。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.885,
+          0.816,
+          0.91
+        ]
+      },
+      {
+        "statement": "图面未显示表号与表题文字，仅有机电要求表格本体。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "region": [
+          0.212,
+          0.594,
+          0.816,
+          0.844
+        ]
+      }
+    ],
+    "text_facts": [
+      {
+        "statement": "说明：中医传承诊室用于中医诊查的房间，房间内需设置助手位或学生位，需基本满足3人以上开展工作的基本办公条件；诊断桌椅、文件柜等家具应体现中式风格、装饰装修应体现中医药传统文化特色。",
+        "evidence_ids": [
+          "0029-0005"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "statement": "医疗气体三项及净化、地漏、呼叫接口均为“—”，推断该诊室按普通门诊诊室配置，不需医用气体终端与净化空调系统。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "网络接口3个与说明中“需基本满足3人以上开展工作”对应，推断为医生位、助手位/学生位分别提供网络点位。",
+        "evidence_ids": [
+          "0030-0006",
+          "0029-0005"
+        ]
+      },
+      {
+        "statement": "“宜优先采用自然通风”虽列于温度行备注，推断实为该房间通风方式的推荐性要求，而非温度指标本身。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "1处上下水配混水器与洗手盆，推断为诊查前后手卫生设施，冷热水混合供应。",
+        "evidence_ids": [
+          "0030-0006"
+        ]
+      },
+      {
+        "statement": "照度300 lx、色温3300～5300 K、显色指数不低于80，推断兼顾中医望诊（舌象、面色）辨色需求与办公照明舒适性。",
+        "evidence_ids": [
+          "0030-0006",
+          "0029-0005"
+        ]
+      },
+      {
+        "statement": "该表为“4. 中医传承诊室”房间信息卡的机电要求部分，与第29页说明属同一房间条目。",
+        "evidence_ids": [
+          "0029-0003",
+          "0029-0005",
+          "0030-0006"
+        ]
+      }
+    ],
+    "uncertain_items": [
+      {
+        "statement": "表格无可见表号与表题，标题“中医传承诊室 机电要求表”为依据所属房间条目拟定，非图面原文。",
+        "evidence_ids": [
+          "0030-0006",
+          "0029-0003"
+        ],
+        "cell": "表题/表号"
+      },
+      {
+        "statement": "“机电要求”下两个子列在图面无独立表头文字，子列名称（专业分类、机电项目名称）为结构化描述性命名。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "cell": "表头第二层"
+      },
+      {
+        "statement": "湿度30～60、温度18～26、净化“—”位于跨“数量/规格”的合并单元格，无法确定其归属为数量列还是规格列，按环境参数区间记录。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "cell": "暖通—湿度/%、温度/℃、净化"
+      },
+      {
+        "statement": "“数量”列未标注计量单位（个/处/套），单位表述为推断。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "cell": "数量列"
+      },
+      {
+        "statement": "备注列多处为空白，无法判断是“无要求”还是“未填写”，按空白记录。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "cell": "备注列（医疗气体各行、网络接口、电视接口、呼叫接口、照明、接地、地漏、湿度、净化）"
+      },
+      {
+        "statement": "接地项数量与规格为“—”，无法确认是否另有接地做法要求在其他图表中表达。",
+        "evidence_ids": [
+          "0030-0006"
+        ],
+        "cell": "强电—接地"
+      }
+    ],
+    "semantic_summary": "本表为《医疗功能房间详图3》第30页“中医传承诊室”房间信息卡中的机电要求表，表头为机电要求（含分类与项目两个子列）、数量、规格、备注。医疗气体（氧气O、负压V、正压A）均为“—”；弱电设网络接口3个（RJ45）、电话接口1个（RJ11，或综合布线），电视与呼叫接口为“—”；强电照明照度300 lx、色温3300～5300 K、显色指数不低于80，五孔电插座10个（220 V、50 Hz），接地为“—”；给排水设上下水1处、安装混水器、用于洗手盆，地漏为“—”；暖通湿度30～60%、温度18～26℃（数值位于跨数量与规格列的合并单元格），备注“宜优先采用自然通风”，净化为“—”。关联说明要求该房间用于中医诊查，需设助手位或学生位，满足3人以上办公条件，家具应体现中式风格、装修应体现中医药传统文化特色。推断内容：3个网络接口对应医生与助手/学生工位；不设医用气体与净化系统；“宜优先采用自然通风”实为通风方式推荐要求；洗手盆用于手卫生。表号与表题图面未显示，合并单元格数值列归属及数量单位存在不确定性。"
+  }
+}

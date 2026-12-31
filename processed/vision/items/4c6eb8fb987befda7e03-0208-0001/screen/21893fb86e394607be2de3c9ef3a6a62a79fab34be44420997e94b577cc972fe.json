@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "signature": "21893fb86e394607be2de3c9ef3a6a62a79fab34be44420997e94b577cc972fe",
+  "stage": "screen",
+  "updated_at": "2026-12-06T11:50:54+00:00",
+  "id": "4c6eb8fb987befda7e03-0208-0001",
+  "source": {
+    "path": "books/医院建筑设计指南.pdf",
+    "document_id": "4c6eb8fb987befda7e03",
+    "sha256": "5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675",
+    "foundation_build": "814f72e16429-d7278089b70b",
+    "build_signature": "814f72e16429d4d12cef2dc6474e0de6c38252195cbe1cf713bc82e165d9110e",
+    "profile": "illustrated",
+    "edition": null
+  },
+  "kind": "drawing",
+  "policy": "优先覆盖建筑平面、功能关系、流线和空间组织图。照片只有在直接说明具体设计策略时才做选择性增强。",
+  "units": [
+    {
+      "unit_id": "31902ffb4239249691031eda",
+      "title": "约翰·沃尔夫冈·歌德大学医院重建",
+      "kind": "section",
+      "scope": "reference"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "0208-0001",
+      "page": 208,
+      "bbox": [
+        0.058,
+        0.062,
+        0.633,
+        0.353
+      ],
+      "crop": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/0208-0001.png",
+        "dpi": 216,
+        "width": 1028,
+        "height": 736,
+        "sha256": "04bdd510ee28111f95c32b4762ad7a3fc31bad0ae741b0f1d950b7c354717cb2"
+      },
+      "page_image": {
+        "path": "figures/4c6eb8fb987befda7e03/5c370133108121785cc1525763f890f58ee160780294535f94a495a4cf3f1675/814f72e16429-d7278089b70b/page-0208.png",
+        "dpi": 216,
+        "width": 1786,
+        "height": 2526,
+        "sha256": "463ff7fb5b8a6d0188621b052b6fef6630df903567fa3fd319576c82c5c72739"
+      },
+      "captions": [
+        "二层平面"
+      ],
+      "footnotes": []
+    }
+  ],
+  "context": [
+    {
+      "id": "0208-0004",
+      "page": 208,
+      "unit_id": "31902ffb4239249691031eda",
+      "bbox": [
+        0.048,
+        0.703,
+        0.344,
+        0.759
+      ],
+      "origin": "source_transcription",
+      "text": "路和广场，通过开放细长的天井连接不同的科室。阳光、拼花地板和木制接待台营造出温馨舒适的氛围。"
+    }
+  ],
+  "table": null,
+  "duplicate_of": null,
+  "grade": "A",
+  "action": "enhance",
+  "reason": "二层平面图显示科室围绕天井与街道布置，属功能组织与流线关键图纸。",
+  "model": "qwen4-max",
+  "receipt": "receipts/0a9d4c3f74144b65b22566374d2e0c96/49cec5793b9940399c2a4f431f671709",
+  "screen_slot": "S18",
+  "prompt_sha256": "f72f79a59612c88ce7ac15822c18e18ae6da785bd4188b2ad45c32daeab8297e",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 4500,
+    "reasoning_effort": "low"
+  }
+}
